@@ -1,0 +1,168 @@
+[
+ {
+  "model": "main_grandstand",
+  "at": {
+   "latlon": [
+    26.032069,
+    50.510139
+   ]
+  },
+  "yaw_deg": 87.9
+ },
+ {
+  "model": "batelco_stand",
+  "at": {
+   "latlon": [
+    26.032533,
+    50.51184
+   ]
+  },
+  "yaw_deg": 87.9
+ },
+ {
+  "model": "pit_building",
+  "at": {
+   "latlon": [
+    26.032071,
+    50.510865
+   ]
+  },
+  "yaw_deg": -91.8
+ },
+ {
+  "model": "paddock",
+  "at": {
+   "latlon": [
+    26.032116,
+    50.511409
+   ]
+  },
+  "yaw_deg": -92.0
+ },
+ {
+  "model": "sakhir_tower",
+  "at": {
+   "latlon": [
+    26.035464,
+    50.511544
+   ]
+  },
+  "yaw_deg": 0.0
+ },
+ {
+  "model": "stand_roof_205",
+  "at": {
+   "latlon": [
+    26.036034,
+    50.510289
+   ]
+  },
+  "yaw_deg": 87.8
+ },
+ {
+  "model": "stand_roof_70",
+  "at": {
+   "latlon": [
+    26.03716,
+    50.512053
+   ]
+  },
+  "yaw_deg": -9.0
+ },
+ {
+  "model": "stand_roof_70",
+  "at": {
+   "latlon": [
+    26.037128,
+    50.512876
+   ]
+  },
+  "yaw_deg": -8.7
+ },
+ {
+  "model": "stand_roof_70",
+  "at": {
+   "latlon": [
+    26.03709,
+    50.513685
+   ]
+  },
+  "yaw_deg": -8.8
+ },
+ {
+  "model": "stand_roof_70",
+  "at": {
+   "latlon": [
+    26.026463,
+    50.512596
+   ]
+  },
+  "yaw_deg": -150.5
+ },
+ {
+  "model": "stand_roof_70",
+  "at": {
+   "latlon": [
+    26.025783,
+    50.511175
+   ]
+  },
+  "yaw_deg": -151.2
+ },
+ {
+  "model": "dome_29",
+  "at": {
+   "latlon": [
+    26.028364,
+    50.509587
+   ]
+  },
+  "yaw_deg": 0.0
+ },
+ {
+  "model": "dome_15",
+  "at": {
+   "latlon": [
+    26.028715,
+    50.509857
+   ]
+  },
+  "yaw_deg": 0.0
+ },
+ {
+  "model": "start_gantry",
+  "at": {
+   "s": 257.6,
+   "side": 1,
+   "dist": 0.0
+  },
+  "yaw_deg": 0.0
+ },
+ {
+  "model": "gantry_t4",
+  "at": {
+   "s": 1693.8,
+   "side": 1,
+   "dist": 0.0
+  },
+  "yaw_deg": 0.0
+ },
+ {
+  "model": "gantry_t8",
+  "at": {
+   "s": 2393.7,
+   "side": 1,
+   "dist": 0.0
+  },
+  "yaw_deg": 0.0
+ },
+ {
+  "model": "gantry_t11",
+  "at": {
+   "s": 3090.9,
+   "side": 1,
+   "dist": 0.0
+  },
+  "yaw_deg": 0.0
+ }
+]
