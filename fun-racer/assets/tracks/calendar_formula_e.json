@@ -3,6 +3,7 @@
  "tracks": [
   {
    "id": "fe_sao_paulo",
+   "track": "sao_paulo_eprix",
    "name": "Anhembi, São Paulo",
    "grand_prix": "City race · São Paulo",
    "country": "Brazil",
@@ -24,6 +25,7 @@
   },
   {
    "id": "fe_miami",
+   "track": "homestead",
    "name": "Homestead, Miami",
    "grand_prix": "City race · Miami",
    "country": "United States",

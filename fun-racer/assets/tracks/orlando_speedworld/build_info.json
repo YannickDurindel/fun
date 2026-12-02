@@ -1,0 +1,64 @@
+{
+ "id": "orlando_speedworld",
+ "recipe": "tools/track/tracks/orlando_speedworld.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   1061184410
+  ],
+  "raw_length_m": 523.5,
+  "length_m": 523.4,
+  "official_length_m": 522.0,
+  "length_error": 0.00273,
+  "candidates": []
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 0.74,
+  "max_grade": 0.0045,
+  "min_grade": -0.0059,
+  "origin_m": 18.3
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Orlando Speedworld Oval",
+    "direction": "left",
+    "s_apex": 115.6,
+    "min_radius": 35.5
+   },
+   {
+    "id": "T2",
+    "name": "Orlando Speedworld Oval",
+    "direction": "left",
+    "s_apex": 422.4,
+    "min_radius": 46.5
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 115.6,
+    "direction": "left",
+    "angle_deg": 180.8,
+    "kind": "corner",
+    "min_radius": 35.5,
+    "used": true
+   },
+   {
+    "s_apex": 422.4,
+    "direction": "left",
+    "angle_deg": 181.5,
+    "kind": "corner",
+    "min_radius": 46.5,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (28.537572, -81.092314). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

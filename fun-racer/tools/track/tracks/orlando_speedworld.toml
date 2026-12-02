@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event drf_orlando. Layout picked from the map ways, unverified.
+
+id = "orlando_speedworld"
+series = "circuit"
+name = "Orlando"
+grand_prix = "Drift · Orlando"
+country = "United States"
+country_code = "US"
+city = "Orlando"
+length_m = 522
+
+[osm]
+bbox = [-81.1010, 28.5322, -81.0854, 28.5442]
+ways = [1061184410]
+
+[elevation]
+dataset = "terrarium"

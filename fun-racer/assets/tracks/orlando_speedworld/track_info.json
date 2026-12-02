@@ -1,0 +1,15 @@
+{
+  "id": "orlando_speedworld",
+  "name": "Orlando",
+  "grand_prix": "Drift · Orlando",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Orlando",
+  "length_m": 522,
+  "turns": 2,
+  "scene": "res://scenes/tracks/orlando_speedworld.tscn",
+  "track_json": "res://assets/tracks/orlando_speedworld/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

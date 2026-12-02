@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event drf_irwindale. Layout picked from the map ways, unverified.
+
+id = "irwindale"
+series = "circuit"
+name = "Irwindale"
+grand_prix = "Season finale · Irwindale"
+country = "United States"
+country_code = "US"
+city = "Irwindale"
+length_m = 784
+
+[osm]
+bbox = [-117.9940, 34.1032, -117.9784, 34.1152]
+ways = [31969071]
+
+[elevation]
+dataset = "terrarium"

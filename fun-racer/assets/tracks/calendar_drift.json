@@ -3,6 +3,7 @@
  "tracks": [
   {
    "id": "drf_long_beach",
+   "track": "long_beach",
    "name": "Long Beach streets",
    "grand_prix": "Street drift · Long Beach",
    "country": "United States",
@@ -24,6 +25,7 @@
   },
   {
    "id": "drf_orlando",
+   "track": "orlando_speedworld",
    "name": "Orlando",
    "grand_prix": "Drift · Orlando",
    "country": "United States",
@@ -34,6 +36,7 @@
   },
   {
    "id": "drf_englishtown",
+   "track": "englishtown",
    "name": "Old Bridge, New Jersey",
    "grand_prix": "Drift · Englishtown",
    "country": "United States",
@@ -44,6 +47,7 @@
   },
   {
    "id": "drf_monroe",
+   "track": "evergreen_monroe",
    "name": "Evergreen, Monroe",
    "grand_prix": "Drift · Seattle",
    "country": "United States",
@@ -54,6 +58,7 @@
   },
   {
    "id": "drf_st_louis",
+   "track": "gateway",
    "name": "Gateway, Madison",
    "grand_prix": "Drift · St. Louis",
    "country": "United States",
@@ -64,6 +69,7 @@
   },
   {
    "id": "drf_utah",
+   "track": "utah_motorsports",
    "name": "Tooele, Utah",
    "grand_prix": "Drift · Utah",
    "country": "United States",
@@ -74,6 +80,7 @@
   },
   {
    "id": "drf_irwindale",
+   "track": "irwindale",
    "name": "Irwindale",
    "grand_prix": "Season finale · Irwindale",
    "country": "United States",

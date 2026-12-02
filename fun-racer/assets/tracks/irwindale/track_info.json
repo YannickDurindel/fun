@@ -1,0 +1,15 @@
+{
+  "id": "irwindale",
+  "name": "Irwindale",
+  "grand_prix": "Season finale · Irwindale",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Irwindale",
+  "length_m": 784,
+  "turns": 2,
+  "scene": "res://scenes/tracks/irwindale.tscn",
+  "track_json": "res://assets/tracks/irwindale/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

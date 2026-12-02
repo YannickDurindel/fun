@@ -1,0 +1,15 @@
+{
+  "id": "evergreen_monroe",
+  "name": "Evergreen, Monroe",
+  "grand_prix": "Drift · Seattle",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Monroe",
+  "length_m": 1066,
+  "turns": 2,
+  "scene": "res://scenes/tracks/evergreen_monroe.tscn",
+  "track_json": "res://assets/tracks/evergreen_monroe/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event drf_monroe. Layout picked from the map ways, unverified.
+
+id = "evergreen_monroe"
+series = "circuit"
+name = "Evergreen, Monroe"
+grand_prix = "Drift · Seattle"
+country = "United States"
+country_code = "US"
+city = "Monroe"
+length_m = 1066
+
+[osm]
+bbox = [-121.9948, 47.8633, -121.9792, 47.8753]
+ways = [52597190]
+
+[elevation]
+dataset = "terrarium"

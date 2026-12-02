@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event drf_englishtown. Layout picked from the map ways, unverified.
+
+id = "englishtown"
+series = "circuit"
+name = "Old Bridge, New Jersey"
+grand_prix = "Drift · Englishtown"
+country = "United States"
+country_code = "US"
+city = "Englishtown"
+length_m = 1739
+
+[osm]
+bbox = [-74.3585, 40.3303, -74.3429, 40.3423]
+ways = [119109017]
+
+[elevation]
+dataset = "terrarium"

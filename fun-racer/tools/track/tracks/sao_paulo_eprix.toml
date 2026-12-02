@@ -1,0 +1,26 @@
+# Minimal build (shape and elevation only) for event fe_sao_paulo. Layout picked from the map ways, unverified.
+
+id = "sao_paulo_eprix"
+series = "circuit"
+name = "Anhembi, São Paulo"
+grand_prix = "City race · São Paulo"
+country = "Brazil"
+country_code = "BR"
+city = "São Paulo"
+length_m = 2933
+
+[osm]
+bbox = [-46.6438, -23.5220, -46.6282, -23.5100]
+ways = [1156213044, 1448306548, 1448306549]
+length_tolerance = 0.03
+ignore_oneway = true
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+plan_sigma_m = 6.0
+
+[road]
+base_width = 10.0
+grid_width = 10.0

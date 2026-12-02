@@ -1,0 +1,209 @@
+{
+ "id": "sao_paulo_eprix",
+ "recipe": "tools/track/tracks/sao_paulo_eprix.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   1156213044,
+   1448306548,
+   1448306549
+  ],
+  "raw_length_m": 2933.8,
+  "length_m": 2920.8,
+  "official_length_m": 2933.0,
+  "length_error": -0.00416,
+  "candidates": []
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 7.05,
+  "max_grade": 0.0748,
+  "min_grade": -0.0566,
+  "origin_m": 726.68
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "ABB FIA Formula E São Paulo E-Prix",
+    "direction": "right",
+    "s_apex": 411.8,
+    "min_radius": 14.7
+   },
+   {
+    "id": "T2",
+    "name": "ABB FIA Formula E São Paulo E-Prix",
+    "direction": "left",
+    "s_apex": 442.0,
+    "min_radius": 14.5
+   },
+   {
+    "id": "T3",
+    "name": "ABB FIA Formula E São Paulo E-Prix",
+    "direction": "right",
+    "s_apex": 540.4,
+    "min_radius": 15.3
+   },
+   {
+    "id": "T4",
+    "name": "ABB FIA Formula E São Paulo E-Prix",
+    "direction": "left",
+    "s_apex": 1084.8,
+    "min_radius": 112.4
+   },
+   {
+    "id": "T5",
+    "name": "ABB FIA Formula E São Paulo E-Prix",
+    "direction": "right",
+    "s_apex": 1167.2,
+    "min_radius": 19.9
+   },
+   {
+    "id": "T6",
+    "name": "ABB FIA Formula E São Paulo E-Prix",
+    "direction": "left",
+    "s_apex": 1217.4,
+    "min_radius": 10.0
+   },
+   {
+    "id": "T7",
+    "name": "ABB FIA Formula E São Paulo E-Prix",
+    "direction": "right",
+    "s_apex": 1267.6,
+    "min_radius": 35.2
+   },
+   {
+    "id": "T8",
+    "name": "ABB FIA Formula E São Paulo E-Prix",
+    "direction": "right",
+    "s_apex": 1910.5,
+    "min_radius": 18.6
+   },
+   {
+    "id": "T9",
+    "name": "ABB FIA Formula E São Paulo E-Prix",
+    "direction": "right",
+    "s_apex": 1994.8,
+    "min_radius": 14.2
+   },
+   {
+    "id": "T10",
+    "name": "ABB FIA Formula E São Paulo E-Prix",
+    "direction": "left",
+    "s_apex": 2450.9,
+    "min_radius": 18.0
+   },
+   {
+    "id": "T11",
+    "name": "ABB FIA Formula E São Paulo E-Prix",
+    "direction": "right",
+    "s_apex": 2567.4,
+    "min_radius": 17.1
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 411.8,
+    "direction": "right",
+    "angle_deg": 80.8,
+    "kind": "corner",
+    "min_radius": 14.7,
+    "used": true
+   },
+   {
+    "s_apex": 442.0,
+    "direction": "left",
+    "angle_deg": 82.8,
+    "kind": "corner",
+    "min_radius": 14.5,
+    "used": true
+   },
+   {
+    "s_apex": 540.4,
+    "direction": "right",
+    "angle_deg": 178.8,
+    "kind": "corner",
+    "min_radius": 15.3,
+    "used": true
+   },
+   {
+    "s_apex": 1084.8,
+    "direction": "left",
+    "angle_deg": 14.2,
+    "kind": "kink",
+    "min_radius": 112.4,
+    "used": true
+   },
+   {
+    "s_apex": 1167.2,
+    "direction": "right",
+    "angle_deg": 68.8,
+    "kind": "corner",
+    "min_radius": 19.9,
+    "used": true
+   },
+   {
+    "s_apex": 1217.4,
+    "direction": "left",
+    "angle_deg": 122.1,
+    "kind": "corner",
+    "min_radius": 10.0,
+    "used": true
+   },
+   {
+    "s_apex": 1267.6,
+    "direction": "right",
+    "angle_deg": 58.7,
+    "kind": "corner",
+    "min_radius": 35.2,
+    "used": true
+   },
+   {
+    "s_apex": 1910.5,
+    "direction": "right",
+    "angle_deg": 105.0,
+    "kind": "corner",
+    "min_radius": 18.6,
+    "used": true
+   },
+   {
+    "s_apex": 1994.8,
+    "direction": "right",
+    "angle_deg": 90.6,
+    "kind": "corner",
+    "min_radius": 14.2,
+    "used": true
+   },
+   {
+    "s_apex": 2292.2,
+    "direction": "left",
+    "angle_deg": 10.0,
+    "kind": "kink",
+    "min_radius": 327.5,
+    "used": false
+   },
+   {
+    "s_apex": 2450.9,
+    "direction": "left",
+    "angle_deg": 75.2,
+    "kind": "corner",
+    "min_radius": 18.0,
+    "used": true
+   },
+   {
+    "s_apex": 2567.4,
+    "direction": "right",
+    "angle_deg": 86.5,
+    "kind": "corner",
+    "min_radius": 17.1,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (-23.516290, -46.645032). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

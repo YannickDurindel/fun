@@ -1,0 +1,15 @@
+{
+  "id": "englishtown",
+  "name": "Old Bridge, New Jersey",
+  "grand_prix": "Drift · Englishtown",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Englishtown",
+  "length_m": 1739,
+  "turns": 12,
+  "scene": "res://scenes/tracks/englishtown.tscn",
+  "track_json": "res://assets/tracks/englishtown/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

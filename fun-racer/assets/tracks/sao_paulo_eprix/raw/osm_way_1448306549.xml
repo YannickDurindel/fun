@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2271556 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="13288169016" visible="true" version="2" changeset="177201103" timestamp="2026-01-14T00:59:08Z" user="smaptious" uid="15166886" lat="-23.5150240" lon="-46.6377604"/>
+ <node id="13288169017" visible="true" version="2" changeset="177201103" timestamp="2026-01-14T00:59:08Z" user="smaptious" uid="15166886" lat="-23.5150119" lon="-46.6379835"/>
+ <way id="1448306549" visible="true" version="1" changeset="174354470" timestamp="2025-11-07T22:38:25Z" user="kikonit92" uid="10400530">
+  <nd ref="13288169016"/>
+  <nd ref="13288169017"/>
+  <tag k="covered" v="yes"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="ABB FIA Formula E São Paulo E-Prix"/>
+  <tag k="sport" v="motor"/>
+ </way>
+</osm>

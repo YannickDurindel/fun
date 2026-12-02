@@ -1,0 +1,64 @@
+{
+ "id": "evergreen_monroe",
+ "recipe": "tools/track/tracks/evergreen_monroe.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   52597190
+  ],
+  "raw_length_m": 1068.0,
+  "length_m": 1067.9,
+  "official_length_m": 1066.0,
+  "length_error": 0.00176,
+  "candidates": []
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 2.06,
+  "max_grade": 0.0078,
+  "min_grade": -0.0091,
+  "origin_m": 13.67
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "left",
+    "s_apex": 137.7,
+    "min_radius": 69.2
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2",
+    "direction": "left",
+    "s_apex": 750.6,
+    "min_radius": 63.9
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 137.7,
+    "direction": "left",
+    "angle_deg": 177.9,
+    "kind": "corner",
+    "min_radius": 69.2,
+    "used": true
+   },
+   {
+    "s_apex": 750.6,
+    "direction": "left",
+    "angle_deg": 179.4,
+    "kind": "corner",
+    "min_radius": 63.9,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (47.868628, -121.988332). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

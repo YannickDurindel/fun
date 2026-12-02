@@ -1,0 +1,72 @@
+{
+ "id": "irwindale",
+ "recipe": "tools/track/tracks/irwindale.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   31969071
+  ],
+  "raw_length_m": 785.8,
+  "length_m": 785.8,
+  "official_length_m": 784.0,
+  "length_error": 0.00227,
+  "candidates": []
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 13.18,
+  "max_grade": 0.0605,
+  "min_grade": -0.1047,
+  "origin_m": 68.63
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "left",
+    "s_apex": 209.5,
+    "min_radius": 56.3
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2",
+    "direction": "left",
+    "s_apex": 548.6,
+    "min_radius": 59.4
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 209.5,
+    "direction": "left",
+    "angle_deg": 173.0,
+    "kind": "corner",
+    "min_radius": 56.3,
+    "used": true
+   },
+   {
+    "s_apex": 347.1,
+    "direction": "left",
+    "angle_deg": 4.1,
+    "kind": "kink",
+    "min_radius": 301.4,
+    "used": false
+   },
+   {
+    "s_apex": 548.6,
+    "direction": "left",
+    "angle_deg": 177.6,
+    "kind": "corner",
+    "min_radius": 59.4,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (34.110137, -117.987593). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

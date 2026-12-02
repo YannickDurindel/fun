@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event drf_utah. Layout picked from the map ways, unverified.
+
+id = "utah_motorsports"
+series = "circuit"
+name = "Tooele, Utah"
+grand_prix = "Drift · Utah"
+country = "United States"
+country_code = "US"
+city = "Tooele"
+length_m = 1359
+
+[osm]
+bbox = [-112.3869, 40.5740, -112.3713, 40.5860]
+ways = [343896482]
+
+[elevation]
+dataset = "terrarium"

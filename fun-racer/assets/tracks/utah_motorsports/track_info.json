@@ -1,0 +1,15 @@
+{
+  "id": "utah_motorsports",
+  "name": "Tooele, Utah",
+  "grand_prix": "Drift · Utah",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Tooele",
+  "length_m": 1359,
+  "turns": 13,
+  "scene": "res://scenes/tracks/utah_motorsports.tscn",
+  "track_json": "res://assets/tracks/utah_motorsports/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

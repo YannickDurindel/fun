@@ -1,0 +1,229 @@
+{
+ "id": "utah_motorsports",
+ "recipe": "tools/track/tracks/utah_motorsports.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   343896482
+  ],
+  "raw_length_m": 1360.9,
+  "length_m": 1349.3,
+  "official_length_m": 1359.0,
+  "length_error": -0.00713,
+  "candidates": []
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 3.35,
+  "max_grade": 0.0111,
+  "min_grade": -0.0126,
+  "origin_m": 1336.96
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "right",
+    "s_apex": 151.0,
+    "min_radius": 23.1
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2",
+    "direction": "left",
+    "s_apex": 255.7,
+    "min_radius": 14.2
+   },
+   {
+    "id": "T3",
+    "name": "Turn 3",
+    "direction": "right",
+    "s_apex": 293.9,
+    "min_radius": 19.3
+   },
+   {
+    "id": "T4",
+    "name": "Turn 4",
+    "direction": "left",
+    "s_apex": 332.2,
+    "min_radius": 19.1
+   },
+   {
+    "id": "T5",
+    "name": "Turn 5",
+    "direction": "right",
+    "s_apex": 402.7,
+    "min_radius": 13.6
+   },
+   {
+    "id": "T6",
+    "name": "Turn 6",
+    "direction": "left",
+    "s_apex": 541.6,
+    "min_radius": 11.3
+   },
+   {
+    "id": "T7",
+    "name": "Turn 7",
+    "direction": "right",
+    "s_apex": 632.2,
+    "min_radius": 21.1
+   },
+   {
+    "id": "T8",
+    "name": "Turn 8",
+    "direction": "left",
+    "s_apex": 660.4,
+    "min_radius": 20.0
+   },
+   {
+    "id": "T9",
+    "name": "Turn 9",
+    "direction": "right",
+    "s_apex": 783.2,
+    "min_radius": 40.3
+   },
+   {
+    "id": "T10",
+    "name": "Turn 10",
+    "direction": "left",
+    "s_apex": 867.7,
+    "min_radius": 68.6
+   },
+   {
+    "id": "T11",
+    "name": "Turn 11",
+    "direction": "left",
+    "s_apex": 960.4,
+    "min_radius": 20.6
+   },
+   {
+    "id": "T12",
+    "name": "Turn 12",
+    "direction": "right",
+    "s_apex": 1014.7,
+    "min_radius": 16.5
+   },
+   {
+    "id": "T13",
+    "name": "Turn 13",
+    "direction": "left",
+    "s_apex": 1163.7,
+    "min_radius": 12.8
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 151.0,
+    "direction": "right",
+    "angle_deg": 52.2,
+    "kind": "corner",
+    "min_radius": 23.1,
+    "used": true
+   },
+   {
+    "s_apex": 255.7,
+    "direction": "left",
+    "angle_deg": 251.6,
+    "kind": "corner",
+    "min_radius": 14.2,
+    "used": true
+   },
+   {
+    "s_apex": 293.9,
+    "direction": "right",
+    "angle_deg": 59.7,
+    "kind": "corner",
+    "min_radius": 19.3,
+    "used": true
+   },
+   {
+    "s_apex": 332.2,
+    "direction": "left",
+    "angle_deg": 67.8,
+    "kind": "corner",
+    "min_radius": 19.1,
+    "used": true
+   },
+   {
+    "s_apex": 402.7,
+    "direction": "right",
+    "angle_deg": 198.9,
+    "kind": "corner",
+    "min_radius": 13.6,
+    "used": true
+   },
+   {
+    "s_apex": 541.6,
+    "direction": "left",
+    "angle_deg": 180.1,
+    "kind": "corner",
+    "min_radius": 11.3,
+    "used": true
+   },
+   {
+    "s_apex": 632.2,
+    "direction": "right",
+    "angle_deg": 53.6,
+    "kind": "corner",
+    "min_radius": 21.1,
+    "used": true
+   },
+   {
+    "s_apex": 660.4,
+    "direction": "left",
+    "angle_deg": 57.7,
+    "kind": "corner",
+    "min_radius": 20.0,
+    "used": true
+   },
+   {
+    "s_apex": 783.2,
+    "direction": "right",
+    "angle_deg": 31.7,
+    "kind": "corner",
+    "min_radius": 40.3,
+    "used": true
+   },
+   {
+    "s_apex": 867.7,
+    "direction": "left",
+    "angle_deg": 19.1,
+    "kind": "corner",
+    "min_radius": 68.6,
+    "used": true
+   },
+   {
+    "s_apex": 960.4,
+    "direction": "left",
+    "angle_deg": 205.2,
+    "kind": "corner",
+    "min_radius": 20.6,
+    "used": true
+   },
+   {
+    "s_apex": 1014.7,
+    "direction": "right",
+    "angle_deg": 220.5,
+    "kind": "corner",
+    "min_radius": 16.5,
+    "used": true
+   },
+   {
+    "s_apex": 1163.7,
+    "direction": "left",
+    "angle_deg": 195.0,
+    "kind": "corner",
+    "min_radius": 12.8,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (40.585087, -112.377904). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}
