@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2271559 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1251308497" visible="true" version="4" changeset="143563621" timestamp="2023-11-03T08:50:17Z" user="Duracellpt" uid="9222739" lat="41.5405225" lon="-8.3975379"/>
+ <node id="1251308566" visible="true" version="5" changeset="143563637" timestamp="2023-11-03T08:50:37Z" user="Duracellpt" uid="9222739" lat="41.5404449" lon="-8.3981526"/>
+ <way id="145800609" visible="true" version="9" changeset="155357200" timestamp="2024-08-17T08:53:23Z" user="Xengineer" uid="9258750">
+  <nd ref="1251308566"/>
+  <nd ref="1251308497"/>
+  <tag k="highway" v="residential"/>
+  <tag k="lane_markings" v="no"/>
+  <tag k="name" v="Rua de Bretas"/>
+  <tag k="oneway" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

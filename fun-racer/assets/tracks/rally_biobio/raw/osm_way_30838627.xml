@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2337455 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1827859841" visible="true" version="2" changeset="13495523" timestamp="2012-10-14T17:51:41Z" user="tren_sur" uid="644163" lat="-36.9785319" lon="-72.9365755"/>
+ <node id="1827859944" visible="true" version="4" changeset="82680491" timestamp="2020-03-26T20:09:29Z" user="Reeniz" uid="10044593" lat="-36.9787209" lon="-72.9371662"/>
+ <node id="1827859990" visible="true" version="2" changeset="13495523" timestamp="2012-10-14T17:51:37Z" user="tren_sur" uid="644163" lat="-36.9784997" lon="-72.9365272"/>
+ <node id="5366744048" visible="true" version="1" changeset="55813833" timestamp="2018-01-27T20:27:36Z" user="crizzz1223" uid="7129080" lat="-36.9784440" lon="-72.9364762"/>
+ <node id="5366744049" visible="true" version="2" changeset="60159701" timestamp="2018-06-25T19:02:09Z" user="felipeeugenio" uid="337684" lat="-36.9785686" lon="-72.9366599"/>
+ <node id="5366744050" visible="true" version="3" changeset="82680491" timestamp="2020-03-26T20:09:29Z" user="Reeniz" uid="10044593" lat="-36.9786459" lon="-72.9369088"/>
+ <node id="5366744051" visible="true" version="3" changeset="82680491" timestamp="2020-03-26T20:09:29Z" user="Reeniz" uid="10044593" lat="-36.9787606" lon="-72.9374653"/>
+ <node id="5366744052" visible="true" version="2" changeset="82680491" timestamp="2020-03-26T20:09:29Z" user="Reeniz" uid="10044593" lat="-36.9787844" lon="-72.9378326"/>
+ <way id="30838627" visible="true" version="12" changeset="100123638" timestamp="2021-02-28T06:04:43Z" user="jptolosa" uid="1975220">
+  <nd ref="5366744052"/>
+  <nd ref="5366744051"/>
+  <nd ref="1827859944"/>
+  <nd ref="5366744050"/>
+  <nd ref="5366744049"/>
+  <nd ref="1827859841"/>
+  <nd ref="1827859990"/>
+  <nd ref="5366744048"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="Colón"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

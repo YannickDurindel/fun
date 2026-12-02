@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308715 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="354671320" visible="true" version="9" changeset="118871737" timestamp="2022-03-24T16:15:13Z" user="sheldonelectric" uid="936280" lat="38.8059179" lon="22.4426181"/>
+ <node id="5663932024" visible="true" version="4" changeset="118871737" timestamp="2022-03-24T16:15:13Z" user="sheldonelectric" uid="936280" lat="38.8064322" lon="22.4425931"/>
+ <node id="8156232522" visible="true" version="4" changeset="150104179" timestamp="2024-04-16T21:51:51Z" user="user_9221753" uid="9221753" lat="38.8044302" lon="22.4426982"/>
+ <node id="8156232523" visible="true" version="2" changeset="106467437" timestamp="2021-06-16T12:27:00Z" user="LaMariscal" uid="10811204" lat="38.8075144" lon="22.4425404"/>
+ <node id="9264003328" visible="true" version="2" changeset="118871737" timestamp="2022-03-24T16:15:13Z" user="sheldonelectric" uid="936280" lat="38.8049594" lon="22.4426647"/>
+ <node id="11822982609" visible="true" version="1" changeset="150104179" timestamp="2024-04-16T21:51:51Z" user="user_9221753" uid="9221753" lat="38.8045554" lon="22.4426903"/>
+ <way id="876360992" visible="true" version="9" changeset="170032050" timestamp="2025-08-05T23:56:17Z" user="JayCBR" uid="2700471">
+  <nd ref="8156232522"/>
+  <nd ref="11822982609"/>
+  <nd ref="9264003328"/>
+  <nd ref="354671320"/>
+  <nd ref="5663932024"/>
+  <nd ref="8156232523"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="int_name" v="Bralou - Lamias"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="no"/>
+  <tag k="name" v="Μπράλου - Λαμίας"/>
+  <tag k="name:el" v="Μπράλου - Λαμίας"/>
+  <tag k="name:en" v="Bralos - Lamia National Highway"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="ΕΟ3"/>
+  <tag k="source:ref" v="Ministerial Decision Γ25871/1963 (ΦΕΚ Β 319/23.07.1963)"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2349373 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="60306554" visible="true" version="4" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3838577" lon="14.5405638"/>
+ <node id="60306555" visible="true" version="2" changeset="1762472" timestamp="2009-07-07T14:44:33Z" user="kehrt" uid="118037" lat="45.3835248" lon="14.5405665"/>
+ <node id="60306556" visible="true" version="2" changeset="1762472" timestamp="2009-07-07T14:44:34Z" user="kehrt" uid="118037" lat="45.3829521" lon="14.5407382"/>
+ <node id="60306557" visible="true" version="4" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3813450" lon="14.5419210"/>
+ <node id="60306558" visible="true" version="3" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3808911" lon="14.5420874"/>
+ <node id="2443070755" visible="true" version="1" changeset="17637313" timestamp="2013-09-02T14:43:08Z" user="Janjko" uid="244754" lat="45.3832430" lon="14.5406091"/>
+ <node id="2443070757" visible="true" version="2" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3841652" lon="14.5404352"/>
+ <node id="2609788699" visible="true" version="1" changeset="19810108" timestamp="2014-01-04T18:34:18Z" user="idelac" uid="183676" lat="45.3787939" lon="14.5421181"/>
+ <node id="9595588813" visible="true" version="1" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3809988" lon="14.5420673"/>
+ <node id="9595588814" visible="true" version="1" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3811866" lon="14.5420042"/>
+ <node id="9595588815" visible="true" version="1" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3812666" lon="14.5419658"/>
+ <node id="9595588816" visible="true" version="1" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3811052" lon="14.5420361"/>
+ <node id="9595588820" visible="true" version="1" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3839369" lon="14.5405442"/>
+ <node id="9595588821" visible="true" version="1" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3840149" lon="14.5405161"/>
+ <node id="9595588822" visible="true" version="1" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3840911" lon="14.5404797"/>
+ <node id="13523421656" visible="true" version="1" changeset="178078374" timestamp="2026-02-04T05:42:52Z" user="kvjk" uid="485392" lat="45.3821656" lon="14.5413171"/>
+ <way id="255273367" visible="true" version="7" changeset="178078374" timestamp="2026-02-04T05:42:52Z" user="kvjk" uid="485392">
+  <nd ref="2443070757"/>
+  <nd ref="9595588822"/>
+  <nd ref="9595588821"/>
+  <nd ref="9595588820"/>
+  <nd ref="60306554"/>
+  <nd ref="60306555"/>
+  <nd ref="2443070755"/>
+  <nd ref="60306556"/>
+  <nd ref="13523421656"/>
+  <nd ref="60306557"/>
+  <nd ref="9595588815"/>
+  <nd ref="9595588814"/>
+  <nd ref="9595588816"/>
+  <nd ref="9595588813"/>
+  <nd ref="60306558"/>
+  <nd ref="2609788699"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="no"/>
+  <tag k="ref" v="D3"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

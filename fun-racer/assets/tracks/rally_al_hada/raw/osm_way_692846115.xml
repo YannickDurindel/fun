@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2275179 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="6504685946" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3627976" lon="40.2665936"/>
+ <node id="6504685947" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3620157" lon="40.2671041"/>
+ <node id="6504685948" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3618929" lon="40.2672191"/>
+ <node id="6504685949" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3618162" lon="40.2673315"/>
+ <node id="6504685950" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3617952" lon="40.2674670"/>
+ <node id="6504685952" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3618223" lon="40.2676006"/>
+ <node id="6504685953" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3618796" lon="40.2677200"/>
+ <node id="6504685954" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3619554" lon="40.2677954"/>
+ <node id="6504685955" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3620462" lon="40.2678615"/>
+ <node id="6504685956" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3621677" lon="40.2678987"/>
+ <way id="692846115" visible="true" version="9" changeset="187834190" timestamp="2026-08-22T10:11:03Z" user="Nadeem Aljamly" uid="16580728">
+  <nd ref="6504685956"/>
+  <nd ref="6504685955"/>
+  <nd ref="6504685954"/>
+  <nd ref="6504685953"/>
+  <nd ref="6504685952"/>
+  <nd ref="6504685950"/>
+  <nd ref="6504685949"/>
+  <nd ref="6504685948"/>
+  <nd ref="6504685947"/>
+  <nd ref="6504685946"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lane_markings" v="yes"/>
+  <tag k="lanes" v="2"/>
+  <tag k="layer" v="1"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="طريق الكرا الهدا"/>
+  <tag k="name:en" v="Al Hada Rd"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="15"/>
+  <tag k="source" v="GPS tracks"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

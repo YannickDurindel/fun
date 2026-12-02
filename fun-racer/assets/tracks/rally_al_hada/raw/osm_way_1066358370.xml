@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2275179 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="610489640" visible="true" version="3" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3615113" lon="40.2716643"/>
+ <node id="1120411545" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:08Z" user="t_woelk" uid="52754" lat="21.3613329" lon="40.2744948"/>
+ <node id="1120411682" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:10Z" user="t_woelk" uid="52754" lat="21.3614328" lon="40.2741569"/>
+ <node id="1120412166" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:17Z" user="t_woelk" uid="52754" lat="21.3614878" lon="40.2718341"/>
+ <node id="1120412172" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:17Z" user="t_woelk" uid="52754" lat="21.3611830" lon="40.2747148"/>
+ <node id="1120412664" visible="true" version="2" changeset="121885232" timestamp="2022-06-03T09:28:20Z" user="user_12717205" uid="12717205" lat="21.3610795" lon="40.2748539"/>
+ <node id="1120412817" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:31Z" user="t_woelk" uid="52754" lat="21.3614678" lon="40.2734917"/>
+ <node id="10635441574" visible="true" version="1" changeset="132337940" timestamp="2023-02-10T04:15:29Z" user="Bolt058" uid="18377711" lat="21.3614715" lon="40.2731859"/>
+ <way id="1066358370" visible="true" version="3" changeset="132337940" timestamp="2023-02-10T04:15:29Z" user="Bolt058" uid="18377711">
+  <nd ref="610489640"/>
+  <nd ref="1120412166"/>
+  <nd ref="10635441574"/>
+  <nd ref="1120412817"/>
+  <nd ref="1120411682"/>
+  <nd ref="1120411545"/>
+  <nd ref="1120412172"/>
+  <nd ref="1120412664"/>
+  <tag k="highway" v="residential"/>
+ </way>
+</osm>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2349270 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="4952855442" visible="true" version="2" changeset="50084294" timestamp="2017-07-06T12:42:40Z" user="Uometto" uid="6172903" lat="40.5883224" lon="9.1610749"/>
+ <node id="4954819015" visible="true" version="1" changeset="50084294" timestamp="2017-07-06T12:42:33Z" user="Uometto" uid="6172903" lat="40.5883244" lon="9.1612011"/>
+ <way id="505584067" visible="true" version="1" changeset="50084294" timestamp="2017-07-06T12:42:36Z" user="Uometto" uid="6172903">
+  <nd ref="4952855442"/>
+  <nd ref="4954819015"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="layer" v="1"/>
+  <tag k="name" v="Circumlacuale del lago Lerno"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328254 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="5433339976" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6213027" lon="9.1477243"/>
+ <node id="5433339977" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6212059" lon="9.1475819"/>
+ <node id="5433339978" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6211699" lon="9.1475182"/>
+ <node id="5433339979" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6211012" lon="9.1474693"/>
+ <node id="5433339980" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6206263" lon="9.1472424"/>
+ <node id="5433339981" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6204136" lon="9.1471638"/>
+ <node id="5433339982" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6201581" lon="9.1468629"/>
+ <node id="5433339983" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6200130" lon="9.1467339"/>
+ <node id="5433339984" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6197361" lon="9.1464685"/>
+ <node id="5433339985" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6196866" lon="9.1463335"/>
+ <node id="5433339986" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6195324" lon="9.1460429"/>
+ <node id="5433339987" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6192994" lon="9.1457390"/>
+ <node id="5433339988" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6191036" lon="9.1453416"/>
+ <node id="5433339989" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6190845" lon="9.1451682"/>
+ <node id="5433339990" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6190867" lon="9.1447159"/>
+ <node id="5433339991" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6189348" lon="9.1443112"/>
+ <node id="5433339992" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6186681" lon="9.1440146"/>
+ <node id="5433339993" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6182865" lon="9.1435965"/>
+ <node id="5433339994" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6179928" lon="9.1434497"/>
+ <node id="5433339995" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6175696" lon="9.1433726"/>
+ <node id="5433339996" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6168054" lon="9.1428255"/>
+ <node id="5433340018" visible="true" version="1" changeset="56636008" timestamp="2018-02-24T13:21:41Z" user="dan980" uid="1240942" lat="40.6164183" lon="9.1425008"/>
+ <node id="7092976458" visible="true" version="1" changeset="78975090" timestamp="2019-12-29T10:39:01Z" user="trekker48" uid="961387" lat="40.6196467" lon="9.1462582"/>
+ <node id="7092976472" visible="true" version="1" changeset="78975090" timestamp="2019-12-29T10:39:01Z" user="trekker48" uid="961387" lat="40.6172042" lon="9.1431110"/>
+ <way id="563867281" visible="true" version="2" changeset="78975090" timestamp="2019-12-29T10:39:01Z" user="trekker48" uid="961387">
+  <nd ref="5433340018"/>
+  <nd ref="5433339996"/>
+  <nd ref="7092976472"/>
+  <nd ref="5433339995"/>
+  <nd ref="5433339994"/>
+  <nd ref="5433339993"/>
+  <nd ref="5433339992"/>
+  <nd ref="5433339991"/>
+  <nd ref="5433339990"/>
+  <nd ref="5433339989"/>
+  <nd ref="5433339988"/>
+  <nd ref="5433339987"/>
+  <nd ref="5433339986"/>
+  <nd ref="7092976458"/>
+  <nd ref="5433339985"/>
+  <nd ref="5433339984"/>
+  <nd ref="5433339983"/>
+  <nd ref="5433339982"/>
+  <nd ref="5433339981"/>
+  <nd ref="5433339980"/>
+  <nd ref="5433339979"/>
+  <nd ref="5433339978"/>
+  <nd ref="5433339977"/>
+  <nd ref="5433339976"/>
+  <tag k="highway" v="track"/>
+  <tag k="tracktype" v="grade3"/>
+ </way>
+</osm>

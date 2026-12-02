@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2319850 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="5532360748" visible="true" version="3" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9582730" lon="-72.9360291"/>
+ <node id="6326665960" visible="true" version="2" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9586516" lon="-72.9360646"/>
+ <node id="13718538677" visible="true" version="1" changeset="181096660" timestamp="2026-04-09T12:58:10Z" user="NyongRiver" uid="20366537" lat="-36.9584065" lon="-72.9360416"/>
+ <way id="1381559317" visible="true" version="2" changeset="181096660" timestamp="2026-04-09T12:58:10Z" user="NyongRiver" uid="20366537">
+  <nd ref="5532360748"/>
+  <nd ref="13718538677"/>
+  <nd ref="6326665960"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="name" v="El Águila"/>
+  <tag k="official_name" v="Cruce Ruta 146 (Agua de La Gloria) - El Queule - Cruce Q-652-O (Hualqui)"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="O-680"/>
+  <tag k="source:ref" v="Vialidad"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

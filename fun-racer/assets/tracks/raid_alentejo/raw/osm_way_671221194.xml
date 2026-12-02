@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328262 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1559130819" visible="true" version="7" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1702413" lon="-8.5658920"/>
+ <node id="1559130825" visible="true" version="2" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1707325" lon="-8.5672400"/>
+ <node id="12802701789" visible="true" version="1" changeset="165687417" timestamp="2025-05-01T17:47:19Z" user="dmfr" uid="15324596" lat="38.1704161" lon="-8.5664455"/>
+ <node id="12802701790" visible="true" version="1" changeset="165687417" timestamp="2025-05-01T17:47:19Z" user="dmfr" uid="15324596" lat="38.1705738" lon="-8.5668391"/>
+ <way id="671221194" visible="true" version="5" changeset="165687417" timestamp="2025-05-01T17:47:19Z" user="dmfr" uid="15324596">
+  <nd ref="1559130825"/>
+  <nd ref="12802701790"/>
+  <nd ref="12802701789"/>
+  <nd ref="1559130819"/>
+  <tag k="access" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="2"/>
+  <tag k="old_ref" v="EN 259"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="IC 1"/>
+  <tag k="turn:lanes" v="through|merge_to_left"/>
+ </way>
+</osm>

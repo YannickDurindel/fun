@@ -1,0 +1,28 @@
+# Point-to-point route for event raid_morocco: Erfoud towards Merzouga. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "raid_erfoud"
+series = "circuit"
+name = "Moroccan desert"
+grand_prix = "Desert rally-raid · Morocco"
+country = "Morocco"
+country_code = "MA"
+city = "Erfoud"
+length_m = 8093
+
+[osm]
+open = true
+ways = [655095626]
+from = 1600642315
+to = 4783282204
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308690 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="286936554" visible="true" version="3" changeset="43566200" timestamp="2016-11-11T18:56:45Z" user="narimiran" uid="4805164" lat="45.3765419" lon="14.5303398"/>
+ <node id="286936555" visible="true" version="2" changeset="7307022" timestamp="2011-02-16T19:50:03Z" user="XBear" uid="42537" lat="45.3766133" lon="14.5297226"/>
+ <node id="286936556" visible="true" version="4" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075" lat="45.3768919" lon="14.5283879"/>
+ <node id="286936557" visible="true" version="4" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075" lat="45.3768830" lon="14.5278973"/>
+ <node id="1156639252" visible="true" version="3" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075" lat="45.3768587" lon="14.5286661"/>
+ <node id="1156639271" visible="true" version="2" changeset="43566200" timestamp="2016-11-11T18:56:41Z" user="narimiran" uid="4805164" lat="45.3765720" lon="14.5300128"/>
+ <node id="1156639289" visible="true" version="1" changeset="7307022" timestamp="2011-02-16T19:49:54Z" user="XBear" uid="42537" lat="45.3766486" lon="14.5295270"/>
+ <node id="1156639429" visible="true" version="3" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075" lat="45.3768947" lon="14.5280760"/>
+ <node id="1160045708" visible="true" version="6" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075" lat="45.3768285" lon="14.5273466"/>
+ <node id="6354606420" visible="true" version="2" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075" lat="45.3768992" lon="14.5282325"/>
+ <node id="6354606421" visible="true" version="2" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075" lat="45.3768804" lon="14.5285187"/>
+ <node id="6354606429" visible="true" version="2" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075" lat="45.3768438" lon="14.5274947"/>
+ <node id="12373552841" visible="true" version="2" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075" lat="45.3768730" lon="14.5277879">
+  <tag k="description" v="Promjenjiva dnamička signalizacija u slučaju zimskih uvjeta na D3 Kikovica - Gornje Jelenje - Delnice i zabrane za prikoličare"/>
+  <tag k="direction" v="255"/>
+  <tag k="traffic_sign" v="variable_message"/>
+  <tag k="traffic_sign:direction" v="backward"/>
+ </node>
+ <way id="26204869" visible="true" version="25" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075">
+  <nd ref="286936554"/>
+  <nd ref="1156639271"/>
+  <nd ref="286936555"/>
+  <nd ref="1156639289"/>
+  <nd ref="1156639252"/>
+  <nd ref="6354606421"/>
+  <nd ref="286936556"/>
+  <nd ref="6354606420"/>
+  <nd ref="1156639429"/>
+  <nd ref="286936557"/>
+  <nd ref="12373552841"/>
+  <nd ref="6354606429"/>
+  <nd ref="1160045708"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lanes:backward" v="1"/>
+  <tag k="lit" v="no"/>
+  <tag k="maxspeed" v="90"/>
+  <tag k="ref" v="D3"/>
+  <tag k="shoulder" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

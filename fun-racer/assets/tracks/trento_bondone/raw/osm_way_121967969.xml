@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2261153 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="268262992" visible="true" version="5" changeset="8607834" timestamp="2011-07-02T13:09:53Z" user="pikappa79" uid="330007" lat="46.0746769" lon="11.0581592"/>
+ <node id="268262993" visible="true" version="6" changeset="8607834" timestamp="2011-07-02T13:10:51Z" user="pikappa79" uid="330007" lat="46.0737139" lon="11.0582215"/>
+ <node id="268262994" visible="true" version="6" changeset="6375994" timestamp="2010-11-15T09:42:51Z" user="Mich74" uid="65798" lat="46.0720761" lon="11.0585499"/>
+ <node id="280482396" visible="true" version="6" changeset="161524811" timestamp="2025-01-19T13:35:23Z" user="pikappa79" uid="330007" lat="46.0757587" lon="11.0586387">
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="430284341" visible="true" version="2" changeset="8607834" timestamp="2011-07-02T13:10:05Z" user="pikappa79" uid="330007" lat="46.0749686" lon="11.0582450"/>
+ <node id="430284342" visible="true" version="6" changeset="177095213" timestamp="2026-01-11T13:00:56Z" user="DVDGC13" uid="659653" lat="46.0741981" lon="11.0581299">
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="441146582" visible="true" version="2" changeset="8607834" timestamp="2011-07-02T13:09:52Z" user="pikappa79" uid="330007" lat="46.0744747" lon="11.0581233"/>
+ <node id="441146583" visible="true" version="2" changeset="8607834" timestamp="2011-07-02T13:10:49Z" user="pikappa79" uid="330007" lat="46.0739857" lon="11.0581722"/>
+ <node id="1346805192" visible="true" version="4" changeset="177095213" timestamp="2026-01-11T13:00:56Z" user="DVDGC13" uid="659653" lat="46.0727102" lon="11.0584320">
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="1363980753" visible="true" version="1" changeset="8744092" timestamp="2011-07-17T01:50:36Z" user="pikappa79" uid="330007" lat="46.0720137" lon="11.0585444"/>
+ <node id="1409966921" visible="true" version="1" changeset="9104109" timestamp="2011-08-23T14:19:15Z" user="pikappa79" uid="330007" lat="46.0727705" lon="11.0584194"/>
+ <node id="1409966931" visible="true" version="1" changeset="9104109" timestamp="2011-08-23T14:19:15Z" user="pikappa79" uid="330007" lat="46.0733399" lon="11.0582999"/>
+ <node id="12514236734" visible="true" version="1" changeset="161524811" timestamp="2025-01-19T13:35:23Z" user="pikappa79" uid="330007" lat="46.0760941" lon="11.0588140"/>
+ <node id="14091440413" visible="true" version="1" changeset="187375783" timestamp="2026-08-13T08:07:57Z" user="mosis99" uid="8522139" lat="46.0759353" lon="11.0587193"/>
+ <way id="121967969" visible="true" version="8" changeset="187375783" timestamp="2026-08-13T08:07:57Z" user="mosis99" uid="8522139">
+  <nd ref="12514236734"/>
+  <nd ref="14091440413"/>
+  <nd ref="280482396"/>
+  <nd ref="430284341"/>
+  <nd ref="268262992"/>
+  <nd ref="441146582"/>
+  <nd ref="430284342"/>
+  <nd ref="441146583"/>
+  <nd ref="268262993"/>
+  <nd ref="1409966931"/>
+  <nd ref="1409966921"/>
+  <nd ref="1346805192"/>
+  <nd ref="268262994"/>
+  <nd ref="1363980753"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="loc_ref" v="SP85dir"/>
+  <tag k="name" v="Strada di Spinéda"/>
+  <tag k="ref" v="SP85dir"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

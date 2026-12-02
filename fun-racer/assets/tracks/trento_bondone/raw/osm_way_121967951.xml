@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2173980 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="75693069" visible="true" version="20" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0846105" lon="11.0715518"/>
+ <node id="280480217" visible="true" version="29" changeset="709649" timestamp="2009-01-02T15:55:22Z" user="alessioz" uid="24966" lat="46.0844803" lon="11.0717750"/>
+ <node id="317448088" visible="true" version="10" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0843180" lon="11.0721160"/>
+ <way id="121967951" visible="true" version="7" changeset="141219984" timestamp="2023-09-13T16:38:16Z" user="CCCGGG" uid="6098724">
+  <nd ref="317448088"/>
+  <nd ref="280480217"/>
+  <nd ref="75693069"/>
+  <tag k="bicycle" v="no"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="foot" v="no"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="yes"/>
+  <tag k="maxspeed" v="70"/>
+  <tag k="name" v="Strada del Bus de Véla"/>
+  <tag k="nat_ref" v="SS45bis"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="SS45bis"/>
+  <tag k="source:maxspeed" v="sign"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

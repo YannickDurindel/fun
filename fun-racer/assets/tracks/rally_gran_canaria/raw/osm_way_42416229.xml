@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2349320 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="529547152" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0456943" lon="-15.5783785"/>
+ <node id="529547153" visible="true" version="1" changeset="2827968" timestamp="2009-10-12T17:42:02Z" user="MichaH" uid="8464" lat="28.0455384" lon="-15.5784699"/>
+ <node id="529547155" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0461329" lon="-15.5779024"/>
+ <node id="529547156" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0471824" lon="-15.5773381"/>
+ <node id="529547157" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0475528" lon="-15.5772159"/>
+ <node id="529547158" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0478474" lon="-15.5769938"/>
+ <node id="529547159" visible="true" version="1" changeset="2827968" timestamp="2009-10-12T17:42:02Z" user="MichaH" uid="8464" lat="28.0481644" lon="-15.5769980"/>
+ <node id="3992738336" visible="true" version="1" changeset="37050929" timestamp="2016-02-06T22:44:39Z" user="CAKA" uid="2381048" lat="28.0467391" lon="-15.5775492"/>
+ <node id="4032467190" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:56Z" user="ocotillo" uid="78871" lat="28.0458041" lon="-15.5782292"/>
+ <node id="4032467227" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:57Z" user="ocotillo" uid="78871" lat="28.0465256" lon="-15.5776965"/>
+ <node id="4032467246" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:57Z" user="ocotillo" uid="78871" lat="28.0473767" lon="-15.5772770"/>
+ <node id="4032467250" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:57Z" user="ocotillo" uid="78871" lat="28.0476307" lon="-15.5771607"/>
+ <node id="4032467253" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:57Z" user="ocotillo" uid="78871" lat="28.0477361" lon="-15.5770321"/>
+ <way id="42416229" visible="true" version="3" changeset="37516236" timestamp="2016-02-29T08:34:04Z" user="ocotillo" uid="78871">
+  <nd ref="529547159"/>
+  <nd ref="529547158"/>
+  <nd ref="4032467253"/>
+  <nd ref="4032467250"/>
+  <nd ref="529547157"/>
+  <nd ref="4032467246"/>
+  <nd ref="529547156"/>
+  <nd ref="3992738336"/>
+  <nd ref="4032467227"/>
+  <nd ref="529547155"/>
+  <nd ref="4032467190"/>
+  <nd ref="529547152"/>
+  <nd ref="529547153"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="name" v="Calle Párroco Marrero Díaz"/>
+ </way>
+</osm>

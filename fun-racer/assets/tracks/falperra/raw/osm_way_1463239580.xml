@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2281097 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1604957107" visible="true" version="3" changeset="12892577" timestamp="2012-08-28T13:24:26Z" user="apires" uid="11117" lat="41.5419137" lon="-8.3992616"/>
+ <node id="1774105329" visible="true" version="8" changeset="176686840" timestamp="2025-12-31T21:26:13Z" user="zorothepirate" uid="21311424" lat="41.5419829" lon="-8.3993845">
+  <tag k="crossing:markings" v="yes"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+ </node>
+ <way id="1463239580" visible="true" version="1" changeset="176686840" timestamp="2025-12-31T21:26:13Z" user="zorothepirate" uid="21311424">
+  <nd ref="1774105329"/>
+  <nd ref="1604957107"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="Avenida Robert Smith"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk" v="right"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

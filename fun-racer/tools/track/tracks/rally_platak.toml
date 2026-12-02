@@ -1,0 +1,28 @@
+# Point-to-point route for event rly_croatia: mountain road to Platak. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "rally_platak"
+series = "circuit"
+name = "Istria and Gorski Kotar"
+grand_prix = "Tarmac rally · Rijeka"
+country = "Croatia"
+country_code = "HR"
+city = "Rijeka"
+length_m = 8008
+
+[osm]
+open = true
+ways = [305282730, 305279349, 1000295499, 48485977, 708674587, 708674586, 330437503, 330437499, 330437506, 1328081582, 330437495, 26204869, 424622761, 8065357, 424622760, 1189164711, 255273373, 424622762, 1189164709, 255273367, 255273421, 1120762782, 302796113]
+from = 9269660193
+to = 3070803067
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

@@ -1,0 +1,124 @@
+{
+ "id": "raid_erfoud",
+ "recipe": "tools/track/tracks/raid_erfoud.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   655095626
+  ],
+  "raw_length_m": 8100.3,
+  "length_m": 8411.019,
+  "official_length_m": 8411.019,
+  "length_error": 0.0,
+  "candidates": []
+ },
+ "start_finish_source": "recipe from / to nodes",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 25.53,
+  "max_grade": 0.1189,
+  "min_grade": -0.0866,
+  "origin_m": 792.23
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "right",
+    "s_apex": 3137.6,
+    "min_radius": 122.4
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2",
+    "direction": "left",
+    "s_apex": 3501.6,
+    "min_radius": 182.2
+   },
+   {
+    "id": "T3",
+    "name": "Turn 3",
+    "direction": "left",
+    "s_apex": 4659.5,
+    "min_radius": 122.3
+   },
+   {
+    "id": "T4",
+    "name": "Turn 4",
+    "direction": "right",
+    "s_apex": 6123.3,
+    "min_radius": 149.6
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 1939.8,
+    "direction": "left",
+    "angle_deg": 6.7,
+    "kind": "kink",
+    "min_radius": 307.1,
+    "used": false
+   },
+   {
+    "s_apex": 2117.8,
+    "direction": "left",
+    "angle_deg": 6.9,
+    "kind": "kink",
+    "min_radius": 270.0,
+    "used": false
+   },
+   {
+    "s_apex": 3137.6,
+    "direction": "right",
+    "angle_deg": 50.8,
+    "kind": "corner",
+    "min_radius": 122.4,
+    "used": true
+   },
+   {
+    "s_apex": 3501.6,
+    "direction": "left",
+    "angle_deg": 37.6,
+    "kind": "corner",
+    "min_radius": 182.2,
+    "used": true
+   },
+   {
+    "s_apex": 4599.5,
+    "direction": "left",
+    "angle_deg": 9.8,
+    "kind": "kink",
+    "min_radius": 286.5,
+    "used": false
+   },
+   {
+    "s_apex": 4659.5,
+    "direction": "left",
+    "angle_deg": 29.8,
+    "kind": "corner",
+    "min_radius": 122.3,
+    "used": true
+   },
+   {
+    "s_apex": 6011.3,
+    "direction": "right",
+    "angle_deg": 8.4,
+    "kind": "kink",
+    "min_radius": 259.1,
+    "used": false
+   },
+   {
+    "s_apex": 6123.3,
+    "direction": "right",
+    "angle_deg": 26.6,
+    "kind": "corner",
+    "min_radius": 149.6,
+    "used": true
+   }
+  ]
+ },
+ "warnings": []
+}

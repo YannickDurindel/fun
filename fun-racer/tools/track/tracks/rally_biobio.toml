@@ -1,0 +1,28 @@
+# Point-to-point route for event rly_chile: forest road south of Concepcion. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "rally_biobio"
+series = "circuit"
+name = "Biobío forests"
+grand_prix = "Gravel rally · Concepción"
+country = "Chile"
+country_code = "CL"
+city = "Concepción"
+length_m = 8020
+
+[osm]
+open = true
+ways = [524820855, 1381559317, 805246430, 464618696, 1089541232, 1194603608, 464457053, 464618700, 464463057, 992365923, 464457062, 30838901, 30838627, 361109541, 464462959, 171810003, 27636088, 1056811687, 1056811686, 1221683580, 1221683582, 1056811688, 1056811689, 492449814, 1056811680]
+from = 5532360729
+to = 4844739022
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

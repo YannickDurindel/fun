@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2294935 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="519027245" visible="true" version="7" changeset="182078241" timestamp="2026-05-01T14:49:40Z" user="ibien" uid="1780387" lat="28.0163015" lon="-15.5827243">
+  <tag k="information" v="guidepost"/>
+  <tag k="name" v="Hoya de Galaz"/>
+  <tag k="tourism" v="information"/>
+ </node>
+ <node id="519027248" visible="true" version="4" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0167840" lon="-15.5826107"/>
+ <node id="1970386928" visible="true" version="3" changeset="37542729" timestamp="2016-03-01T13:35:45Z" user="ocotillo" uid="78871" lat="28.0166329" lon="-15.5825909"/>
+ <node id="3709158315" visible="true" version="2" changeset="37542729" timestamp="2016-03-01T13:35:47Z" user="ocotillo" uid="78871" lat="28.0167170" lon="-15.5825750"/>
+ <way id="396456963" visible="true" version="2" changeset="113660672" timestamp="2021-11-11T17:19:53Z" user="Hiajen" uid="10267240">
+  <nd ref="519027245"/>
+  <nd ref="1970386928"/>
+  <nd ref="3709158315"/>
+  <nd ref="519027248"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lane_markings" v="no"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="GC-230"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

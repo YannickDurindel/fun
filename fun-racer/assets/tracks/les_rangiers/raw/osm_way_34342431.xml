@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2331013 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="264750700" visible="true" version="7" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3658626" lon="7.1668096"/>
+ <node id="393930754" visible="true" version="2" changeset="6270894" timestamp="2010-11-02T20:18:53Z" user="Roadrunner21" uid="330773" lat="47.3656575" lon="7.1670671"/>
+ <node id="1186910060" visible="true" version="2" changeset="89168673" timestamp="2020-08-10T00:29:40Z" user="feuerstein" uid="194843" lat="47.3654862" lon="7.1672529"/>
+ <node id="6505638612" visible="true" version="2" changeset="89168673" timestamp="2020-08-10T00:29:40Z" user="feuerstein" uid="194843" lat="47.3655415" lon="7.1671962"/>
+ <node id="6505638613" visible="true" version="2" changeset="89168673" timestamp="2020-08-10T00:29:40Z" user="feuerstein" uid="194843" lat="47.3652813" lon="7.1674634"/>
+ <node id="7799547678" visible="true" version="1" changeset="89168673" timestamp="2020-08-10T00:29:40Z" user="feuerstein" uid="194843" lat="47.3652535" lon="7.1674920"/>
+ <node id="7799547679" visible="true" version="1" changeset="89168673" timestamp="2020-08-10T00:29:40Z" user="feuerstein" uid="194843" lat="47.3654357" lon="7.1673048"/>
+ <node id="7865052289" visible="true" version="1" changeset="90244821" timestamp="2020-09-01T12:03:55Z" user="feuerstein" uid="194843" lat="47.3652413" lon="7.1675040"/>
+ <node id="11540171042" visible="true" version="1" changeset="146557159" timestamp="2024-01-22T14:55:41Z" user="d_berger" uid="1234273" lat="47.3658315" lon="7.1668479">
+  <tag k="direction" v="backward"/>
+  <tag k="highway" v="give_way"/>
+ </node>
+ <node id="11540171043" visible="true" version="1" changeset="146557159" timestamp="2024-01-22T14:55:41Z" user="d_berger" uid="1234273" lat="47.3657799" lon="7.1669229"/>
+ <way id="34342431" visible="true" version="21" changeset="146557159" timestamp="2024-01-22T14:55:43Z" user="d_berger" uid="1234273">
+  <nd ref="264750700"/>
+  <nd ref="11540171042"/>
+  <nd ref="11540171043"/>
+  <nd ref="393930754"/>
+  <nd ref="6505638612"/>
+  <nd ref="1186910060"/>
+  <nd ref="7799547679"/>
+  <nd ref="6505638613"/>
+  <nd ref="7799547678"/>
+  <nd ref="7865052289"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="lane_markings" v="no"/>
+  <tag k="name" v="Chemin de Lorette"/>
+  <tag k="source" v="Orthophotos 1998 RCJU 50cm"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

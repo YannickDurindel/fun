@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328262 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="254819165" visible="true" version="3" changeset="96260229" timestamp="2020-12-22T12:56:48Z" user="user_10969214" uid="10969214" lat="38.1398040" lon="-8.4976415"/>
+ <node id="3926113828" visible="true" version="1" changeset="36348170" timestamp="2016-01-03T21:44:01Z" user="Parie" uid="246941" lat="38.1347233" lon="-8.5025967"/>
+ <node id="3926113840" visible="true" version="1" changeset="36348170" timestamp="2016-01-03T21:44:01Z" user="Parie" uid="246941" lat="38.1348771" lon="-8.5024314"/>
+ <node id="3926113867" visible="true" version="1" changeset="36348170" timestamp="2016-01-03T21:44:01Z" user="Parie" uid="246941" lat="38.1362466" lon="-8.5009390"/>
+ <node id="3926113876" visible="true" version="1" changeset="36348170" timestamp="2016-01-03T21:44:01Z" user="Parie" uid="246941" lat="38.1372042" lon="-8.4999004"/>
+ <node id="3926113879" visible="true" version="1" changeset="36348170" timestamp="2016-01-03T21:44:01Z" user="Parie" uid="246941" lat="38.1380143" lon="-8.4991717"/>
+ <node id="3926113888" visible="true" version="1" changeset="36348170" timestamp="2016-01-03T21:44:01Z" user="Parie" uid="246941" lat="38.1393906" lon="-8.4979847"/>
+ <way id="389437545" visible="true" version="1" changeset="36348170" timestamp="2016-01-03T21:44:04Z" user="Parie" uid="246941">
+  <nd ref="254819165"/>
+  <nd ref="3926113888"/>
+  <nd ref="3926113879"/>
+  <nd ref="3926113876"/>
+  <nd ref="3926113867"/>
+  <nd ref="3926113840"/>
+  <nd ref="3926113828"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="noname" v="yes"/>
+  <tag k="surface" v="paved"/>
+ </way>
+</osm>

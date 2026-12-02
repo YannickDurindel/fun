@@ -1,0 +1,15 @@
+{
+  "id": "rally_itapua",
+  "name": "Itapúa",
+  "grand_prix": "Gravel rally · Encarnación",
+  "country": "Paraguay",
+  "country_code": "PY",
+  "city": "Encarnación",
+  "length_m": 8181,
+  "turns": 10,
+  "scene": "res://scenes/tracks/rally_itapua.tscn",
+  "track_json": "res://assets/tracks/rally_itapua/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

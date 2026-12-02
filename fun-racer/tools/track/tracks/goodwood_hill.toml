@@ -1,0 +1,28 @@
+# Point-to-point route for event hc_goodwood: Goodwood House up the hill. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "goodwood_hill"
+series = "circuit"
+name = "Goodwood"
+grand_prix = "Festival hill climb · Goodwood"
+country = "United Kingdom"
+country_code = "GB"
+city = "Chichester"
+length_m = 1712
+
+[osm]
+open = true
+ways = [4474951, 4474953]
+from = 27429901
+to = 1809984161
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

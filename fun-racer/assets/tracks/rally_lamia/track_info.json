@@ -1,0 +1,15 @@
+{
+  "id": "rally_lamia",
+  "name": "Central Greece",
+  "grand_prix": "Rough gravel rally · Lamia",
+  "country": "Greece",
+  "country_code": "GR",
+  "city": "Lamia",
+  "length_m": 7946,
+  "turns": 64,
+  "scene": "res://scenes/tracks/rally_lamia.tscn",
+  "track_json": "res://assets/tracks/rally_lamia/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

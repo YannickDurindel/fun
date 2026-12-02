@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2271559 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="8904604689" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3660080" lon="7.1678991"/>
+ <node id="8904604690" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3658163" lon="7.1680054"/>
+ <node id="8904604691" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3656224" lon="7.1681180"/>
+ <node id="8904604692" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3655554" lon="7.1680969"/>
+ <node id="8904604693" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3654499" lon="7.1677665"/>
+ <node id="8904604694" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3654728" lon="7.1676234"/>
+ <node id="8904604695" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3655298" lon="7.1675666"/>
+ <node id="8904604696" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3655863" lon="7.1675032"/>
+ <node id="8904604697" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3654418" lon="7.1677142"/>
+ <node id="8904604698" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3654488" lon="7.1676610"/>
+ <node id="8904604699" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3655727" lon="7.1681177"/>
+ <node id="8904604700" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3655963" lon="7.1681286"/>
+ <way id="962634636" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493">
+  <nd ref="8904604689"/>
+  <nd ref="8904604690"/>
+  <nd ref="8904604691"/>
+  <nd ref="8904604700"/>
+  <nd ref="8904604699"/>
+  <nd ref="8904604692"/>
+  <nd ref="8904604693"/>
+  <nd ref="8904604697"/>
+  <nd ref="8904604698"/>
+  <nd ref="8904604694"/>
+  <nd ref="8904604695"/>
+  <nd ref="8904604696"/>
+  <tag k="access" v="private"/>
+  <tag k="highway" v="service"/>
+  <tag k="service" v="driveway"/>
+  <tag k="surface" v="unpaved"/>
+ </way>
+</osm>

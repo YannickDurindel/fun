@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2311829 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="4334952549" visible="true" version="5" changeset="59298150" timestamp="2018-05-26T17:17:38Z" user="guillemmal" uid="3036252" lat="-31.5156126" lon="-68.7172985"/>
+ <node id="4418455653" visible="true" version="2" changeset="59298150" timestamp="2018-05-26T17:17:37Z" user="guillemmal" uid="3036252" lat="-31.5159906" lon="-68.7189820"/>
+ <node id="4418455654" visible="true" version="4" changeset="59298150" timestamp="2018-05-26T17:17:37Z" user="guillemmal" uid="3036252" lat="-31.5159152" lon="-68.7185394"/>
+ <node id="4418455655" visible="true" version="3" changeset="59298150" timestamp="2018-05-26T17:17:38Z" user="guillemmal" uid="3036252" lat="-31.5157825" lon="-68.7179842"/>
+ <node id="5644272853" visible="true" version="1" changeset="59298150" timestamp="2018-05-26T17:17:34Z" user="guillemmal" uid="3036252" lat="-31.5159597" lon="-68.7187634"/>
+ <way id="435591366" visible="true" version="18" changeset="97854778" timestamp="2021-01-20T17:58:32Z" user="pertile" uid="114642">
+  <nd ref="4334952549"/>
+  <nd ref="4418455655"/>
+  <nd ref="4418455654"/>
+  <nd ref="5644272853"/>
+  <nd ref="4418455653"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="Ruta Interlagos"/>
+  <tag k="network" v="AR:J"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="RP12"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

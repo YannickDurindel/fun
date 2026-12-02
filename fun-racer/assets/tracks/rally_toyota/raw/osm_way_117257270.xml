@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342964 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1319989910" visible="true" version="2" changeset="180385173" timestamp="2026-03-25T04:09:43Z" user="tkamada" uid="3344524" lat="35.1949377" lon="137.3998077"/>
+ <node id="1320113755" visible="true" version="2" changeset="180385173" timestamp="2026-03-25T04:09:43Z" user="tkamada" uid="3344524" lat="35.1952430" lon="137.4000673"/>
+ <node id="1320235826" visible="true" version="2" changeset="180385173" timestamp="2026-03-25T04:09:43Z" user="tkamada" uid="3344524" lat="35.1950391" lon="137.3998897"/>
+ <node id="1320262333" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1943842" lon="137.3999618"/>
+ <node id="1320355055" visible="true" version="2" changeset="180385173" timestamp="2026-03-25T04:09:43Z" user="tkamada" uid="3344524" lat="35.1956037" lon="137.4000847"/>
+ <node id="1320373721" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T17:05:30Z" user="Tom_G3X" uid="146930" lat="35.1954800" lon="137.4000310"/>
+ <node id="1320390086" visible="true" version="2" changeset="180385173" timestamp="2026-03-25T04:09:43Z" user="tkamada" uid="3344524" lat="35.1945397" lon="137.3999506"/>
+ <node id="1320541444" visible="true" version="2" changeset="180385173" timestamp="2026-03-25T04:09:43Z" user="tkamada" uid="3344524" lat="35.1957047" lon="137.4002323"/>
+ <node id="1320552018" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1944406" lon="137.3999837"/>
+ <way id="117257270" visible="true" version="3" changeset="180385173" timestamp="2026-03-25T04:09:43Z" user="tkamada" uid="3344524">
+  <nd ref="1320541444"/>
+  <nd ref="1320355055"/>
+  <nd ref="1320373721"/>
+  <nd ref="1320113755"/>
+  <nd ref="1320235826"/>
+  <nd ref="1319989910"/>
+  <nd ref="1320390086"/>
+  <nd ref="1320552018"/>
+  <nd ref="1320262333"/>
+  <tag k="highway" v="residential"/>
+  <tag k="source" v="YahooJapan/ALPSMAP"/>
+ </way>
+</osm>

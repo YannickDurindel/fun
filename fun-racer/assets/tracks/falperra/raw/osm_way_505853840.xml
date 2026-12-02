@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328233 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="4956870612" visible="true" version="2" changeset="68054671" timestamp="2019-03-12T09:26:56Z" user="apires" uid="11117" lat="41.5403615" lon="-8.4081297"/>
+ <node id="4956870613" visible="true" version="5" changeset="177278512" timestamp="2026-01-15T23:40:02Z" user="zorothepirate" uid="21311424" lat="41.5404115" lon="-8.4080711">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="kerb" v="flush"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="4956870614" visible="true" version="3" changeset="106707295" timestamp="2021-06-21T10:09:47Z" user="apires" uid="11117" lat="41.5405723" lon="-8.4078931"/>
+ <node id="4956870942" visible="true" version="1" changeset="50109753" timestamp="2017-07-07T14:04:17Z" user="apires" uid="11117" lat="41.5405414" lon="-8.4079139"/>
+ <node id="13470363684" visible="true" version="1" changeset="177473063" timestamp="2026-01-20T12:10:57Z" user="apires" uid="11117" lat="41.5405347" lon="-8.4079221"/>
+ <way id="505853840" visible="true" version="6" changeset="177936406" timestamp="2026-01-31T18:09:21Z" user="waldyrious" uid="5177">
+  <nd ref="4956870612"/>
+  <nd ref="4956870613"/>
+  <nd ref="13470363684"/>
+  <nd ref="4956870942"/>
+  <nd ref="4956870614"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lane_markings" v="no"/>
+  <tag k="name" v="Avenida Robert Smith"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="smoothness" v="good"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

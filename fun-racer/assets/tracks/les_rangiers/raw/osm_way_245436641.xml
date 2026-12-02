@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2324802 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="29971189" visible="true" version="5" changeset="146557159" timestamp="2024-01-22T14:55:41Z" user="d_berger" uid="1234273" lat="47.3660826" lon="7.1670599"/>
+ <node id="29971191" visible="true" version="5" changeset="90253137" timestamp="2020-09-01T15:16:59Z" user="feuerstein" uid="194843" lat="47.3664813" lon="7.1680991"/>
+ <node id="849195512" visible="true" version="4" changeset="149964706" timestamp="2024-04-13T18:30:31Z" user="mottiger" uid="7504544" lat="47.3666422" lon="7.1686563">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:markings:colour" v="yellow"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="1532583891" visible="true" version="4" changeset="146557159" timestamp="2024-01-22T14:55:42Z" user="d_berger" uid="1234273" lat="47.3662627" lon="7.1674767"/>
+ <node id="6505587423" visible="true" version="4" changeset="88827397" timestamp="2020-08-02T00:11:47Z" user="feuerstein" uid="194843" lat="47.3664398" lon="7.1679651"/>
+ <node id="6505638446" visible="true" version="2" changeset="88826606" timestamp="2020-08-01T22:52:24Z" user="feuerstein" uid="194843" lat="47.3665602" lon="7.1683743"/>
+ <node id="6543159481" visible="true" version="2" changeset="88827397" timestamp="2020-08-02T00:11:47Z" user="feuerstein" uid="194843" lat="47.3664054" lon="7.1678561"/>
+ <node id="7776575776" visible="true" version="1" changeset="88826606" timestamp="2020-08-01T22:52:24Z" user="feuerstein" uid="194843" lat="47.3663703" lon="7.1677523"/>
+ <node id="7776575777" visible="true" version="1" changeset="88826606" timestamp="2020-08-01T22:52:24Z" user="feuerstein" uid="194843" lat="47.3663154" lon="7.1676068"/>
+ <node id="7776631919" visible="true" version="2" changeset="146557159" timestamp="2024-01-22T14:55:42Z" user="d_berger" uid="1234273" lat="47.3661836" lon="7.1673022"/>
+ <node id="10576797404" visible="true" version="2" changeset="146557159" timestamp="2024-01-22T14:55:42Z" user="d_berger" uid="1234273" lat="47.3660942" lon="7.1670933">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="Lorette"/>
+  <tag k="network" v="Vagabond"/>
+  <tag k="operator" v="PAG"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="uic_name" v="St-Ursanne, Lorette"/>
+  <tag k="uic_ref" v="8572102"/>
+ </node>
+ <way id="245436641" visible="true" version="10" changeset="131610891" timestamp="2023-01-23T14:44:42Z" user="Mister Kanister" uid="392336">
+  <nd ref="849195512"/>
+  <nd ref="6505638446"/>
+  <nd ref="29971191"/>
+  <nd ref="6505587423"/>
+  <nd ref="6543159481"/>
+  <nd ref="7776575776"/>
+  <nd ref="7776575777"/>
+  <nd ref="1532583891"/>
+  <nd ref="7776631919"/>
+  <nd ref="10576797404"/>
+  <nd ref="29971189"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="Route des Rangiers"/>
+  <tag k="ref" v="249"/>
+  <tag k="sidewalk" v="right"/>
+  <tag k="surface" v="paved"/>
+ </way>
+</osm>

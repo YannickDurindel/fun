@@ -1,0 +1,15 @@
+{
+  "id": "raid_zonda",
+  "name": "Andes foothills",
+  "grand_prix": "Route 40 raid · San Juan",
+  "country": "Argentina",
+  "country_code": "AR",
+  "city": "San Juan",
+  "length_m": 8234,
+  "turns": 6,
+  "scene": "res://scenes/tracks/raid_zonda.tscn",
+  "track_json": "res://assets/tracks/raid_zonda/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

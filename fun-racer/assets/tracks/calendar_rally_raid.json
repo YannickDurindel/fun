@@ -3,52 +3,57 @@
  "tracks": [
   {
    "id": "raid_saudi",
+   "track": "raid_yanbu",
    "name": "Arabian desert",
    "grand_prix": "Two-week desert marathon · Saudi Arabia",
    "country": "Saudi Arabia",
    "country_code": "SA",
    "city": "Yanbu",
-   "length_m": 0,
+   "length_m": 9333,
    "turns": 0
   },
   {
    "id": "raid_abu_dhabi",
+   "track": "raid_liwa",
    "name": "Liwa dunes",
    "grand_prix": "Desert challenge · Abu Dhabi",
    "country": "United Arab Emirates",
    "country_code": "AE",
    "city": "Abu Dhabi",
-   "length_m": 0,
+   "length_m": 8085,
    "turns": 0
   },
   {
    "id": "raid_portugal",
+   "track": "raid_alentejo",
    "name": "Alentejo",
    "grand_prix": "Rally-raid · Portugal",
    "country": "Portugal",
    "country_code": "PT",
    "city": "Grândola",
-   "length_m": 0,
+   "length_m": 8098,
    "turns": 0
   },
   {
    "id": "raid_argentina",
+   "track": "raid_zonda",
    "name": "Andes foothills",
    "grand_prix": "Route 40 raid · San Juan",
    "country": "Argentina",
    "country_code": "AR",
    "city": "San Juan",
-   "length_m": 0,
+   "length_m": 8226,
    "turns": 0
   },
   {
    "id": "raid_morocco",
+   "track": "raid_erfoud",
    "name": "Moroccan desert",
    "grand_prix": "Desert rally-raid · Morocco",
    "country": "Morocco",
    "country_code": "MA",
    "city": "Erfoud",
-   "length_m": 0,
+   "length_m": 8093,
    "turns": 0
   }
  ]

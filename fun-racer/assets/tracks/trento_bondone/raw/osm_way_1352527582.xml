@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2294934 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="12514236732" visible="true" version="1" changeset="161524811" timestamp="2025-01-19T13:35:23Z" user="pikappa79" uid="330007" lat="46.0761047" lon="11.0588511"/>
+ <node id="12514236734" visible="true" version="1" changeset="161524811" timestamp="2025-01-19T13:35:23Z" user="pikappa79" uid="330007" lat="46.0760941" lon="11.0588140"/>
+ <node id="12514236737" visible="true" version="1" changeset="161524811" timestamp="2025-01-19T13:35:23Z" user="pikappa79" uid="330007" lat="46.0761280" lon="11.0588831"/>
+ <node id="12514236738" visible="true" version="1" changeset="161524811" timestamp="2025-01-19T13:35:23Z" user="pikappa79" uid="330007" lat="46.0761587" lon="11.0588972"/>
+ <node id="12514236739" visible="true" version="1" changeset="161524811" timestamp="2025-01-19T13:35:23Z" user="pikappa79" uid="330007" lat="46.0762146" lon="11.0588683"/>
+ <node id="12514236740" visible="true" version="1" changeset="161524811" timestamp="2025-01-19T13:35:23Z" user="pikappa79" uid="330007" lat="46.0761906" lon="11.0588905"/>
+ <way id="1352527582" visible="true" version="2" changeset="188225739" timestamp="2026-08-30T02:40:44Z" user="toponomastica_comune_arenzano" uid="14257573">
+  <nd ref="12514236734"/>
+  <nd ref="12514236732"/>
+  <nd ref="12514236737"/>
+  <nd ref="12514236738"/>
+  <nd ref="12514236740"/>
+  <nd ref="12514236739"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="junction" v="roundabout"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

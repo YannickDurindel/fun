@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342995 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="5384610659" visible="true" version="1" changeset="56042711" timestamp="2018-02-04T00:07:06Z" user="sookoll" uid="98455" lat="58.1006282" lon="26.5778461"/>
+ <node id="5384610660" visible="true" version="1" changeset="56042711" timestamp="2018-02-04T00:07:06Z" user="sookoll" uid="98455" lat="58.1000814" lon="26.5779898"/>
+ <node id="5384610661" visible="true" version="1" changeset="56042711" timestamp="2018-02-04T00:07:06Z" user="sookoll" uid="98455" lat="58.1000714" lon="26.5780299"/>
+ <node id="5384610662" visible="true" version="1" changeset="56042711" timestamp="2018-02-04T00:07:06Z" user="sookoll" uid="98455" lat="58.1000565" lon="26.5784520"/>
+ <way id="558377302" visible="true" version="1" changeset="56042711" timestamp="2018-02-04T00:07:08Z" user="sookoll" uid="98455">
+  <nd ref="5384610659"/>
+  <nd ref="5384610660"/>
+  <nd ref="5384610661"/>
+  <nd ref="5384610662"/>
+  <tag k="highway" v="service"/>
+ </way>
+</osm>

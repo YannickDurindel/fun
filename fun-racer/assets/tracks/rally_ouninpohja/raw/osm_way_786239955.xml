@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2319850 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="808638544" visible="true" version="2" changeset="82877572" timestamp="2020-03-31T15:00:27Z" user="5EE" uid="31138" lat="61.7698588" lon="24.8987692"/>
+ <node id="7351186132" visible="true" version="1" changeset="82877572" timestamp="2020-03-31T15:00:27Z" user="5EE" uid="31138" lat="61.7678831" lon="24.9065584"/>
+ <node id="7351186133" visible="true" version="1" changeset="82877572" timestamp="2020-03-31T15:00:27Z" user="5EE" uid="31138" lat="61.7678755" lon="24.9062794"/>
+ <node id="7351186134" visible="true" version="1" changeset="82877572" timestamp="2020-03-31T15:00:27Z" user="5EE" uid="31138" lat="61.7677512" lon="24.9058664"/>
+ <node id="7351186135" visible="true" version="1" changeset="82877572" timestamp="2020-03-31T15:00:27Z" user="5EE" uid="31138" lat="61.7676979" lon="24.9052012"/>
+ <node id="7351186136" visible="true" version="1" changeset="82877572" timestamp="2020-03-31T15:00:27Z" user="5EE" uid="31138" lat="61.7678096" lon="24.9042141"/>
+ <node id="7351186137" visible="true" version="1" changeset="82877572" timestamp="2020-03-31T15:00:27Z" user="5EE" uid="31138" lat="61.7681800" lon="24.9029696"/>
+ <node id="7351186138" visible="true" version="1" changeset="82877572" timestamp="2020-03-31T15:00:27Z" user="5EE" uid="31138" lat="61.7685734" lon="24.9022990"/>
+ <node id="7351186139" visible="true" version="1" changeset="82877572" timestamp="2020-03-31T15:00:27Z" user="5EE" uid="31138" lat="61.7687637" lon="24.9016017"/>
+ <node id="7351186140" visible="true" version="1" changeset="82877572" timestamp="2020-03-31T15:00:27Z" user="5EE" uid="31138" lat="61.7696480" lon="24.9000514"/>
+ <node id="7351186141" visible="true" version="1" changeset="82877572" timestamp="2020-03-31T15:00:27Z" user="5EE" uid="31138" lat="61.7698167" lon="24.8994639"/>
+ <way id="786239955" visible="true" version="1" changeset="82877572" timestamp="2020-03-31T15:00:27Z" user="5EE" uid="31138">
+  <nd ref="808638544"/>
+  <nd ref="7351186141"/>
+  <nd ref="7351186140"/>
+  <nd ref="7351186139"/>
+  <nd ref="7351186138"/>
+  <nd ref="7351186137"/>
+  <nd ref="7351186136"/>
+  <nd ref="7351186135"/>
+  <nd ref="7351186134"/>
+  <nd ref="7351186133"/>
+  <nd ref="7351186132"/>
+  <tag k="highway" v="service"/>
+  <tag k="service" v="driveway"/>
+ </way>
+</osm>

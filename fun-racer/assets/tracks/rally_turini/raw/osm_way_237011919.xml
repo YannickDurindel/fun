@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2311829 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="280201824" visible="true" version="5" changeset="8521277" timestamp="2011-06-23T05:56:42Z" user="Walter Schlögl" uid="78656" lat="43.9868171" lon="7.3195700"/>
+ <node id="280201825" visible="true" version="7" changeset="92847493" timestamp="2020-10-21T17:42:56Z" user="cquest" uid="158826" lat="43.9862852" lon="7.3194507"/>
+ <node id="280203429" visible="true" version="6" changeset="92847493" timestamp="2020-10-21T17:42:56Z" user="cquest" uid="158826" lat="43.9866624" lon="7.3194467"/>
+ <node id="280203431" visible="true" version="6" changeset="92847493" timestamp="2020-10-21T17:42:56Z" user="cquest" uid="158826" lat="43.9858837" lon="7.3196545"/>
+ <node id="280203432" visible="true" version="6" changeset="17110965" timestamp="2013-07-27T09:07:53Z" user="sergio7826" uid="411998" lat="43.9854089" lon="7.3198425"/>
+ <node id="1335335290" visible="true" version="2" changeset="17110965" timestamp="2013-07-27T09:07:49Z" user="sergio7826" uid="411998" lat="43.9855022" lon="7.3198132"/>
+ <node id="1335335305" visible="true" version="2" changeset="17110965" timestamp="2013-07-27T09:07:49Z" user="sergio7826" uid="411998" lat="43.9852740" lon="7.3198377"/>
+ <node id="2398116180" visible="true" version="1" changeset="17110965" timestamp="2013-07-27T09:07:00Z" user="sergio7826" uid="411998" lat="43.9851334" lon="7.3197965"/>
+ <node id="8033012204" visible="true" version="1" changeset="92847493" timestamp="2020-10-21T17:42:55Z" user="cquest" uid="158826" lat="43.9864000" lon="7.3194118"/>
+ <node id="8033012205" visible="true" version="1" changeset="92847493" timestamp="2020-10-21T17:42:55Z" user="cquest" uid="158826" lat="43.9865110" lon="7.3193943"/>
+ <node id="8033012206" visible="true" version="2" changeset="120486186" timestamp="2022-05-03T05:37:03Z" user="Patchi" uid="591881" lat="43.9869886" lon="7.3197457"/>
+ <way id="237011919" visible="true" version="6" changeset="190586116" timestamp="2026-10-16T05:03:58Z" user="Snusmumriken" uid="76269">
+  <nd ref="8033012206"/>
+  <nd ref="280201824"/>
+  <nd ref="280203429"/>
+  <nd ref="8033012205"/>
+  <nd ref="8033012204"/>
+  <nd ref="280201825"/>
+  <nd ref="280203431"/>
+  <nd ref="1335335290"/>
+  <nd ref="280203432"/>
+  <nd ref="1335335305"/>
+  <nd ref="2398116180"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="ref" v="M 2565"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308693 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="8156232522" visible="true" version="4" changeset="150104179" timestamp="2024-04-16T21:51:51Z" user="user_9221753" uid="9221753" lat="38.8044302" lon="22.4426982"/>
+ <node id="11822982607" visible="true" version="1" changeset="150104179" timestamp="2024-04-16T21:51:51Z" user="user_9221753" uid="9221753" lat="38.8043692" lon="22.4426999"/>
+ <way id="1279708699" visible="true" version="6" changeset="170032050" timestamp="2025-08-05T23:56:17Z" user="JayCBR" uid="2700471">
+  <nd ref="8156232522"/>
+  <nd ref="11822982607"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="int_name" v="Bralou - Lamias"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="Μπράλου - Λαμίας"/>
+  <tag k="name:el" v="Μπράλου - Λαμίας"/>
+  <tag k="name:en" v="Bralos - Lamia National Highway"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="ΕΟ3"/>
+  <tag k="source:ref" v="Ministerial Decision Γ25871/1963 (ΦΕΚ Β 319/23.07.1963)"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

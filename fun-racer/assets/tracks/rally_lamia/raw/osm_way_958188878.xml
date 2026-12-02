@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342969 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2185462549" visible="true" version="4" changeset="182840455" timestamp="2026-05-18T16:04:27Z" user="NikosSkouteris" uid="497621" lat="38.7921386" lon="22.4413499"/>
+ <node id="2185625129" visible="true" version="5" changeset="182840455" timestamp="2026-05-18T16:04:27Z" user="NikosSkouteris" uid="497621" lat="38.7924472" lon="22.4412543"/>
+ <node id="2185625130" visible="true" version="5" changeset="182840455" timestamp="2026-05-18T16:04:27Z" user="NikosSkouteris" uid="497621" lat="38.7922433" lon="22.4412663"/>
+ <node id="2185625147" visible="true" version="5" changeset="182840455" timestamp="2026-05-18T16:04:27Z" user="NikosSkouteris" uid="497621" lat="38.7922852" lon="22.4412529"/>
+ <node id="2185625148" visible="true" version="5" changeset="182840455" timestamp="2026-05-18T16:04:27Z" user="NikosSkouteris" uid="497621" lat="38.7921965" lon="22.4412864"/>
+ <node id="2185625149" visible="true" version="4" changeset="182840455" timestamp="2026-05-18T16:04:27Z" user="NikosSkouteris" uid="497621" lat="38.7925789" lon="22.4412744"/>
+ <node id="2185625155" visible="true" version="4" changeset="182840455" timestamp="2026-05-18T16:04:27Z" user="NikosSkouteris" uid="497621" lat="38.7923332" lon="22.4412476"/>
+ <node id="2185625161" visible="true" version="5" changeset="182840455" timestamp="2026-05-18T16:04:27Z" user="NikosSkouteris" uid="497621" lat="38.7925172" lon="22.4412529"/>
+ <way id="958188878" visible="true" version="1" changeset="106963265" timestamp="2021-06-25T12:50:55Z" user="Ahaggar" uid="10811059">
+  <nd ref="2185625149"/>
+  <nd ref="2185625161"/>
+  <nd ref="2185625129"/>
+  <nd ref="2185625155"/>
+  <nd ref="2185625147"/>
+  <nd ref="2185625130"/>
+  <nd ref="2185625148"/>
+  <nd ref="2185462549"/>
+  <tag k="highway" v="service"/>
+ </way>
+</osm>

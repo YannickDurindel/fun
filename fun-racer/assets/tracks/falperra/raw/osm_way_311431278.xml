@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308693 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="241936684" visible="true" version="4" changeset="45642368" timestamp="2017-01-30T07:21:04Z" user="ViriatoLusitano" uid="1963239" lat="41.5414376" lon="-8.4047274"/>
+ <node id="241936729" visible="true" version="10" changeset="154510257" timestamp="2024-07-28T08:35:23Z" user="Xengineer" uid="9258750" lat="41.5414134" lon="-8.4049515">
+  <tag k="crossing" v="no"/>
+ </node>
+ <node id="245548975" visible="true" version="6" changeset="50105204" timestamp="2017-07-07T10:44:50Z" user="apires" uid="11117" lat="41.5412555" lon="-8.4062798"/>
+ <node id="2588218683" visible="true" version="2" changeset="45642368" timestamp="2017-01-30T07:21:04Z" user="ViriatoLusitano" uid="1963239" lat="41.5413096" lon="-8.4058759"/>
+ <node id="2588218689" visible="true" version="4" changeset="50105204" timestamp="2017-07-07T10:44:50Z" user="apires" uid="11117" lat="41.5412817" lon="-8.4061233"/>
+ <node id="11793823624" visible="true" version="5" changeset="177278512" timestamp="2026-01-15T23:40:02Z" user="zorothepirate" uid="21311424" lat="41.5412867" lon="-8.4060783">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="yes"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="kerb" v="raised"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <way id="311431278" visible="true" version="7" changeset="164584138" timestamp="2025-04-06T10:57:45Z" user="waldyrious" uid="5177">
+  <nd ref="245548975"/>
+  <nd ref="2588218689"/>
+  <nd ref="11793823624"/>
+  <nd ref="2588218683"/>
+  <nd ref="241936729"/>
+  <nd ref="241936684"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Avenida Robert Smith"/>
+  <tag k="sidewalk" v="both"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

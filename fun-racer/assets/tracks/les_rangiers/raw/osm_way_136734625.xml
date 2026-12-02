@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2305086 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1500185832" visible="true" version="2" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3847074" lon="7.2025444"/>
+ <node id="1500185866" visible="true" version="1" changeset="9806064" timestamp="2011-11-12T16:39:22Z" user="kuede" uid="8296" lat="47.3847691" lon="7.2023237"/>
+ <node id="1500185926" visible="true" version="1" changeset="9806064" timestamp="2011-11-12T16:39:24Z" user="kuede" uid="8296" lat="47.3849290" lon="7.2017604"/>
+ <node id="1500186004" visible="true" version="1" changeset="9806064" timestamp="2011-11-12T16:39:27Z" user="kuede" uid="8296" lat="47.3851173" lon="7.2010530"/>
+ <node id="1500186012" visible="true" version="1" changeset="9806064" timestamp="2011-11-12T16:39:28Z" user="kuede" uid="8296" lat="47.3852348" lon="7.2007543"/>
+ <node id="1500186017" visible="true" version="1" changeset="9806064" timestamp="2011-11-12T16:39:28Z" user="kuede" uid="8296" lat="47.3853600" lon="7.2004898"/>
+ <node id="1500186018" visible="true" version="1" changeset="9806064" timestamp="2011-11-12T16:39:28Z" user="kuede" uid="8296" lat="47.3854139" lon="7.2003219"/>
+ <node id="1500186019" visible="true" version="1" changeset="9806064" timestamp="2011-11-12T16:39:28Z" user="kuede" uid="8296" lat="47.3854698" lon="7.2000574"/>
+ <node id="1500186020" visible="true" version="1" changeset="9806064" timestamp="2011-11-12T16:39:28Z" user="kuede" uid="8296" lat="47.3855256" lon="7.1996961"/>
+ <node id="13450633300" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3847159" lon="7.2024749"/>
+ <way id="136734625" visible="true" version="2" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872">
+  <nd ref="1500185832"/>
+  <nd ref="13450633300"/>
+  <nd ref="1500185866"/>
+  <nd ref="1500185926"/>
+  <nd ref="1500186004"/>
+  <nd ref="1500186012"/>
+  <nd ref="1500186017"/>
+  <nd ref="1500186018"/>
+  <nd ref="1500186019"/>
+  <nd ref="1500186020"/>
+  <tag k="highway" v="track"/>
+  <tag k="source" v="Orthophotos 1998 RCJU 50cm"/>
+  <tag k="tracktype" v="grade5"/>
+ </way>
+</osm>

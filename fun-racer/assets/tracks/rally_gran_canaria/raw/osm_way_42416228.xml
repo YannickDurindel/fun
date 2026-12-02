@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328230 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="271397982" visible="true" version="9" changeset="37516236" timestamp="2016-02-29T08:34:08Z" user="ocotillo" uid="78871" lat="28.0385327" lon="-15.5818399"/>
+ <node id="529546987" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0389445" lon="-15.5817036"/>
+ <node id="529546988" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0391507" lon="-15.5817157"/>
+ <node id="529546989" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0396413" lon="-15.5816057"/>
+ <node id="529546991" visible="true" version="3" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0399876" lon="-15.5815923"/>
+ <node id="529546992" visible="true" version="3" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0401113" lon="-15.5814939"/>
+ <node id="529546993" visible="true" version="2" changeset="30044357" timestamp="2015-04-07T16:53:20Z" user="hofoen" uid="52797" lat="28.0401070" lon="-15.5814115"/>
+ <node id="529546994" visible="true" version="3" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0400786" lon="-15.5811086"/>
+ <node id="529546995" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0403104" lon="-15.5807267"/>
+ <node id="529546996" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0407376" lon="-15.5804606"/>
+ <node id="529546997" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0412221" lon="-15.5800519"/>
+ <node id="529547003" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0415521" lon="-15.5799611"/>
+ <node id="529547004" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0418072" lon="-15.5797530"/>
+ <node id="529547005" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0418257" lon="-15.5795167"/>
+ <node id="529547006" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0419335" lon="-15.5794045"/>
+ <node id="529547007" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0421626" lon="-15.5792807"/>
+ <node id="529547008" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0422647" lon="-15.5789822"/>
+ <node id="3443046008" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:08Z" user="ocotillo" uid="78871" lat="28.0400734" lon="-15.5815604"/>
+ <node id="4032466928" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:52Z" user="ocotillo" uid="78871" lat="28.0386299" lon="-15.5817959"/>
+ <node id="4032466985" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:53Z" user="ocotillo" uid="78871" lat="28.0400756" lon="-15.5812204"/>
+ <node id="4032466991" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:53Z" user="ocotillo" uid="78871" lat="28.0401566" lon="-15.5809387"/>
+ <node id="4032467003" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:53Z" user="ocotillo" uid="78871" lat="28.0402944" lon="-15.5808040"/>
+ <node id="4032467039" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:54Z" user="ocotillo" uid="78871" lat="28.0414132" lon="-15.5800294"/>
+ <node id="4032467060" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:54Z" user="ocotillo" uid="78871" lat="28.0421130" lon="-15.5793558"/>
+ <node id="9199506478" visible="true" version="1" changeset="112942043" timestamp="2021-10-25T11:16:51Z" user="Wandering Pier" uid="8271181" lat="28.0390549" lon="-15.5817101"/>
+ <way id="42416228" visible="true" version="4" changeset="112942043" timestamp="2021-10-25T11:16:51Z" user="Wandering Pier" uid="8271181">
+  <nd ref="271397982"/>
+  <nd ref="4032466928"/>
+  <nd ref="529546987"/>
+  <nd ref="9199506478"/>
+  <nd ref="529546988"/>
+  <nd ref="529546989"/>
+  <nd ref="529546991"/>
+  <nd ref="3443046008"/>
+  <nd ref="529546992"/>
+  <nd ref="529546993"/>
+  <nd ref="4032466985"/>
+  <nd ref="529546994"/>
+  <nd ref="4032466991"/>
+  <nd ref="4032467003"/>
+  <nd ref="529546995"/>
+  <nd ref="529546996"/>
+  <nd ref="529546997"/>
+  <nd ref="4032467039"/>
+  <nd ref="529547003"/>
+  <nd ref="529547004"/>
+  <nd ref="529547005"/>
+  <nd ref="529547006"/>
+  <nd ref="4032467060"/>
+  <nd ref="529547007"/>
+  <nd ref="529547008"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Calle Cha Dominga"/>
+ </way>
+</osm>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2275179 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="302366745" visible="true" version="2" changeset="25719039" timestamp="2014-09-28T07:11:05Z" user="ratorst" uid="184028" lat="52.1908952" lon="8.1855252"/>
+ <node id="1752226796" visible="true" version="2" changeset="25719039" timestamp="2014-09-28T07:11:06Z" user="ratorst" uid="184028" lat="52.1910370" lon="8.1859427"/>
+ <node id="2315870287" visible="true" version="4" changeset="148879408" timestamp="2024-03-19T20:06:23Z" user="DeFra85" uid="13445186" lat="52.1914845" lon="8.1881680"/>
+ <node id="3099937128" visible="true" version="1" changeset="25719039" timestamp="2014-09-28T07:11:04Z" user="ratorst" uid="184028" lat="52.1911669" lon="8.1864593"/>
+ <node id="3789570837" visible="true" version="1" changeset="34683220" timestamp="2015-10-16T20:17:54Z" user="whobert" uid="1814432" lat="52.1913424" lon="8.1874010"/>
+ <node id="10593545304" visible="true" version="1" changeset="131867706" timestamp="2023-01-30T07:55:10Z" user="farm_and_field" uid="13720281" lat="52.1911322" lon="8.1863212"/>
+ <node id="10593545305" visible="true" version="1" changeset="131867706" timestamp="2023-01-30T07:55:10Z" user="farm_and_field" uid="13720281" lat="52.1911881" lon="8.1865728"/>
+ <node id="11241840836" visible="true" version="1" changeset="142199473" timestamp="2023-10-05T17:15:43Z" user="DonPasquale" uid="40706" lat="52.1909294" lon="8.1856259">
+  <tag k="highway" v="crossing"/>
+ </node>
+ <way id="53278252" visible="true" version="12" changeset="148879408" timestamp="2024-03-19T20:06:23Z" user="DeFra85" uid="13445186">
+  <nd ref="2315870287"/>
+  <nd ref="3789570837"/>
+  <nd ref="10593545305"/>
+  <nd ref="3099937128"/>
+  <nd ref="10593545304"/>
+  <nd ref="1752226796"/>
+  <nd ref="11241840836"/>
+  <nd ref="302366745"/>
+  <tag k="highway" v="residential"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="Schulstraße"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk" v="both"/>
+ </way>
+</osm>

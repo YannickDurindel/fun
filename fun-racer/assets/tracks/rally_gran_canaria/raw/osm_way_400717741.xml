@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2173980 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="529546995" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0403104" lon="-15.5807267"/>
+ <node id="4032466950" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:53Z" user="ocotillo" uid="78871" lat="28.0392082" lon="-15.5802192"/>
+ <node id="4032466958" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:53Z" user="ocotillo" uid="78871" lat="28.0393933" lon="-15.5803016"/>
+ <node id="4032466967" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:53Z" user="ocotillo" uid="78871" lat="28.0396893" lon="-15.5803862"/>
+ <node id="4032466970" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:53Z" user="ocotillo" uid="78871" lat="28.0397280" lon="-15.5805366"/>
+ <node id="4032466980" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:53Z" user="ocotillo" uid="78871" lat="28.0399963" lon="-15.5806212"/>
+ <node id="4032466982" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:53Z" user="ocotillo" uid="78871" lat="28.0400434" lon="-15.5807622"/>
+ <node id="4032466987" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:53Z" user="ocotillo" uid="78871" lat="28.0401014" lon="-15.5807905"/>
+ <node id="4032466994" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:53Z" user="ocotillo" uid="78871" lat="28.0401734" lon="-15.5807842"/>
+ <way id="400717741" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:34:00Z" user="ocotillo" uid="78871">
+  <nd ref="4032466950"/>
+  <nd ref="4032466958"/>
+  <nd ref="4032466967"/>
+  <nd ref="4032466970"/>
+  <nd ref="4032466980"/>
+  <nd ref="4032466982"/>
+  <nd ref="4032466987"/>
+  <nd ref="4032466994"/>
+  <nd ref="529546995"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Calle Manuel Quintana"/>
+ </way>
+</osm>

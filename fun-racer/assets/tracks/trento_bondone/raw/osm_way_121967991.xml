@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2294934 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="430284332" visible="true" version="3" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0669885" lon="11.0598487"/>
+ <node id="1363980338" visible="true" version="2" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0659911" lon="11.0599715"/>
+ <node id="1363980339" visible="true" version="2" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0660353" lon="11.0597783"/>
+ <node id="1363980341" visible="true" version="2" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0661037" lon="11.0597422"/>
+ <node id="1363980342" visible="true" version="2" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0662363" lon="11.0596563"/>
+ <node id="1363980343" visible="true" version="2" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0663172" lon="11.0596288"/>
+ <node id="1363980344" visible="true" version="2" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0664001" lon="11.0596375"/>
+ <node id="1363980345" visible="true" version="2" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0665178" lon="11.0596617"/>
+ <node id="1363980348" visible="true" version="2" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0666387" lon="11.0597240"/>
+ <node id="1363980353" visible="true" version="2" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0669109" lon="11.0598373"/>
+ <way id="121967991" visible="true" version="1" changeset="8744092" timestamp="2011-07-17T01:51:43Z" user="pikappa79" uid="330007">
+  <nd ref="430284332"/>
+  <nd ref="1363980353"/>
+  <nd ref="1363980348"/>
+  <nd ref="1363980345"/>
+  <nd ref="1363980344"/>
+  <nd ref="1363980343"/>
+  <nd ref="1363980342"/>
+  <nd ref="1363980341"/>
+  <nd ref="1363980339"/>
+  <nd ref="1363980338"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="name" v="Via dei Novai"/>
+ </way>
+</osm>

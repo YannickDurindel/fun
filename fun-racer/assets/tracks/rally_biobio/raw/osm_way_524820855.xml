@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2346184 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="303488560" visible="true" version="2" changeset="208121" timestamp="2009-02-06T21:26:07Z" user="Edinson" uid="77103" lat="-36.9513160" lon="-72.9339080"/>
+ <node id="303488755" visible="true" version="5" changeset="57852111" timestamp="2018-04-06T03:05:45Z" user="jptolosa" uid="1975220" lat="-36.9521446" lon="-72.9351506"/>
+ <node id="303488787" visible="true" version="5" changeset="57852111" timestamp="2018-04-06T03:05:45Z" user="jptolosa" uid="1975220" lat="-36.9517202" lon="-72.9345846"/>
+ <node id="5258762465" visible="true" version="4" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9565643" lon="-72.9357567"/>
+ <node id="5366376675" visible="true" version="2" changeset="57852111" timestamp="2018-04-06T03:05:45Z" user="jptolosa" uid="1975220" lat="-36.9525626" lon="-72.9353812"/>
+ <node id="5532360722" visible="true" version="1" changeset="57852111" timestamp="2018-04-06T03:05:44Z" user="jptolosa" uid="1975220" lat="-36.9505413" lon="-72.9325783"/>
+ <node id="5532360723" visible="true" version="1" changeset="57852111" timestamp="2018-04-06T03:05:44Z" user="jptolosa" uid="1975220" lat="-36.9506141" lon="-72.9326642"/>
+ <node id="5532360724" visible="true" version="1" changeset="57852111" timestamp="2018-04-06T03:05:44Z" user="jptolosa" uid="1975220" lat="-36.9506977" lon="-72.9327929"/>
+ <node id="5532360725" visible="true" version="1" changeset="57852111" timestamp="2018-04-06T03:05:44Z" user="jptolosa" uid="1975220" lat="-36.9507792" lon="-72.9329458"/>
+ <node id="5532360726" visible="true" version="1" changeset="57852111" timestamp="2018-04-06T03:05:44Z" user="jptolosa" uid="1975220" lat="-36.9509507" lon="-72.9332489"/>
+ <node id="5532360727" visible="true" version="1" changeset="57852111" timestamp="2018-04-06T03:05:44Z" user="jptolosa" uid="1975220" lat="-36.9515787" lon="-72.9343513"/>
+ <node id="5532360728" visible="true" version="1" changeset="57852111" timestamp="2018-04-06T03:05:44Z" user="jptolosa" uid="1975220" lat="-36.9518745" lon="-72.9348099"/>
+ <node id="5532360729" visible="true" version="1" changeset="57852111" timestamp="2018-04-06T03:05:44Z" user="jptolosa" uid="1975220" lat="-36.9522325" lon="-72.9352391"/>
+ <node id="5532360730" visible="true" version="1" changeset="57852111" timestamp="2018-04-06T03:05:44Z" user="jptolosa" uid="1975220" lat="-36.9523246" lon="-72.9352981"/>
+ <node id="5532360731" visible="true" version="1" changeset="57852111" timestamp="2018-04-06T03:05:44Z" user="jptolosa" uid="1975220" lat="-36.9524211" lon="-72.9353464"/>
+ <node id="5532360732" visible="true" version="1" changeset="57852111" timestamp="2018-04-06T03:05:44Z" user="jptolosa" uid="1975220" lat="-36.9528005" lon="-72.9354215"/>
+ <node id="5532360733" visible="true" version="1" changeset="57852111" timestamp="2018-04-06T03:05:44Z" user="jptolosa" uid="1975220" lat="-36.9531970" lon="-72.9354671"/>
+ <node id="5532360734" visible="true" version="1" changeset="57852111" timestamp="2018-04-06T03:05:44Z" user="jptolosa" uid="1975220" lat="-36.9539708" lon="-72.9355288"/>
+ <node id="5532360735" visible="true" version="1" changeset="57852111" timestamp="2018-04-06T03:05:44Z" user="jptolosa" uid="1975220" lat="-36.9545645" lon="-72.9355663"/>
+ <node id="5532360736" visible="true" version="2" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9547805" lon="-72.9355594"/>
+ <node id="5532360737" visible="true" version="2" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9551749" lon="-72.9356184"/>
+ <node id="5532360738" visible="true" version="2" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9556491" lon="-72.9356700"/>
+ <node id="5532360739" visible="true" version="2" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9558056" lon="-72.9356861"/>
+ <node id="5532360740" visible="true" version="2" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9559642" lon="-72.9356834"/>
+ <node id="5532360741" visible="true" version="2" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9561764" lon="-72.9356647"/>
+ <node id="5532360742" visible="true" version="2" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9562900" lon="-72.9356727"/>
+ <node id="5532360743" visible="true" version="2" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9563993" lon="-72.9356995"/>
+ <node id="5532360744" visible="true" version="2" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9567207" lon="-72.9358050"/>
+ <node id="5532360745" visible="true" version="2" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9568343" lon="-72.9358345"/>
+ <node id="5532360746" visible="true" version="2" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9569951" lon="-72.9358640"/>
+ <node id="5532360747" visible="true" version="3" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9575202" lon="-72.9359365"/>
+ <node id="5532360748" visible="true" version="3" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9582730" lon="-72.9360291"/>
+ <node id="9678792783" visible="true" version="1" changeset="119929588" timestamp="2022-04-20T01:37:15Z" user="Reeniz" uid="10044593" lat="-36.9544687" lon="-72.9355602"/>
+ <node id="13135252228" visible="true" version="1" changeset="171758101" timestamp="2025-09-10T22:21:37Z" user="PraPraCL" uid="13957336" lat="-36.9575858" lon="-72.9359446"/>
+ <node id="13135252231" visible="true" version="1" changeset="171758101" timestamp="2025-09-10T22:21:37Z" user="PraPraCL" uid="13957336" lat="-36.9581895" lon="-72.9360188"/>
+ <node id="13135252237" visible="true" version="1" changeset="171758101" timestamp="2025-09-10T22:21:37Z" user="PraPraCL" uid="13957336" lat="-36.9578332" lon="-72.9359750"/>
+ <way id="524820855" visible="true" version="12" changeset="171758101" timestamp="2025-09-10T22:21:37Z" user="PraPraCL" uid="13957336">
+  <nd ref="5532360722"/>
+  <nd ref="5532360723"/>
+  <nd ref="5532360724"/>
+  <nd ref="5532360725"/>
+  <nd ref="5532360726"/>
+  <nd ref="303488560"/>
+  <nd ref="5532360727"/>
+  <nd ref="303488787"/>
+  <nd ref="5532360728"/>
+  <nd ref="303488755"/>
+  <nd ref="5532360729"/>
+  <nd ref="5532360730"/>
+  <nd ref="5532360731"/>
+  <nd ref="5366376675"/>
+  <nd ref="5532360732"/>
+  <nd ref="5532360733"/>
+  <nd ref="5532360734"/>
+  <nd ref="9678792783"/>
+  <nd ref="5532360735"/>
+  <nd ref="5532360736"/>
+  <nd ref="5532360737"/>
+  <nd ref="5532360738"/>
+  <nd ref="5532360739"/>
+  <nd ref="5532360740"/>
+  <nd ref="5532360741"/>
+  <nd ref="5532360742"/>
+  <nd ref="5532360743"/>
+  <nd ref="5258762465"/>
+  <nd ref="5532360744"/>
+  <nd ref="5532360745"/>
+  <nd ref="5532360746"/>
+  <nd ref="5532360747"/>
+  <nd ref="13135252228"/>
+  <nd ref="13135252237"/>
+  <nd ref="13135252231"/>
+  <nd ref="5532360748"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="name" v="Ruta O-680"/>
+  <tag k="official_name" v="Cruce Ruta 146 (Agua de La Gloria) - El Queule - Cruce Q-652-O (Hualqui)"/>
+  <tag k="ref" v="O-680"/>
+  <tag k="source:ref" v="Vialidad"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

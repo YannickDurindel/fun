@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328254 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2185625111" visible="true" version="2" changeset="59518056" timestamp="2018-06-03T21:07:47Z" user="Σεραφειμ" uid="2230609" lat="38.7934054" lon="22.4416553"/>
+ <node id="2185625113" visible="true" version="3" changeset="182840455" timestamp="2026-05-18T16:04:27Z" user="NikosSkouteris" uid="497621" lat="38.7927263" lon="22.4414460"/>
+ <node id="2185625114" visible="true" version="4" changeset="182840455" timestamp="2026-05-18T16:04:27Z" user="NikosSkouteris" uid="497621" lat="38.7926270" lon="22.4413079"/>
+ <node id="2185625122" visible="true" version="2" changeset="59518056" timestamp="2018-06-03T21:07:47Z" user="Σεραφειμ" uid="2230609" lat="38.7933219" lon="22.4416652"/>
+ <node id="2185625134" visible="true" version="1" changeset="15247176" timestamp="2013-03-04T14:50:08Z" user="makmar" uid="411246" lat="38.7934877" lon="22.4415809"/>
+ <node id="2185625136" visible="true" version="2" changeset="59518056" timestamp="2018-06-03T21:07:47Z" user="Σεραφειμ" uid="2230609" lat="38.7932141" lon="22.4416517"/>
+ <node id="2185625149" visible="true" version="4" changeset="182840455" timestamp="2026-05-18T16:04:27Z" user="NikosSkouteris" uid="497621" lat="38.7925789" lon="22.4412744"/>
+ <node id="2185625150" visible="true" version="2" changeset="59518056" timestamp="2018-06-03T21:07:47Z" user="Σεραφειμ" uid="2230609" lat="38.7929785" lon="22.4415534"/>
+ <node id="2185625170" visible="true" version="4" changeset="182840455" timestamp="2026-05-18T16:04:27Z" user="NikosSkouteris" uid="497621" lat="38.7926844" lon="22.4413884"/>
+ <node id="2185625179" visible="true" version="2" changeset="59518056" timestamp="2018-06-03T21:07:47Z" user="Σεραφειμ" uid="2230609" lat="38.7928300" lon="22.4415106"/>
+ <node id="2185625195" visible="true" version="2" changeset="59518056" timestamp="2018-06-03T21:07:47Z" user="Σεραφειμ" uid="2230609" lat="38.7930977" lon="22.4416095"/>
+ <way id="208246480" visible="true" version="3" changeset="106963265" timestamp="2021-06-25T12:50:55Z" user="Ahaggar" uid="10811059">
+  <nd ref="2185625134"/>
+  <nd ref="2185625111"/>
+  <nd ref="2185625122"/>
+  <nd ref="2185625136"/>
+  <nd ref="2185625195"/>
+  <nd ref="2185625150"/>
+  <nd ref="2185625179"/>
+  <nd ref="2185625113"/>
+  <nd ref="2185625170"/>
+  <nd ref="2185625114"/>
+  <nd ref="2185625149"/>
+  <tag k="highway" v="track"/>
+ </way>
+</osm>

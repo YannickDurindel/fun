@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328241 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="270418385" visible="true" version="6" changeset="190608450" timestamp="2026-10-16T13:53:04Z" user="Meeliz" uid="23649774" lat="58.0620946" lon="26.5141786"/>
+ <node id="7330221238" visible="true" version="1" changeset="82630556" timestamp="2020-03-25T22:11:57Z" user="jemm" uid="95199" lat="58.0621948" lon="26.5143414"/>
+ <node id="9043505257" visible="true" version="1" changeset="110379634" timestamp="2021-08-28T13:02:07Z" user="UrSuS" uid="8335" lat="58.0624320" lon="26.5147178"/>
+ <way id="977343979" visible="true" version="2" changeset="117932261" timestamp="2022-02-28T07:31:56Z" user="Bolt035" uid="14284945">
+  <nd ref="270418385"/>
+  <nd ref="7330221238"/>
+  <nd ref="9043505257"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="maxspeed:backward" v="70"/>
+  <tag k="maxspeed:forward" v="90"/>
+  <tag k="name" v="Maaritsa — Otepää"/>
+  <tag k="ref" v="18148"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2331008 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="280201834" visible="true" version="7" changeset="92850511" timestamp="2020-10-21T19:11:57Z" user="Mg2" uid="852996" lat="43.9814663" lon="7.3154717"/>
+ <node id="846948973" visible="true" version="1" changeset="5408770" timestamp="2010-08-05T14:36:38Z" user="gathol" uid="62278" lat="43.9830130" lon="7.3165900"/>
+ <node id="846949035" visible="true" version="1" changeset="5408770" timestamp="2010-08-05T14:36:41Z" user="gathol" uid="62278" lat="43.9827209" lon="7.3162021"/>
+ <node id="846949049" visible="true" version="2" changeset="16691064" timestamp="2013-06-24T21:13:52Z" user="sergio7826" uid="411998" lat="43.9817191" lon="7.3153371"/>
+ <node id="846949079" visible="true" version="2" changeset="16691064" timestamp="2013-06-24T21:13:53Z" user="sergio7826" uid="411998" lat="43.9822405" lon="7.3158646"/>
+ <node id="846949114" visible="true" version="1" changeset="5408770" timestamp="2010-08-05T14:36:44Z" user="gathol" uid="62278" lat="43.9825629" lon="7.3160058"/>
+ <node id="846949130" visible="true" version="2" changeset="16691064" timestamp="2013-06-24T21:13:53Z" user="sergio7826" uid="411998" lat="43.9815831" lon="7.3154191"/>
+ <node id="846949157" visible="true" version="2" changeset="16691064" timestamp="2013-06-24T21:13:53Z" user="sergio7826" uid="411998" lat="43.9820540" lon="7.3156099"/>
+ <node id="846949191" visible="true" version="2" changeset="11853487" timestamp="2012-06-10T11:59:16Z" user="sergio7826" uid="411998" lat="43.9837526" lon="7.3167062"/>
+ <node id="846949212" visible="true" version="2" changeset="16691064" timestamp="2013-06-24T21:13:53Z" user="sergio7826" uid="411998" lat="43.9819394" lon="7.3153691"/>
+ <node id="846949279" visible="true" version="2" changeset="16691064" timestamp="2013-06-24T21:13:53Z" user="sergio7826" uid="411998" lat="43.9818143" lon="7.3152790"/>
+ <node id="846949335" visible="true" version="2" changeset="11853487" timestamp="2012-06-10T11:59:16Z" user="sergio7826" uid="411998" lat="43.9832916" lon="7.3166922"/>
+ <node id="2359417441" visible="true" version="1" changeset="16691064" timestamp="2013-06-24T21:13:00Z" user="sergio7826" uid="411998" lat="43.9819854" lon="7.3154676"/>
+ <node id="2359417458" visible="true" version="1" changeset="16691064" timestamp="2013-06-24T21:13:00Z" user="sergio7826" uid="411998" lat="43.9821385" lon="7.3157690"/>
+ <node id="2398588263" visible="true" version="1" changeset="17116908" timestamp="2013-07-27T18:09:22Z" user="sergio7826" uid="411998" lat="43.9826794" lon="7.3160906"/>
+ <node id="2398588265" visible="true" version="1" changeset="17116908" timestamp="2013-07-27T18:09:22Z" user="sergio7826" uid="411998" lat="43.9828455" lon="7.3164266"/>
+ <way id="1428679502" visible="true" version="1" changeset="171736637" timestamp="2025-09-10T13:33:46Z" user="GanKonMalade" uid="23067975">
+  <nd ref="280201834"/>
+  <nd ref="846949130"/>
+  <nd ref="846949049"/>
+  <nd ref="846949279"/>
+  <nd ref="846949212"/>
+  <nd ref="2359417441"/>
+  <nd ref="846949157"/>
+  <nd ref="2359417458"/>
+  <nd ref="846949079"/>
+  <nd ref="846949114"/>
+  <nd ref="2398588263"/>
+  <nd ref="846949035"/>
+  <nd ref="2398588265"/>
+  <nd ref="846948973"/>
+  <nd ref="846949335"/>
+  <nd ref="846949191"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="name" v="Route du Martinet"/>
+ </way>
+</osm>

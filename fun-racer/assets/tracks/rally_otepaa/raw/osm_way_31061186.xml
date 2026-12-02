@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308693 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="345315428" visible="true" version="2" changeset="41830805" timestamp="2016-08-31T16:34:29Z" user="juhanjuku" uid="152305" lat="58.0635124" lon="26.5155583"/>
+ <node id="345315432" visible="true" version="2" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0644793" lon="26.5160473"/>
+ <node id="345315434" visible="true" version="2" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0651559" lon="26.5163832"/>
+ <node id="345315436" visible="true" version="2" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0655002" lon="26.5165539"/>
+ <node id="345315439" visible="true" version="2" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0661670" lon="26.5167839"/>
+ <node id="345315443" visible="true" version="2" changeset="1471269" timestamp="2009-06-09T20:06:28Z" user="green525" uid="64433" lat="58.0675033" lon="26.5170346"/>
+ <node id="345315450" visible="true" version="3" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0679910" lon="26.5170046"/>
+ <node id="345315462" visible="true" version="3" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0683386" lon="26.5168805"/>
+ <node id="345315470" visible="true" version="3" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0687340" lon="26.5165358"/>
+ <node id="345315473" visible="true" version="3" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0691061" lon="26.5163159"/>
+ <node id="345315477" visible="true" version="3" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0694124" lon="26.5162643"/>
+ <node id="345315479" visible="true" version="3" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0699416" lon="26.5162659"/>
+ <node id="345315488" visible="true" version="2" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0702508" lon="26.5164193"/>
+ <node id="345315491" visible="true" version="1" changeset="429542" timestamp="2009-02-14T19:57:29Z" user="Martino" uid="13804" lat="58.0705133" lon="26.5167153"/>
+ <node id="345315495" visible="true" version="3" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0709670" lon="26.5175586"/>
+ <node id="345315501" visible="true" version="3" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0712550" lon="26.5180726"/>
+ <node id="345315512" visible="true" version="3" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0722013" lon="26.5195832"/>
+ <node id="345315513" visible="true" version="3" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0724560" lon="26.5199179"/>
+ <node id="345315515" visible="true" version="3" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0731108" lon="26.5205739"/>
+ <node id="345315517" visible="true" version="7" changeset="190976506" timestamp="2026-10-24T15:19:28Z" user="Meeliz" uid="23649774" lat="58.0733566" lon="26.5208153">
+  <tag k="bus" v="yes"/>
+  <tag k="gtfs:id" v="157824"/>
+  <tag k="gtfs:stop_code" v="8200857-2"/>
+  <tag k="name" v="Luige"/>
+  <tag k="network" v="Valgamaa Ühistranspordikeskus"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="ref" v="8200857-2"/>
+ </node>
+ <node id="345315519" visible="true" version="2" changeset="56042266" timestamp="2018-02-03T23:29:58Z" user="sookoll" uid="98455" lat="58.0742714" lon="26.5217007"/>
+ <node id="3301945599" visible="true" version="2" changeset="56042266" timestamp="2018-02-03T23:29:57Z" user="sookoll" uid="98455" lat="58.0684513" lon="26.5167930"/>
+ <node id="5384566925" visible="true" version="1" changeset="56042266" timestamp="2018-02-03T23:29:51Z" user="sookoll" uid="98455" lat="58.0667836" lon="26.5169368"/>
+ <node id="5384566926" visible="true" version="1" changeset="56042266" timestamp="2018-02-03T23:29:51Z" user="sookoll" uid="98455" lat="58.0671675" lon="26.5170043"/>
+ <node id="5384566927" visible="true" version="1" changeset="56042266" timestamp="2018-02-03T23:29:51Z" user="sookoll" uid="98455" lat="58.0677337" lon="26.5170383"/>
+ <node id="5384566928" visible="true" version="1" changeset="56042266" timestamp="2018-02-03T23:29:51Z" user="sookoll" uid="98455" lat="58.0681803" lon="26.5169465"/>
+ <node id="5384566929" visible="true" version="1" changeset="56042266" timestamp="2018-02-03T23:29:51Z" user="sookoll" uid="98455" lat="58.0689109" lon="26.5164045"/>
+ <node id="5384566930" visible="true" version="1" changeset="56042266" timestamp="2018-02-03T23:29:51Z" user="sookoll" uid="98455" lat="58.0697440" lon="26.5162464"/>
+ <node id="5384566931" visible="true" version="1" changeset="56042266" timestamp="2018-02-03T23:29:51Z" user="sookoll" uid="98455" lat="58.0700983" lon="26.5163252"/>
+ <node id="5384566932" visible="true" version="1" changeset="56042266" timestamp="2018-02-03T23:29:51Z" user="sookoll" uid="98455" lat="58.0704202" lon="26.5165886"/>
+ <node id="5384566933" visible="true" version="1" changeset="56042266" timestamp="2018-02-03T23:29:51Z" user="sookoll" uid="98455" lat="58.0718396" lon="26.5189653"/>
+ <node id="11997689325" visible="true" version="1" changeset="152964187" timestamp="2024-06-20T19:54:58Z" user="Naya Kabir" uid="17267388" lat="58.0731382" lon="26.5206008"/>
+ <node id="13604134824" visible="true" version="3" changeset="190976506" timestamp="2026-10-24T15:19:28Z" user="Meeliz" uid="23649774" lat="58.0731736" lon="26.5206356">
+  <tag k="bus" v="yes"/>
+  <tag k="gtfs:id" v="156873"/>
+  <tag k="gtfs:stop_code" v="8200857-1"/>
+  <tag k="name" v="Luige"/>
+  <tag k="network" v="Valgamaa Ühistranspordikeskus"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="ref" v="8200857-1"/>
+ </node>
+ <way id="31061186" visible="true" version="18" changeset="179106351" timestamp="2026-02-26T22:12:57Z" user="jemm" uid="95199">
+  <nd ref="345315428"/>
+  <nd ref="345315432"/>
+  <nd ref="345315434"/>
+  <nd ref="345315436"/>
+  <nd ref="345315439"/>
+  <nd ref="5384566925"/>
+  <nd ref="5384566926"/>
+  <nd ref="345315443"/>
+  <nd ref="5384566927"/>
+  <nd ref="345315450"/>
+  <nd ref="5384566928"/>
+  <nd ref="345315462"/>
+  <nd ref="3301945599"/>
+  <nd ref="345315470"/>
+  <nd ref="5384566929"/>
+  <nd ref="345315473"/>
+  <nd ref="345315477"/>
+  <nd ref="5384566930"/>
+  <nd ref="345315479"/>
+  <nd ref="5384566931"/>
+  <nd ref="345315488"/>
+  <nd ref="5384566932"/>
+  <nd ref="345315491"/>
+  <nd ref="345315495"/>
+  <nd ref="345315501"/>
+  <nd ref="5384566933"/>
+  <nd ref="345315512"/>
+  <nd ref="345315513"/>
+  <nd ref="345315515"/>
+  <nd ref="11997689325"/>
+  <nd ref="13604134824"/>
+  <nd ref="345315517"/>
+  <nd ref="345315519"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="maxspeed" v="90"/>
+  <tag k="name" v="Maaritsa — Otepää"/>
+  <tag k="ref" v="18148"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

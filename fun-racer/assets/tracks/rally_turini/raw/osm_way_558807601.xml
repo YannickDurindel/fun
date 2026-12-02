@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308690 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="5389761049" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:44Z" user="FERINA365" uid="2496484" lat="43.9906385" lon="7.3305193"/>
+ <node id="5389761209" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:47Z" user="FERINA365" uid="2496484" lat="43.9907181" lon="7.3308931"/>
+ <node id="5389761210" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:47Z" user="FERINA365" uid="2496484" lat="43.9907198" lon="7.3309359"/>
+ <node id="5389761211" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:47Z" user="FERINA365" uid="2496484" lat="43.9907181" lon="7.3310096"/>
+ <node id="5389761212" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:47Z" user="FERINA365" uid="2496484" lat="43.9907062" lon="7.3310856"/>
+ <node id="5389761213" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:47Z" user="FERINA365" uid="2496484" lat="43.9906737" lon="7.3311807"/>
+ <node id="5389761214" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:47Z" user="FERINA365" uid="2496484" lat="43.9906446" lon="7.3312354"/>
+ <node id="5389761215" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:47Z" user="FERINA365" uid="2496484" lat="43.9906241" lon="7.3312592"/>
+ <node id="5389761216" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:47Z" user="FERINA365" uid="2496484" lat="43.9906035" lon="7.3312687"/>
+ <node id="5389761217" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:47Z" user="FERINA365" uid="2496484" lat="43.9905847" lon="7.3312639"/>
+ <way id="558807601" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:52Z" user="FERINA365" uid="2496484">
+  <nd ref="5389761049"/>
+  <nd ref="5389761209"/>
+  <nd ref="5389761210"/>
+  <nd ref="5389761211"/>
+  <nd ref="5389761212"/>
+  <nd ref="5389761213"/>
+  <nd ref="5389761214"/>
+  <nd ref="5389761215"/>
+  <nd ref="5389761216"/>
+  <nd ref="5389761217"/>
+  <tag k="highway" v="service"/>
+  <tag k="incline" v="up"/>
+  <tag k="name" v="Ancien Chemin de la Bollène"/>
+  <tag k="service" v="alley"/>
+ </way>
+</osm>

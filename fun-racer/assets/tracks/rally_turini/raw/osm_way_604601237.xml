@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342998 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="299487275" visible="true" version="5" changeset="56069598" timestamp="2018-02-04T23:31:11Z" user="FERINA365" uid="2496484" lat="43.9909235" lon="7.3321008"/>
+ <node id="1472202457" visible="true" version="4" changeset="56084727" timestamp="2018-02-05T13:17:52Z" user="FERINA365" uid="2496484" lat="43.9912001" lon="7.3324297"/>
+ <node id="2359417890" visible="true" version="2" changeset="56069598" timestamp="2018-02-04T23:31:11Z" user="FERINA365" uid="2496484" lat="43.9910200" lon="7.3321556">
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="5388016259" visible="true" version="1" changeset="56069598" timestamp="2018-02-04T23:31:00Z" user="FERINA365" uid="2496484" lat="43.9911829" lon="7.3323926"/>
+ <node id="5388016260" visible="true" version="1" changeset="56069598" timestamp="2018-02-04T23:31:00Z" user="FERINA365" uid="2496484" lat="43.9911056" lon="7.3322480"/>
+ <node id="5388016261" visible="true" version="1" changeset="56069598" timestamp="2018-02-04T23:31:00Z" user="FERINA365" uid="2496484" lat="43.9910875" lon="7.3322188"/>
+ <node id="5388016262" visible="true" version="1" changeset="56069598" timestamp="2018-02-04T23:31:00Z" user="FERINA365" uid="2496484" lat="43.9910693" lon="7.3321976"/>
+ <node id="5388016263" visible="true" version="1" changeset="56069598" timestamp="2018-02-04T23:31:00Z" user="FERINA365" uid="2496484" lat="43.9910426" lon="7.3321724"/>
+ <node id="5388016264" visible="true" version="1" changeset="56069598" timestamp="2018-02-04T23:31:00Z" user="FERINA365" uid="2496484" lat="43.9910159" lon="7.3321525"/>
+ <node id="5388016265" visible="true" version="1" changeset="56069598" timestamp="2018-02-04T23:31:00Z" user="FERINA365" uid="2496484" lat="43.9909930" lon="7.3321379"/>
+ <node id="5388016266" visible="true" version="1" changeset="56069598" timestamp="2018-02-04T23:31:00Z" user="FERINA365" uid="2496484" lat="43.9909682" lon="7.3321260"/>
+ <node id="5388016267" visible="true" version="1" changeset="56069598" timestamp="2018-02-04T23:31:00Z" user="FERINA365" uid="2496484" lat="43.9909510" lon="7.3321180"/>
+ <node id="5388016268" visible="true" version="1" changeset="56069598" timestamp="2018-02-04T23:31:00Z" user="FERINA365" uid="2496484" lat="43.9909377" lon="7.3321101"/>
+ <node id="5388016269" visible="true" version="1" changeset="56069598" timestamp="2018-02-04T23:31:00Z" user="FERINA365" uid="2496484" lat="43.9909302" lon="7.3321053"/>
+ <node id="5393141359" visible="true" version="1" changeset="56117499" timestamp="2018-02-06T13:47:16Z" user="FERINA365" uid="2496484" lat="43.9911129" lon="7.3322616"/>
+ <way id="604601237" visible="true" version="1" changeset="60375936" timestamp="2018-07-03T11:33:28Z" user="jcr83" uid="234940">
+  <nd ref="299487275"/>
+  <nd ref="5388016269"/>
+  <nd ref="5388016268"/>
+  <nd ref="5388016267"/>
+  <nd ref="5388016266"/>
+  <nd ref="5388016265"/>
+  <nd ref="5388016264"/>
+  <nd ref="2359417890"/>
+  <nd ref="5388016263"/>
+  <nd ref="5388016262"/>
+  <nd ref="5388016261"/>
+  <nd ref="5388016260"/>
+  <nd ref="5393141359"/>
+  <nd ref="5388016259"/>
+  <nd ref="1472202457"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="Col de Turini"/>
+  <tag k="ref" v="M 70"/>
+ </way>
+</osm>

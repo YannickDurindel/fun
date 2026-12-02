@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2281087 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="235533055" visible="true" version="7" changeset="12892577" timestamp="2012-08-28T13:24:25Z" user="apires" uid="11117" lat="41.5418928" lon="-8.3987496"/>
+ <node id="512545094" visible="true" version="3" changeset="12156317" timestamp="2012-07-08T22:54:39Z" user="rtafav2" uid="602999" lat="41.5416773" lon="-8.3988449"/>
+ <node id="512545096" visible="true" version="4" changeset="12156317" timestamp="2012-07-08T22:54:39Z" user="rtafav2" uid="602999" lat="41.5410900" lon="-8.3987272"/>
+ <node id="1597539201" visible="true" version="3" changeset="169458631" timestamp="2025-07-25T14:38:44Z" user="André Veiga" uid="12798749" lat="41.5414000" lon="-8.3987876"/>
+ <node id="6206465067" visible="true" version="3" changeset="176686840" timestamp="2025-12-31T21:26:13Z" user="zorothepirate" uid="21311424" lat="41.5418019" lon="-8.3988476"/>
+ <node id="6206465069" visible="true" version="6" changeset="177280011" timestamp="2026-01-16T01:25:31Z" user="zorothepirate" uid="21311424" lat="41.5417357" lon="-8.3988498">
+  <tag k="crossing" v="marked"/>
+  <tag k="crossing:island" v="yes"/>
+  <tag k="crossing:markings" v="yes"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="kerb" v="flush"/>
+  <tag k="tactile_paving" v="yes"/>
+ </node>
+ <node id="13008964823" visible="true" version="1" changeset="169102339" timestamp="2025-07-18T10:41:54Z" user="André Veiga" uid="12798749" lat="41.5407953" lon="-8.3986613"/>
+ <node id="13008964845" visible="true" version="2" changeset="176686840" timestamp="2025-12-31T21:26:13Z" user="zorothepirate" uid="21311424" lat="41.5417795" lon="-8.3988532">
+  <tag k="highway" v="give_way"/>
+ </node>
+ <node id="13422149679" visible="true" version="1" changeset="176686840" timestamp="2025-12-31T21:26:13Z" user="zorothepirate" uid="21311424" lat="41.5405110" lon="-8.3985978"/>
+ <way id="22529509" visible="true" version="21" changeset="181158508" timestamp="2026-04-10T18:06:09Z" user="aselvadeasfalto" uid="11912760">
+  <nd ref="13422149679"/>
+  <nd ref="13008964823"/>
+  <nd ref="512545096"/>
+  <nd ref="1597539201"/>
+  <nd ref="512545094"/>
+  <nd ref="6206465069"/>
+  <nd ref="13008964845"/>
+  <nd ref="6206465067"/>
+  <nd ref="235533055"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="Avenida Dom João II"/>
+  <tag k="name:etymology:wikidata" v="Q217637"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

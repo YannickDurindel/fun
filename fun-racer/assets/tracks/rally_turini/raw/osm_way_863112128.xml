@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2337458 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="280201821" visible="true" version="7" changeset="120486186" timestamp="2022-05-03T05:37:03Z" user="Patchi" uid="591881" lat="43.9889156" lon="7.3206260"/>
+ <node id="280201822" visible="true" version="6" changeset="120486186" timestamp="2022-05-03T05:37:03Z" user="Patchi" uid="591881" lat="43.9884136" lon="7.3204265"/>
+ <node id="280203428" visible="true" version="7" changeset="120486186" timestamp="2022-05-03T05:37:03Z" user="Patchi" uid="591881" lat="43.9873175" lon="7.3199478"/>
+ <node id="8033012206" visible="true" version="2" changeset="120486186" timestamp="2022-05-03T05:37:03Z" user="Patchi" uid="591881" lat="43.9869886" lon="7.3197457"/>
+ <node id="8033012207" visible="true" version="2" changeset="120486186" timestamp="2022-05-03T05:37:03Z" user="Patchi" uid="591881" lat="43.9879236" lon="7.3202057"/>
+ <node id="9710618731" visible="true" version="1" changeset="120486186" timestamp="2022-05-03T05:37:03Z" user="Patchi" uid="591881" lat="43.9871536" lon="7.3198570"/>
+ <way id="863112128" visible="true" version="9" changeset="191607853" timestamp="2026-11-07T14:45:41Z" user="Penegal" uid="2815659">
+  <nd ref="280201821"/>
+  <nd ref="280201822"/>
+  <nd ref="8033012207"/>
+  <nd ref="280203428"/>
+  <nd ref="9710618731"/>
+  <nd ref="8033012206"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="maxweightrating" v="3.5"/>
+  <tag k="oneway" v="alternating"/>
+  <tag k="ref" v="M 2565"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

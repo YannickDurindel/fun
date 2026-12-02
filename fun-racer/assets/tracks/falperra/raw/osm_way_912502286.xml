@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328238 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3158383232" visible="true" version="1" changeset="26447132" timestamp="2014-10-30T20:03:49Z" user="ecosdamontanha" uid="1786621" lat="41.5207154" lon="-8.3858725"/>
+ <node id="8476794124" visible="true" version="1" changeset="100225000" timestamp="2021-03-01T18:33:55Z" user="foliveira_pt" uid="2407467" lat="41.5207486" lon="-8.3862834"/>
+ <node id="8476794125" visible="true" version="1" changeset="100225000" timestamp="2021-03-01T18:33:55Z" user="foliveira_pt" uid="2407467" lat="41.5207486" lon="-8.3866522"/>
+ <way id="912502286" visible="true" version="1" changeset="100225000" timestamp="2021-03-01T18:33:55Z" user="foliveira_pt" uid="2407467">
+  <nd ref="3158383232"/>
+  <nd ref="8476794124"/>
+  <nd ref="8476794125"/>
+  <tag k="highway" v="track"/>
+ </way>
+</osm>

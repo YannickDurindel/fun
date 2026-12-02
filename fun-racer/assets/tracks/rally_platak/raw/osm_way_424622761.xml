@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2305086 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="60306535" visible="true" version="4" changeset="43566200" timestamp="2016-11-11T18:56:46Z" user="narimiran" uid="4805164" lat="45.3770126" lon="14.5334409"/>
+ <node id="286936552" visible="true" version="3" changeset="17637444" timestamp="2013-09-02T14:49:11Z" user="Janjko" uid="244754" lat="45.3767876" lon="14.5332228"/>
+ <node id="286936553" visible="true" version="2" changeset="43566200" timestamp="2016-11-11T18:56:45Z" user="narimiran" uid="4805164" lat="45.3765360" lon="14.5323868"/>
+ <node id="286936554" visible="true" version="3" changeset="43566200" timestamp="2016-11-11T18:56:45Z" user="narimiran" uid="4805164" lat="45.3765419" lon="14.5303398"/>
+ <node id="341788491" visible="true" version="3" changeset="43566200" timestamp="2016-11-11T18:56:46Z" user="narimiran" uid="4805164" lat="45.3765849" lon="14.5327704"/>
+ <node id="2443075737" visible="true" version="2" changeset="43566200" timestamp="2016-11-11T18:56:44Z" user="narimiran" uid="4805164" lat="45.3766777" lon="14.5330326"/>
+ <way id="424622761" visible="true" version="5" changeset="154741841" timestamp="2024-08-02T15:30:48Z" user="osm-sputnik" uid="167417">
+  <nd ref="60306535"/>
+  <nd ref="286936552"/>
+  <nd ref="2443075737"/>
+  <nd ref="341788491"/>
+  <nd ref="286936553"/>
+  <nd ref="286936554"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lanes:backward" v="1"/>
+  <tag k="lit" v="no"/>
+  <tag k="maxheight" v="default"/>
+  <tag k="maxspeed" v="90"/>
+  <tag k="ref" v="D3"/>
+  <tag k="shoulder" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

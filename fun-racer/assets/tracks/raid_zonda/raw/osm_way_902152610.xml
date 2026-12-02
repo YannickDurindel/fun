@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308693 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2608106843" visible="true" version="3" changeset="56428695" timestamp="2018-02-16T23:35:37Z" user="KartoSliwka" uid="7009958" lat="-31.5268670" lon="-68.7144949"/>
+ <node id="4334985124" visible="true" version="4" changeset="56428695" timestamp="2018-02-16T23:35:41Z" user="KartoSliwka" uid="7009958" lat="-31.5212897" lon="-68.7138416"/>
+ <node id="5417501948" visible="true" version="1" changeset="56428695" timestamp="2018-02-16T23:35:33Z" user="KartoSliwka" uid="7009958" lat="-31.5241197" lon="-68.7141877"/>
+ <node id="6353544125" visible="true" version="2" changeset="87569721" timestamp="2020-07-06T01:06:54Z" user="Zalitoar" uid="79602" lat="-31.5262035" lon="-68.7144207">
+  <tag k="distance" v="25"/>
+  <tag k="highway" v="milestone"/>
+  <tag k="ref" v="km 25"/>
+ </node>
+ <node id="8444089475" visible="true" version="1" changeset="99704450" timestamp="2021-02-22T00:57:50Z" user="guillemmal" uid="3036252" lat="-31.5214219" lon="-68.7138578">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="Las Moras y Sancassani"/>
+  <tag k="network" v="Red Tulum"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <way id="902152610" visible="true" version="2" changeset="99704450" timestamp="2021-02-22T00:57:50Z" user="guillemmal" uid="3036252">
+  <nd ref="4334985124"/>
+  <nd ref="8444089475"/>
+  <nd ref="5417501948"/>
+  <nd ref="6353544125"/>
+  <nd ref="2608106843"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="Las Moras"/>
+  <tag k="network" v="AR:J"/>
+  <tag k="official_name" v="Fray Justo Santa María de Oro"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="RP38"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

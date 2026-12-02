@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2305086 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="281707587" visible="true" version="4" changeset="82630556" timestamp="2020-03-25T22:11:57Z" user="jemm" uid="95199" lat="58.0609263" lon="26.5100257"/>
+ <node id="415514069" visible="true" version="3" changeset="86574028" timestamp="2020-06-12T15:25:30Z" user="artuuurs" uid="1823728" lat="58.0610219" lon="26.5110762"/>
+ <node id="4377573223" visible="true" version="1" changeset="41830805" timestamp="2016-08-31T16:34:21Z" user="juhanjuku" uid="152305" lat="58.0605754" lon="26.5067029"/>
+ <node id="7330221266" visible="true" version="1" changeset="82630556" timestamp="2020-03-25T22:11:57Z" user="jemm" uid="95199" lat="58.0608435" lon="26.5091761">
+  <tag k="crossing" v="unmarked"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <way id="1035916457" visible="true" version="1" changeset="117932261" timestamp="2022-02-28T07:31:56Z" user="Bolt035" uid="14284945">
+  <nd ref="4377573223"/>
+  <nd ref="7330221266"/>
+  <nd ref="281707587"/>
+  <nd ref="415514069"/>
+  <tag k="alt_name" v="Rõngu — Otepää — Kanepi"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed:backward" v="70"/>
+  <tag k="maxspeed:forward" v="90"/>
+  <tag k="name" v="Kanepi tee"/>
+  <tag k="ref" v="71"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

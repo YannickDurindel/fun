@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2275179 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="345315543" visible="true" version="1" changeset="429542" timestamp="2009-02-14T19:57:36Z" user="Martino" uid="13804" lat="58.0824183" lon="26.5354535"/>
+ <node id="345315546" visible="true" version="1" changeset="429542" timestamp="2009-02-14T19:57:37Z" user="Martino" uid="13804" lat="58.0857293" lon="26.5415805"/>
+ <node id="345315567" visible="true" version="1" changeset="429542" timestamp="2009-02-14T19:57:39Z" user="Martino" uid="13804" lat="58.0935408" lon="26.5556441"/>
+ <node id="345315574" visible="true" version="2" changeset="2700773" timestamp="2009-10-01T15:04:12Z" user="Martino" uid="13804" lat="58.0958701" lon="26.5588363"/>
+ <node id="345315588" visible="true" version="2" changeset="56042711" timestamp="2018-02-04T00:07:09Z" user="sookoll" uid="98455" lat="58.1021574" lon="26.5696096"/>
+ <node id="418019381" visible="true" version="2" changeset="152964187" timestamp="2024-06-20T19:54:58Z" user="Naya Kabir" uid="17267388" lat="58.1015442" lon="26.5685237"/>
+ <node id="2536837864" visible="true" version="2" changeset="56042711" timestamp="2018-02-04T00:07:09Z" user="sookoll" uid="98455" lat="58.0846305" lon="26.5395601"/>
+ <node id="2536837909" visible="true" version="1" changeset="18956833" timestamp="2013-11-17T17:51:57Z" user="Anarij" uid="1719336" lat="58.0893813" lon="26.5481552"/>
+ <node id="2619770739" visible="true" version="1" changeset="19953551" timestamp="2014-01-12T14:46:54Z" user="andopaju" uid="1608669" lat="58.0944223" lon="26.5568521"/>
+ <node id="3141484194" visible="true" version="1" changeset="26230506" timestamp="2014-10-21T09:27:58Z" user="juhanjuku" uid="152305" lat="58.0931694" lon="26.5549754"/>
+ <node id="3487001500" visible="true" version="1" changeset="30627713" timestamp="2015-04-29T16:39:55Z" user="juhanjuku" uid="152305" lat="58.0980871" lon="26.5626304"/>
+ <node id="4350330940" visible="true" version="1" changeset="41455735" timestamp="2016-08-14T22:37:26Z" user="enedaniel" uid="357111" lat="58.1000627" lon="26.5660116"/>
+ <node id="4351466361" visible="true" version="1" changeset="41472226" timestamp="2016-08-15T17:32:39Z" user="enedaniel" uid="357111" lat="58.0964027" lon="26.5597477"/>
+ <node id="5384610484" visible="true" version="1" changeset="56042711" timestamp="2018-02-04T00:07:04Z" user="sookoll" uid="98455" lat="58.0798732" lon="26.5309037"/>
+ <node id="5384610490" visible="true" version="1" changeset="56042711" timestamp="2018-02-04T00:07:04Z" user="sookoll" uid="98455" lat="58.0811966" lon="26.5332696"/>
+ <node id="5384610508" visible="true" version="1" changeset="56042711" timestamp="2018-02-04T00:07:05Z" user="sookoll" uid="98455" lat="58.0828984" lon="26.5363769"/>
+ <node id="5384610509" visible="true" version="1" changeset="56042711" timestamp="2018-02-04T00:07:05Z" user="sookoll" uid="98455" lat="58.0838256" lon="26.5380980"/>
+ <node id="5384610515" visible="true" version="1" changeset="56042711" timestamp="2018-02-04T00:07:05Z" user="sookoll" uid="98455" lat="58.0894998" lon="26.5483852"/>
+ <node id="12063814625" visible="true" version="1" changeset="154157656" timestamp="2024-07-19T20:09:56Z" user="Naya Kabir" uid="17267388" lat="58.0971155" lon="26.5609676"/>
+ <way id="35422686" visible="true" version="17" changeset="154157656" timestamp="2024-07-19T20:09:56Z" user="Naya Kabir" uid="17267388">
+  <nd ref="5384610484"/>
+  <nd ref="5384610490"/>
+  <nd ref="345315543"/>
+  <nd ref="5384610508"/>
+  <nd ref="5384610509"/>
+  <nd ref="2536837864"/>
+  <nd ref="345315546"/>
+  <nd ref="2536837909"/>
+  <nd ref="5384610515"/>
+  <nd ref="3141484194"/>
+  <nd ref="345315567"/>
+  <nd ref="2619770739"/>
+  <nd ref="345315574"/>
+  <nd ref="4351466361"/>
+  <nd ref="12063814625"/>
+  <nd ref="3487001500"/>
+  <nd ref="4350330940"/>
+  <nd ref="418019381"/>
+  <nd ref="345315588"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="name" v="Maaritsa — Otepää"/>
+  <tag k="ref" v="18148"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

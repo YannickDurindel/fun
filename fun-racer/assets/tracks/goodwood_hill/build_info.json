@@ -1,0 +1,103 @@
+{
+ "id": "goodwood_hill",
+ "recipe": "tools/track/tracks/goodwood_hill.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   4474951,
+   4474953
+  ],
+  "raw_length_m": 1713.8,
+  "length_m": 2024.264,
+  "official_length_m": 2024.264,
+  "length_error": 0.0,
+  "candidates": []
+ },
+ "start_finish_source": "recipe from / to nodes",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 76.6,
+  "max_grade": 0.0954,
+  "min_grade": -0.0632,
+  "origin_m": 57.86
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "left",
+    "s_apex": 714.1,
+    "min_radius": 12.7
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2",
+    "direction": "right",
+    "s_apex": 1508.2,
+    "min_radius": 180.9
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 90.0,
+    "direction": "right",
+    "angle_deg": 8.4,
+    "kind": "kink",
+    "min_radius": 193.0,
+    "used": false
+   },
+   {
+    "s_apex": 484.1,
+    "direction": "right",
+    "angle_deg": 4.1,
+    "kind": "kink",
+    "min_radius": 381.5,
+    "used": false
+   },
+   {
+    "s_apex": 692.1,
+    "direction": "right",
+    "angle_deg": 5.7,
+    "kind": "kink",
+    "min_radius": 123.9,
+    "used": false
+   },
+   {
+    "s_apex": 714.1,
+    "direction": "left",
+    "angle_deg": 89.3,
+    "kind": "corner",
+    "min_radius": 12.7,
+    "used": true
+   },
+   {
+    "s_apex": 760.1,
+    "direction": "right",
+    "angle_deg": 5.6,
+    "kind": "kink",
+    "min_radius": 259.0,
+    "used": false
+   },
+   {
+    "s_apex": 1182.2,
+    "direction": "left",
+    "angle_deg": 6.0,
+    "kind": "kink",
+    "min_radius": 288.2,
+    "used": false
+   },
+   {
+    "s_apex": 1508.2,
+    "direction": "right",
+    "angle_deg": 15.7,
+    "kind": "corner",
+    "min_radius": 180.9,
+    "used": true
+   }
+  ]
+ },
+ "warnings": []
+}

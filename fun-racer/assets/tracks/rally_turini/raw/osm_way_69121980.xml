@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308715 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="280203436" visible="true" version="8" changeset="121260857" timestamp="2022-05-20T21:08:51Z" user="Patchi" uid="591881" lat="43.9814642" lon="7.3166764"/>
+ <node id="8033225538" visible="true" version="1" changeset="92850511" timestamp="2020-10-21T19:11:57Z" user="Mg2" uid="852996" lat="43.9814874" lon="7.3158052"/>
+ <way id="69121980" visible="true" version="6" changeset="190586116" timestamp="2026-10-16T05:03:58Z" user="Snusmumriken" uid="76269">
+  <nd ref="280203436"/>
+  <nd ref="8033225538"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="layer" v="1"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="Pont du Martinet"/>
+  <tag k="ref" v="M 173"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

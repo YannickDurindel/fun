@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328254 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3166376448" visible="true" version="2" changeset="96260229" timestamp="2020-12-22T12:56:48Z" user="user_10969214" uid="10969214" lat="38.1657203" lon="-8.5472924"/>
+ <node id="3166394873" visible="true" version="2" changeset="96260229" timestamp="2020-12-22T12:56:48Z" user="user_10969214" uid="10969214" lat="38.1658090" lon="-8.5475987"/>
+ <node id="3166394874" visible="true" version="2" changeset="96260229" timestamp="2020-12-22T12:56:48Z" user="user_10969214" uid="10969214" lat="38.1659284" lon="-8.5479444"/>
+ <way id="671221209" visible="true" version="3" changeset="154283018" timestamp="2024-07-22T22:40:02Z" user="m2fc" uid="9251668">
+  <nd ref="3166394874"/>
+  <nd ref="3166394873"/>
+  <nd ref="3166376448"/>
+  <tag k="access" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="1"/>
+  <tag k="old_ref" v="EN 259"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="IC 1"/>
+  <tag k="turn:lanes" v="through"/>
+ </way>
+</osm>

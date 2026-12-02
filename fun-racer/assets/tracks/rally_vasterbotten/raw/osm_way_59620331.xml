@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2349320 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="739574220" visible="true" version="4" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2006835" lon="19.7191930"/>
+ <node id="739574221" visible="true" version="4" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2018100" lon="19.7198367"/>
+ <node id="739574227" visible="true" version="6" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2023598" lon="19.7205502"/>
+ <node id="739574228" visible="true" version="4" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2004675" lon="19.7189972"/>
+ <node id="739574229" visible="true" version="5" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2014224" lon="19.7195283"/>
+ <node id="739574233" visible="true" version="4" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2019839" lon="19.7200835"/>
+ <node id="837690681" visible="true" version="4" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2002387" lon="19.7186941"/>
+ <node id="837690789" visible="true" version="5" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.1988868" lon="19.7157929"/>
+ <node id="2029583746" visible="true" version="4" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2008142" lon="19.7193056"/>
+ <node id="2029583773" visible="true" version="4" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2016010" lon="19.7196382"/>
+ <node id="2029583786" visible="true" version="5" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2017049" lon="19.7197214"/>
+ <node id="3987302358" visible="true" version="4" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.1993563" lon="19.7168462"/>
+ <node id="4983198225" visible="true" version="2" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.1991938" lon="19.7164813">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="4983198226" visible="true" version="2" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.1985669" lon="19.7150033"/>
+ <node id="4983198498" visible="true" version="2" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2003485" lon="19.7188470"/>
+ <node id="4983198500" visible="true" version="2" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2009146" lon="19.7193566"/>
+ <node id="5034424987" visible="true" version="2" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2022640" lon="19.7204402"/>
+ <node id="9906633147" visible="true" version="1" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2019318" lon="19.7200095">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="9906633150" visible="true" version="1" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2022130" lon="19.7203752">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="10188229980" visible="true" version="1" changeset="128983390" timestamp="2022-11-16T10:42:53Z" user="Roger58 Postnord" uid="15660551" lat="64.1999091" lon="19.7180038"/>
+ <way id="59620331" visible="true" version="16" changeset="128983390" timestamp="2022-11-16T10:42:53Z" user="Roger58 Postnord" uid="15660551">
+  <nd ref="4983198226"/>
+  <nd ref="837690789"/>
+  <nd ref="4983198225"/>
+  <nd ref="3987302358"/>
+  <nd ref="10188229980"/>
+  <nd ref="837690681"/>
+  <nd ref="4983198498"/>
+  <nd ref="739574228"/>
+  <nd ref="739574220"/>
+  <nd ref="2029583746"/>
+  <nd ref="4983198500"/>
+  <nd ref="739574229"/>
+  <nd ref="2029583773"/>
+  <nd ref="2029583786"/>
+  <nd ref="739574221"/>
+  <nd ref="9906633147"/>
+  <nd ref="739574233"/>
+  <nd ref="9906633150"/>
+  <nd ref="5034424987"/>
+  <nd ref="739574227"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="Häradsvägen"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328241 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="674128224" visible="true" version="4" changeset="142200855" timestamp="2023-10-05T17:57:56Z" user="DonPasquale" uid="40706" lat="52.1911063" lon="8.1903242"/>
+ <node id="674128281" visible="true" version="3" changeset="91166361" timestamp="2020-09-20T06:10:05Z" user="alan1209" uid="423913" lat="52.1915919" lon="8.1899516"/>
+ <node id="2315870285" visible="true" version="2" changeset="21866201" timestamp="2014-04-22T16:20:36Z" user="whobert" uid="1814432" lat="52.1912450" lon="8.1902243"/>
+ <way id="849402090" visible="true" version="3" changeset="148879408" timestamp="2024-03-19T20:06:23Z" user="DeFra85" uid="13445186">
+  <nd ref="674128224"/>
+  <nd ref="2315870285"/>
+  <nd ref="674128281"/>
+  <tag k="busway" v="opposite_lane"/>
+  <tag k="highway" v="residential"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="Schulstraße"/>
+  <tag k="sidewalk" v="left"/>
+ </way>
+</osm>

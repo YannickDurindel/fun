@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2359387 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1154368599" visible="true" version="2" changeset="50084294" timestamp="2017-07-06T12:42:39Z" user="Uometto" uid="6172903" lat="40.6114153" lon="9.1388570"/>
+ <node id="5432917930" visible="true" version="1" changeset="56631308" timestamp="2018-02-24T09:08:54Z" user="dan980" uid="1240942" lat="40.6118638" lon="9.1393156"/>
+ <node id="5432917931" visible="true" version="1" changeset="56631308" timestamp="2018-02-24T09:08:54Z" user="dan980" uid="1240942" lat="40.6120820" lon="9.1395704"/>
+ <node id="5432917932" visible="true" version="1" changeset="56631308" timestamp="2018-02-24T09:08:54Z" user="dan980" uid="1240942" lat="40.6118215" lon="9.1392662"/>
+ <node id="5432917933" visible="true" version="1" changeset="56631308" timestamp="2018-02-24T09:08:54Z" user="dan980" uid="1240942" lat="40.6118055" lon="9.1392173"/>
+ <node id="5432917934" visible="true" version="1" changeset="56631308" timestamp="2018-02-24T09:08:54Z" user="dan980" uid="1240942" lat="40.6118165" lon="9.1390448"/>
+ <node id="5432917935" visible="true" version="1" changeset="56631308" timestamp="2018-02-24T09:08:54Z" user="dan980" uid="1240942" lat="40.6117691" lon="9.1388700"/>
+ <node id="5432917936" visible="true" version="1" changeset="56631308" timestamp="2018-02-24T09:08:54Z" user="dan980" uid="1240942" lat="40.6116205" lon="9.1387977"/>
+ <node id="5432917937" visible="true" version="1" changeset="56631308" timestamp="2018-02-24T09:08:54Z" user="dan980" uid="1240942" lat="40.6114929" lon="9.1387921"/>
+ <way id="563812047" visible="true" version="1" changeset="56631308" timestamp="2018-02-24T09:08:55Z" user="dan980" uid="1240942">
+  <nd ref="1154368599"/>
+  <nd ref="5432917937"/>
+  <nd ref="5432917936"/>
+  <nd ref="5432917935"/>
+  <nd ref="5432917934"/>
+  <nd ref="5432917933"/>
+  <nd ref="5432917932"/>
+  <nd ref="5432917930"/>
+  <nd ref="5432917931"/>
+  <tag k="highway" v="track"/>
+  <tag k="tracktype" v="grade2"/>
+ </way>
+</osm>

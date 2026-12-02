@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2346184 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="7084046305" visible="true" version="1" changeset="78850415" timestamp="2019-12-25T15:42:55Z" user="Victor LP" uid="33377" lat="21.3526552" lon="40.2852728"/>
+ <node id="7084046306" visible="true" version="1" changeset="78850415" timestamp="2019-12-25T15:42:55Z" user="Victor LP" uid="33377" lat="21.3537839" lon="40.2848134"/>
+ <node id="7084046307" visible="true" version="1" changeset="78850415" timestamp="2019-12-25T15:42:55Z" user="Victor LP" uid="33377" lat="21.3546163" lon="40.2844596"/>
+ <node id="7084046308" visible="true" version="1" changeset="78850415" timestamp="2019-12-25T15:42:55Z" user="Victor LP" uid="33377" lat="21.3553259" lon="40.2841456"/>
+ <node id="7084046309" visible="true" version="1" changeset="78850415" timestamp="2019-12-25T15:42:55Z" user="Victor LP" uid="33377" lat="21.3558308" lon="40.2839154"/>
+ <node id="7084046310" visible="true" version="1" changeset="78850415" timestamp="2019-12-25T15:42:55Z" user="Victor LP" uid="33377" lat="21.3562129" lon="40.2837479"/>
+ <node id="7084046311" visible="true" version="1" changeset="78850415" timestamp="2019-12-25T15:42:55Z" user="Victor LP" uid="33377" lat="21.3570024" lon="40.2832414"/>
+ <node id="7084046312" visible="true" version="1" changeset="78850415" timestamp="2019-12-25T15:42:55Z" user="Victor LP" uid="33377" lat="21.3572451" lon="40.2830854"/>
+ <node id="7084046330" visible="true" version="1" changeset="78850415" timestamp="2019-12-25T15:42:55Z" user="Victor LP" uid="33377" lat="21.3560442" lon="40.2838219"/>
+ <node id="7084046352" visible="true" version="2" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3556077" lon="40.2840210"/>
+ <way id="758536470" visible="true" version="1" changeset="78850415" timestamp="2019-12-25T15:42:55Z" user="Victor LP" uid="33377">
+  <nd ref="7084046305"/>
+  <nd ref="7084046306"/>
+  <nd ref="7084046307"/>
+  <nd ref="7084046308"/>
+  <nd ref="7084046352"/>
+  <nd ref="7084046309"/>
+  <nd ref="7084046330"/>
+  <nd ref="7084046310"/>
+  <nd ref="7084046311"/>
+  <nd ref="7084046312"/>
+  <tag k="highway" v="residential"/>
+ </way>
+</osm>

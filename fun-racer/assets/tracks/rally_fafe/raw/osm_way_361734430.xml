@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2349320 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="385744575" visible="true" version="3" changeset="139221565" timestamp="2023-07-30T18:33:47Z" user="Popolon" uid="27454" lat="41.4826374" lon="-8.1097035"/>
+ <node id="3200774954" visible="true" version="1" changeset="26962818" timestamp="2014-11-22T23:17:15Z" user="ecosdamontanha" uid="1786621" lat="41.4828360" lon="-8.1092491"/>
+ <node id="3661745151" visible="true" version="2" changeset="139221565" timestamp="2023-07-30T18:33:47Z" user="Popolon" uid="27454" lat="41.4827057" lon="-8.1094555"/>
+ <node id="11077426736" visible="true" version="1" changeset="139221565" timestamp="2023-07-30T18:33:47Z" user="Popolon" uid="27454" lat="41.4826360" lon="-8.1096244"/>
+ <way id="361734430" visible="true" version="2" changeset="139221565" timestamp="2023-07-30T18:33:47Z" user="Popolon" uid="27454">
+  <nd ref="3200774954"/>
+  <nd ref="3661745151"/>
+  <nd ref="11077426736"/>
+  <nd ref="385744575"/>
+  <tag k="highway" v="residential"/>
+  <tag k="maxspeed" v="50"/>
+ </way>
+</osm>

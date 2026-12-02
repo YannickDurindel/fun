@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2324817 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1251308497" visible="true" version="4" changeset="143563621" timestamp="2023-11-03T08:50:17Z" user="Duracellpt" uid="9222739" lat="41.5405225" lon="-8.3975379"/>
+ <node id="1251308542" visible="true" version="3" changeset="12983572" timestamp="2012-09-04T15:51:13Z" user="apires" uid="11117" lat="41.5406815" lon="-8.3962000"/>
+ <node id="1251308559" visible="true" version="2" changeset="10494116" timestamp="2012-01-25T16:45:35Z" user="apires" uid="11117" lat="41.5405953" lon="-8.3968562"/>
+ <node id="1605179266" visible="true" version="1" changeset="10494116" timestamp="2012-01-25T16:45:32Z" user="apires" uid="11117" lat="41.5406695" lon="-8.3962790"/>
+ <way id="727603962" visible="true" version="3" changeset="135228883" timestamp="2023-04-22T13:41:41Z" user="waldyrious" uid="5177">
+  <nd ref="1251308542"/>
+  <nd ref="1605179266"/>
+  <nd ref="1251308559"/>
+  <nd ref="1251308497"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Rua de Bretas"/>
+  <tag k="sidewalk" v="both"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308690 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="610489835" visible="true" version="2" changeset="7088420" timestamp="2011-01-25T21:35:52Z" user="t_woelk" uid="52754" lat="21.3698154" lon="40.2670745"/>
+ <node id="1120411258" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:03Z" user="t_woelk" uid="52754" lat="21.3696460" lon="40.2673978"/>
+ <node id="1120411386" visible="true" version="2" changeset="78850620" timestamp="2019-12-25T15:53:10Z" user="Victor LP" uid="33377" lat="21.3694953" lon="40.2679265"/>
+ <node id="1120412006" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:15Z" user="t_woelk" uid="52754" lat="21.3693111" lon="40.2697902"/>
+ <node id="1120412589" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:26Z" user="t_woelk" uid="52754" lat="21.3691802" lon="40.2703667"/>
+ <way id="96755061" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:36Z" user="t_woelk" uid="52754">
+  <nd ref="610489835"/>
+  <nd ref="1120411258"/>
+  <nd ref="1120411386"/>
+  <nd ref="1120412006"/>
+  <nd ref="1120412589"/>
+  <tag k="highway" v="trunk_link"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+</osm>

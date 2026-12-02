@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2331008 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1937877883" visible="true" version="5" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5450622" lon="-68.7173485"/>
+ <node id="1937877932" visible="true" version="4" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5445473" lon="-68.7168563"/>
+ <node id="1937878068" visible="true" version="5" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5442348" lon="-68.7167117"/>
+ <node id="1937878108" visible="true" version="5" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5453885" lon="-68.7177919"/>
+ <node id="2608106843" visible="true" version="3" changeset="56428695" timestamp="2018-02-16T23:35:37Z" user="KartoSliwka" uid="7009958" lat="-31.5268670" lon="-68.7144949"/>
+ <node id="3975336206" visible="true" version="4" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5388567" lon="-68.7160075"/>
+ <node id="4338058510" visible="true" version="4" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5448440" lon="-68.7170871"/>
+ <node id="4425288921" visible="true" version="1" changeset="42546586" timestamp="2016-09-30T16:13:53Z" user="guillemmal" uid="3036252" lat="-31.5456017" lon="-68.7180900"/>
+ <node id="4425288922" visible="true" version="3" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5444399" lon="-68.7167927"/>
+ <node id="4446979072" visible="true" version="4" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5449375" lon="-68.7171922"/>
+ <node id="4446979081" visible="true" version="3" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5444975" lon="-68.7168276"/>
+ <node id="4446979089" visible="true" version="3" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5443952" lon="-68.7167674"/>
+ <node id="4446979115" visible="true" version="3" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5372718" lon="-68.7157965"/>
+ <node id="4525521826" visible="true" version="3" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5430483" lon="-68.7165499"/>
+ <node id="5111213672" visible="true" version="3" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5339167" lon="-68.7153597"/>
+ <node id="6353544123" visible="true" version="3" changeset="87569721" timestamp="2020-07-06T01:06:54Z" user="Zalitoar" uid="79602" lat="-31.5441656" lon="-68.7166964">
+  <tag k="distance" v="23"/>
+  <tag k="highway" v="milestone"/>
+  <tag k="ref" v="km 23"/>
+ </node>
+ <node id="6353544124" visible="true" version="3" changeset="87569721" timestamp="2020-07-06T01:06:54Z" user="Zalitoar" uid="79602" lat="-31.5351256" lon="-68.7155097">
+  <tag k="distance" v="24"/>
+  <tag k="highway" v="milestone"/>
+  <tag k="ref" v="km 24"/>
+ </node>
+ <node id="6525963478" visible="true" version="1" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5456560" lon="-68.7181713"/>
+ <node id="6525963479" visible="true" version="1" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5446905" lon="-68.7169531"/>
+ <node id="6525975038" visible="true" version="1" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5447698" lon="-68.7170160"/>
+ <node id="6525975039" visible="true" version="1" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5446094" lon="-68.7168951"/>
+ <node id="6525975040" visible="true" version="1" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5443130" lon="-68.7167353"/>
+ <node id="6525975041" visible="true" version="1" changeset="70973473" timestamp="2019-06-06T03:34:36Z" user="guillemmal" uid="3036252" lat="-31.5440680" lon="-68.7166791"/>
+ <node id="8435448521" visible="true" version="1" changeset="99538228" timestamp="2021-02-18T16:51:36Z" user="guillemmal" uid="3036252" lat="-31.5443392" lon="-68.7167455">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="Barrio Valle de Velázquez"/>
+  <tag k="network" v="Red Tulum"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="8435448523" visible="true" version="1" changeset="99538228" timestamp="2021-02-18T16:51:36Z" user="guillemmal" uid="3036252" lat="-31.5366246" lon="-68.7157100">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="Escuela Agrotécnica de Zonda"/>
+  <tag k="network" v="Red Tulum"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="8435448525" visible="true" version="1" changeset="99538228" timestamp="2021-02-18T16:51:36Z" user="guillemmal" uid="3036252" lat="-31.5270523" lon="-68.7145176">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="Las Moras y Los Álamos"/>
+  <tag k="network" v="Red Tulum"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="10010150677" visible="true" version="1" changeset="125960465" timestamp="2022-09-08T23:04:26Z" user="guillemmal" uid="3036252" lat="-31.5340312" lon="-68.7153739">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="Instituto Nazario Benavidez"/>
+  <tag k="network" v="Red Tulum"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="10010150685" visible="true" version="1" changeset="125960465" timestamp="2022-09-08T23:04:26Z" user="guillemmal" uid="3036252" lat="-31.5338484" lon="-68.7153513">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="Instituto Nazario Benavidez"/>
+  <tag k="network" v="Red Tulum"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <way id="394535744" visible="true" version="24" changeset="125960465" timestamp="2022-09-08T23:04:26Z" user="guillemmal" uid="3036252">
+  <nd ref="2608106843"/>
+  <nd ref="8435448525"/>
+  <nd ref="10010150685"/>
+  <nd ref="5111213672"/>
+  <nd ref="10010150677"/>
+  <nd ref="6353544124"/>
+  <nd ref="8435448523"/>
+  <nd ref="4446979115"/>
+  <nd ref="3975336206"/>
+  <nd ref="4525521826"/>
+  <nd ref="6525975041"/>
+  <nd ref="6353544123"/>
+  <nd ref="1937878068"/>
+  <nd ref="6525975040"/>
+  <nd ref="8435448521"/>
+  <nd ref="4446979089"/>
+  <nd ref="4425288922"/>
+  <nd ref="4446979081"/>
+  <nd ref="1937877932"/>
+  <nd ref="6525975039"/>
+  <nd ref="6525963479"/>
+  <nd ref="6525975038"/>
+  <nd ref="4338058510"/>
+  <nd ref="4446979072"/>
+  <nd ref="1937877883"/>
+  <nd ref="1937878108"/>
+  <nd ref="4425288921"/>
+  <nd ref="6525963478"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="Las Moras"/>
+  <tag k="network" v="AR:J"/>
+  <tag k="official_name" v="Fray Justo Santa María de Oro"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="RP38"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

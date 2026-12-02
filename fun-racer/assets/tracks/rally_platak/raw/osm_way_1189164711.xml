@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2349320 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="60306539" visible="true" version="3" changeset="17637444" timestamp="2013-09-02T14:49:11Z" user="Janjko" uid="244754" lat="45.3793314" lon="14.5340826"/>
+ <node id="2609788700" visible="true" version="2" changeset="43566200" timestamp="2016-11-11T18:56:45Z" user="narimiran" uid="4805164" lat="45.3790290" lon="14.5339190"/>
+ <way id="1189164711" visible="true" version="3" changeset="154741858" timestamp="2024-08-02T15:30:44Z" user="osm-sputnik" uid="167417">
+  <nd ref="2609788700"/>
+  <nd ref="60306539"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="no"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="ref" v="D3"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

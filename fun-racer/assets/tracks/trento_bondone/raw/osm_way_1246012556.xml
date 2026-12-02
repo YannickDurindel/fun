@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308690 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="268263015" visible="true" version="4" changeset="6894130" timestamp="2011-01-07T15:55:17Z" user="pikappa79" uid="330007" lat="46.0718922" lon="11.0775406"/>
+ <node id="268926184" visible="true" version="5" changeset="6894130" timestamp="2011-01-07T15:55:09Z" user="pikappa79" uid="330007" lat="46.0715095" lon="11.0768289"/>
+ <node id="430284273" visible="true" version="2" changeset="6894130" timestamp="2011-01-07T15:55:34Z" user="pikappa79" uid="330007" lat="46.0716254" lon="11.0770517"/>
+ <way id="1246012556" visible="true" version="1" changeset="147045786" timestamp="2024-02-04T09:29:34Z" user="zanollim" uid="4705052">
+  <nd ref="268926184"/>
+  <nd ref="430284273"/>
+  <nd ref="268263015"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Strada del Pra del Bòter"/>
+  <tag k="ref" v="SP85dir"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

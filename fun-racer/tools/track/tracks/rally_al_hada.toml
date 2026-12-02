@@ -1,0 +1,28 @@
+# Point-to-point route for event rly_saudi: Al Hada escarpment road. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "rally_al_hada"
+series = "circuit"
+name = "Hejaz desert roads"
+grand_prix = "Desert rally · Jeddah"
+country = "Saudi Arabia"
+country_code = "SA"
+city = "Jeddah"
+length_m = 10007
+
+[osm]
+open = true
+ways = [758542183, 758542185, 758542184, 758542187, 758542188, 758542178, 758542177, 48007298, 758536470, 758536471, 96755095, 96755103, 1066358370, 96755061, 48007302, 1299959463, 1299959461, 1299959462, 692846115, 1356453302, 692846116]
+from = 7084139924
+to = 6504685713
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

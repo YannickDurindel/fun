@@ -1,0 +1,560 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328254 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="295908272" visible="true" version="3" changeset="70674030" timestamp="2019-05-27T20:28:19Z" user="Ido Marom" uid="2778924" lat="21.3593468" lon="40.2609583"/>
+ <node id="295908274" visible="true" version="3" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3586100" lon="40.2608653"/>
+ <node id="295908276" visible="true" version="3" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3544187" lon="40.2574438"/>
+ <node id="295908278" visible="true" version="3" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3514633" lon="40.2500345"/>
+ <node id="295908430" visible="true" version="4" changeset="3609890" timestamp="2010-01-13T13:25:03Z" user="t_woelk" uid="52754" lat="21.3609235" lon="40.2622012"/>
+ <node id="295908432" visible="true" version="3" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3542734" lon="40.2581253"/>
+ <node id="295908676" visible="true" version="3" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3553964" lon="40.2536507"/>
+ <node id="603121425" visible="true" version="3" changeset="70674030" timestamp="2019-05-27T20:28:19Z" user="Ido Marom" uid="2778924" lat="21.3614533" lon="40.2619752"/>
+ <node id="603121715" visible="true" version="4" changeset="70674030" timestamp="2019-05-27T20:28:19Z" user="Ido Marom" uid="2778924" lat="21.3680981" lon="40.2543439"/>
+ <node id="603121739" visible="true" version="4" changeset="70674030" timestamp="2019-05-27T20:28:19Z" user="Ido Marom" uid="2778924" lat="21.3681002" lon="40.2547557"/>
+ <node id="603121764" visible="true" version="4" changeset="70674030" timestamp="2019-05-27T20:28:19Z" user="Ido Marom" uid="2778924" lat="21.3677405" lon="40.2553449"/>
+ <node id="603121770" visible="true" version="4" changeset="70674030" timestamp="2019-05-27T20:28:19Z" user="Ido Marom" uid="2778924" lat="21.3676692" lon="40.2555061"/>
+ <node id="603121771" visible="true" version="3" changeset="70674030" timestamp="2019-05-27T20:28:19Z" user="Ido Marom" uid="2778924" lat="21.3667938" lon="40.2566598"/>
+ <node id="603121772" visible="true" version="3" changeset="70674030" timestamp="2019-05-27T20:28:19Z" user="Ido Marom" uid="2778924" lat="21.3665061" lon="40.2567226"/>
+ <node id="603121773" visible="true" version="2" changeset="3609890" timestamp="2010-01-13T13:25:01Z" user="t_woelk" uid="52754" lat="21.3657111" lon="40.2568489"/>
+ <node id="603121810" visible="true" version="3" changeset="70674030" timestamp="2019-05-27T20:28:19Z" user="Ido Marom" uid="2778924" lat="21.3617789" lon="40.2618096"/>
+ <node id="603121848" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3564073" lon="40.2588385"/>
+ <node id="603121885" visible="true" version="1" changeset="3520014" timestamp="2010-01-02T16:37:40Z" user="t_woelk" uid="52754" lat="21.3556500" lon="40.2589100"/>
+ <node id="603121932" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3550530" lon="40.2587245"/>
+ <node id="603121955" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3545603" lon="40.2586184"/>
+ <node id="603122028" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3545133" lon="40.2572145"/>
+ <node id="603122044" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3549799" lon="40.2565600"/>
+ <node id="603122071" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3552652" lon="40.2562170"/>
+ <node id="603122072" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3555067" lon="40.2558870"/>
+ <node id="603122084" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3556196" lon="40.2555611"/>
+ <node id="603122085" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3556441" lon="40.2552780"/>
+ <node id="603122087" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3557013" lon="40.2542192"/>
+ <node id="603122088" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3555299" lon="40.2537316"/>
+ <node id="603122097" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3550072" lon="40.2536601"/>
+ <node id="603122098" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3543826" lon="40.2539677"/>
+ <node id="603122099" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3540506" lon="40.2538954"/>
+ <node id="603122100" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3535248" lon="40.2535223"/>
+ <node id="603122101" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3530061" lon="40.2530892"/>
+ <node id="603122104" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3527132" lon="40.2524838"/>
+ <node id="603122105" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3524954" lon="40.2521943"/>
+ <node id="603122106" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3518888" lon="40.2512046"/>
+ <node id="603122107" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:28Z" user="Ido Marom" uid="2778924" lat="21.3515790" lon="40.2506993"/>
+ <node id="603122108" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3513715" lon="40.2495616"/>
+ <node id="603122109" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3511716" lon="40.2494245"/>
+ <node id="603122124" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3508685" lon="40.2494339"/>
+ <node id="603122133" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3506538" lon="40.2496085"/>
+ <node id="603122134" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3504729" lon="40.2498823"/>
+ <node id="603122135" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3502936" lon="40.2502389"/>
+ <node id="603122140" visible="true" version="1" changeset="3520014" timestamp="2010-01-02T16:38:18Z" user="t_woelk" uid="52754" lat="21.3501600" lon="40.2505500"/>
+ <node id="603122152" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3497008" lon="40.2521734"/>
+ <node id="603122153" visible="true" version="1" changeset="3520014" timestamp="2010-01-02T16:38:23Z" user="t_woelk" uid="52754" lat="21.3499800" lon="40.2513200"/>
+ <node id="603122154" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3493856" lon="40.2524165"/>
+ <node id="603122155" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3490261" lon="40.2528813"/>
+ <node id="603122156" visible="true" version="1" changeset="3520014" timestamp="2010-01-02T16:38:27Z" user="t_woelk" uid="52754" lat="21.3488800" lon="40.2536500"/>
+ <node id="603122157" visible="true" version="1" changeset="3520014" timestamp="2010-01-02T16:38:28Z" user="t_woelk" uid="52754" lat="21.3487500" lon="40.2544900"/>
+ <node id="603122158" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3485670" lon="40.2552886"/>
+ <node id="603122159" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3483743" lon="40.2559233"/>
+ <node id="603122160" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3479165" lon="40.2564233"/>
+ <node id="603122161" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3474266" lon="40.2565673"/>
+ <node id="603122162" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3465057" lon="40.2564346"/>
+ <node id="603122163" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3458378" lon="40.2560293"/>
+ <node id="603122164" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3451735" lon="40.2558013"/>
+ <node id="603122166" visible="true" version="2" changeset="70673729" timestamp="2019-05-27T20:14:27Z" user="Ido Marom" uid="2778924" lat="21.3444170" lon="40.2559980"/>
+ <node id="603122167" visible="true" version="1" changeset="3520014" timestamp="2010-01-02T16:38:38Z" user="t_woelk" uid="52754" lat="21.3438400" lon="40.2563600"/>
+ <node id="603122185" visible="true" version="2" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3382038" lon="40.2567868"/>
+ <node id="603122186" visible="true" version="2" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3386901" lon="40.2569229"/>
+ <node id="603122187" visible="true" version="2" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3389838" lon="40.2569637"/>
+ <node id="603122188" visible="true" version="2" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3392491" lon="40.2569557"/>
+ <node id="603122189" visible="true" version="2" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3397638" lon="40.2568109"/>
+ <node id="603122190" visible="true" version="2" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3404362" lon="40.2564873"/>
+ <node id="603122193" visible="true" version="2" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3409386" lon="40.2562897"/>
+ <node id="603122205" visible="true" version="3" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3427088" lon="40.2547212"/>
+ <node id="603122235" visible="true" version="3" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3417067" lon="40.2560310"/>
+ <node id="603122283" visible="true" version="3" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3423799" lon="40.2558737"/>
+ <node id="603122318" visible="true" version="3" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3428030" lon="40.2556289"/>
+ <node id="603122336" visible="true" version="3" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3429474" lon="40.2553323"/>
+ <node id="603122341" visible="true" version="3" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3429073" lon="40.2550013"/>
+ <node id="603122357" visible="true" version="3" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3428294" lon="40.2548514"/>
+ <node id="603122362" visible="true" version="3" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3424271" lon="40.2546100"/>
+ <node id="603122366" visible="true" version="2" changeset="46172092" timestamp="2017-02-17T18:04:44Z" user="meppen7" uid="17422" lat="21.3419975" lon="40.2547200"/>
+ <node id="603122368" visible="true" version="2" changeset="46172092" timestamp="2017-02-17T18:04:44Z" user="meppen7" uid="17422" lat="21.3416530" lon="40.2550497"/>
+ <node id="4690988216" visible="true" version="2" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3422627" lon="40.2546095"/>
+ <node id="4690988217" visible="true" version="2" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3428943" lon="40.2554958"/>
+ <node id="4690988218" visible="true" version="2" changeset="70671485" timestamp="2019-05-27T18:35:37Z" user="Ido Marom" uid="2778924" lat="21.3425724" lon="40.2557930"/>
+ <node id="6504551256" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3402767" lon="40.2543465"/>
+ <node id="6504551257" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3393694" lon="40.2541021"/>
+ <node id="6504551258" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3391602" lon="40.2540757"/>
+ <node id="6504551259" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3389911" lon="40.2540955"/>
+ <node id="6504551260" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3388619" lon="40.2541682"/>
+ <node id="6504551261" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3387635" lon="40.2543036"/>
+ <node id="6504551262" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3387235" lon="40.2544521"/>
+ <node id="6504551263" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3387235" lon="40.2546172"/>
+ <node id="6504551264" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3387543" lon="40.2547229"/>
+ <node id="6504551265" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3388281" lon="40.2548550"/>
+ <node id="6504551266" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3389234" lon="40.2549474"/>
+ <node id="6504551267" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3390372" lon="40.2550102"/>
+ <node id="6504551268" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3391264" lon="40.2550333"/>
+ <node id="6504551269" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3392710" lon="40.2550432"/>
+ <node id="6504551270" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3395570" lon="40.2550102"/>
+ <node id="6504551271" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3398430" lon="40.2549937"/>
+ <node id="6504551272" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3400798" lon="40.2550102"/>
+ <node id="6504551273" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3403166" lon="40.2550696"/>
+ <node id="6504551274" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3408026" lon="40.2552479"/>
+ <node id="6504551275" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3410609" lon="40.2553040"/>
+ <node id="6504551276" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3412055" lon="40.2553040"/>
+ <node id="6504551277" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3413101" lon="40.2552809"/>
+ <node id="6504551278" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:31Z" user="Ido Marom" uid="2778924" lat="21.3414546" lon="40.2552050"/>
+ <node id="6504551291" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3421316" lon="40.2546416"/>
+ <node id="6504551292" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3425649" lon="40.2546425"/>
+ <node id="6504551293" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3429427" lon="40.2551470"/>
+ <node id="6504551300" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3426939" lon="40.2557093"/>
+ <node id="6504551301" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3413242" lon="40.2561521"/>
+ <node id="6504551302" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3396127" lon="40.2568752"/>
+ <node id="6504551303" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3394371" lon="40.2569270"/>
+ <node id="6504551306" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3380599" lon="40.2567596"/>
+ <node id="6504551307" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3379246" lon="40.2567530"/>
+ <node id="6504551308" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3377770" lon="40.2567827"/>
+ <node id="6504551309" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3376662" lon="40.2568421"/>
+ <node id="6504551310" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3375555" lon="40.2569478"/>
+ <node id="6504551311" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3374878" lon="40.2570766"/>
+ <node id="6504551312" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3374448" lon="40.2572218"/>
+ <node id="6504551313" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3374386" lon="40.2573440"/>
+ <node id="6504551314" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3374632" lon="40.2575025"/>
+ <node id="6504551315" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3375248" lon="40.2576544"/>
+ <node id="6504551316" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3376324" lon="40.2577733"/>
+ <node id="6504551317" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3377554" lon="40.2578459"/>
+ <node id="6504551318" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3378877" lon="40.2578987"/>
+ <node id="6504551319" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3380138" lon="40.2579384"/>
+ <node id="6504551320" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3389580" lon="40.2581167"/>
+ <node id="6504551321" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3400867" lon="40.2582983"/>
+ <node id="6504551322" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3405850" lon="40.2583214"/>
+ <node id="6504551323" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3407664" lon="40.2582983"/>
+ <node id="6504551324" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3409479" lon="40.2582322"/>
+ <node id="6504551325" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3411170" lon="40.2581266"/>
+ <node id="6504551326" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3413323" lon="40.2579384"/>
+ <node id="6504551327" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3418859" lon="40.2573044"/>
+ <node id="6504551328" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3422212" lon="40.2570039"/>
+ <node id="6504551329" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3427440" lon="40.2567067"/>
+ <node id="6504551330" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3430485" lon="40.2565714"/>
+ <node id="6504551331" visible="true" version="1" changeset="70671485" timestamp="2019-05-27T18:35:32Z" user="Ido Marom" uid="2778924" lat="21.3435461" lon="40.2564385"/>
+ <node id="6504667461" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:22Z" user="Ido Marom" uid="2778924" lat="21.3441089" lon="40.2562257"/>
+ <node id="6504667462" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:22Z" user="Ido Marom" uid="2778924" lat="21.3446517" lon="40.2558857"/>
+ <node id="6504667463" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:22Z" user="Ido Marom" uid="2778924" lat="21.3448908" lon="40.2558108"/>
+ <node id="6504667464" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:22Z" user="Ido Marom" uid="2778924" lat="21.3454904" lon="40.2558663"/>
+ <node id="6504667465" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:22Z" user="Ido Marom" uid="2778924" lat="21.3461478" lon="40.2562600"/>
+ <node id="6504667466" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:22Z" user="Ido Marom" uid="2778924" lat="21.3463267" lon="40.2563660"/>
+ <node id="6504667467" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:22Z" user="Ido Marom" uid="2778924" lat="21.3468139" lon="40.2565290"/>
+ <node id="6504667468" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:22Z" user="Ido Marom" uid="2778924" lat="21.3471376" lon="40.2565715"/>
+ <node id="6504667469" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:22Z" user="Ido Marom" uid="2778924" lat="21.3476672" lon="40.2565186"/>
+ <node id="6504667470" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:23Z" user="Ido Marom" uid="2778924" lat="21.3481259" lon="40.2562900"/>
+ <node id="6504667471" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:23Z" user="Ido Marom" uid="2778924" lat="21.3482653" lon="40.2561207"/>
+ <node id="6504667472" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:23Z" user="Ido Marom" uid="2778924" lat="21.3484772" lon="40.2556503"/>
+ <node id="6504667473" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:23Z" user="Ido Marom" uid="2778924" lat="21.3490950" lon="40.2527026"/>
+ <node id="6504667474" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:23Z" user="Ido Marom" uid="2778924" lat="21.3491816" lon="40.2525712"/>
+ <node id="6504667475" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:23Z" user="Ido Marom" uid="2778924" lat="21.3498445" lon="40.2519768"/>
+ <node id="6504667476" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:23Z" user="Ido Marom" uid="2778924" lat="21.3499361" lon="40.2517534"/>
+ <node id="6504667477" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:23Z" user="Ido Marom" uid="2778924" lat="21.3499624" lon="40.2515461"/>
+ <node id="6504667478" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:23Z" user="Ido Marom" uid="2778924" lat="21.3500526" lon="40.2509163"/>
+ <node id="6504667956" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3507296" lon="40.2495166"/>
+ <node id="6504667957" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3510201" lon="40.2494045"/>
+ <node id="6504667958" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3512744" lon="40.2494699"/>
+ <node id="6504667959" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3514504" lon="40.2496933"/>
+ <node id="6504667960" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3514841" lon="40.2498392"/>
+ <node id="6504667961" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3514546" lon="40.2502013"/>
+ <node id="6504667962" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3514673" lon="40.2503621"/>
+ <node id="6504667963" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3515073" lon="40.2505184"/>
+ <node id="6504667964" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3528338" lon="40.2526741"/>
+ <node id="6504667965" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3530730" lon="40.2531866"/>
+ <node id="6504667966" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3531598" lon="40.2532699"/>
+ <node id="6504667967" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3542482" lon="40.2539701"/>
+ <node id="6504667968" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3541494" lon="40.2539451"/>
+ <node id="6504667969" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3545136" lon="40.2539196"/>
+ <node id="6504667970" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3551358" lon="40.2536215"/>
+ <node id="6504667971" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3552432" lon="40.2536207"/>
+ <node id="6504667972" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3556414" lon="40.2538799"/>
+ <node id="6504667973" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3556943" lon="40.2540218"/>
+ <node id="6504667974" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3555746" lon="40.2557163"/>
+ <node id="6504667975" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3553903" lon="40.2560643"/>
+ <node id="6504667976" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3547035" lon="40.2568888"/>
+ <node id="6504667977" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3543503" lon="40.2577029"/>
+ <node id="6504667978" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3543164" lon="40.2583611"/>
+ <node id="6504667979" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3542777" lon="40.2582432"/>
+ <node id="6504667980" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3543792" lon="40.2584681"/>
+ <node id="6504667981" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3544554" lon="40.2585571"/>
+ <node id="6504667982" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3547108" lon="40.2586488"/>
+ <node id="6504667983" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3552509" lon="40.2587961"/>
+ <node id="6504667984" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3554390" lon="40.2588869"/>
+ <node id="6504668085" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3555445" lon="40.2589170"/>
+ <node id="6504668086" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3576361" lon="40.2607287"/>
+ <node id="6504668087" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3575128" lon="40.2606918"/>
+ <node id="6504668088" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3574267" lon="40.2606394"/>
+ <node id="6504668089" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3573492" lon="40.2605531"/>
+ <node id="6504668090" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3572861" lon="40.2604114"/>
+ <node id="6504668091" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3572717" lon="40.2602697"/>
+ <node id="6504668092" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3572746" lon="40.2601464"/>
+ <node id="6504668093" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3573492" lon="40.2597397"/>
+ <node id="6504668094" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:25Z" user="Ido Marom" uid="2778924" lat="21.3573664" lon="40.2596196"/>
+ <node id="6504668095" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:26Z" user="Ido Marom" uid="2778924" lat="21.3573722" lon="40.2594840"/>
+ <node id="6504668096" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:26Z" user="Ido Marom" uid="2778924" lat="21.3573406" lon="40.2593330"/>
+ <node id="6504668097" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:26Z" user="Ido Marom" uid="2778924" lat="21.3572803" lon="40.2591975"/>
+ <node id="6504668098" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:26Z" user="Ido Marom" uid="2778924" lat="21.3571942" lon="40.2590804"/>
+ <node id="6504668099" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:26Z" user="Ido Marom" uid="2778924" lat="21.3570536" lon="40.2589479"/>
+ <node id="6504668100" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:26Z" user="Ido Marom" uid="2778924" lat="21.3568958" lon="40.2588586"/>
+ <node id="6504668101" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:26Z" user="Ido Marom" uid="2778924" lat="21.3567552" lon="40.2588185"/>
+ <node id="6504668102" visible="true" version="1" changeset="70673729" timestamp="2019-05-27T20:14:26Z" user="Ido Marom" uid="2778924" lat="21.3566003" lon="40.2588123"/>
+ <node id="6504684647" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3595151" lon="40.2609988"/>
+ <node id="6504684648" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3596634" lon="40.2610660"/>
+ <node id="6504684649" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3597755" lon="40.2611510"/>
+ <node id="6504684650" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3598843" lon="40.2612713"/>
+ <node id="6504684651" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3599667" lon="40.2614376"/>
+ <node id="6504684652" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3600095" lon="40.2615757"/>
+ <node id="6504684653" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3600622" lon="40.2617102"/>
+ <node id="6504684654" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3601183" lon="40.2618022"/>
+ <node id="6504684655" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3602172" lon="40.2619473"/>
+ <node id="6504684656" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3603457" lon="40.2620570"/>
+ <node id="6504684657" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3604578" lon="40.2621349"/>
+ <node id="6504684658" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3605896" lon="40.2621915"/>
+ <node id="6504684659" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3606951" lon="40.2622127"/>
+ <node id="6504684660" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3607808" lon="40.2622198"/>
+ <node id="6504684661" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3610466" lon="40.2621706"/>
+ <node id="6504684662" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3619208" lon="40.2617196"/>
+ <node id="6504684663" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:13Z" user="Ido Marom" uid="2778924" lat="21.3619999" lon="40.2616276"/>
+ <node id="6504684664" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3620593" lon="40.2614967"/>
+ <node id="6504684665" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3620823" lon="40.2613869"/>
+ <node id="6504684666" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3620790" lon="40.2612348"/>
+ <node id="6504684667" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3620823" lon="40.2610932"/>
+ <node id="6504684668" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3621219" lon="40.2609587"/>
+ <node id="6504684669" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3622109" lon="40.2608525"/>
+ <node id="6504684670" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3623164" lon="40.2607676"/>
+ <node id="6504684671" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3624416" lon="40.2607180"/>
+ <node id="6504684672" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3634601" lon="40.2604632"/>
+ <node id="6504684673" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3636776" lon="40.2603889"/>
+ <node id="6504684674" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3637996" lon="40.2603110"/>
+ <node id="6504684675" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3639053" lon="40.2602046"/>
+ <node id="6504684676" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3639713" lon="40.2600842"/>
+ <node id="6504684677" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3639983" lon="40.2599037"/>
+ <node id="6504684678" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3639918" lon="40.2597728"/>
+ <node id="6504684679" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3639277" lon="40.2594884"/>
+ <node id="6504684680" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3639115" lon="40.2593329"/>
+ <node id="6504684681" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3639399" lon="40.2591560"/>
+ <node id="6504684684" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3639969" lon="40.2589558"/>
+ <node id="6504685685" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3640404" lon="40.2587681"/>
+ <node id="6504685686" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3640490" lon="40.2579530"/>
+ <node id="6504685687" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3640756" lon="40.2577751"/>
+ <node id="6504685688" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3641277" lon="40.2576569"/>
+ <node id="6504685689" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3642103" lon="40.2575411"/>
+ <node id="6504685692" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3643604" lon="40.2574285"/>
+ <node id="6504685693" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3645131" lon="40.2573701"/>
+ <node id="6504685694" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3652267" lon="40.2570868"/>
+ <node id="6504685695" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3655662" lon="40.2569205"/>
+ <node id="6504685696" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3669901" lon="40.2565687"/>
+ <node id="6504685697" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3672797" lon="40.2563715"/>
+ <node id="6504685698" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3674547" lon="40.2562379"/>
+ <node id="6504685699" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3675751" lon="40.2560543"/>
+ <node id="6504685700" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3676354" lon="40.2558421"/>
+ <node id="6504685701" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3676490" lon="40.2556299"/>
+ <node id="6504685702" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3678824" lon="40.2551883"/>
+ <node id="6504685703" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3680094" lon="40.2550499"/>
+ <node id="6504685704" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3680762" lon="40.2548851"/>
+ <node id="6504685705" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3680843" lon="40.2545374"/>
+ <node id="6504685706" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3681555" lon="40.2541549"/>
+ <node id="6504685707" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3682616" lon="40.2539770"/>
+ <node id="6504685708" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3683670" lon="40.2538319"/>
+ <node id="6504685709" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3684198" lon="40.2537328"/>
+ <node id="6504685710" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3684396" lon="40.2536301"/>
+ <node id="6504685711" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3684264" lon="40.2535169"/>
+ <node id="6504685712" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3684165" lon="40.2533930"/>
+ <node id="6504685713" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3684429" lon="40.2532444"/>
+ <node id="6504685714" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3685351" lon="40.2530886"/>
+ <node id="6504685715" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3686736" lon="40.2529931"/>
+ <node id="6504685716" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3687922" lon="40.2529400"/>
+ <node id="6504685717" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3689768" lon="40.2528621"/>
+ <node id="6504685718" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3690856" lon="40.2527666"/>
+ <node id="6504685719" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3691778" lon="40.2526568"/>
+ <node id="6504685720" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3693954" lon="40.2523277"/>
+ <node id="6504685721" visible="true" version="1" changeset="70674030" timestamp="2019-05-27T20:28:14Z" user="Ido Marom" uid="2778924" lat="21.3695008" lon="40.2521861"/>
+ <node id="6504685722" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3696329" lon="40.2521331"/>
+ <node id="6504685723" visible="true" version="2" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3697448" lon="40.2520568"/>
+ <way id="692846116" visible="true" version="12" changeset="187834190" timestamp="2026-08-22T10:04:43Z" user="Nadeem Aljamly" uid="16580728">
+  <nd ref="6504685723"/>
+  <nd ref="6504685722"/>
+  <nd ref="6504685721"/>
+  <nd ref="6504685720"/>
+  <nd ref="6504685719"/>
+  <nd ref="6504685718"/>
+  <nd ref="6504685717"/>
+  <nd ref="6504685716"/>
+  <nd ref="6504685715"/>
+  <nd ref="6504685714"/>
+  <nd ref="6504685713"/>
+  <nd ref="6504685712"/>
+  <nd ref="6504685711"/>
+  <nd ref="6504685710"/>
+  <nd ref="6504685709"/>
+  <nd ref="6504685708"/>
+  <nd ref="6504685707"/>
+  <nd ref="6504685706"/>
+  <nd ref="603121715"/>
+  <nd ref="6504685705"/>
+  <nd ref="603121739"/>
+  <nd ref="6504685704"/>
+  <nd ref="6504685703"/>
+  <nd ref="6504685702"/>
+  <nd ref="603121764"/>
+  <nd ref="603121770"/>
+  <nd ref="6504685701"/>
+  <nd ref="6504685700"/>
+  <nd ref="6504685699"/>
+  <nd ref="6504685698"/>
+  <nd ref="6504685697"/>
+  <nd ref="6504685696"/>
+  <nd ref="603121771"/>
+  <nd ref="603121772"/>
+  <nd ref="603121773"/>
+  <nd ref="6504685695"/>
+  <nd ref="6504685694"/>
+  <nd ref="6504685693"/>
+  <nd ref="6504685692"/>
+  <nd ref="6504685689"/>
+  <nd ref="6504685688"/>
+  <nd ref="6504685687"/>
+  <nd ref="6504685686"/>
+  <nd ref="6504685685"/>
+  <nd ref="6504684684"/>
+  <nd ref="6504684681"/>
+  <nd ref="6504684680"/>
+  <nd ref="6504684679"/>
+  <nd ref="6504684678"/>
+  <nd ref="6504684677"/>
+  <nd ref="6504684676"/>
+  <nd ref="6504684675"/>
+  <nd ref="6504684674"/>
+  <nd ref="6504684673"/>
+  <nd ref="6504684672"/>
+  <nd ref="6504684671"/>
+  <nd ref="6504684670"/>
+  <nd ref="6504684669"/>
+  <nd ref="6504684668"/>
+  <nd ref="6504684667"/>
+  <nd ref="6504684666"/>
+  <nd ref="6504684665"/>
+  <nd ref="6504684664"/>
+  <nd ref="6504684663"/>
+  <nd ref="6504684662"/>
+  <nd ref="603121810"/>
+  <nd ref="603121425"/>
+  <nd ref="6504684661"/>
+  <nd ref="295908430"/>
+  <nd ref="6504684660"/>
+  <nd ref="6504684659"/>
+  <nd ref="6504684658"/>
+  <nd ref="6504684657"/>
+  <nd ref="6504684656"/>
+  <nd ref="6504684655"/>
+  <nd ref="6504684654"/>
+  <nd ref="6504684653"/>
+  <nd ref="6504684652"/>
+  <nd ref="6504684651"/>
+  <nd ref="6504684650"/>
+  <nd ref="6504684649"/>
+  <nd ref="6504684648"/>
+  <nd ref="6504684647"/>
+  <nd ref="295908272"/>
+  <nd ref="295908274"/>
+  <nd ref="6504668086"/>
+  <nd ref="6504668087"/>
+  <nd ref="6504668088"/>
+  <nd ref="6504668089"/>
+  <nd ref="6504668090"/>
+  <nd ref="6504668091"/>
+  <nd ref="6504668092"/>
+  <nd ref="6504668093"/>
+  <nd ref="6504668094"/>
+  <nd ref="6504668095"/>
+  <nd ref="6504668096"/>
+  <nd ref="6504668097"/>
+  <nd ref="6504668098"/>
+  <nd ref="6504668099"/>
+  <nd ref="6504668100"/>
+  <nd ref="6504668101"/>
+  <nd ref="6504668102"/>
+  <nd ref="603121848"/>
+  <nd ref="603121885"/>
+  <nd ref="6504668085"/>
+  <nd ref="6504667984"/>
+  <nd ref="6504667983"/>
+  <nd ref="603121932"/>
+  <nd ref="6504667982"/>
+  <nd ref="603121955"/>
+  <nd ref="6504667981"/>
+  <nd ref="6504667980"/>
+  <nd ref="6504667978"/>
+  <nd ref="6504667979"/>
+  <nd ref="295908432"/>
+  <nd ref="6504667977"/>
+  <nd ref="295908276"/>
+  <nd ref="603122028"/>
+  <nd ref="6504667976"/>
+  <nd ref="603122044"/>
+  <nd ref="603122071"/>
+  <nd ref="6504667975"/>
+  <nd ref="603122072"/>
+  <nd ref="6504667974"/>
+  <nd ref="603122084"/>
+  <nd ref="603122085"/>
+  <nd ref="603122087"/>
+  <nd ref="6504667973"/>
+  <nd ref="6504667972"/>
+  <nd ref="603122088"/>
+  <nd ref="295908676"/>
+  <nd ref="6504667971"/>
+  <nd ref="6504667970"/>
+  <nd ref="603122097"/>
+  <nd ref="6504667969"/>
+  <nd ref="603122098"/>
+  <nd ref="6504667967"/>
+  <nd ref="6504667968"/>
+  <nd ref="603122099"/>
+  <nd ref="603122100"/>
+  <nd ref="6504667966"/>
+  <nd ref="6504667965"/>
+  <nd ref="603122101"/>
+  <nd ref="6504667964"/>
+  <nd ref="603122104"/>
+  <nd ref="603122105"/>
+  <nd ref="603122106"/>
+  <nd ref="603122107"/>
+  <nd ref="6504667963"/>
+  <nd ref="6504667962"/>
+  <nd ref="6504667961"/>
+  <nd ref="295908278"/>
+  <nd ref="6504667960"/>
+  <nd ref="6504667959"/>
+  <nd ref="603122108"/>
+  <nd ref="6504667958"/>
+  <nd ref="603122109"/>
+  <nd ref="6504667957"/>
+  <nd ref="603122124"/>
+  <nd ref="6504667956"/>
+  <nd ref="603122133"/>
+  <nd ref="603122134"/>
+  <nd ref="603122135"/>
+  <nd ref="603122140"/>
+  <nd ref="6504667478"/>
+  <nd ref="603122153"/>
+  <nd ref="6504667477"/>
+  <nd ref="6504667476"/>
+  <nd ref="6504667475"/>
+  <nd ref="603122152"/>
+  <nd ref="603122154"/>
+  <nd ref="6504667474"/>
+  <nd ref="6504667473"/>
+  <nd ref="603122155"/>
+  <nd ref="603122156"/>
+  <nd ref="603122157"/>
+  <nd ref="603122158"/>
+  <nd ref="6504667472"/>
+  <nd ref="603122159"/>
+  <nd ref="6504667471"/>
+  <nd ref="6504667470"/>
+  <nd ref="603122160"/>
+  <nd ref="6504667469"/>
+  <nd ref="603122161"/>
+  <nd ref="6504667468"/>
+  <nd ref="6504667467"/>
+  <nd ref="603122162"/>
+  <nd ref="6504667466"/>
+  <nd ref="6504667465"/>
+  <nd ref="603122163"/>
+  <nd ref="6504667464"/>
+  <nd ref="603122164"/>
+  <nd ref="6504667463"/>
+  <nd ref="6504667462"/>
+  <nd ref="603122166"/>
+  <nd ref="6504667461"/>
+  <nd ref="603122167"/>
+  <nd ref="6504551331"/>
+  <nd ref="6504551330"/>
+  <nd ref="6504551329"/>
+  <nd ref="6504551328"/>
+  <nd ref="6504551327"/>
+  <nd ref="6504551326"/>
+  <nd ref="6504551325"/>
+  <nd ref="6504551324"/>
+  <nd ref="6504551323"/>
+  <nd ref="6504551322"/>
+  <nd ref="6504551321"/>
+  <nd ref="6504551320"/>
+  <nd ref="6504551319"/>
+  <nd ref="6504551318"/>
+  <nd ref="6504551317"/>
+  <nd ref="6504551316"/>
+  <nd ref="6504551315"/>
+  <nd ref="6504551314"/>
+  <nd ref="6504551313"/>
+  <nd ref="6504551312"/>
+  <nd ref="6504551311"/>
+  <nd ref="6504551310"/>
+  <nd ref="6504551309"/>
+  <nd ref="6504551308"/>
+  <nd ref="6504551307"/>
+  <nd ref="6504551306"/>
+  <nd ref="603122185"/>
+  <nd ref="603122186"/>
+  <nd ref="603122187"/>
+  <nd ref="603122188"/>
+  <nd ref="6504551303"/>
+  <nd ref="6504551302"/>
+  <nd ref="603122189"/>
+  <nd ref="603122190"/>
+  <nd ref="603122193"/>
+  <nd ref="6504551301"/>
+  <nd ref="603122235"/>
+  <nd ref="603122283"/>
+  <nd ref="4690988218"/>
+  <nd ref="6504551300"/>
+  <nd ref="603122318"/>
+  <nd ref="4690988217"/>
+  <nd ref="603122336"/>
+  <nd ref="6504551293"/>
+  <nd ref="603122341"/>
+  <nd ref="603122357"/>
+  <nd ref="603122205"/>
+  <nd ref="6504551292"/>
+  <nd ref="603122362"/>
+  <nd ref="4690988216"/>
+  <nd ref="6504551291"/>
+  <nd ref="603122366"/>
+  <nd ref="603122368"/>
+  <nd ref="6504551278"/>
+  <nd ref="6504551277"/>
+  <nd ref="6504551276"/>
+  <nd ref="6504551275"/>
+  <nd ref="6504551274"/>
+  <nd ref="6504551273"/>
+  <nd ref="6504551272"/>
+  <nd ref="6504551271"/>
+  <nd ref="6504551270"/>
+  <nd ref="6504551269"/>
+  <nd ref="6504551268"/>
+  <nd ref="6504551267"/>
+  <nd ref="6504551266"/>
+  <nd ref="6504551265"/>
+  <nd ref="6504551264"/>
+  <nd ref="6504551263"/>
+  <nd ref="6504551262"/>
+  <nd ref="6504551261"/>
+  <nd ref="6504551260"/>
+  <nd ref="6504551259"/>
+  <nd ref="6504551258"/>
+  <nd ref="6504551257"/>
+  <nd ref="6504551256"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lane_markings" v="yes"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="طريق الكرا الهدا"/>
+  <tag k="name:en" v="Al Hada Rd"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="15"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

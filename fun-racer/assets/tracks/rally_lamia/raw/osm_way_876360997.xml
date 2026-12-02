@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2349373 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="297470840" visible="true" version="17" changeset="172772570" timestamp="2025-10-03T05:25:38Z" user="ika-chan!" uid="4763179" lat="38.8267431" lon="22.4416435"/>
+ <node id="2987535380" visible="true" version="7" changeset="172772570" timestamp="2025-10-03T05:25:38Z" user="ika-chan!" uid="4763179" lat="38.8251834" lon="22.4417128"/>
+ <node id="8944006028" visible="true" version="3" changeset="172772570" timestamp="2025-10-03T05:25:38Z" user="ika-chan!" uid="4763179" lat="38.8266308" lon="22.4416490">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="13190034239" visible="true" version="1" changeset="172772570" timestamp="2025-10-03T05:25:38Z" user="ika-chan!" uid="4763179" lat="38.8258936" lon="22.4416730"/>
+ <node id="13190034240" visible="true" version="1" changeset="172772570" timestamp="2025-10-03T05:25:38Z" user="ika-chan!" uid="4763179" lat="38.8263508" lon="22.4416547"/>
+ <way id="876360997" visible="true" version="9" changeset="172772570" timestamp="2025-10-03T05:25:38Z" user="ika-chan!" uid="4763179">
+  <nd ref="2987535380"/>
+  <nd ref="13190034239"/>
+  <nd ref="13190034240"/>
+  <nd ref="8944006028"/>
+  <nd ref="297470840"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="int_name" v="Bralou - Lamias"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="Μπράλου - Λαμίας"/>
+  <tag k="name:el" v="Μπράλου - Λαμίας"/>
+  <tag k="name:en" v="Bralos - Lamia National Highway"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="ΕΟ3"/>
+  <tag k="smoothness" v="good"/>
+  <tag k="source:ref" v="Ministerial Decision Γ25871/1963 (ΦΕΚ Β 319/23.07.1963)"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

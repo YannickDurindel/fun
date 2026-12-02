@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342964 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="281864449" visible="true" version="5" changeset="20102030" timestamp="2014-01-20T12:02:01Z" user="k__" uid="156900" lat="58.0596257" lon="26.4978577"/>
+ <node id="281864450" visible="true" version="5" changeset="110379634" timestamp="2021-08-28T13:02:07Z" user="UrSuS" uid="8335" lat="58.0594222" lon="26.4979000"/>
+ <node id="7023807262" visible="true" version="3" changeset="110379634" timestamp="2021-08-28T13:02:07Z" user="UrSuS" uid="8335" lat="58.0595902" lon="26.4978662">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing_ref" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="7023807266" visible="true" version="1" changeset="77785405" timestamp="2019-12-01T16:24:23Z" user="enedaniel" uid="357111" lat="58.0595046" lon="26.4978868"/>
+ <way id="1568839881" visible="true" version="1" changeset="190608450" timestamp="2026-10-16T13:53:04Z" user="Meeliz" uid="23649774">
+  <nd ref="281864449"/>
+  <nd ref="7023807262"/>
+  <nd ref="7023807266"/>
+  <nd ref="281864450"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="Valga mnt"/>
+  <tag k="ref" v="46"/>
+  <tag k="sidewalk" v="right"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

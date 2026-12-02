@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2319850 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1559130819" visible="true" version="7" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1702413" lon="-8.5658920"/>
+ <node id="3166376452" visible="true" version="4" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1685202" lon="-8.5574163"/>
+ <node id="8251747605" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1685381" lon="-8.5576420"/>
+ <node id="8251747606" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1685631" lon="-8.5579144"/>
+ <node id="8251747607" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1685933" lon="-8.5581681"/>
+ <node id="8251747608" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1686410" lon="-8.5585176"/>
+ <node id="8251747611" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1687116" lon="-8.5589786"/>
+ <node id="8251747614" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1688238" lon="-8.5595668"/>
+ <node id="8251747616" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1689639" lon="-8.5602355"/>
+ <node id="8251747717" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1690939" lon="-8.5608649"/>
+ <node id="8251747718" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1692844" lon="-8.5617736"/>
+ <node id="8251747719" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1694851" lon="-8.5627361"/>
+ <node id="8251747720" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1696300" lon="-8.5634429"/>
+ <node id="8251747721" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1697719" lon="-8.5641037"/>
+ <node id="8251747722" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1698718" lon="-8.5645484"/>
+ <node id="8251747723" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1699612" lon="-8.5649377"/>
+ <node id="8251747725" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1700795" lon="-8.5653691"/>
+ <node id="8251747727" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1701475" lon="-8.5656013"/>
+ <way id="887518922" visible="true" version="6" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977">
+  <nd ref="1559130819"/>
+  <nd ref="8251747727"/>
+  <nd ref="8251747725"/>
+  <nd ref="8251747723"/>
+  <nd ref="8251747722"/>
+  <nd ref="8251747721"/>
+  <nd ref="8251747720"/>
+  <nd ref="8251747719"/>
+  <nd ref="8251747718"/>
+  <nd ref="8251747717"/>
+  <nd ref="8251747616"/>
+  <nd ref="8251747614"/>
+  <nd ref="8251747611"/>
+  <nd ref="8251747608"/>
+  <nd ref="8251747607"/>
+  <nd ref="8251747606"/>
+  <nd ref="8251747605"/>
+  <nd ref="3166376452"/>
+  <tag k="access" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="1"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="IC 1"/>
+ </way>
+</osm>

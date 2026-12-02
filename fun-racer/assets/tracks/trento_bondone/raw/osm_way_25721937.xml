@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2302047 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="75693069" visible="true" version="20" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0846105" lon="11.0715518"/>
+ <node id="280476427" visible="true" version="7" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0853280" lon="11.0712903"/>
+ <node id="280476448" visible="true" version="6" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0851065" lon="11.0712511"/>
+ <node id="827411251" visible="true" version="2" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0849349" lon="11.0712778"/>
+ <node id="4057419517" visible="true" version="2" changeset="140878909" timestamp="2023-09-06T06:40:03Z" user="CCCGGG" uid="6098724" lat="46.0850769" lon="11.0712530"/>
+ <node id="4144408820" visible="true" version="1" changeset="38833325" timestamp="2016-04-24T13:14:32Z" user="pikappa79" uid="330007" lat="46.0847065" lon="11.0714413"/>
+ <node id="4144408821" visible="true" version="1" changeset="38833325" timestamp="2016-04-24T13:14:32Z" user="pikappa79" uid="330007" lat="46.0848144" lon="11.0713394"/>
+ <node id="11166963082" visible="true" version="1" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0850221" lon="11.0712564"/>
+ <way id="25721937" visible="true" version="17" changeset="141219984" timestamp="2023-09-13T16:39:09Z" user="CCCGGG" uid="6098724">
+  <nd ref="75693069"/>
+  <nd ref="4144408820"/>
+  <nd ref="4144408821"/>
+  <nd ref="827411251"/>
+  <nd ref="11166963082"/>
+  <nd ref="4057419517"/>
+  <nd ref="280476448"/>
+  <nd ref="280476427"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="trunk_link"/>
+  <tag k="lanes" v="1"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+</osm>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308690 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="271397963" visible="true" version="9" changeset="37516236" timestamp="2016-02-29T08:34:08Z" user="ocotillo" uid="78871" lat="28.0363264" lon="-15.5794537"/>
+ <node id="4032466748" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:51Z" user="ocotillo" uid="78871" lat="28.0364843" lon="-15.5796987"/>
+ <node id="4032466760" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:51Z" user="ocotillo" uid="78871" lat="28.0369896" lon="-15.5800325"/>
+ <node id="4032466767" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:51Z" user="ocotillo" uid="78871" lat="28.0371436" lon="-15.5800141"/>
+ <node id="4032466780" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:51Z" user="ocotillo" uid="78871" lat="28.0373139" lon="-15.5800692"/>
+ <node id="4032466890" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:52Z" user="ocotillo" uid="78871" lat="28.0376523" lon="-15.5799802"/>
+ <way id="400717712" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:57Z" user="ocotillo" uid="78871">
+  <nd ref="4032466890"/>
+  <nd ref="4032466780"/>
+  <nd ref="4032466767"/>
+  <nd ref="4032466760"/>
+  <nd ref="4032466748"/>
+  <nd ref="271397963"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Calle Alcalde Bartolomé Pérez"/>
+ </way>
+</osm>

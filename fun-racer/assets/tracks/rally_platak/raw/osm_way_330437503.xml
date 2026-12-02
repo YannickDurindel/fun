@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2286038 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="616065901" visible="true" version="3" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3775580" lon="14.5219431"/>
+ <node id="1172953354" visible="true" version="4" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3776999" lon="14.5217599"/>
+ <node id="3373974422" visible="true" version="3" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3778413" lon="14.5216285"/>
+ <node id="13509255962" visible="true" version="1" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3776380" lon="14.5218313"/>
+ <node id="13509255963" visible="true" version="1" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3775970" lon="14.5218828"/>
+ <way id="330437503" visible="true" version="8" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213">
+  <nd ref="616065901"/>
+  <nd ref="13509255963"/>
+  <nd ref="13509255962"/>
+  <nd ref="1172953354"/>
+  <nd ref="3373974422"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="lanes:backward" v="1"/>
+  <tag k="lit" v="no"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="D3"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="turn:lanes:forward" v="left|through"/>
+ </way>
+</osm>

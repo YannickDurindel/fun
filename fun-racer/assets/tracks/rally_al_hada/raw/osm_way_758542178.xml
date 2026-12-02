@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2337458 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="7084119176" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3534310" lon="40.2861657"/>
+ <node id="7084119177" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3534396" lon="40.2860767"/>
+ <node id="7084119180" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3534477" lon="40.2862131"/>
+ <node id="7084119181" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3534780" lon="40.2862519"/>
+ <node id="7084119182" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3535185" lon="40.2862780"/>
+ <node id="7084119183" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3535647" lon="40.2862883"/>
+ <node id="7084119184" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3536115" lon="40.2862817"/>
+ <node id="7084139885" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3536537" lon="40.2862591"/>
+ <node id="7084139886" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3536866" lon="40.2862228"/>
+ <node id="7084139887" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3537066" lon="40.2861769"/>
+ <node id="7084139888" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3537115" lon="40.2861265"/>
+ <node id="7084139889" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3537007" lon="40.2860772"/>
+ <node id="7084139890" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3536754" lon="40.2860344"/>
+ <node id="7084139891" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3536384" lon="40.2860029"/>
+ <node id="7084139892" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3535939" lon="40.2859862"/>
+ <node id="7084139893" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3535467" lon="40.2859861"/>
+ <node id="7084139894" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3535021" lon="40.2860026"/>
+ <node id="7084139895" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3534650" lon="40.2860340"/>
+ <node id="7084139896" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3534290" lon="40.2861205"/>
+ <node id="7084139897" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3537064" lon="40.2861036"/>
+ <node id="7084139991" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377" lat="21.3536956" lon="40.2862021"/>
+ <way id="758542178" visible="true" version="1" changeset="78850848" timestamp="2019-12-25T16:05:07Z" user="Victor LP" uid="33377">
+  <nd ref="7084139896"/>
+  <nd ref="7084119176"/>
+  <nd ref="7084119180"/>
+  <nd ref="7084119181"/>
+  <nd ref="7084119182"/>
+  <nd ref="7084119183"/>
+  <nd ref="7084119184"/>
+  <nd ref="7084139885"/>
+  <nd ref="7084139886"/>
+  <nd ref="7084139991"/>
+  <nd ref="7084139887"/>
+  <nd ref="7084139888"/>
+  <nd ref="7084139897"/>
+  <nd ref="7084139889"/>
+  <nd ref="7084139890"/>
+  <nd ref="7084139891"/>
+  <nd ref="7084139892"/>
+  <nd ref="7084139893"/>
+  <nd ref="7084139894"/>
+  <nd ref="7084139895"/>
+  <nd ref="7084119177"/>
+  <nd ref="7084139896"/>
+  <tag k="highway" v="residential"/>
+  <tag k="junction" v="roundabout"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+</osm>

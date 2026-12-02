@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2311818 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1675639747" visible="true" version="7" changeset="149625819" timestamp="2024-04-05T17:22:32Z" user="André Veiga" uid="12798749" lat="41.5419127" lon="-8.4015291"/>
+ <node id="1675639748" visible="true" version="6" changeset="144365486" timestamp="2023-11-23T11:40:34Z" user="Duracellpt" uid="9222739" lat="41.5418476" lon="-8.4015036"/>
+ <node id="1675639749" visible="true" version="6" changeset="144365486" timestamp="2023-11-23T11:40:34Z" user="Duracellpt" uid="9222739" lat="41.5417162" lon="-8.4016439"/>
+ <node id="1675639750" visible="true" version="6" changeset="144365486" timestamp="2023-11-23T11:40:34Z" user="Duracellpt" uid="9222739" lat="41.5417390" lon="-8.4015647"/>
+ <node id="1675639757" visible="true" version="6" changeset="144365486" timestamp="2023-11-23T11:40:34Z" user="Duracellpt" uid="9222739" lat="41.5417186" lon="-8.4017013"/>
+ <node id="1675639758" visible="true" version="6" changeset="144365486" timestamp="2023-11-23T11:40:34Z" user="Duracellpt" uid="9222739" lat="41.5417262" lon="-8.4015999"/>
+ <node id="1675639764" visible="true" version="6" changeset="144365486" timestamp="2023-11-23T11:40:34Z" user="Duracellpt" uid="9222739" lat="41.5418067" lon="-8.4015067"/>
+ <node id="1675639766" visible="true" version="6" changeset="144365486" timestamp="2023-11-23T11:40:34Z" user="Duracellpt" uid="9222739" lat="41.5418681" lon="-8.4015071"/>
+ <node id="1675639768" visible="true" version="6" changeset="144365486" timestamp="2023-11-23T11:40:34Z" user="Duracellpt" uid="9222739" lat="41.5417643" lon="-8.4015328"/>
+ <node id="11370923421" visible="true" version="1" changeset="144365486" timestamp="2023-11-23T11:40:34Z" user="Duracellpt" uid="9222739" lat="41.5417309" lon="-8.4017414"/>
+ <way id="1270188855" visible="true" version="4" changeset="177930007" timestamp="2026-01-31T15:21:41Z" user="waldyrious" uid="5177">
+  <nd ref="11370923421"/>
+  <nd ref="1675639757"/>
+  <nd ref="1675639749"/>
+  <nd ref="1675639758"/>
+  <nd ref="1675639750"/>
+  <nd ref="1675639768"/>
+  <nd ref="1675639764"/>
+  <nd ref="1675639748"/>
+  <nd ref="1675639766"/>
+  <nd ref="1675639747"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="junction" v="roundabout"/>
+  <tag k="lanes" v="2"/>
+  <tag k="sidewalk" v="right"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

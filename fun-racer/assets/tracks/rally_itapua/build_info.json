@@ -1,0 +1,234 @@
+{
+ "id": "rally_itapua",
+ "recipe": "tools/track/tracks/rally_itapua.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   338487222,
+   338487979,
+   338487233,
+   723280257,
+   574968864
+  ],
+  "raw_length_m": 8136.8,
+  "length_m": 8490.758,
+  "official_length_m": 8490.758,
+  "length_error": 0.0,
+  "candidates": []
+ },
+ "start_finish_source": "recipe from / to nodes",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 106.52,
+  "max_grade": 0.14,
+  "min_grade": -0.1355,
+  "origin_m": 237.65
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "left",
+    "s_apex": 686.1,
+    "min_radius": 17.3
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2",
+    "direction": "right",
+    "s_apex": 2730.2,
+    "min_radius": 144.4
+   },
+   {
+    "id": "T3",
+    "name": "Turn 3",
+    "direction": "left",
+    "s_apex": 4764.4,
+    "min_radius": 12.8
+   },
+   {
+    "id": "T4",
+    "name": "Turn 4",
+    "direction": "right",
+    "s_apex": 4830.4,
+    "min_radius": 18.0
+   },
+   {
+    "id": "T5",
+    "name": "Turn 5",
+    "direction": "left",
+    "s_apex": 6406.6,
+    "min_radius": 72.0
+   },
+   {
+    "id": "T6",
+    "name": "Turn 6",
+    "direction": "right",
+    "s_apex": 6514.6,
+    "min_radius": 165.6
+   },
+   {
+    "id": "T7",
+    "name": "Turn 7 (kink)",
+    "direction": "left",
+    "s_apex": 6606.6,
+    "min_radius": 127.3
+   },
+   {
+    "id": "T8",
+    "name": "Turn 8",
+    "direction": "left",
+    "s_apex": 7808.7,
+    "min_radius": 126.5
+   },
+   {
+    "id": "T9",
+    "name": "Turn 9 (kink)",
+    "direction": "right",
+    "s_apex": 7848.7,
+    "min_radius": 162.0
+   },
+   {
+    "id": "T10",
+    "name": "Turn 10 (kink)",
+    "direction": "left",
+    "s_apex": 8092.7,
+    "min_radius": 176.0
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 582.1,
+    "direction": "right",
+    "angle_deg": 5.2,
+    "kind": "kink",
+    "min_radius": 271.5,
+    "used": false
+   },
+   {
+    "s_apex": 686.1,
+    "direction": "left",
+    "angle_deg": 104.1,
+    "kind": "corner",
+    "min_radius": 17.3,
+    "used": true
+   },
+   {
+    "s_apex": 730.1,
+    "direction": "right",
+    "angle_deg": 7.0,
+    "kind": "kink",
+    "min_radius": 142.7,
+    "used": false
+   },
+   {
+    "s_apex": 2730.2,
+    "direction": "right",
+    "angle_deg": 81.5,
+    "kind": "corner",
+    "min_radius": 144.4,
+    "used": true
+   },
+   {
+    "s_apex": 4764.4,
+    "direction": "left",
+    "angle_deg": 96.6,
+    "kind": "corner",
+    "min_radius": 12.8,
+    "used": true
+   },
+   {
+    "s_apex": 4830.4,
+    "direction": "right",
+    "angle_deg": 108.4,
+    "kind": "corner",
+    "min_radius": 18.0,
+    "used": true
+   },
+   {
+    "s_apex": 4972.4,
+    "direction": "left",
+    "angle_deg": 6.4,
+    "kind": "kink",
+    "min_radius": 343.2,
+    "used": false
+   },
+   {
+    "s_apex": 6372.6,
+    "direction": "right",
+    "angle_deg": 8.8,
+    "kind": "kink",
+    "min_radius": 151.5,
+    "used": false
+   },
+   {
+    "s_apex": 6406.6,
+    "direction": "left",
+    "angle_deg": 23.7,
+    "kind": "corner",
+    "min_radius": 72.0,
+    "used": true
+   },
+   {
+    "s_apex": 6514.6,
+    "direction": "right",
+    "angle_deg": 15.0,
+    "kind": "corner",
+    "min_radius": 165.6,
+    "used": true
+   },
+   {
+    "s_apex": 6606.6,
+    "direction": "left",
+    "angle_deg": 12.6,
+    "kind": "kink",
+    "min_radius": 127.3,
+    "used": true
+   },
+   {
+    "s_apex": 6728.6,
+    "direction": "right",
+    "angle_deg": 7.5,
+    "kind": "kink",
+    "min_radius": 355.3,
+    "used": false
+   },
+   {
+    "s_apex": 7808.7,
+    "direction": "left",
+    "angle_deg": 17.9,
+    "kind": "corner",
+    "min_radius": 126.5,
+    "used": true
+   },
+   {
+    "s_apex": 7848.7,
+    "direction": "right",
+    "angle_deg": 10.4,
+    "kind": "kink",
+    "min_radius": 162.0,
+    "used": true
+   },
+   {
+    "s_apex": 8060.7,
+    "direction": "right",
+    "angle_deg": 8.3,
+    "kind": "kink",
+    "min_radius": 183.6,
+    "used": false
+   },
+   {
+    "s_apex": 8092.7,
+    "direction": "left",
+    "angle_deg": 10.2,
+    "kind": "kink",
+    "min_radius": 176.0,
+    "used": true
+   }
+  ]
+ },
+ "warnings": []
+}

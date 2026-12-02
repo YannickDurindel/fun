@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2346184 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2180415233" visible="true" version="4" changeset="108261413" timestamp="2021-07-19T15:15:06Z" user="Σεραφειμ" uid="2230609" lat="38.8266514" lon="22.4354146"/>
+ <node id="2180415313" visible="true" version="4" changeset="108261413" timestamp="2021-07-19T15:15:06Z" user="Σεραφειμ" uid="2230609" lat="38.8275275" lon="22.4344857"/>
+ <node id="2987502993" visible="true" version="3" changeset="108261413" timestamp="2021-07-19T15:15:06Z" user="Σεραφειμ" uid="2230609" lat="38.8272021" lon="22.4355941"/>
+ <node id="2987503002" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:08Z" user="makmar" uid="411246" lat="38.8273237" lon="22.4354347"/>
+ <node id="2987503261" visible="true" version="2" changeset="59181569" timestamp="2018-05-22T14:08:39Z" user="Σεραφειμ" uid="2230609" lat="38.8272922" lon="22.4355358"/>
+ <node id="5635152513" visible="true" version="3" changeset="108261413" timestamp="2021-07-19T15:15:06Z" user="Σεραφειμ" uid="2230609" lat="38.8278438" lon="22.4330714"/>
+ <node id="8933382747" visible="true" version="1" changeset="108261413" timestamp="2021-07-19T15:15:06Z" user="Σεραφειμ" uid="2230609" lat="38.8272677" lon="22.4355672"/>
+ <node id="8933382748" visible="true" version="1" changeset="108261413" timestamp="2021-07-19T15:15:06Z" user="Σεραφειμ" uid="2230609" lat="38.8272393" lon="22.4355829"/>
+ <node id="8933382749" visible="true" version="1" changeset="108261413" timestamp="2021-07-19T15:15:06Z" user="Σεραφειμ" uid="2230609" lat="38.8271526" lon="22.4355835"/>
+ <way id="955210629" visible="true" version="3" changeset="108261413" timestamp="2021-07-19T15:15:06Z" user="Σεραφειμ" uid="2230609">
+  <nd ref="2180415233"/>
+  <nd ref="8933382749"/>
+  <nd ref="2987502993"/>
+  <nd ref="8933382748"/>
+  <nd ref="8933382747"/>
+  <nd ref="2987503261"/>
+  <nd ref="2987503002"/>
+  <nd ref="2180415313"/>
+  <nd ref="5635152513"/>
+  <tag k="highway" v="residential"/>
+ </way>
+</osm>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2281097 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="268262995" visible="true" version="6" changeset="6375994" timestamp="2010-11-15T09:42:46Z" user="Mich74" uid="65798" lat="46.0713972" lon="11.0584710"/>
+ <node id="268926180" visible="true" version="6" changeset="8744092" timestamp="2011-07-17T01:53:53Z" user="pikappa79" uid="330007" lat="46.0717455" lon="11.0585242"/>
+ <node id="674106972" visible="true" version="2" changeset="6375994" timestamp="2010-11-15T09:42:48Z" user="Mich74" uid="65798" lat="46.0709184" lon="11.0584114"/>
+ <node id="1363980609" visible="true" version="1" changeset="8744092" timestamp="2011-07-17T01:50:29Z" user="pikappa79" uid="330007" lat="46.0710891" lon="11.0584327"/>
+ <node id="1363980668" visible="true" version="1" changeset="8744092" timestamp="2011-07-17T01:50:31Z" user="pikappa79" uid="330007" lat="46.0715054" lon="11.0584875"/>
+ <way id="531715350" visible="true" version="3" changeset="139926850" timestamp="2023-08-15T17:34:48Z" user="lucadelu" uid="13591">
+  <nd ref="268926180"/>
+  <nd ref="1363980668"/>
+  <nd ref="268262995"/>
+  <nd ref="1363980609"/>
+  <nd ref="674106972"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="name" v="Strada per le tre cime"/>
+  <tag k="ref" v="SP85dir"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

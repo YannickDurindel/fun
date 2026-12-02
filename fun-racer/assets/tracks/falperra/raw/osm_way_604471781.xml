@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2311829 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="213748332" visible="true" version="8" changeset="158557046" timestamp="2024-10-30T19:46:06Z" user="manuel-128" uid="8357704" lat="41.5326198" lon="-8.3963185"/>
+ <node id="213748334" visible="true" version="10" changeset="13685181" timestamp="2012-10-30T11:12:05Z" user="Aifos Siarom" uid="998618" lat="41.5326369" lon="-8.3957441"/>
+ <node id="1898405810" visible="true" version="3" changeset="158474283" timestamp="2024-10-28T21:05:06Z" user="manuel-128" uid="8357704" lat="41.5326085" lon="-8.3952437"/>
+ <node id="1989535134" visible="true" version="3" changeset="158474283" timestamp="2024-10-28T21:05:06Z" user="manuel-128" uid="8357704" lat="41.5326340" lon="-8.3954007"/>
+ <way id="604471781" visible="true" version="3" changeset="146788662" timestamp="2024-01-28T17:33:44Z" user="waldyrious" uid="5177">
+  <nd ref="213748332"/>
+  <nd ref="213748334"/>
+  <nd ref="1989535134"/>
+  <nd ref="1898405810"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Via da Falperra"/>
+  <tag k="ref" v="EN 309"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

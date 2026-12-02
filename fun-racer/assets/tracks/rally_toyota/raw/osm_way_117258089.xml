@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2173980 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1320048745" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T12:50:44Z" user="Tom_G3X" uid="146930" lat="35.1836860" lon="137.3933030"/>
+ <node id="1320139640" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T14:15:57Z" user="Tom_G3X" uid="146930" lat="35.1838500" lon="137.3935640"/>
+ <node id="1320306051" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T16:06:25Z" user="Tom_G3X" uid="146930" lat="35.1836300" lon="137.3931250"/>
+ <node id="1320320558" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1845970" lon="137.3945499"/>
+ <node id="1320484386" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1850823" lon="137.3952041"/>
+ <node id="1320643117" visible="true" version="1" changeset="8409013" timestamp="2011-06-11T19:24:58Z" user="Tom_G3X" uid="146930" lat="35.1841260" lon="137.3939410"/>
+ <node id="1320682934" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1842992" lon="137.3941418"/>
+ <node id="1320707267" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1851631" lon="137.3953622"/>
+ <node id="1320729136" visible="true" version="1" changeset="8409013" timestamp="2011-06-11T20:10:03Z" user="Tom_G3X" uid="146930" lat="35.1836250" lon="137.3929190"/>
+ <node id="12825490092" visible="true" version="1" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1849529" lon="137.3950128"/>
+ <way id="117258089" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293">
+  <nd ref="1320729136"/>
+  <nd ref="1320306051"/>
+  <nd ref="1320048745"/>
+  <nd ref="1320139640"/>
+  <nd ref="1320643117"/>
+  <nd ref="1320682934"/>
+  <nd ref="1320320558"/>
+  <nd ref="12825490092"/>
+  <nd ref="1320484386"/>
+  <nd ref="1320707267"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="source" v="YahooJapan/ALPSMAP"/>
+ </way>
+</osm>

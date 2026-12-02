@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308690 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="529547008" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0422647" lon="-15.5789822"/>
+ <node id="529547009" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0424609" lon="-15.5789746"/>
+ <node id="529547014" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0427701" lon="-15.5791426"/>
+ <node id="529547015" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0429361" lon="-15.5791764"/>
+ <node id="529547016" visible="true" version="2" changeset="30044357" timestamp="2015-04-07T16:53:20Z" user="hofoen" uid="52797" lat="28.0430576" lon="-15.5791606"/>
+ <node id="529547017" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0433099" lon="-15.5790016"/>
+ <node id="529547018" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0438833" lon="-15.5788439"/>
+ <node id="529547022" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0440433" lon="-15.5788670"/>
+ <node id="4032467086" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:55Z" user="ocotillo" uid="78871" lat="28.0432182" lon="-15.5790772"/>
+ <node id="4032467105" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:55Z" user="ocotillo" uid="78871" lat="28.0435911" lon="-15.5789517"/>
+ <node id="4032467120" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:55Z" user="ocotillo" uid="78871" lat="28.0437154" lon="-15.5789364"/>
+ <way id="400717739" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:34:00Z" user="ocotillo" uid="78871">
+  <nd ref="529547008"/>
+  <nd ref="529547009"/>
+  <nd ref="529547014"/>
+  <nd ref="529547015"/>
+  <nd ref="529547016"/>
+  <nd ref="4032467086"/>
+  <nd ref="529547017"/>
+  <nd ref="4032467105"/>
+  <nd ref="4032467120"/>
+  <nd ref="529547018"/>
+  <nd ref="529547022"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Calle Maestro Juan Ramón Almeida"/>
+ </way>
+</osm>

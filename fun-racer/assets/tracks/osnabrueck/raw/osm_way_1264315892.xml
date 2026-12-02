@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2286038 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="674128287" visible="true" version="5" changeset="148879408" timestamp="2024-03-19T20:06:23Z" user="DeFra85" uid="13445186" lat="52.1917508" lon="8.1895877"/>
+ <node id="2315870287" visible="true" version="4" changeset="148879408" timestamp="2024-03-19T20:06:23Z" user="DeFra85" uid="13445186" lat="52.1914845" lon="8.1881680"/>
+ <node id="2315870289" visible="true" version="2" changeset="25719039" timestamp="2014-09-28T07:11:06Z" user="ratorst" uid="184028" lat="52.1916072" lon="8.1888518"/>
+ <node id="9482386907" visible="true" version="1" changeset="117063909" timestamp="2022-02-05T23:27:22Z" user="herisusa" uid="107703" lat="52.1917030" lon="8.1891476"/>
+ <node id="11746609300" visible="true" version="1" changeset="148879408" timestamp="2024-03-19T20:06:23Z" user="DeFra85" uid="13445186" lat="52.1917460" lon="8.1894422">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <way id="1264315892" visible="true" version="1" changeset="148879408" timestamp="2024-03-19T20:06:23Z" user="DeFra85" uid="13445186">
+  <nd ref="674128287"/>
+  <nd ref="11746609300"/>
+  <nd ref="9482386907"/>
+  <nd ref="2315870289"/>
+  <nd ref="2315870287"/>
+  <tag k="highway" v="service"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="Schulstraße"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+</osm>

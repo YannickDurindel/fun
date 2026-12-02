@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2363020 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="4334952507" visible="true" version="3" changeset="59298150" timestamp="2018-05-26T17:17:38Z" user="guillemmal" uid="3036252" lat="-31.5177739" lon="-68.7141973"/>
+ <node id="4334952508" visible="true" version="2" changeset="56428695" timestamp="2018-02-16T23:35:37Z" user="KartoSliwka" uid="7009958" lat="-31.5172251" lon="-68.7145085"/>
+ <node id="4334952509" visible="true" version="3" changeset="59298150" timestamp="2018-05-26T17:17:38Z" user="guillemmal" uid="3036252" lat="-31.5166443" lon="-68.7148317"/>
+ <node id="4334952511" visible="true" version="2" changeset="56428695" timestamp="2018-02-16T23:35:37Z" user="KartoSliwka" uid="7009958" lat="-31.5181900" lon="-68.7139988"/>
+ <node id="5644272856" visible="true" version="1" changeset="59298150" timestamp="2018-05-26T17:17:34Z" user="guillemmal" uid="3036252" lat="-31.5180003" lon="-68.7140806"/>
+ <node id="6353544126" visible="true" version="2" changeset="87569721" timestamp="2020-07-06T01:06:55Z" user="Zalitoar" uid="79602" lat="-31.5173568" lon="-68.7144338">
+  <tag k="distance" v="26"/>
+  <tag k="highway" v="milestone"/>
+  <tag k="ref" v="km 26"/>
+ </node>
+ <way id="482068776" visible="true" version="10" changeset="97854778" timestamp="2021-01-20T17:58:32Z" user="pertile" uid="114642">
+  <nd ref="4334952511"/>
+  <nd ref="5644272856"/>
+  <nd ref="4334952507"/>
+  <nd ref="6353544126"/>
+  <nd ref="4334952508"/>
+  <nd ref="4334952509"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="Las Moras"/>
+  <tag k="network" v="AR:J"/>
+  <tag k="official_name" v="Fray Justo Santa María de Oro"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="RP38"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

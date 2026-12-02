@@ -1,0 +1,15 @@
+{
+  "id": "goodwood_hill",
+  "name": "Goodwood",
+  "grand_prix": "Festival hill climb · Goodwood",
+  "country": "United Kingdom",
+  "country_code": "GB",
+  "city": "Chichester",
+  "length_m": 1714,
+  "turns": 2,
+  "scene": "res://scenes/tracks/goodwood_hill.tscn",
+  "track_json": "res://assets/tracks/goodwood_hill/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

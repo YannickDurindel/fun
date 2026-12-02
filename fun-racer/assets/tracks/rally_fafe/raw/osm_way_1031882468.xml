@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342998 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="423785033" visible="true" version="3" changeset="13559705" timestamp="2012-10-19T18:01:17Z" user="rtafav2" uid="602999" lat="41.4608946" lon="-8.1445674"/>
+ <node id="423785034" visible="true" version="3" changeset="13559705" timestamp="2012-10-19T18:01:17Z" user="rtafav2" uid="602999" lat="41.4607867" lon="-8.1453250"/>
+ <node id="423785037" visible="true" version="2" changeset="13559705" timestamp="2012-10-19T18:01:17Z" user="rtafav2" uid="602999" lat="41.4600852" lon="-8.1464788"/>
+ <node id="423785038" visible="true" version="2" changeset="13559705" timestamp="2012-10-19T18:01:17Z" user="rtafav2" uid="602999" lat="41.4600233" lon="-8.1466411"/>
+ <node id="1239633355" visible="true" version="2" changeset="13559705" timestamp="2012-10-19T17:58:53Z" user="rtafav2" uid="602999" lat="41.4607325" lon="-8.1454432"/>
+ <node id="2281962296" visible="true" version="2" changeset="117457418" timestamp="2022-02-16T02:35:17Z" user="hlourencoam" uid="10278844" lat="41.4593614" lon="-8.1493866"/>
+ <node id="2842076532" visible="true" version="1" changeset="22192274" timestamp="2014-05-07T16:50:28Z" user="Patrick Bous" uid="223763" lat="41.4601324" lon="-8.1464033"/>
+ <node id="11077401204" visible="true" version="1" changeset="139221565" timestamp="2023-07-30T18:33:47Z" user="Popolon" uid="27454" lat="41.4596963" lon="-8.1480052">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="11077426705" visible="true" version="1" changeset="139221565" timestamp="2023-07-30T18:33:47Z" user="Popolon" uid="27454" lat="41.4604522" lon="-8.1458917">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="11077426707" visible="true" version="1" changeset="139221565" timestamp="2023-07-30T18:33:47Z" user="Popolon" uid="27454" lat="41.4608872" lon="-8.1446196">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="13031229342" visible="true" version="1" changeset="169606377" timestamp="2025-07-28T10:53:51Z" user="Rublistoi" uid="1429809" lat="41.4593997" lon="-8.1492286">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <way id="1031882468" visible="true" version="4" changeset="169606377" timestamp="2025-07-28T10:53:51Z" user="Rublistoi" uid="1429809">
+  <nd ref="423785033"/>
+  <nd ref="11077426707"/>
+  <nd ref="423785034"/>
+  <nd ref="1239633355"/>
+  <nd ref="11077426705"/>
+  <nd ref="2842076532"/>
+  <nd ref="423785037"/>
+  <nd ref="423785038"/>
+  <nd ref="11077401204"/>
+  <nd ref="13031229342"/>
+  <nd ref="2281962296"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="old_ref" v="EN 311"/>
+  <tag k="ref" v="EM 311"/>
+ </way>
+</osm>

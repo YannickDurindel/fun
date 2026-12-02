@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2305081 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1251308474" visible="true" version="2" changeset="10494116" timestamp="2012-01-25T16:45:35Z" user="apires" uid="11117" lat="41.5367838" lon="-8.3948835"/>
+ <node id="1251308507" visible="true" version="2" changeset="10494116" timestamp="2012-01-25T16:45:34Z" user="apires" uid="11117" lat="41.5362406" lon="-8.3951007"/>
+ <node id="1251308515" visible="true" version="2" changeset="10494116" timestamp="2012-01-25T16:45:34Z" user="apires" uid="11117" lat="41.5373757" lon="-8.3949924"/>
+ <node id="1251308545" visible="true" version="2" changeset="10494116" timestamp="2012-01-25T16:45:34Z" user="apires" uid="11117" lat="41.5357093" lon="-8.3953040"/>
+ <node id="1251308552" visible="true" version="2" changeset="10494116" timestamp="2012-01-25T16:45:34Z" user="apires" uid="11117" lat="41.5370875" lon="-8.3950579"/>
+ <node id="1605179180" visible="true" version="1" changeset="10494116" timestamp="2012-01-25T16:45:31Z" user="apires" uid="11117" lat="41.5369457" lon="-8.3949887"/>
+ <node id="1605179231" visible="true" version="1" changeset="10494116" timestamp="2012-01-25T16:45:31Z" user="apires" uid="11117" lat="41.5366207" lon="-8.3949320"/>
+ <node id="1605179261" visible="true" version="1" changeset="10494116" timestamp="2012-01-25T16:45:32Z" user="apires" uid="11117" lat="41.5360416" lon="-8.3951954"/>
+ <way id="109262699" visible="true" version="6" changeset="129801383" timestamp="2022-12-06T23:15:59Z" user="Sabirassa" uid="15033142">
+  <nd ref="1251308545"/>
+  <nd ref="1605179261"/>
+  <nd ref="1251308507"/>
+  <nd ref="1605179231"/>
+  <nd ref="1251308474"/>
+  <nd ref="1605179180"/>
+  <nd ref="1251308552"/>
+  <nd ref="1251308515"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Rua do Outeiral"/>
+  <tag k="surface" v="sett"/>
+ </way>
+</osm>

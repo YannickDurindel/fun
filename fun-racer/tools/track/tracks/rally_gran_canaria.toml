@@ -1,0 +1,28 @@
+# Point-to-point route for event rly_canarias: Valleseco to Cruz de Tejeda. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "rally_gran_canaria"
+series = "circuit"
+name = "Gran Canaria"
+grand_prix = "Tarmac rally · Las Palmas"
+country = "Spain"
+country_code = "ES"
+city = "Las Palmas"
+length_m = 9003
+
+[osm]
+open = true
+ways = [42416223, 42416222, 198840129, 136788931, 42416227, 42416229, 400717716, 400717739, 42416228, 400717741, 400717733, 400717735, 400717712, 566166961, 400717751, 1451131352, 24993853, 396456963, 396456962, 405310421]
+from = 8870238193
+to = 13308727691
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

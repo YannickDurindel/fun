@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328238 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="674128281" visible="true" version="3" changeset="91166361" timestamp="2020-09-20T06:10:05Z" user="alan1209" uid="423913" lat="52.1915919" lon="8.1899516"/>
+ <node id="7924736882" visible="true" version="1" changeset="91166361" timestamp="2020-09-20T06:10:05Z" user="alan1209" uid="423913" lat="52.1915978" lon="8.1898664">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="Schule"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <way id="849402087" visible="true" version="3" changeset="148879408" timestamp="2024-03-19T20:06:23Z" user="DeFra85" uid="13445186">
+  <nd ref="7924736882"/>
+  <nd ref="674128281"/>
+  <tag k="access" v="no"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="residential"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="psv" v="yes"/>
+ </way>
+</osm>

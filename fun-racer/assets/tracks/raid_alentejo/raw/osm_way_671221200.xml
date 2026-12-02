@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2349373 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3166393654" visible="true" version="1" changeset="26545554" timestamp="2014-11-04T11:43:49Z" user="Marau" uid="492781" lat="38.1682179" lon="-8.5531649"/>
+ <node id="3166394867" visible="true" version="1" changeset="26545554" timestamp="2014-11-04T11:43:49Z" user="Marau" uid="492781" lat="38.1682812" lon="-8.5535592"/>
+ <node id="6285710416" visible="true" version="2" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1681084" lon="-8.5527055"/>
+ <node id="12068927026" visible="true" version="1" changeset="154283018" timestamp="2024-07-22T22:40:02Z" user="m2fc" uid="9251668" lat="38.1682350" lon="-8.5532715"/>
+ <node id="14233990792" visible="true" version="1" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1681609" lon="-8.5529080"/>
+ <way id="671221200" visible="true" version="4" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977">
+  <nd ref="3166394867"/>
+  <nd ref="12068927026"/>
+  <nd ref="3166393654"/>
+  <nd ref="14233990792"/>
+  <nd ref="6285710416"/>
+  <tag k="access" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="1"/>
+  <tag k="old_ref" v="EN 259"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="IC 1"/>
+  <tag k="turn:lanes" v="through;slight_right"/>
+ </way>
+</osm>

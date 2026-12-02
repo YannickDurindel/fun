@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2311829 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="268262996" visible="true" version="14" changeset="176706562" timestamp="2026-01-01T14:53:00Z" user="DVDGC13" uid="659653" lat="46.0707875" lon="11.0583820">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="kerb" v="lowered"/>
+  <tag k="tactile_paving" v="no"/>
+  <tag k="traffic_signals:sound" v="no"/>
+ </node>
+ <node id="277764572" visible="true" version="4" changeset="269814" timestamp="2008-12-08T19:36:46Z" user="commsrvr" uid="79359" lat="46.0702780" lon="11.0581508"/>
+ <node id="674106972" visible="true" version="2" changeset="6375994" timestamp="2010-11-15T09:42:48Z" user="Mich74" uid="65798" lat="46.0709184" lon="11.0584114"/>
+ <node id="5060161280" visible="true" version="1" changeset="51458111" timestamp="2017-08-26T12:41:39Z" user="pikappa79" uid="330007" lat="46.0705325" lon="11.0582945"/>
+ <way id="531715347" visible="true" version="3" changeset="138067257" timestamp="2023-07-03T14:21:08Z" user="DVDGC13" uid="659653">
+  <nd ref="674106972"/>
+  <nd ref="268262996"/>
+  <nd ref="5060161280"/>
+  <nd ref="277764572"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="name" v="Strada per le tre cime"/>
+  <tag k="ref" v="SP85dir"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

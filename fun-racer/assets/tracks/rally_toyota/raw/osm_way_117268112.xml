@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2311829 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1320070526" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T13:04:50Z" user="Tom_G3X" uid="146930" lat="35.1984940" lon="137.4030840"/>
+ <node id="1320085158" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T13:19:54Z" user="Tom_G3X" uid="146930" lat="35.1985060" lon="137.4033360"/>
+ <node id="1320179444" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T14:45:59Z" user="Tom_G3X" uid="146930" lat="35.1984160" lon="137.4025340"/>
+ <node id="1320312267" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T16:15:15Z" user="Tom_G3X" uid="146930" lat="35.1984440" lon="137.4026710"/>
+ <node id="1320468948" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T17:55:13Z" user="Tom_G3X" uid="146930" lat="35.1982410" lon="137.4021700"/>
+ <node id="1320496482" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T18:03:54Z" user="Tom_G3X" uid="146930" lat="35.1983540" lon="137.4023760"/>
+ <node id="1320526765" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T18:19:54Z" user="Tom_G3X" uid="146930" lat="35.1985390" lon="137.4037820"/>
+ <node id="1320541388" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T18:31:30Z" user="Tom_G3X" uid="146930" lat="35.1985450" lon="137.4040920"/>
+ <node id="1320708454" visible="true" version="1" changeset="8409013" timestamp="2011-06-11T19:55:15Z" user="Tom_G3X" uid="146930" lat="35.1982070" lon="137.4021430"/>
+ <way id="117268112" visible="true" version="1" changeset="8409013" timestamp="2011-06-11T21:00:03Z" user="Tom_G3X" uid="146930">
+  <nd ref="1320708454"/>
+  <nd ref="1320468948"/>
+  <nd ref="1320496482"/>
+  <nd ref="1320179444"/>
+  <nd ref="1320312267"/>
+  <nd ref="1320070526"/>
+  <nd ref="1320085158"/>
+  <nd ref="1320526765"/>
+  <nd ref="1320541388"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="source" v="YahooJapan/ALPSMAP"/>
+  <tag k="yh:STRUCTURE" v="地上"/>
+  <tag k="yh:TOTYUMONO" v="供用中"/>
+  <tag k="yh:TYPE" v="その他一般道"/>
+  <tag k="yh:WIDTH" v="3.0m〜5.5m"/>
+  <tag k="yh:WIDTH_RANK" v="3"/>
+ </way>
+</osm>

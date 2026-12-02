@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2199546 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="280480325" visible="true" version="8" changeset="140806956" timestamp="2023-09-04T13:52:27Z" user="CCCGGG" uid="6098724" lat="46.0856149" lon="11.0692691"/>
+ <node id="280480326" visible="true" version="8" changeset="140806956" timestamp="2023-09-04T13:52:27Z" user="CCCGGG" uid="6098724" lat="46.0856335" lon="11.0693409"/>
+ <node id="4089838729" visible="true" version="3" changeset="140806956" timestamp="2023-09-04T13:52:27Z" user="CCCGGG" uid="6098724" lat="46.0856217" lon="11.0693054"/>
+ <way id="1064844936" visible="true" version="6" changeset="175193696" timestamp="2025-11-27T11:22:38Z" user="aboc" uid="21696131">
+  <nd ref="280480325"/>
+  <nd ref="4089838729"/>
+  <nd ref="280480326"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="junction" v="roundabout"/>
+  <tag k="lane_markings" v="no"/>
+  <tag k="noname" v="yes"/>
+  <tag k="old_ref" v="SS45bis"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="was:highway" v="primary"/>
+ </way>
+</osm>

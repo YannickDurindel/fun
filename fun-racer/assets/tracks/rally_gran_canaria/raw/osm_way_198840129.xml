@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342995 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="529547168" visible="true" version="4" changeset="107047946" timestamp="2021-06-27T18:54:25Z" user="LateNightTone" uid="4003485" lat="28.0491517" lon="-15.5756255"/>
+ <node id="529547174" visible="true" version="2" changeset="37407681" timestamp="2016-02-24T09:10:14Z" user="ocotillo" uid="78871" lat="28.0501479" lon="-15.5751435"/>
+ <node id="529547175" visible="true" version="2" changeset="37407681" timestamp="2016-02-24T09:10:14Z" user="ocotillo" uid="78871" lat="28.0496495" lon="-15.5753811"/>
+ <node id="4023236112" visible="true" version="2" changeset="161090665" timestamp="2025-01-07T10:55:58Z" user="Mikel Ortega" uid="151106" lat="28.0500998" lon="-15.5751640">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="8870238196" visible="true" version="1" changeset="107047946" timestamp="2021-06-27T18:54:25Z" user="LateNightTone" uid="4003485" lat="28.0491806" lon="-15.5756195"/>
+ <way id="198840129" visible="true" version="3" changeset="107047946" timestamp="2021-06-27T18:54:25Z" user="LateNightTone" uid="4003485">
+  <nd ref="529547168"/>
+  <nd ref="8870238196"/>
+  <nd ref="529547175"/>
+  <nd ref="4023236112"/>
+  <nd ref="529547174"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Calle Alcalde Vicente Arencibia"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+</osm>

@@ -1,0 +1,28 @@
+# Point-to-point route for event rly_greece: mountain road south of Lamia. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "rally_lamia"
+series = "circuit"
+name = "Central Greece"
+grand_prix = "Rough gravel rally · Lamia"
+country = "Greece"
+country_code = "GR"
+city = "Lamia"
+length_m = 8012
+
+[osm]
+open = true
+ways = [295079307, 955210628, 955210629, 207792260, 85478341, 876360997, 293466040, 876360995, 876360996, 293466039, 458336038, 876360994, 876360992, 1279708699, 966723960, 27420741, 208246477, 208246480, 958188878, 208217894]
+from = 2987502987
+to = 2185482529
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

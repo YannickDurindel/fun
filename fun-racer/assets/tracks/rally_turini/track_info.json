@@ -1,0 +1,15 @@
+{
+  "id": "rally_turini",
+  "name": "Alpes-Maritimes and Hautes-Alpes",
+  "grand_prix": "Winter rally · Monte Carlo",
+  "country": "Monaco",
+  "country_code": "MC",
+  "city": "Monte Carlo",
+  "length_m": 9969,
+  "turns": 128,
+  "scene": "res://scenes/tracks/rally_turini.tscn",
+  "track_json": "res://assets/tracks/rally_turini/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

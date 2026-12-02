@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328238 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1319990379" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T12:08:04Z" user="Tom_G3X" uid="146930" lat="35.1852460" lon="137.3954010"/>
+ <node id="1320048508" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1908850" lon="137.3988092"/>
+ <node id="1320075678" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T13:10:49Z" user="Tom_G3X" uid="146930" lat="35.1877090" lon="137.3977610"/>
+ <node id="1320085393" visible="true" version="3" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1834748" lon="137.3958320"/>
+ <node id="1320087461" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T13:21:05Z" user="Tom_G3X" uid="146930" lat="35.1875630" lon="137.3977200"/>
+ <node id="1320192437" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T14:50:52Z" user="Tom_G3X" uid="146930" lat="35.1889480" lon="137.3977540"/>
+ <node id="1320215889" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T15:02:20Z" user="Tom_G3X" uid="146930" lat="35.1863680" lon="137.3961760"/>
+ <node id="1320238814" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T15:15:30Z" user="Tom_G3X" uid="146930" lat="35.1860130" lon="137.3958740"/>
+ <node id="1320319385" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T16:19:46Z" user="Tom_G3X" uid="146930" lat="35.1847900" lon="137.3953730"/>
+ <node id="1320320463" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T16:20:24Z" user="Tom_G3X" uid="146930" lat="35.1885090" lon="137.3977480"/>
+ <node id="1320339930" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T16:39:51Z" user="Tom_G3X" uid="146930" lat="35.1871960" lon="137.3971020"/>
+ <node id="1320355857" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1870433" lon="137.3968119"/>
+ <node id="1320361493" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T16:55:06Z" user="Tom_G3X" uid="146930" lat="35.1870950" lon="137.3968750"/>
+ <node id="1320484185" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1902172" lon="137.3984226"/>
+ <node id="1320498063" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T18:04:59Z" user="Tom_G3X" uid="146930" lat="35.1850150" lon="137.3953400"/>
+ <node id="1320500075" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T18:05:49Z" user="Tom_G3X" uid="146930" lat="35.1892240" lon="137.3978710"/>
+ <node id="1320527371" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T18:20:06Z" user="Tom_G3X" uid="146930" lat="35.1868980" lon="137.3966500"/>
+ <node id="1320534859" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T18:25:16Z" user="Tom_G3X" uid="146930" lat="35.1874610" lon="137.3976510"/>
+ <node id="1320670700" visible="true" version="1" changeset="8409013" timestamp="2011-06-11T19:35:31Z" user="Tom_G3X" uid="146930" lat="35.1849310" lon="137.3953460"/>
+ <node id="1320707267" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1851631" lon="137.3953622"/>
+ <node id="1320709130" visible="true" version="1" changeset="8409013" timestamp="2011-06-11T19:55:30Z" user="Tom_G3X" uid="146930" lat="35.1873480" lon="137.3975140"/>
+ <node id="1320728997" visible="true" version="1" changeset="8409013" timestamp="2011-06-11T20:10:00Z" user="Tom_G3X" uid="146930" lat="35.1851280" lon="137.3953530"/>
+ <node id="12825490098" visible="true" version="1" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1844572" lon="137.3954990"/>
+ <node id="12825490099" visible="true" version="1" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1845293" lon="137.3954717"/>
+ <node id="13676719275" visible="true" version="1" changeset="180385173" timestamp="2026-03-25T04:09:43Z" user="tkamada" uid="3344524" lat="35.1872505" lon="137.3972497"/>
+ <way id="117261540" visible="true" version="4" changeset="180385173" timestamp="2026-03-25T04:09:43Z" user="tkamada" uid="3344524">
+  <nd ref="1320048508"/>
+  <nd ref="1320484185"/>
+  <nd ref="1320500075"/>
+  <nd ref="1320192437"/>
+  <nd ref="1320320463"/>
+  <nd ref="1320075678"/>
+  <nd ref="1320087461"/>
+  <nd ref="1320534859"/>
+  <nd ref="1320709130"/>
+  <nd ref="13676719275"/>
+  <nd ref="1320339930"/>
+  <nd ref="1320361493"/>
+  <nd ref="1320355857"/>
+  <nd ref="1320527371"/>
+  <nd ref="1320215889"/>
+  <nd ref="1320238814"/>
+  <nd ref="1319990379"/>
+  <nd ref="1320707267"/>
+  <nd ref="1320728997"/>
+  <nd ref="1320498063"/>
+  <nd ref="1320670700"/>
+  <nd ref="1320319385"/>
+  <nd ref="12825490099"/>
+  <nd ref="12825490098"/>
+  <nd ref="1320085393"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="県道小渡明川足助線"/>
+  <tag k="name:en" v="Prefectural Road Route Odoasugawa Asuke Line"/>
+  <tag k="name:ja" v="県道小渡明川足助線"/>
+  <tag k="name:ja-Hira" v="けんどう おどあすがわあすけせん"/>
+  <tag k="name:ja-Latn" v="Kendo Odoasugawa Asuke Line"/>
+  <tag k="ref" v="366"/>
+ </way>
+</osm>

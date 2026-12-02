@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328230 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="299489126" visible="true" version="4" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9869276" lon="7.3582148"/>
+ <node id="299489128" visible="true" version="2" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9876554" lon="7.3600148"/>
+ <node id="299490856" visible="true" version="2" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9875827" lon="7.3590057"/>
+ <node id="299490857" visible="true" version="2" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9876444" lon="7.3607278"/>
+ <node id="299490858" visible="true" version="5" changeset="118183998" timestamp="2022-03-07T06:45:15Z" user="Hervé TUC" uid="922338" lat="43.9875017" lon="7.3612930"/>
+ <node id="1472202445" visible="true" version="2" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9872400" lon="7.3586324"/>
+ <node id="1472202446" visible="true" version="2" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9874894" lon="7.3588102"/>
+ <node id="1472202447" visible="true" version="2" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9875417" lon="7.3596933"/>
+ <node id="1472202448" visible="true" version="3" changeset="118183998" timestamp="2022-03-07T06:45:15Z" user="Hervé TUC" uid="922338" lat="43.9875452" lon="7.3612173"/>
+ <node id="9246237533" visible="true" version="2" changeset="118183998" timestamp="2022-03-07T06:45:15Z" user="Hervé TUC" uid="922338" lat="43.9875258" lon="7.3612648"/>
+ <node id="9246237534" visible="true" version="1" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9876303" lon="7.3608573"/>
+ <node id="9246237535" visible="true" version="1" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9876447" lon="7.3599252"/>
+ <node id="9246237536" visible="true" version="1" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9876216" lon="7.3598541"/>
+ <node id="9246237537" visible="true" version="1" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9875183" lon="7.3596275"/>
+ <node id="9246237538" visible="true" version="1" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9875164" lon="7.3595417"/>
+ <node id="9246237539" visible="true" version="1" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9875897" lon="7.3591045"/>
+ <node id="9246237540" visible="true" version="1" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9875589" lon="7.3589180"/>
+ <node id="9246237541" visible="true" version="1" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9875251" lon="7.3588537"/>
+ <node id="9246237542" visible="true" version="1" changeset="113698472" timestamp="2021-11-12T14:14:32Z" user="fmorel" uid="331938" lat="43.9873070" lon="7.3586914"/>
+ <node id="9543702331" visible="true" version="1" changeset="117922069" timestamp="2022-02-27T20:57:28Z" user="Garabus" uid="12992972" lat="43.9875356" lon="7.3588722"/>
+ <way id="1035843568" visible="true" version="2" changeset="164568249" timestamp="2025-04-05T20:58:59Z" user="Lulucmy" uid="2936082">
+  <nd ref="299489126"/>
+  <nd ref="1472202445"/>
+  <nd ref="9246237542"/>
+  <nd ref="1472202446"/>
+  <nd ref="9246237541"/>
+  <nd ref="9543702331"/>
+  <nd ref="9246237540"/>
+  <nd ref="299490856"/>
+  <nd ref="9246237539"/>
+  <nd ref="9246237538"/>
+  <nd ref="9246237537"/>
+  <nd ref="1472202447"/>
+  <nd ref="9246237536"/>
+  <nd ref="9246237535"/>
+  <nd ref="299489128"/>
+  <nd ref="299490857"/>
+  <nd ref="9246237534"/>
+  <nd ref="1472202448"/>
+  <nd ref="9246237533"/>
+  <nd ref="299490858"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="name" v="Route du Col de Turini"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="M 70"/>
+ </way>
+</osm>

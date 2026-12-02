@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308693 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1319989777" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1983166" lon="137.4081680"/>
+ <node id="1319991998" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1982103" lon="137.4074440"/>
+ <node id="1320063709" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1991643" lon="137.4088725"/>
+ <node id="1320084760" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1986164" lon="137.4092819"/>
+ <node id="1320098604" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1983972" lon="137.4083523"/>
+ <node id="1320110932" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1983471" lon="137.4082575"/>
+ <node id="1320147637" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1990633" lon="137.4088808"/>
+ <node id="1320169250" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1988331" lon="137.4094049"/>
+ <node id="1320213862" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1987791" lon="137.4094391"/>
+ <node id="1320235476" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1986203" lon="137.4086270"/>
+ <node id="1320327513" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1988606" lon="137.4093529"/>
+ <node id="1320354751" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1985817" lon="137.4085407"/>
+ <node id="1320373596" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1981942" lon="137.4075107"/>
+ <node id="1320517550" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1986250" lon="137.4090867"/>
+ <node id="1320541306" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1986155" lon="137.4089324"/>
+ <node id="1320655147" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1993384" lon="137.4089224"/>
+ <node id="1320668875" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1989813" lon="137.4089423"/>
+ <node id="1320702980" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1988936" lon="137.4091118"/>
+ <node id="1320724456" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1987165" lon="137.4094336"/>
+ <node id="13199426730" visible="true" version="1" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1992432" lon="137.4088916"/>
+ <node id="13199426731" visible="true" version="1" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1986339" lon="137.4093594"/>
+ <node id="13199426732" visible="true" version="1" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1986698" lon="137.4094031"/>
+ <way id="117257473" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277">
+  <nd ref="1320655147"/>
+  <nd ref="13199426730"/>
+  <nd ref="1320063709"/>
+  <nd ref="1320147637"/>
+  <nd ref="1320668875"/>
+  <nd ref="1320702980"/>
+  <nd ref="1320327513"/>
+  <nd ref="1320169250"/>
+  <nd ref="1320213862"/>
+  <nd ref="1320724456"/>
+  <nd ref="13199426732"/>
+  <nd ref="13199426731"/>
+  <nd ref="1320084760"/>
+  <nd ref="1320517550"/>
+  <nd ref="1320541306"/>
+  <nd ref="1320235476"/>
+  <nd ref="1320354751"/>
+  <nd ref="1320098604"/>
+  <nd ref="1320110932"/>
+  <nd ref="1319989777"/>
+  <nd ref="1320373596"/>
+  <nd ref="1319991998"/>
+  <tag k="highway" v="residential"/>
+  <tag k="source" v="YahooJapan/ALPSMAP"/>
+ </way>
+</osm>

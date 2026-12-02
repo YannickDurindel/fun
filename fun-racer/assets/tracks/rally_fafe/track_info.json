@@ -1,0 +1,15 @@
+{
+  "id": "rally_fafe",
+  "name": "Northern Portugal",
+  "grand_prix": "Gravel rally · Matosinhos",
+  "country": "Portugal",
+  "country_code": "PT",
+  "city": "Matosinhos",
+  "length_m": 6532,
+  "turns": 47,
+  "scene": "res://scenes/tracks/rally_fafe.tscn",
+  "track_json": "res://assets/tracks/rally_fafe/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

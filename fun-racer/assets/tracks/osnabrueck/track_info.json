@@ -1,0 +1,15 @@
+{
+  "id": "osnabrueck",
+  "name": "Osnabrück",
+  "grand_prix": "Hill climb · Osnabrück",
+  "country": "Germany",
+  "country_code": "DE",
+  "city": "Osnabrück",
+  "length_m": 2027,
+  "turns": 20,
+  "scene": "res://scenes/tracks/osnabrueck.tscn",
+  "track_json": "res://assets/tracks/osnabrueck/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

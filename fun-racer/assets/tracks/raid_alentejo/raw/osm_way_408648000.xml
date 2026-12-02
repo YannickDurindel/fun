@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2305086 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3166468656" visible="true" version="2" changeset="93892586" timestamp="2020-11-11T03:16:53Z" user="fsantos20" uid="11162076" lat="38.1679641" lon="-8.5692950"/>
+ <node id="3166468657" visible="true" version="3" changeset="93902533" timestamp="2020-11-11T06:36:55Z" user="fsantos20" uid="11162076" lat="38.1679169" lon="-8.5691584"/>
+ <node id="3166470378" visible="true" version="1" changeset="26545554" timestamp="2014-11-04T12:56:59Z" user="Marau" uid="492781" lat="38.1682834" lon="-8.5692825"/>
+ <node id="3166470385" visible="true" version="1" changeset="26545554" timestamp="2014-11-04T12:56:59Z" user="Marau" uid="492781" lat="38.1691058" lon="-8.5693951"/>
+ <node id="3166470395" visible="true" version="2" changeset="121375380" timestamp="2022-05-23T15:23:06Z" user="fsantos20" uid="11162076" lat="38.1686283" lon="-8.5692153"/>
+ <node id="3166470403" visible="true" version="1" changeset="26545554" timestamp="2014-11-04T12:56:59Z" user="Marau" uid="492781" lat="38.1690173" lon="-8.5692449"/>
+ <node id="3166470425" visible="true" version="3" changeset="93902533" timestamp="2020-11-11T06:36:55Z" user="fsantos20" uid="11162076" lat="38.1679169" lon="-8.5692521"/>
+ <node id="8105603752" visible="true" version="3" changeset="121375380" timestamp="2022-05-23T15:23:06Z" user="fsantos20" uid="11162076" lat="38.1679524" lon="-8.5690997"/>
+ <way id="408648000" visible="true" version="5" changeset="121375380" timestamp="2022-05-23T15:23:06Z" user="fsantos20" uid="11162076">
+  <nd ref="3166470385"/>
+  <nd ref="3166470403"/>
+  <nd ref="3166470395"/>
+  <nd ref="3166470378"/>
+  <nd ref="3166468656"/>
+  <nd ref="3166470425"/>
+  <nd ref="3166468657"/>
+  <nd ref="8105603752"/>
+  <tag k="highway" v="track"/>
+  <tag k="surface" v="dirt"/>
+  <tag k="tracktype" v="grade3"/>
+ </way>
+</osm>

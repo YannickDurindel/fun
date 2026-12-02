@@ -1,0 +1,218 @@
+{
+ "id": "raid_alentejo",
+ "recipe": "tools/track/tracks/raid_alentejo.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   408647999,
+   408648000,
+   408648001,
+   436259933,
+   436259934,
+   408648003,
+   83988821,
+   142465224,
+   671221194,
+   887518922,
+   142465194,
+   671221200,
+   671221205,
+   671221206,
+   671221210,
+   671221209,
+   311094033,
+   389437545
+  ],
+  "raw_length_m": 8106.5,
+  "length_m": 8416.54,
+  "official_length_m": 8416.54,
+  "length_error": 0.0,
+  "candidates": []
+ },
+ "start_finish_source": "recipe from / to nodes",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 50.36,
+  "max_grade": 0.055,
+  "min_grade": -0.0646,
+  "origin_m": 85.11
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "right",
+    "s_apex": 84.0,
+    "min_radius": 20.5
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2",
+    "direction": "left",
+    "s_apex": 222.0,
+    "min_radius": 9.3
+   },
+   {
+    "id": "T3",
+    "name": "Turn 3",
+    "direction": "right",
+    "s_apex": 268.0,
+    "min_radius": 100.3
+   },
+   {
+    "id": "T4",
+    "name": "Turn 4",
+    "direction": "right",
+    "s_apex": 586.0,
+    "min_radius": 22.6
+   },
+   {
+    "id": "T5",
+    "name": "Turn 5",
+    "direction": "right",
+    "s_apex": 1954.1,
+    "min_radius": 253.5
+   },
+   {
+    "id": "T6",
+    "name": "Turn 6 (kink)",
+    "direction": "right",
+    "s_apex": 5318.3,
+    "min_radius": 332.0
+   },
+   {
+    "id": "T7",
+    "name": "Turn 7",
+    "direction": "right",
+    "s_apex": 7814.5,
+    "min_radius": 15.2
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 84.0,
+    "direction": "right",
+    "angle_deg": 105.9,
+    "kind": "corner",
+    "min_radius": 20.5,
+    "used": true
+   },
+   {
+    "s_apex": 222.0,
+    "direction": "left",
+    "angle_deg": 196.8,
+    "kind": "corner",
+    "min_radius": 9.3,
+    "used": true
+   },
+   {
+    "s_apex": 268.0,
+    "direction": "right",
+    "angle_deg": 16.5,
+    "kind": "corner",
+    "min_radius": 100.3,
+    "used": true
+   },
+   {
+    "s_apex": 586.0,
+    "direction": "right",
+    "angle_deg": 106.7,
+    "kind": "corner",
+    "min_radius": 22.6,
+    "used": true
+   },
+   {
+    "s_apex": 664.0,
+    "direction": "left",
+    "angle_deg": 4.5,
+    "kind": "kink",
+    "min_radius": 209.4,
+    "used": false
+   },
+   {
+    "s_apex": 682.0,
+    "direction": "right",
+    "angle_deg": 4.5,
+    "kind": "kink",
+    "min_radius": 195.1,
+    "used": false
+   },
+   {
+    "s_apex": 824.1,
+    "direction": "left",
+    "angle_deg": 8.5,
+    "kind": "kink",
+    "min_radius": 302.0,
+    "used": false
+   },
+   {
+    "s_apex": 1954.1,
+    "direction": "right",
+    "angle_deg": 16.0,
+    "kind": "corner",
+    "min_radius": 253.5,
+    "used": true
+   },
+   {
+    "s_apex": 2076.1,
+    "direction": "right",
+    "angle_deg": 9.4,
+    "kind": "kink",
+    "min_radius": 311.5,
+    "used": false
+   },
+   {
+    "s_apex": 2340.2,
+    "direction": "left",
+    "angle_deg": 7.0,
+    "kind": "kink",
+    "min_radius": 299.5,
+    "used": false
+   },
+   {
+    "s_apex": 2536.2,
+    "direction": "right",
+    "angle_deg": 4.1,
+    "kind": "kink",
+    "min_radius": 285.5,
+    "used": false
+   },
+   {
+    "s_apex": 5318.3,
+    "direction": "right",
+    "angle_deg": 14.0,
+    "kind": "kink",
+    "min_radius": 332.0,
+    "used": true
+   },
+   {
+    "s_apex": 7784.5,
+    "direction": "left",
+    "angle_deg": 5.7,
+    "kind": "kink",
+    "min_radius": 141.1,
+    "used": false
+   },
+   {
+    "s_apex": 7814.5,
+    "direction": "right",
+    "angle_deg": 93.1,
+    "kind": "corner",
+    "min_radius": 15.2,
+    "used": true
+   },
+   {
+    "s_apex": 7864.5,
+    "direction": "left",
+    "angle_deg": 5.1,
+    "kind": "kink",
+    "min_radius": 222.5,
+    "used": false
+   }
+  ]
+ },
+ "warnings": []
+}

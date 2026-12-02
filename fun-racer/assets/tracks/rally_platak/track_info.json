@@ -1,0 +1,15 @@
+{
+  "id": "rally_platak",
+  "name": "Istria and Gorski Kotar",
+  "grand_prix": "Tarmac rally · Rijeka",
+  "country": "Croatia",
+  "country_code": "HR",
+  "city": "Rijeka",
+  "length_m": 8018,
+  "turns": 52,
+  "scene": "res://scenes/tracks/rally_platak.tscn",
+  "track_json": "res://assets/tracks/rally_platak/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

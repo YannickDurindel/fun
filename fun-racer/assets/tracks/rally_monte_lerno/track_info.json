@@ -1,0 +1,15 @@
+{
+  "id": "rally_monte_lerno",
+  "name": "Sardinian hills",
+  "grand_prix": "Gravel rally · Olbia",
+  "country": "Italy",
+  "country_code": "IT",
+  "city": "Olbia",
+  "length_m": 8002,
+  "turns": 83,
+  "scene": "res://scenes/tracks/rally_monte_lerno.tscn",
+  "track_json": "res://assets/tracks/rally_monte_lerno/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

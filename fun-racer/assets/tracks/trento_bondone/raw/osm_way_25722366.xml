@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2311845 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="280480341" visible="true" version="10" changeset="140806956" timestamp="2023-09-04T13:52:27Z" user="CCCGGG" uid="6098724" lat="46.0857442" lon="11.0694397"/>
+ <node id="474778815" visible="true" version="2" changeset="5278568" timestamp="2010-07-21T12:32:51Z" user="Fabry" uid="66900" lat="46.0858592" lon="11.0694679"/>
+ <node id="827411193" visible="true" version="1" changeset="5278568" timestamp="2010-07-21T12:32:23Z" user="Fabry" uid="66900" lat="46.0859265" lon="11.0695376"/>
+ <node id="827411307" visible="true" version="2" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0859879" lon="11.0696425"/>
+ <way id="25722366" visible="true" version="11" changeset="141577933" timestamp="2023-09-21T21:05:57Z" user="CCCGGG" uid="6098724">
+  <nd ref="280480341"/>
+  <nd ref="474778815"/>
+  <nd ref="827411193"/>
+  <nd ref="827411307"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="trunk_link"/>
+  <tag k="lane_markings" v="no"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

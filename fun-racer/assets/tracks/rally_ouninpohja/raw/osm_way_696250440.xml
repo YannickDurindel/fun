@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328254 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="808637435" visible="true" version="2" changeset="71118643" timestamp="2019-06-10T21:17:45Z" user="huopa" uid="234917" lat="61.7623821" lon="24.9720231"/>
+ <node id="6538302184" visible="true" version="2" changeset="82874450" timestamp="2020-03-31T13:41:59Z" user="5EE" uid="31138" lat="61.7624319" lon="24.9716341"/>
+ <way id="696250440" visible="true" version="2" changeset="175930081" timestamp="2025-12-14T18:32:39Z" user="Sakari_N" uid="169989">
+  <nd ref="808637435"/>
+  <nd ref="6538302184"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="layer" v="1"/>
+  <tag k="name" v="Ouninpohjantie"/>
+  <tag k="name:fi" v="Ouninpohjantie"/>
+  <tag k="unsigned_ref" v="14249"/>
+ </way>
+</osm>

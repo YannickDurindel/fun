@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342998 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="60306539" visible="true" version="3" changeset="17637444" timestamp="2013-09-02T14:49:11Z" user="Janjko" uid="244754" lat="45.3793314" lon="14.5340826"/>
+ <node id="60306540" visible="true" version="3" changeset="43566200" timestamp="2016-11-11T18:56:46Z" user="narimiran" uid="4805164" lat="45.3798429" lon="14.5341531"/>
+ <node id="60306541" visible="true" version="3" changeset="43566200" timestamp="2016-11-11T18:56:46Z" user="narimiran" uid="4805164" lat="45.3804825" lon="14.5337869"/>
+ <node id="60306542" visible="true" version="3" changeset="17637444" timestamp="2013-09-02T14:49:11Z" user="Janjko" uid="244754" lat="45.3810791" lon="14.5326561"/>
+ <node id="60306543" visible="true" version="4" changeset="43566200" timestamp="2016-11-11T18:56:46Z" user="narimiran" uid="4805164" lat="45.3813831" lon="14.5320663"/>
+ <node id="60306544" visible="true" version="4" changeset="43566200" timestamp="2016-11-11T18:56:46Z" user="narimiran" uid="4805164" lat="45.3821414" lon="14.5312643"/>
+ <node id="60306545" visible="true" version="3" changeset="17637444" timestamp="2013-09-02T14:49:11Z" user="Janjko" uid="244754" lat="45.3832110" lon="14.5311125"/>
+ <node id="60306546" visible="true" version="3" changeset="43566200" timestamp="2016-11-11T18:56:46Z" user="narimiran" uid="4805164" lat="45.3841223" lon="14.5314159"/>
+ <node id="60306547" visible="true" version="3" changeset="17637444" timestamp="2013-09-02T14:49:11Z" user="Janjko" uid="244754" lat="45.3844507" lon="14.5316661"/>
+ <node id="60306548" visible="true" version="5" changeset="43566200" timestamp="2016-11-11T18:56:46Z" user="narimiran" uid="4805164" lat="45.3852064" lon="14.5337762"/>
+ <node id="60306549" visible="true" version="4" changeset="19810108" timestamp="2014-01-04T18:34:48Z" user="idelac" uid="183676" lat="45.3854266" lon="14.5346297"/>
+ <node id="2443075706" visible="true" version="1" changeset="17637444" timestamp="2013-09-02T14:49:07Z" user="Janjko" uid="244754" lat="45.3846566" lon="14.5320243"/>
+ <node id="2443075728" visible="true" version="1" changeset="17637444" timestamp="2013-09-02T14:49:08Z" user="Janjko" uid="244754" lat="45.3837096" lon="14.5311971"/>
+ <node id="2443075729" visible="true" version="1" changeset="17637444" timestamp="2013-09-02T14:49:08Z" user="Janjko" uid="244754" lat="45.3834900" lon="14.5311059"/>
+ <node id="2443075730" visible="true" version="2" changeset="43566200" timestamp="2016-11-11T18:56:44Z" user="narimiran" uid="4805164" lat="45.3823561" lon="14.5312013"/>
+ <node id="2443075731" visible="true" version="2" changeset="43566200" timestamp="2016-11-11T18:56:44Z" user="narimiran" uid="4805164" lat="45.3817881" lon="14.5315969"/>
+ <node id="2443075732" visible="true" version="2" changeset="43566200" timestamp="2016-11-11T18:56:44Z" user="narimiran" uid="4805164" lat="45.3806408" lon="14.5335643"/>
+ <node id="2443075733" visible="true" version="2" changeset="43566200" timestamp="2016-11-11T18:56:44Z" user="narimiran" uid="4805164" lat="45.3802989" lon="14.5339653"/>
+ <node id="2443075734" visible="true" version="2" changeset="43566200" timestamp="2016-11-11T18:56:44Z" user="narimiran" uid="4805164" lat="45.3801020" lon="14.5340806"/>
+ <node id="2443075735" visible="true" version="2" changeset="43566200" timestamp="2016-11-11T18:56:44Z" user="narimiran" uid="4805164" lat="45.3795801" lon="14.5341732"/>
+ <node id="4494838955" visible="true" version="1" changeset="43566200" timestamp="2016-11-11T18:56:29Z" user="narimiran" uid="4805164" lat="45.3843154" lon="14.5315379"/>
+ <node id="4494838956" visible="true" version="1" changeset="43566200" timestamp="2016-11-11T18:56:29Z" user="narimiran" uid="4805164" lat="45.3845527" lon="14.5318182"/>
+ <node id="13523421624" visible="true" version="1" changeset="178078374" timestamp="2026-02-04T05:42:52Z" user="kvjk" uid="485392" lat="45.3810510" lon="14.5327144"/>
+ <node id="13523421649" visible="true" version="1" changeset="178078374" timestamp="2026-02-04T05:42:52Z" user="kvjk" uid="485392" lat="45.3841890" lon="14.5314581"/>
+ <way id="255273373" visible="true" version="9" changeset="178078374" timestamp="2026-02-04T05:42:52Z" user="kvjk" uid="485392">
+  <nd ref="60306539"/>
+  <nd ref="2443075735"/>
+  <nd ref="60306540"/>
+  <nd ref="2443075734"/>
+  <nd ref="2443075733"/>
+  <nd ref="60306541"/>
+  <nd ref="2443075732"/>
+  <nd ref="13523421624"/>
+  <nd ref="60306542"/>
+  <nd ref="60306543"/>
+  <nd ref="2443075731"/>
+  <nd ref="60306544"/>
+  <nd ref="2443075730"/>
+  <nd ref="60306545"/>
+  <nd ref="2443075729"/>
+  <nd ref="2443075728"/>
+  <nd ref="60306546"/>
+  <nd ref="13523421649"/>
+  <nd ref="4494838955"/>
+  <nd ref="60306547"/>
+  <nd ref="4494838956"/>
+  <nd ref="2443075706"/>
+  <nd ref="60306548"/>
+  <nd ref="60306549"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="no"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="ref" v="D3"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

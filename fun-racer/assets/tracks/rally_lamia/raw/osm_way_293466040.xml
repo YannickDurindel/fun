@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328230 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="991105473" visible="true" version="5" changeset="108261413" timestamp="2021-07-19T15:15:06Z" user="Σεραφειμ" uid="2230609" lat="38.8222332" lon="22.4418697"/>
+ <node id="2985729015" visible="true" version="8" changeset="172772570" timestamp="2025-10-03T05:25:38Z" user="ika-chan!" uid="4763179" lat="38.8235118" lon="22.4418078"/>
+ <node id="2987535380" visible="true" version="7" changeset="172772570" timestamp="2025-10-03T05:25:38Z" user="ika-chan!" uid="4763179" lat="38.8251834" lon="22.4417128"/>
+ <way id="293466040" visible="true" version="27" changeset="170032050" timestamp="2025-08-05T23:56:17Z" user="JayCBR" uid="2700471">
+  <nd ref="991105473"/>
+  <nd ref="2985729015"/>
+  <nd ref="2987535380"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="int_name" v="Bralou - Lamias"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="no"/>
+  <tag k="name" v="Μπράλου - Λαμίας"/>
+  <tag k="name:el" v="Μπράλου - Λαμίας"/>
+  <tag k="name:en" v="Bralos - Lamia National Highway"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="ΕΟ3"/>
+  <tag k="smoothness" v="good"/>
+  <tag k="source:ref" v="Ministerial Decision Γ25871/1963 (ΦΕΚ Β 319/23.07.1963)"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

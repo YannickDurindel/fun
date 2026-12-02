@@ -1,0 +1,28 @@
+# Point-to-point route for event rly_paraguay: road north of Encarnacion. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "rally_itapua"
+series = "circuit"
+name = "Itapúa"
+grand_prix = "Gravel rally · Encarnación"
+country = "Paraguay"
+country_code = "PY"
+city = "Encarnación"
+length_m = 8129
+
+[osm]
+open = true
+ways = [338487222, 338487979, 338487233, 723280257, 574968864]
+from = 9016236289
+to = 5518024801
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

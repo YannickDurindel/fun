@@ -1,0 +1,64 @@
+{
+ "id": "raid_yanbu",
+ "recipe": "tools/track/tracks/raid_yanbu.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   288176215,
+   226741560,
+   132921118
+  ],
+  "raw_length_m": 9344.4,
+  "length_m": 9657.801,
+  "official_length_m": 9657.801,
+  "length_error": 0.0,
+  "candidates": []
+ },
+ "start_finish_source": "recipe from / to nodes",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 34.12,
+  "max_grade": 0.1157,
+  "min_grade": -0.1108,
+  "origin_m": 25.81
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "left",
+    "s_apex": 4479.9,
+    "min_radius": 12.3
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2",
+    "direction": "right",
+    "s_apex": 4499.9,
+    "min_radius": 12.7
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 4479.9,
+    "direction": "left",
+    "angle_deg": 84.0,
+    "kind": "corner",
+    "min_radius": 12.3,
+    "used": true
+   },
+   {
+    "s_apex": 4499.9,
+    "direction": "right",
+    "angle_deg": 78.5,
+    "kind": "corner",
+    "min_radius": 12.7,
+    "used": true
+   }
+  ]
+ },
+ "warnings": []
+}

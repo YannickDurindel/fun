@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308693 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1320262333" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1943842" lon="137.3999618"/>
+ <node id="1320275786" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1942877" lon="137.3998518"/>
+ <way id="1385304147" visible="true" version="1" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293">
+  <nd ref="1320262333"/>
+  <nd ref="1320275786"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="highway" v="residential"/>
+  <tag k="layer" v="1"/>
+  <tag k="source" v="YahooJapan/ALPSMAP"/>
+ </way>
+</osm>

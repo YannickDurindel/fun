@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2319850 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2863384855" visible="true" version="2" changeset="143458565" timestamp="2023-11-01T07:24:38Z" user="Eduard Rene" uid="18240622" lat="-0.8696800" lon="36.3118764"/>
+ <node id="3196580868" visible="true" version="1" changeset="26902072" timestamp="2014-11-20T07:17:05Z" user="mathias_on_the_road" uid="343553" lat="-0.8840778" lon="36.3147424"/>
+ <node id="3748141574" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8839620" lon="36.3150984"/>
+ <node id="3748141576" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8813016" lon="36.3161176"/>
+ <node id="3748141579" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8783729" lon="36.3145459"/>
+ <node id="3748141587" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8827873" lon="36.3163537"/>
+ <node id="3748141589" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8736045" lon="36.3134891"/>
+ <node id="3748141590" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8819399" lon="36.3162732"/>
+ <node id="3748141591" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8704667" lon="36.3126898"/>
+ <node id="3748141592" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8733417" lon="36.3134462"/>
+ <node id="3748141593" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8717433" lon="36.3134247"/>
+ <node id="3748141594" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8794457" lon="36.3150662"/>
+ <node id="3748141595" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8713410" lon="36.3131297"/>
+ <node id="3748141596" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8701073" lon="36.3122123"/>
+ <node id="3748141597" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8751493" lon="36.3137680"/>
+ <node id="3748141598" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8832272" lon="36.3163590"/>
+ <node id="3748141599" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8766941" lon="36.3141060"/>
+ <node id="3748141600" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8720383" lon="36.3136178"/>
+ <node id="3748141601" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8803468" lon="36.3155597"/>
+ <node id="3748141602" visible="true" version="2" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8838333" lon="36.3155383"/>
+ <node id="11303857528" visible="true" version="1" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8835115" lon="36.3161713"/>
+ <node id="11303857529" visible="true" version="1" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8726444" lon="36.3135642"/>
+ <node id="11303857530" visible="true" version="1" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622" lat="-0.8708368" lon="36.3129097"/>
+ <way id="371236496" visible="true" version="3" changeset="143457696" timestamp="2023-11-01T07:03:09Z" user="Eduard Rene" uid="18240622">
+  <nd ref="3196580868"/>
+  <nd ref="3748141574"/>
+  <nd ref="3748141602"/>
+  <nd ref="11303857528"/>
+  <nd ref="3748141598"/>
+  <nd ref="3748141587"/>
+  <nd ref="3748141590"/>
+  <nd ref="3748141576"/>
+  <nd ref="3748141601"/>
+  <nd ref="3748141594"/>
+  <nd ref="3748141579"/>
+  <nd ref="3748141599"/>
+  <nd ref="3748141597"/>
+  <nd ref="3748141589"/>
+  <nd ref="3748141592"/>
+  <nd ref="11303857529"/>
+  <nd ref="3748141600"/>
+  <nd ref="3748141593"/>
+  <nd ref="3748141595"/>
+  <nd ref="11303857530"/>
+  <nd ref="3748141591"/>
+  <nd ref="3748141596"/>
+  <nd ref="2863384855"/>
+  <tag k="highway" v="service"/>
+ </way>
+</osm>

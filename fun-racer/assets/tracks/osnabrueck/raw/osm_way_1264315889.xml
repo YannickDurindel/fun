@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328241 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="302366739" visible="true" version="2" changeset="34684717" timestamp="2015-10-16T21:50:12Z" user="whobert" uid="1814432" lat="52.1922424" lon="8.1844129"/>
+ <node id="1752226805" visible="true" version="2" changeset="34684717" timestamp="2015-10-16T21:50:12Z" user="whobert" uid="1814432" lat="52.1923253" lon="8.1846913"/>
+ <way id="1264315889" visible="true" version="1" changeset="148879408" timestamp="2024-03-19T20:06:23Z" user="DeFra85" uid="13445186">
+  <nd ref="302366739"/>
+  <nd ref="1752226805"/>
+  <tag k="highway" v="residential"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="Pöhlenweg"/>
+  <tag k="sidewalk" v="both"/>
+ </way>
+</osm>

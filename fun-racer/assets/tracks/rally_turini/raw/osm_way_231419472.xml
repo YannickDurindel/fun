@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342969 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1335335229" visible="true" version="1" changeset="8521277" timestamp="2011-06-23T05:56:39Z" user="Walter Schlögl" uid="78656" lat="43.9849701" lon="7.3197452"/>
+ <node id="2398116180" visible="true" version="1" changeset="17110965" timestamp="2013-07-27T09:07:00Z" user="sergio7826" uid="411998" lat="43.9851334" lon="7.3197965"/>
+ <way id="231419472" visible="true" version="4" changeset="190586116" timestamp="2026-10-16T05:03:58Z" user="Snusmumriken" uid="76269">
+  <nd ref="2398116180"/>
+  <nd ref="1335335229"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="layer" v="1"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="ref" v="M 2565"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308693 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1239633321" visible="true" version="2" changeset="13559705" timestamp="2012-10-19T17:58:53Z" user="rtafav2" uid="602999" lat="41.4611386" lon="-8.1437110"/>
+ <node id="1239633393" visible="true" version="2" changeset="13559705" timestamp="2012-10-19T17:58:53Z" user="rtafav2" uid="602999" lat="41.4610043" lon="-8.1440373"/>
+ <way id="1077506327" visible="true" version="1" changeset="123444395" timestamp="2022-07-10T19:20:09Z" user="RazorWind" uid="11152051">
+  <nd ref="1239633321"/>
+  <nd ref="1239633393"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="old_ref" v="EN 311"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="EM 311"/>
+  <tag k="source" v="GPS Survey"/>
+  <tag k="surface" v="paved"/>
+ </way>
+</osm>

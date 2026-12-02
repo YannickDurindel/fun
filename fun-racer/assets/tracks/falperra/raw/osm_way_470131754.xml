@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328233 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="245548975" visible="true" version="6" changeset="50105204" timestamp="2017-07-07T10:44:50Z" user="apires" uid="11117" lat="41.5412555" lon="-8.4062798"/>
+ <node id="1237237009" visible="true" version="6" changeset="50105204" timestamp="2017-07-07T10:44:50Z" user="apires" uid="11117" lat="41.5412132" lon="-8.4064649"/>
+ <way id="470131754" visible="true" version="3" changeset="126667911" timestamp="2022-09-26T19:23:58Z" user="Sabirassa" uid="15033142">
+  <nd ref="1237237009"/>
+  <nd ref="245548975"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Avenida Robert Smith"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

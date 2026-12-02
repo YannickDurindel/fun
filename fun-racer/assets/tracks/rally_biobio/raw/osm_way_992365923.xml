@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308690 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="5258762458" visible="true" version="3" changeset="82680491" timestamp="2020-03-26T20:09:29Z" user="Reeniz" uid="10044593" lat="-36.9723601" lon="-72.9365188">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="7596785184" visible="true" version="1" changeset="86262963" timestamp="2020-06-05T21:32:19Z" user="felipeeugenio" uid="337684" lat="-36.9728589" lon="-72.9365284"/>
+ <way id="992365923" visible="true" version="1" changeset="112441460" timestamp="2021-10-13T04:06:42Z" user="jptolosa" uid="1975220">
+  <nd ref="7596785184"/>
+  <nd ref="5258762458"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="José Miguel Carrera"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="concrete"/>
+  <tag k="turn:lanes" v="left|through;right"/>
+ </way>
+</osm>

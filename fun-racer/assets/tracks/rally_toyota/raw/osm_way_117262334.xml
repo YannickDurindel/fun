@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2324802 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1320047460" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1962975" lon="137.4004226"/>
+ <node id="1320070953" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1964965" lon="137.4006316"/>
+ <node id="1320080283" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1972186" lon="137.4012484"/>
+ <node id="1320150701" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T14:29:55Z" user="Tom_G3X" uid="146930" lat="35.1959650" lon="137.4003060"/>
+ <node id="1320298685" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T16:00:27Z" user="Tom_G3X" uid="146930" lat="35.1960890" lon="137.4003680"/>
+ <node id="1320319616" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1970307" lon="137.4010364"/>
+ <node id="1320332783" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1971505" lon="137.4012400"/>
+ <node id="1320498444" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1966320" lon="137.4007959"/>
+ <node id="1320541444" visible="true" version="2" changeset="180385173" timestamp="2026-03-25T04:09:43Z" user="tkamada" uid="3344524" lat="35.1957047" lon="137.4002323"/>
+ <node id="1320671163" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1966953" lon="137.4008522"/>
+ <node id="12825490118" visible="true" version="1" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1963535" lon="137.4004443"/>
+ <node id="12825490119" visible="true" version="1" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1963908" lon="137.4004778"/>
+ <node id="12825490120" visible="true" version="1" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1964423" lon="137.4005502"/>
+ <node id="12825490121" visible="true" version="1" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1969842" lon="137.4010029"/>
+ <node id="12825490122" visible="true" version="1" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1968708" lon="137.4009418"/>
+ <node id="12825490123" visible="true" version="1" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1971158" lon="137.4011873"/>
+ <node id="12825490124" visible="true" version="1" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1970637" lon="137.4010746"/>
+ <node id="12825490125" visible="true" version="1" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1971886" lon="137.4012597"/>
+ <way id="117262334" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293">
+  <nd ref="1320541444"/>
+  <nd ref="1320150701"/>
+  <nd ref="1320298685"/>
+  <nd ref="1320047460"/>
+  <nd ref="12825490118"/>
+  <nd ref="12825490119"/>
+  <nd ref="12825490120"/>
+  <nd ref="1320070953"/>
+  <nd ref="1320498444"/>
+  <nd ref="1320671163"/>
+  <nd ref="12825490122"/>
+  <nd ref="12825490121"/>
+  <nd ref="1320319616"/>
+  <nd ref="12825490124"/>
+  <nd ref="12825490123"/>
+  <nd ref="1320332783"/>
+  <nd ref="12825490125"/>
+  <nd ref="1320080283"/>
+  <tag k="highway" v="residential"/>
+  <tag k="source" v="YahooJapan/ALPSMAP"/>
+ </way>
+</osm>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2346181 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1120411391" visible="true" version="2" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3595966" lon="40.2773272"/>
+ <node id="1120411939" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:15Z" user="t_woelk" uid="52754" lat="21.3598541" lon="40.2769625"/>
+ <node id="1120412003" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:15Z" user="t_woelk" uid="52754" lat="21.3611780" lon="40.2752888"/>
+ <node id="1120412052" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:16Z" user="t_woelk" uid="52754" lat="21.3610881" lon="40.2756321"/>
+ <node id="1120412082" visible="true" version="2" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3596793" lon="40.2772047"/>
+ <node id="1120412303" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:19Z" user="t_woelk" uid="52754" lat="21.3610681" lon="40.2749401"/>
+ <node id="1120412594" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:26Z" user="t_woelk" uid="52754" lat="21.3611780" lon="40.2754551"/>
+ <node id="1120412664" visible="true" version="2" changeset="121885232" timestamp="2022-06-03T09:28:20Z" user="user_12717205" uid="12717205" lat="21.3610795" lon="40.2748539"/>
+ <node id="1120412754" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:30Z" user="t_woelk" uid="52754" lat="21.3610032" lon="40.2757501"/>
+ <node id="1120412841" visible="true" version="1" changeset="7088420" timestamp="2011-01-25T21:35:32Z" user="t_woelk" uid="52754" lat="21.3611081" lon="40.2751225"/>
+ <node id="10243924407" visible="true" version="1" changeset="129808913" timestamp="2022-12-07T07:16:04Z" user="Bolt017" uid="12717084" lat="21.3603121" lon="40.2764793"/>
+ <way id="96755103" visible="true" version="3" changeset="129808913" timestamp="2022-12-07T07:16:04Z" user="Bolt017" uid="12717084">
+  <nd ref="1120412664"/>
+  <nd ref="1120412303"/>
+  <nd ref="1120412841"/>
+  <nd ref="1120412003"/>
+  <nd ref="1120412594"/>
+  <nd ref="1120412052"/>
+  <nd ref="1120412754"/>
+  <nd ref="10243924407"/>
+  <nd ref="1120411939"/>
+  <nd ref="1120412082"/>
+  <nd ref="1120411391"/>
+  <tag k="highway" v="residential"/>
+ </way>
+</osm>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2275179 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1319992624" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T12:10:04Z" user="Tom_G3X" uid="146930" lat="35.1778970" lon="137.3821170"/>
+ <node id="1320006730" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T12:20:17Z" user="Tom_G3X" uid="146930" lat="35.1781450" lon="137.3823020"/>
+ <node id="1320034565" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T12:34:46Z" user="Tom_G3X" uid="146930" lat="35.1803190" lon="137.3842700"/>
+ <node id="1320050893" visible="true" version="2" changeset="168449082" timestamp="2025-07-03T15:15:15Z" user="iroro" uid="18015740" lat="35.1759009" lon="137.3807520"/>
+ <node id="1320105489" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T13:39:52Z" user="Tom_G3X" uid="146930" lat="35.1761340" lon="137.3810810"/>
+ <node id="1320119368" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T13:56:12Z" user="Tom_G3X" uid="146930" lat="35.1771990" lon="137.3814240"/>
+ <node id="1320125418" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T14:00:47Z" user="Tom_G3X" uid="146930" lat="35.1803750" lon="137.3844760"/>
+ <node id="1320150811" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T14:29:58Z" user="Tom_G3X" uid="146930" lat="35.1803300" lon="137.3849220"/>
+ <node id="1320245548" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T15:20:13Z" user="Tom_G3X" uid="146930" lat="35.1773230" lon="137.3815200"/>
+ <node id="1320268476" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T15:33:58Z" user="Tom_G3X" uid="146930" lat="35.1799920" lon="137.3838180"/>
+ <node id="1320282179" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T15:45:44Z" user="Tom_G3X" uid="146930" lat="35.1802230" lon="137.3840990"/>
+ <node id="1320362385" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T16:55:23Z" user="Tom_G3X" uid="146930" lat="35.1766640" lon="137.3813210"/>
+ <node id="1320383359" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T17:14:49Z" user="Tom_G3X" uid="146930" lat="35.1770410" lon="137.3813620"/>
+ <node id="1320394114" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T17:25:08Z" user="Tom_G3X" uid="146930" lat="35.1781510" lon="137.3823160"/>
+ <node id="1320484537" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T18:00:16Z" user="Tom_G3X" uid="146930" lat="35.1800410" lon="137.3854860"/>
+ <node id="1320545344" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T18:35:37Z" user="Tom_G3X" uid="146930" lat="35.1762520" lon="137.3811840"/>
+ <node id="1320555917" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T18:49:49Z" user="Tom_G3X" uid="146930" lat="35.1790120" lon="137.3829190"/>
+ <node id="1320591134" visible="true" version="1" changeset="8407034" timestamp="2011-06-11T19:05:09Z" user="Tom_G3X" uid="146930" lat="35.1803700" lon="137.3847570"/>
+ <node id="1320680795" visible="true" version="1" changeset="8409013" timestamp="2011-06-11T19:39:43Z" user="Tom_G3X" uid="146930" lat="35.1801730" lon="137.3852580"/>
+ <node id="1320741913" visible="true" version="1" changeset="8409013" timestamp="2011-06-11T20:15:09Z" user="Tom_G3X" uid="146930" lat="35.1763870" lon="137.3812530"/>
+ <node id="13673278863" visible="true" version="1" changeset="180330967" timestamp="2026-03-24T00:59:48Z" user="tkamada" uid="3344524" lat="35.1803741" lon="137.3845284"/>
+ <node id="13673278898" visible="true" version="1" changeset="180330967" timestamp="2026-03-24T00:59:48Z" user="tkamada" uid="3344524" lat="35.1786534" lon="137.3826678"/>
+ <node id="13673278912" visible="true" version="1" changeset="180330967" timestamp="2026-03-24T00:59:48Z" user="tkamada" uid="3344524" lat="35.1776515" lon="137.3818616"/>
+ <way id="117272973" visible="true" version="3" changeset="180330967" timestamp="2026-03-24T00:59:48Z" user="tkamada" uid="3344524">
+  <nd ref="1320050893"/>
+  <nd ref="1320105489"/>
+  <nd ref="1320545344"/>
+  <nd ref="1320741913"/>
+  <nd ref="1320362385"/>
+  <nd ref="1320383359"/>
+  <nd ref="1320119368"/>
+  <nd ref="1320245548"/>
+  <nd ref="13673278912"/>
+  <nd ref="1319992624"/>
+  <nd ref="1320006730"/>
+  <nd ref="1320394114"/>
+  <nd ref="13673278898"/>
+  <nd ref="1320555917"/>
+  <nd ref="1320268476"/>
+  <nd ref="1320282179"/>
+  <nd ref="1320034565"/>
+  <nd ref="1320125418"/>
+  <nd ref="13673278863"/>
+  <nd ref="1320591134"/>
+  <nd ref="1320150811"/>
+  <nd ref="1320680795"/>
+  <nd ref="1320484537"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="name" v="加茂広域農道"/>
+  <tag k="source" v="YahooJapan/ALPSMAP"/>
+ </way>
+</osm>

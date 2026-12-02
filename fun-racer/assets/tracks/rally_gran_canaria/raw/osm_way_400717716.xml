@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2281097 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="529547022" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0440433" lon="-15.5788670"/>
+ <node id="529547023" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0449606" lon="-15.5787553"/>
+ <node id="529547024" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0445123" lon="-15.5788990"/>
+ <node id="529547153" visible="true" version="1" changeset="2827968" timestamp="2009-10-12T17:42:02Z" user="MichaH" uid="8464" lat="28.0455384" lon="-15.5784699"/>
+ <node id="529547154" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:09Z" user="ocotillo" uid="78871" lat="28.0452472" lon="-15.5786004"/>
+ <node id="4032467150" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:56Z" user="ocotillo" uid="78871" lat="28.0445869" lon="-15.5788669"/>
+ <way id="400717716" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:58Z" user="ocotillo" uid="78871">
+  <nd ref="529547153"/>
+  <nd ref="529547154"/>
+  <nd ref="529547023"/>
+  <nd ref="4032467150"/>
+  <nd ref="529547024"/>
+  <nd ref="529547022"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="name" v="Calle Cuatro Esquinas"/>
+ </way>
+</osm>

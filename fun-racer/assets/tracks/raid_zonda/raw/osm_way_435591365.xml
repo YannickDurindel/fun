@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328291 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="4334952509" visible="true" version="3" changeset="59298150" timestamp="2018-05-26T17:17:38Z" user="guillemmal" uid="3036252" lat="-31.5166443" lon="-68.7148317"/>
+ <node id="4334952563" visible="true" version="3" changeset="59298150" timestamp="2018-05-26T17:17:38Z" user="guillemmal" uid="3036252" lat="-31.5159259" lon="-68.7155766"/>
+ <node id="4334952564" visible="true" version="3" changeset="59298150" timestamp="2018-05-26T17:17:38Z" user="guillemmal" uid="3036252" lat="-31.5160311" lon="-68.7154170"/>
+ <node id="4334952565" visible="true" version="3" changeset="59298150" timestamp="2018-05-26T17:17:38Z" user="guillemmal" uid="3036252" lat="-31.5161683" lon="-68.7152426"/>
+ <node id="5417501953" visible="true" version="2" changeset="59298150" timestamp="2018-05-26T17:17:38Z" user="guillemmal" uid="3036252" lat="-31.5163606" lon="-68.7150434"/>
+ <node id="5644272855" visible="true" version="1" changeset="59298150" timestamp="2018-05-26T17:17:34Z" user="guillemmal" uid="3036252" lat="-31.5165242" lon="-68.7149201"/>
+ <node id="5929615789" visible="true" version="1" changeset="62923629" timestamp="2018-09-25T18:38:35Z" user="serock" uid="1810448" lat="-31.5157697" lon="-68.7158534"/>
+ <way id="435591365" visible="true" version="18" changeset="97554475" timestamp="2021-01-15T11:04:21Z" user="pertile" uid="114642">
+  <nd ref="5929615789"/>
+  <nd ref="4334952563"/>
+  <nd ref="4334952564"/>
+  <nd ref="4334952565"/>
+  <nd ref="5417501953"/>
+  <nd ref="5644272855"/>
+  <nd ref="4334952509"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="1"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="Las Moras"/>
+  <tag k="official_name" v="Fray Justo Santa María de Oro"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="RP38"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

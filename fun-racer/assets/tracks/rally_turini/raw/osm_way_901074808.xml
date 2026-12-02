@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308715 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="5389760944" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:42Z" user="FERINA365" uid="2496484" lat="43.9895289" lon="7.3282539"/>
+ <node id="5389760945" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:42Z" user="FERINA365" uid="2496484" lat="43.9896165" lon="7.3282898"/>
+ <node id="5389760946" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:42Z" user="FERINA365" uid="2496484" lat="43.9896523" lon="7.3283095"/>
+ <node id="5389760947" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:42Z" user="FERINA365" uid="2496484" lat="43.9896849" lon="7.3283304"/>
+ <node id="5389760948" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:42Z" user="FERINA365" uid="2496484" lat="43.9897132" lon="7.3283513"/>
+ <node id="5389760949" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:42Z" user="FERINA365" uid="2496484" lat="43.9897399" lon="7.3283721"/>
+ <node id="5389760950" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:42Z" user="FERINA365" uid="2496484" lat="43.9897683" lon="7.3283895"/>
+ <node id="5389760951" visible="true" version="2" changeset="157805744" timestamp="2024-10-12T17:06:11Z" user="sergio7826" uid="411998" lat="43.9898172" lon="7.3284175"/>
+ <way id="901074808" visible="true" version="2" changeset="190586116" timestamp="2026-10-16T05:03:58Z" user="Snusmumriken" uid="76269">
+  <nd ref="5389760944"/>
+  <nd ref="5389760945"/>
+  <nd ref="5389760946"/>
+  <nd ref="5389760947"/>
+  <nd ref="5389760948"/>
+  <nd ref="5389760949"/>
+  <nd ref="5389760950"/>
+  <nd ref="5389760951"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="Avenue Félix Tahon"/>
+  <tag k="ref" v="M 70"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2337455 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="616065904" visible="true" version="8" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075" lat="45.3766897" lon="14.5261130"/>
+ <node id="1156639331" visible="true" version="5" changeset="116255247" timestamp="2022-01-17T13:40:16Z" user="Laci" uid="134881" lat="45.3774598" lon="14.5258127"/>
+ <node id="3373974413" visible="true" version="4" changeset="116255247" timestamp="2022-01-17T13:40:16Z" user="Laci" uid="134881" lat="45.3774007" lon="14.5259464"/>
+ <node id="3373974415" visible="true" version="4" changeset="116255247" timestamp="2022-01-17T13:40:16Z" user="Laci" uid="134881" lat="45.3772623" lon="14.5260820"/>
+ <node id="6354606416" visible="true" version="3" changeset="116255247" timestamp="2022-01-17T13:40:16Z" user="Laci" uid="134881" lat="45.3773340" lon="14.5260272"/>
+ <node id="6354606417" visible="true" version="3" changeset="116255247" timestamp="2022-01-17T13:40:16Z" user="Laci" uid="134881" lat="45.3771874" lon="14.5261237"/>
+ <node id="6354606418" visible="true" version="4" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075" lat="45.3768779" lon="14.5262108"/>
+ <node id="6354606419" visible="true" version="3" changeset="116255247" timestamp="2022-01-17T13:40:16Z" user="Laci" uid="134881" lat="45.3770946" lon="14.5261610"/>
+ <node id="6354606431" visible="true" version="5" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075" lat="45.3767961" lon="14.5261942"/>
+ <node id="6354606432" visible="true" version="5" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075" lat="45.3767534" lon="14.5261727"/>
+ <node id="13413474308" visible="true" version="2" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075" lat="45.3767173" lon="14.5261409"/>
+ <node id="13413474309" visible="true" version="1" changeset="176533491" timestamp="2025-12-28T15:05:37Z" user="pehar_11" uid="20805213" lat="45.3768413" lon="14.5262100"/>
+ <node id="13775833280" visible="true" version="1" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075" lat="45.3769140" lon="14.5262081"/>
+ <way id="330437506" visible="true" version="9" changeset="181994493" timestamp="2026-04-29T15:13:08Z" user="Badojo" uid="8189075">
+  <nd ref="616065904"/>
+  <nd ref="13413474308"/>
+  <nd ref="6354606432"/>
+  <nd ref="6354606431"/>
+  <nd ref="13413474309"/>
+  <nd ref="6354606418"/>
+  <nd ref="13775833280"/>
+  <nd ref="6354606419"/>
+  <nd ref="6354606417"/>
+  <nd ref="3373974415"/>
+  <nd ref="6354606416"/>
+  <nd ref="3373974413"/>
+  <nd ref="1156639331"/>
+  <tag k="cycleway:right" v="no"/>
+  <tag k="destination" v="Rijeka;Automotodrom"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="1"/>
+  <tag k="lit" v="no"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="D3"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

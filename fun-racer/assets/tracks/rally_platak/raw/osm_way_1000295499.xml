@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2349373 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3098804789" visible="true" version="2" changeset="190959875" timestamp="2026-10-24T08:36:18Z" user="jopee56" uid="24691135" lat="45.3847491" lon="14.5191626"/>
+ <node id="9233260450" visible="true" version="3" changeset="190959875" timestamp="2026-10-24T08:36:18Z" user="jopee56" uid="24691135" lat="45.3847421" lon="14.5190246"/>
+ <node id="9233260451" visible="true" version="3" changeset="190959875" timestamp="2026-10-24T08:36:18Z" user="jopee56" uid="24691135" lat="45.3847341" lon="14.5188769"/>
+ <way id="1000295499" visible="true" version="1" changeset="113484191" timestamp="2021-11-07T15:18:22Z" user="delboy13" uid="12392077">
+  <nd ref="3098804789"/>
+  <nd ref="9233260450"/>
+  <nd ref="9233260451"/>
+  <tag k="highway" v="track"/>
+ </way>
+</osm>

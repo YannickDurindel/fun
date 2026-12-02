@@ -1,0 +1,28 @@
+# Point-to-point route for event rly_monte_carlo: Col de Turini. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "rally_turini"
+series = "circuit"
+name = "Alpes-Maritimes and Hautes-Alpes"
+grand_prix = "Winter rally · Monte Carlo"
+country = "Monaco"
+country_code = "MC"
+city = "Monte Carlo"
+length_m = 10009
+
+[osm]
+open = true
+ways = [71127566, 1428679502, 69121982, 69121980, 167902213, 231419471, 231419472, 237011919, 863112128, 237011920, 558807566, 573446751, 166817409, 558807590, 901074808, 558807591, 558807592, 558807587, 558807601, 558807602, 226897247, 604601237, 355771192, 1375101056, 558631798, 558631802, 1025953678, 1037821107, 1037821106, 1025953679, 133758658, 1375101057, 1035843568]
+from = 846949337
+to = 1472202445
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

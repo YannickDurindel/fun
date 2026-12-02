@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308690 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="271398036" visible="true" version="9" changeset="37407681" timestamp="2016-02-24T09:10:12Z" user="ocotillo" uid="78871" lat="28.0491884" lon="-15.5759804"/>
+ <node id="271398039" visible="true" version="9" changeset="30044357" timestamp="2015-04-07T16:53:19Z" user="hofoen" uid="52797" lat="28.0490755" lon="-15.5749071"/>
+ <node id="529547164" visible="true" version="5" changeset="107047946" timestamp="2021-06-27T18:54:25Z" user="LateNightTone" uid="4003485" lat="28.0492182" lon="-15.5763930"/>
+ <node id="529547168" visible="true" version="4" changeset="107047946" timestamp="2021-06-27T18:54:25Z" user="LateNightTone" uid="4003485" lat="28.0491517" lon="-15.5756255"/>
+ <node id="4023236091" visible="true" version="1" changeset="37407681" timestamp="2016-02-24T09:09:55Z" user="ocotillo" uid="78871" lat="28.0491588" lon="-15.5756946">
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="8870238197" visible="true" version="2" changeset="144563471" timestamp="2023-11-28T20:06:40Z" user="yopaseopor" uid="500572" lat="28.0491457" lon="-15.5755692">
+  <tag k="direction" v="backward"/>
+  <tag k="highway" v="give_way"/>
+  <tag k="traffic_sign" v="ES:R1"/>
+ </node>
+ <node id="12487542811" visible="true" version="1" changeset="161189806" timestamp="2025-01-10T02:24:45Z" user="Mikel Ortega" uid="151106" lat="28.0490908" lon="-15.5750517">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <way id="136788931" visible="true" version="10" changeset="167151007" timestamp="2025-06-03T20:01:58Z" user="itamas80" uid="1719518">
+  <nd ref="529547164"/>
+  <nd ref="271398036"/>
+  <nd ref="4023236091"/>
+  <nd ref="529547168"/>
+  <nd ref="8870238197"/>
+  <nd ref="12487542811"/>
+  <nd ref="271398039"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="Calle Perojo"/>
+  <tag k="ref" v="GC-21"/>
+  <tag k="source" v="GRAFCAN OrtoExpress Urbana 2009"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

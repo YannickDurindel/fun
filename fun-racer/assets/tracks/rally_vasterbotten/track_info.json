@@ -1,0 +1,15 @@
+{
+  "id": "rally_vasterbotten",
+  "name": "Västerbotten forests",
+  "grand_prix": "Snow rally · Umeå",
+  "country": "Sweden",
+  "country_code": "SE",
+  "city": "Umeå",
+  "length_m": 8013,
+  "turns": 16,
+  "scene": "res://scenes/tracks/rally_vasterbotten.tscn",
+  "track_json": "res://assets/tracks/rally_vasterbotten/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

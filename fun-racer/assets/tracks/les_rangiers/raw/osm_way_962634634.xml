@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328230 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="8904604680" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3655344" lon="7.1673714"/>
+ <node id="8904604684" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3656151" lon="7.1675525"/>
+ <node id="8904604685" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3657071" lon="7.1675721"/>
+ <node id="8904604686" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3657841" lon="7.1678519"/>
+ <node id="8904604688" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3655659" lon="7.1674681"/>
+ <node id="8904604696" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493" lat="47.3655863" lon="7.1675032"/>
+ <way id="962634634" visible="true" version="1" changeset="107643271" timestamp="2021-07-08T14:28:41Z" user="Vison_véloce" uid="12822493">
+  <nd ref="8904604680"/>
+  <nd ref="8904604688"/>
+  <nd ref="8904604696"/>
+  <nd ref="8904604684"/>
+  <nd ref="8904604685"/>
+  <nd ref="8904604686"/>
+  <tag k="highway" v="service"/>
+  <tag k="service" v="driveway"/>
+ </way>
+</osm>

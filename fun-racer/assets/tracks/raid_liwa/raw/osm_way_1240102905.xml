@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2331008 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="11521383773" visible="true" version="1" changeset="146315119" timestamp="2024-01-16T09:23:57Z" user="Aya Samir" uid="15567285" lat="23.0495536" lon="53.7700094"/>
+ <node id="11521383774" visible="true" version="1" changeset="146315119" timestamp="2024-01-16T09:23:57Z" user="Aya Samir" uid="15567285" lat="23.0495228" lon="53.7700289"/>
+ <node id="11521383775" visible="true" version="1" changeset="146315119" timestamp="2024-01-16T09:23:57Z" user="Aya Samir" uid="15567285" lat="23.0495012" lon="53.7700483"/>
+ <node id="11521383980" visible="true" version="1" changeset="146315119" timestamp="2024-01-16T09:23:57Z" user="Aya Samir" uid="15567285" lat="23.0502119" lon="53.7697410"/>
+ <node id="11521383982" visible="true" version="1" changeset="146315119" timestamp="2024-01-16T09:23:57Z" user="Aya Samir" uid="15567285" lat="23.0503369" lon="53.7697305"/>
+ <node id="11521383983" visible="true" version="1" changeset="146315119" timestamp="2024-01-16T09:23:57Z" user="Aya Samir" uid="15567285" lat="23.0502532" lon="53.7697329"/>
+ <node id="11521383984" visible="true" version="1" changeset="146315119" timestamp="2024-01-16T09:23:57Z" user="Aya Samir" uid="15567285" lat="23.0503785" lon="53.7697360"/>
+ <node id="11521383985" visible="true" version="1" changeset="146315119" timestamp="2024-01-16T09:23:57Z" user="Aya Samir" uid="15567285" lat="23.0502950" lon="53.7697294"/>
+ <node id="11521383986" visible="true" version="1" changeset="146315119" timestamp="2024-01-16T09:23:57Z" user="Aya Samir" uid="15567285" lat="23.0501716" lon="53.7697521"/>
+ <node id="11521383987" visible="true" version="1" changeset="146315119" timestamp="2024-01-16T09:23:57Z" user="Aya Samir" uid="15567285" lat="23.0495863" lon="53.7699947"/>
+ <node id="11521383988" visible="true" version="1" changeset="146315119" timestamp="2024-01-16T09:23:57Z" user="Aya Samir" uid="15567285" lat="23.0494656" lon="53.7700895"/>
+ <node id="11521384038" visible="true" version="3" changeset="146362378" timestamp="2024-01-17T12:38:45Z" user="Aya Samir" uid="15567285" lat="23.0505245" lon="53.7697594"/>
+ <way id="1240102905" visible="true" version="1" changeset="146315119" timestamp="2024-01-16T09:23:58Z" user="Aya Samir" uid="15567285">
+  <nd ref="11521383988"/>
+  <nd ref="11521383775"/>
+  <nd ref="11521383774"/>
+  <nd ref="11521383773"/>
+  <nd ref="11521383987"/>
+  <nd ref="11521383986"/>
+  <nd ref="11521383980"/>
+  <nd ref="11521383983"/>
+  <nd ref="11521383985"/>
+  <nd ref="11521383982"/>
+  <nd ref="11521383984"/>
+  <nd ref="11521384038"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+</osm>

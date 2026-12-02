@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308693 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="5388015937" visible="true" version="4" changeset="164568249" timestamp="2025-04-05T20:58:59Z" user="Lulucmy" uid="2936082" lat="43.9905061" lon="7.3317044">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="5389761213" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:47Z" user="FERINA365" uid="2496484" lat="43.9906737" lon="7.3311807"/>
+ <way id="558807602" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:52Z" user="FERINA365" uid="2496484">
+  <nd ref="5389761213"/>
+  <nd ref="5388015937"/>
+  <tag k="highway" v="service"/>
+  <tag k="name" v="Ancien Chemin de la Bollène"/>
+  <tag k="service" v="alley"/>
+ </way>
+</osm>

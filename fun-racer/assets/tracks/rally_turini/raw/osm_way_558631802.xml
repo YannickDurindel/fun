@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308690 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1472202380" visible="true" version="2" changeset="56069598" timestamp="2018-02-04T23:31:11Z" user="FERINA365" uid="2496484" lat="43.9842308" lon="7.3411169"/>
+ <node id="5388017268" visible="true" version="1" changeset="56069598" timestamp="2018-02-04T23:31:05Z" user="FERINA365" uid="2496484" lat="43.9847379" lon="7.3406749"/>
+ <way id="558631802" visible="true" version="2" changeset="164568249" timestamp="2025-04-05T20:58:59Z" user="Lulucmy" uid="2936082">
+  <nd ref="5388017268"/>
+  <nd ref="1472202380"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="layer" v="-1"/>
+  <tag k="lit" v="no"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="Route du Monte-Carlo"/>
+  <tag k="ref" v="M 70"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+</osm>

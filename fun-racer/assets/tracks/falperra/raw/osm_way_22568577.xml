@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308715 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="245548973" visible="true" version="7" changeset="154510101" timestamp="2024-07-28T08:46:58Z" user="Xengineer" uid="9258750" lat="41.5411053" lon="-8.4067931">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="kerb" v="lowered"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="245548974" visible="true" version="5" changeset="50105204" timestamp="2017-07-07T10:44:50Z" user="apires" uid="11117" lat="41.5411809" lon="-8.4065774"/>
+ <node id="245549384" visible="true" version="3" changeset="10401135" timestamp="2012-01-15T19:25:28Z" user="apires" uid="11117" lat="41.5409805" lon="-8.4070591"/>
+ <node id="4905595273" visible="true" version="2" changeset="50105204" timestamp="2017-07-07T10:44:50Z" user="apires" uid="11117" lat="41.5411585" lon="-8.4066516"/>
+ <way id="22568577" visible="true" version="13" changeset="185647699" timestamp="2026-07-13T11:29:17Z" user="wermworm" uid="3723188">
+  <nd ref="245549384"/>
+  <nd ref="245548973"/>
+  <nd ref="4905595273"/>
+  <nd ref="245548974"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="name" v="Avenida Robert Smith"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

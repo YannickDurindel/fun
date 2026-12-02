@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2199546 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="75697075" visible="true" version="26" changeset="140848972" timestamp="2023-09-05T12:44:08Z" user="CCCGGG" uid="6098724" lat="46.0804008" lon="11.0883994"/>
+ <node id="827411214" visible="true" version="4" changeset="140848972" timestamp="2023-09-05T12:44:08Z" user="CCCGGG" uid="6098724" lat="46.0805341" lon="11.0881669"/>
+ <node id="11169552924" visible="true" version="2" changeset="140877039" timestamp="2023-09-06T05:32:29Z" user="CCCGGG" uid="6098724" lat="46.0804833" lon="11.0882853"/>
+ <node id="11171115982" visible="true" version="1" changeset="140877039" timestamp="2023-09-06T05:32:29Z" user="CCCGGG" uid="6098724" lat="46.0805145" lon="11.0882231"/>
+ <node id="11171115983" visible="true" version="1" changeset="140877039" timestamp="2023-09-06T05:32:29Z" user="CCCGGG" uid="6098724" lat="46.0804502" lon="11.0883373"/>
+ <way id="68899261" visible="true" version="9" changeset="141219984" timestamp="2023-09-13T16:40:33Z" user="CCCGGG" uid="6098724">
+  <nd ref="75697075"/>
+  <nd ref="11171115983"/>
+  <nd ref="11169552924"/>
+  <nd ref="11171115982"/>
+  <nd ref="827411214"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="2"/>
+  <tag k="layer" v="1"/>
+  <tag k="lit" v="no"/>
+  <tag k="maxspeed" v="70"/>
+  <tag k="name" v="Strada Gardesana di Trento"/>
+  <tag k="nat_ref" v="SS45bis"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="SS45bis"/>
+  <tag k="source:maxspeed" v="sign"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

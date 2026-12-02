@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2311829 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="268926180" visible="true" version="6" changeset="8744092" timestamp="2011-07-17T01:53:53Z" user="pikappa79" uid="330007" lat="46.0717455" lon="11.0585242"/>
+ <node id="1363980753" visible="true" version="1" changeset="8744092" timestamp="2011-07-17T01:50:36Z" user="pikappa79" uid="330007" lat="46.0720137" lon="11.0585444"/>
+ <way id="121967970" visible="true" version="3" changeset="139926850" timestamp="2023-08-15T17:34:54Z" user="lucadelu" uid="13591">
+  <nd ref="1363980753"/>
+  <nd ref="268926180"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="name" v="Strada di Spinéda"/>
+  <tag k="ref" v="SP85dir"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

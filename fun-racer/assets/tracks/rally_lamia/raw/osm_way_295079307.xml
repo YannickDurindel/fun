@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342995 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2180415237" visible="true" version="4" changeset="106504659" timestamp="2021-06-17T06:03:04Z" user="LaMariscal" uid="10811204" lat="38.8284805" lon="22.4309345"/>
+ <node id="2987502987" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:08Z" user="makmar" uid="411246" lat="38.8301278" lon="22.4296035"/>
+ <node id="2987503020" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:08Z" user="makmar" uid="411246" lat="38.8323718" lon="22.4278011"/>
+ <node id="2987503135" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:08Z" user="makmar" uid="411246" lat="38.8342021" lon="22.4298235"/>
+ <node id="2987503145" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:09Z" user="makmar" uid="411246" lat="38.8329778" lon="22.4273827"/>
+ <node id="2987503152" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:09Z" user="makmar" uid="411246" lat="38.8344529" lon="22.4297537"/>
+ <node id="2987503153" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:09Z" user="makmar" uid="411246" lat="38.8330154" lon="22.4274363"/>
+ <node id="2987503155" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:09Z" user="makmar" uid="411246" lat="38.8290914" lon="22.4304404"/>
+ <node id="2987503159" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:09Z" user="makmar" uid="411246" lat="38.8341436" lon="22.4298074"/>
+ <node id="2987503160" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:09Z" user="makmar" uid="411246" lat="38.8327981" lon="22.4274363"/>
+ <node id="2987503170" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:09Z" user="makmar" uid="411246" lat="38.8339180" lon="22.4295392"/>
+ <node id="2987503212" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:10Z" user="makmar" uid="411246" lat="38.8336297" lon="22.4289759"/>
+ <node id="2987503240" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:10Z" user="makmar" uid="411246" lat="38.8331031" lon="22.4276455"/>
+ <node id="2987503241" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:10Z" user="makmar" uid="411246" lat="38.8328817" lon="22.4273773"/>
+ <node id="2987503259" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:11Z" user="makmar" uid="411246" lat="38.8312018" lon="22.4287291"/>
+ <node id="2987503265" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:11Z" user="makmar" uid="411246" lat="38.8340308" lon="22.4296143"/>
+ <node id="2987503289" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:12Z" user="makmar" uid="411246" lat="38.8340684" lon="22.4296733"/>
+ <node id="2987503292" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:12Z" user="makmar" uid="411246" lat="38.8338469" lon="22.4294426"/>
+ <node id="2987503315" visible="true" version="1" changeset="24439389" timestamp="2014-07-30T11:24:12Z" user="makmar" uid="411246" lat="38.8288580" lon="22.4306317"/>
+ <node id="2988205957" visible="true" version="1" changeset="24448782" timestamp="2014-07-30T18:32:06Z" user="makmar" uid="411246" lat="38.8334309" lon="22.4284736"/>
+ <way id="295079307" visible="true" version="6" changeset="106505917" timestamp="2021-06-17T06:21:48Z" user="LaMariscal" uid="10811204">
+  <nd ref="2180415237"/>
+  <nd ref="2987503315"/>
+  <nd ref="2987503155"/>
+  <nd ref="2987502987"/>
+  <nd ref="2987503259"/>
+  <nd ref="2987503020"/>
+  <nd ref="2987503160"/>
+  <nd ref="2987503241"/>
+  <nd ref="2987503145"/>
+  <nd ref="2987503153"/>
+  <nd ref="2987503240"/>
+  <nd ref="2988205957"/>
+  <nd ref="2987503212"/>
+  <nd ref="2987503292"/>
+  <nd ref="2987503170"/>
+  <nd ref="2987503265"/>
+  <nd ref="2987503289"/>
+  <nd ref="2987503159"/>
+  <nd ref="2987503135"/>
+  <nd ref="2987503152"/>
+  <tag k="highway" v="track"/>
+ </way>
+</osm>

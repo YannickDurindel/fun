@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2275179 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="302366215" visible="true" version="4" changeset="130922249" timestamp="2023-01-05T20:03:53Z" user="farm_and_field" uid="13720281" lat="52.1913630" lon="8.1911966"/>
+ <node id="302366226" visible="true" version="4" changeset="130922249" timestamp="2023-01-05T20:03:53Z" user="farm_and_field" uid="13720281" lat="52.1914626" lon="8.1929331"/>
+ <node id="674128224" visible="true" version="4" changeset="142200855" timestamp="2023-10-05T17:57:56Z" user="DonPasquale" uid="40706" lat="52.1911063" lon="8.1903242"/>
+ <node id="2807625775" visible="true" version="3" changeset="130922249" timestamp="2023-01-05T20:03:53Z" user="farm_and_field" uid="13720281" lat="52.1912125" lon="8.1906792"/>
+ <node id="2807633338" visible="true" version="2" changeset="130922249" timestamp="2023-01-05T20:03:53Z" user="farm_and_field" uid="13720281" lat="52.1914015" lon="8.1913749"/>
+ <node id="3789691578" visible="true" version="2" changeset="130922249" timestamp="2023-01-05T20:03:53Z" user="farm_and_field" uid="13720281" lat="52.1914404" lon="8.1917424"/>
+ <node id="3789691580" visible="true" version="2" changeset="130922249" timestamp="2023-01-05T20:03:53Z" user="farm_and_field" uid="13720281" lat="52.1914334" lon="8.1923333"/>
+ <node id="3789691581" visible="true" version="2" changeset="130922249" timestamp="2023-01-05T20:03:53Z" user="farm_and_field" uid="13720281" lat="52.1914323" lon="8.1925602"/>
+ <node id="3789691585" visible="true" version="2" changeset="130922249" timestamp="2023-01-05T20:03:53Z" user="farm_and_field" uid="13720281" lat="52.1915235" lon="8.1931610"/>
+ <node id="10309434725" visible="true" version="1" changeset="130922249" timestamp="2023-01-05T20:03:53Z" user="farm_and_field" uid="13720281" lat="52.1913207" lon="8.1910419"/>
+ <node id="10309434726" visible="true" version="1" changeset="130922249" timestamp="2023-01-05T20:03:53Z" user="farm_and_field" uid="13720281" lat="52.1914298" lon="8.1915558"/>
+ <node id="10309434727" visible="true" version="1" changeset="130922249" timestamp="2023-01-05T20:03:53Z" user="farm_and_field" uid="13720281" lat="52.1914398" lon="8.1920360"/>
+ <node id="10309434728" visible="true" version="1" changeset="130922249" timestamp="2023-01-05T20:03:53Z" user="farm_and_field" uid="13720281" lat="52.1914432" lon="8.1927372"/>
+ <node id="10309434729" visible="true" version="1" changeset="130922249" timestamp="2023-01-05T20:03:53Z" user="farm_and_field" uid="13720281" lat="52.1914871" lon="8.1930445"/>
+ <way id="27544437" visible="true" version="11" changeset="130922249" timestamp="2023-01-05T20:03:53Z" user="farm_and_field" uid="13720281">
+  <nd ref="674128224"/>
+  <nd ref="2807625775"/>
+  <nd ref="10309434725"/>
+  <nd ref="302366215"/>
+  <nd ref="2807633338"/>
+  <nd ref="10309434726"/>
+  <nd ref="3789691578"/>
+  <nd ref="10309434727"/>
+  <nd ref="3789691580"/>
+  <nd ref="3789691581"/>
+  <nd ref="10309434728"/>
+  <nd ref="302366226"/>
+  <nd ref="10309434729"/>
+  <nd ref="3789691585"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="Holter Straße"/>
+  <tag k="ref" v="K 330"/>
+ </way>
+</osm>

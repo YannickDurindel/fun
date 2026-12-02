@@ -1,0 +1,31 @@
+# Point-to-point hill climb for event hc_bondone (lib/route.py). The roads and both ends were
+# found as the shortest road path between estimated places: unverified.
+
+id = "trento_bondone"
+series = "circuit"
+name = "Trento-Bondone"
+grand_prix = "Hill climb · Trento"
+country = "Italy"
+country_code = "IT"
+city = "Trento"
+length_m = 17300
+
+[osm]
+open = true
+ways = [925280377, 30003898, 68899261, 68899258, 229059974, 28879117, 121967951, 25721937, 229060005, 29466758, 25722366, 25722356, 1064844936, 37747579, 229059978, 1352527582, 121967969, 121967970, 531715350, 531715347, 121967977, 121967991, 1396577668, 1158713680, 1246012555, 1246012556, 121967958, 122079320, 77939208, 25722477, 25501492, 122079329, 25501501, 122079316, 122079331]
+from = 330302398
+to = 441146690
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+
+
+
+[layout]
+plan_sigma_m = 3.0
+
+[road]
+base_width = 6.0
+grid_width = 6.0

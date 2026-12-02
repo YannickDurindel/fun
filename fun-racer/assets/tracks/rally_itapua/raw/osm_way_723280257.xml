@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342998 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3455663289" visible="true" version="1" changeset="30214745" timestamp="2015-04-14T15:03:04Z" user="user_16881" uid="16881" lat="-27.1092182" lon="-55.8371973"/>
+ <node id="3455664714" visible="true" version="1" changeset="30214745" timestamp="2015-04-14T15:03:05Z" user="user_16881" uid="16881" lat="-27.1060953" lon="-55.8406306"/>
+ <node id="3455665011" visible="true" version="1" changeset="30214745" timestamp="2015-04-14T15:03:11Z" user="user_16881" uid="16881" lat="-27.1109850" lon="-55.8353198"/>
+ <node id="3455665018" visible="true" version="1" changeset="30214745" timestamp="2015-04-14T15:03:11Z" user="user_16881" uid="16881" lat="-27.1068880" lon="-55.8398581"/>
+ <node id="5147838609" visible="true" version="1" changeset="52627865" timestamp="2017-10-04T14:56:24Z" user="Mirasolera" uid="3512468" lat="-27.1137818" lon="-55.8321797"/>
+ <node id="5147838610" visible="true" version="1" changeset="52627865" timestamp="2017-10-04T14:56:24Z" user="Mirasolera" uid="3512468" lat="-27.1169609" lon="-55.8285995"/>
+ <node id="5147838611" visible="true" version="1" changeset="52627865" timestamp="2017-10-04T14:56:24Z" user="Mirasolera" uid="3512468" lat="-27.1197110" lon="-55.8255528"/>
+ <node id="5518024825" visible="true" version="1" changeset="57682418" timestamp="2018-03-31T08:38:09Z" user="Mirasolera" uid="3512468" lat="-27.1192873" lon="-55.8260222"/>
+ <way id="723280257" visible="true" version="2" changeset="83731879" timestamp="2020-04-18T05:26:23Z" user="Editor Guaraní" uid="9304393">
+  <nd ref="5147838611"/>
+  <nd ref="5518024825"/>
+  <nd ref="5147838610"/>
+  <nd ref="5147838609"/>
+  <nd ref="3455665011"/>
+  <nd ref="3455663289"/>
+  <nd ref="3455665018"/>
+  <nd ref="3455664714"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="no"/>
+  <tag k="surface" v="unpaved"/>
+  <tag k="tracktype" v="grade3"/>
+ </way>
+</osm>

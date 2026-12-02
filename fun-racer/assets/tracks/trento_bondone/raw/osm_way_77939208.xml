@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2302079 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="280485078" visible="true" version="2" changeset="8753375" timestamp="2011-07-17T22:44:37Z" user="pikappa79" uid="330007" lat="46.0571292" lon="11.0759966"/>
+ <node id="916009543" visible="true" version="1" changeset="5807334" timestamp="2010-09-17T21:05:59Z" user="plexi32" uid="45952" lat="46.0567997" lon="11.0760789"/>
+ <node id="916009640" visible="true" version="2" changeset="8753375" timestamp="2011-07-17T22:44:40Z" user="pikappa79" uid="330007" lat="46.0565672" lon="11.0760959"/>
+ <node id="916009715" visible="true" version="2" changeset="8753375" timestamp="2011-07-17T22:44:40Z" user="pikappa79" uid="330007" lat="46.0570362" lon="11.0760329"/>
+ <node id="916009883" visible="true" version="2" changeset="8753375" timestamp="2011-07-17T22:44:40Z" user="pikappa79" uid="330007" lat="46.0565102" lon="11.0762084"/>
+ <way id="77939208" visible="true" version="3" changeset="145830176" timestamp="2024-01-03T09:25:02Z" user="paganella31" uid="3277757">
+  <nd ref="916009883"/>
+  <nd ref="916009640"/>
+  <nd ref="916009543"/>
+  <nd ref="916009715"/>
+  <nd ref="280485078"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="Via del Pra de la Fava"/>
+  <tag k="zone:maxspeed" v="IT:30"/>
+ </way>
+</osm>

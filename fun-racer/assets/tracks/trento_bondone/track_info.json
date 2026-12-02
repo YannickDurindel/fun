@@ -1,0 +1,15 @@
+{
+  "id": "trento_bondone",
+  "name": "Trento-Bondone",
+  "grand_prix": "Hill climb · Trento",
+  "country": "Italy",
+  "country_code": "IT",
+  "city": "Trento",
+  "length_m": 17043,
+  "turns": 148,
+  "scene": "res://scenes/tracks/trento_bondone.tscn",
+  "track_json": "res://assets/tracks/trento_bondone/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

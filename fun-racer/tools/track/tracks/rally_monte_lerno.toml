@@ -1,0 +1,28 @@
+# Point-to-point route for event rly_sardinia: Monte Lerno. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "rally_monte_lerno"
+series = "circuit"
+name = "Sardinian hills"
+grand_prix = "Gravel rally · Olbia"
+country = "Italy"
+country_code = "IT"
+city = "Olbia"
+length_m = 8003
+
+[osm]
+open = true
+ways = [563867277, 1346446501, 563867281, 563867283, 563867284, 563812043, 563812047, 99857962, 99857960, 505584067, 505584050]
+from = 5433339772
+to = 4952855480
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

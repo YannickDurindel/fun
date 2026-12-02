@@ -1,0 +1,15 @@
+{
+  "id": "raid_alentejo",
+  "name": "Alentejo",
+  "grand_prix": "Rally-raid · Portugal",
+  "country": "Portugal",
+  "country_code": "PT",
+  "city": "Grândola",
+  "length_m": 8107,
+  "turns": 7,
+  "scene": "res://scenes/tracks/raid_alentejo.tscn",
+  "track_json": "res://assets/tracks/raid_alentejo/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

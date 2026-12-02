@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328230 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1251308566" visible="true" version="5" changeset="143563637" timestamp="2023-11-03T08:50:37Z" user="Duracellpt" uid="9222739" lat="41.5404449" lon="-8.3981526"/>
+ <node id="1471205321" visible="true" version="13" changeset="176686840" timestamp="2025-12-31T21:26:13Z" user="zorothepirate" uid="21311424" lat="41.5404949" lon="-8.3985306">
+  <tag k="crossing:markings" v="yes"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+ </node>
+ <node id="9968183672" visible="true" version="5" changeset="176686840" timestamp="2025-12-31T21:26:13Z" user="zorothepirate" uid="21311424" lat="41.5404355" lon="-8.3983926">
+  <tag k="crossing" v="marked"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="kerb" v="no"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="13008964822" visible="true" version="2" changeset="176686840" timestamp="2025-12-31T21:26:13Z" user="zorothepirate" uid="21311424" lat="41.5404527" lon="-8.3984601">
+  <tag k="highway" v="give_way"/>
+ </node>
+ <node id="13422149679" visible="true" version="1" changeset="176686840" timestamp="2025-12-31T21:26:13Z" user="zorothepirate" uid="21311424" lat="41.5405110" lon="-8.3985978"/>
+ <way id="145800620" visible="true" version="12" changeset="176686840" timestamp="2025-12-31T21:26:13Z" user="zorothepirate" uid="21311424">
+  <nd ref="1251308566"/>
+  <nd ref="9968183672"/>
+  <nd ref="13008964822"/>
+  <nd ref="1471205321"/>
+  <nd ref="13422149679"/>
+  <tag k="highway" v="residential"/>
+  <tag k="lanes" v="1"/>
+  <tag k="name" v="Rua de Bretas"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk" v="right"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

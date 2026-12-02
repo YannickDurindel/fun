@@ -1,0 +1,35 @@
+{
+ "frame": "Godot metres: x=east, y=up (relative to finish line), z=-north; origin at finish line",
+ "origin_latlon": [
+  24.1548481,
+  38.1700267
+ ],
+ "origin_elevation_m": 25.81,
+ "plan_scale": 1.0,
+ "near": {
+  "file": "terrain_height.bin",
+  "dist_file": "terrain_dist.bin",
+  "x0": -600.0,
+  "z0": -6200.0,
+  "step": 10.0,
+  "nx": 881,
+  "nz": 681
+ },
+ "far": {
+  "file": "terrain_far.bin",
+  "x0": -4600.0,
+  "z0": -11200.0,
+  "step": 200.0,
+  "nx": 85,
+  "nz": 85
+ },
+ "corridor": {
+  "clearance": 0.3,
+  "verge_slope": 0.0,
+  "verge": 30.0,
+  "flat_margin": 21.0,
+  "blend": 40.0,
+  "road_profile": "road_profile.json"
+ },
+ "attribution": "Elevation: Terrain Tiles (Mapzen / AWS Open Data; SRTM, EU-DEM, 3DEP and other sources)."
+}

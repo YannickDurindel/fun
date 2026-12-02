@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2346184 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="603137936" visible="true" version="3" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3709553" lon="40.2637238"/>
+ <node id="610489835" visible="true" version="2" changeset="7088420" timestamp="2011-01-25T21:35:52Z" user="t_woelk" uid="52754" lat="21.3698154" lon="40.2670745"/>
+ <node id="610490082" visible="true" version="3" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3706169" lon="40.2653779"/>
+ <node id="610490089" visible="true" version="1" changeset="3580812" timestamp="2010-01-09T19:12:18Z" user="t_woelk" uid="52754" lat="21.3699100" lon="40.2668400"/>
+ <node id="6504552797" visible="true" version="2" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3706848" lon="40.2651651"/>
+ <node id="10016375459" visible="true" version="1" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3707740" lon="40.2641525"/>
+ <node id="12554263077" visible="true" version="1" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3708378" lon="40.2638920"/>
+ <way id="48007302" visible="true" version="5" changeset="187834180" timestamp="2026-08-22T10:13:01Z" user="Nadeem Aljamly" uid="16580728">
+  <nd ref="603137936"/>
+  <nd ref="12554263077"/>
+  <nd ref="10016375459"/>
+  <nd ref="6504552797"/>
+  <nd ref="610490082"/>
+  <nd ref="610490089"/>
+  <nd ref="610489835"/>
+  <tag k="highway" v="trunk_link"/>
+  <tag k="lane_markings" v="yes"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+</osm>

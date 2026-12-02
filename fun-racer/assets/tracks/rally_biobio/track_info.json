@@ -1,0 +1,15 @@
+{
+  "id": "rally_biobio",
+  "name": "Biobío forests",
+  "grand_prix": "Gravel rally · Concepción",
+  "country": "Chile",
+  "country_code": "CL",
+  "city": "Concepción",
+  "length_m": 8029,
+  "turns": 31,
+  "scene": "res://scenes/tracks/rally_biobio.tscn",
+  "track_json": "res://assets/tracks/rally_biobio/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

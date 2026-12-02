@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2286038 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="267973018" visible="true" version="4" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0093288" lon="-15.5898270"/>
+ <node id="267973019" visible="true" version="5" changeset="38020157" timestamp="2016-03-23T13:19:10Z" user="ocotillo" uid="78871" lat="28.0094379" lon="-15.5894475"/>
+ <node id="267973020" visible="true" version="4" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0100960" lon="-15.5841337"/>
+ <node id="267973021" visible="true" version="5" changeset="38020157" timestamp="2016-03-23T13:19:10Z" user="ocotillo" uid="78871" lat="28.0103475" lon="-15.5843017"/>
+ <node id="267973022" visible="true" version="2" changeset="38020157" timestamp="2016-03-23T13:19:10Z" user="ocotillo" uid="78871" lat="28.0134742" lon="-15.5832960"/>
+ <node id="267973023" visible="true" version="4" changeset="38020157" timestamp="2016-03-23T13:19:10Z" user="ocotillo" uid="78871" lat="28.0150767" lon="-15.5836081"/>
+ <node id="267973024" visible="true" version="5" changeset="38020157" timestamp="2016-03-23T13:19:10Z" user="ocotillo" uid="78871" lat="28.0156816" lon="-15.5829761"/>
+ <node id="519027215" visible="true" version="5" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0092741" lon="-15.5864975"/>
+ <node id="519027222" visible="true" version="5" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0096258" lon="-15.5860489"/>
+ <node id="519027226" visible="true" version="4" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0098329" lon="-15.5852124"/>
+ <node id="519027230" visible="true" version="4" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0097195" lon="-15.5843752"/>
+ <node id="519027232" visible="true" version="3" changeset="38020157" timestamp="2016-03-23T13:19:11Z" user="ocotillo" uid="78871" lat="28.0118673" lon="-15.5852067"/>
+ <node id="519027236" visible="true" version="3" changeset="38020157" timestamp="2016-03-23T13:19:11Z" user="ocotillo" uid="78871" lat="28.0122391" lon="-15.5847400"/>
+ <node id="519027239" visible="true" version="4" changeset="38020157" timestamp="2016-03-23T13:19:11Z" user="ocotillo" uid="78871" lat="28.0129597" lon="-15.5834163"/>
+ <node id="519027242" visible="true" version="8" changeset="175726495" timestamp="2025-12-09T18:18:56Z" user="kapazao_import" uid="8770019" lat="28.0136138" lon="-15.5833420">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="519027245" visible="true" version="7" changeset="182078241" timestamp="2026-05-01T14:49:40Z" user="ibien" uid="1780387" lat="28.0163015" lon="-15.5827243">
+  <tag k="information" v="guidepost"/>
+  <tag k="name" v="Hoya de Galaz"/>
+  <tag k="tourism" v="information"/>
+ </node>
+ <node id="1089584680" visible="true" version="3" changeset="38020157" timestamp="2016-03-23T13:19:08Z" user="ocotillo" uid="78871" lat="28.0122769" lon="-15.5842219"/>
+ <node id="1089584684" visible="true" version="4" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0115423" lon="-15.5851120"/>
+ <node id="1089584689" visible="true" version="3" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0092449" lon="-15.5881695"/>
+ <node id="1089584690" visible="true" version="3" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0091303" lon="-15.5878346"/>
+ <node id="1089584693" visible="true" version="4" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0096958" lon="-15.5858163"/>
+ <node id="1089584696" visible="true" version="4" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0098587" lon="-15.5841721"/>
+ <node id="1970386850" visible="true" version="2" changeset="38020157" timestamp="2016-03-23T13:19:10Z" user="ocotillo" uid="78871" lat="28.0091511" lon="-15.5869085"/>
+ <node id="1970386852" visible="true" version="2" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0091630" lon="-15.5880032"/>
+ <node id="1970386861" visible="true" version="3" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0093885" lon="-15.5887721"/>
+ <node id="1970386862" visible="true" version="3" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0093688" lon="-15.5883457"/>
+ <node id="1970386863" visible="true" version="3" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0094620" lon="-15.5890648"/>
+ <node id="1970386879" visible="true" version="3" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0098142" lon="-15.5850268"/>
+ <node id="1970386905" visible="true" version="2" changeset="38020157" timestamp="2016-03-23T13:19:10Z" user="ocotillo" uid="78871" lat="28.0121544" lon="-15.5850098"/>
+ <node id="1970386907" visible="true" version="2" changeset="38020157" timestamp="2016-03-23T13:19:10Z" user="ocotillo" uid="78871" lat="28.0131302" lon="-15.5833089"/>
+ <node id="1970386909" visible="true" version="2" changeset="38020157" timestamp="2016-03-23T13:19:10Z" user="ocotillo" uid="78871" lat="28.0145534" lon="-15.5835244"/>
+ <node id="1970386910" visible="true" version="3" changeset="38020157" timestamp="2016-03-23T13:19:10Z" user="ocotillo" uid="78871" lat="28.0153949" lon="-15.5833585"/>
+ <node id="1970386912" visible="true" version="3" changeset="37542729" timestamp="2016-03-01T13:35:45Z" user="ocotillo" uid="78871" lat="28.0158692" lon="-15.5828802"/>
+ <node id="4075168290" visible="true" version="2" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719" lat="28.0091459" lon="-15.5874901"/>
+ <node id="4075168291" visible="true" version="2" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719" lat="28.0091821" lon="-15.5866910"/>
+ <node id="4075168293" visible="true" version="2" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719" lat="28.0094068" lon="-15.5884988"/>
+ <node id="4075168294" visible="true" version="2" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719" lat="28.0093997" lon="-15.5888374"/>
+ <node id="4075168295" visible="true" version="2" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719" lat="28.0095164" lon="-15.5862314"/>
+ <node id="4075168296" visible="true" version="2" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719" lat="28.0097044" lon="-15.5847089"/>
+ <node id="4075168297" visible="true" version="2" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719" lat="28.0096887" lon="-15.5844841"/>
+ <node id="4075168298" visible="true" version="2" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719" lat="28.0099662" lon="-15.5841174"/>
+ <node id="4075168316" visible="true" version="1" changeset="38020157" timestamp="2016-03-23T13:19:03Z" user="ocotillo" uid="78871" lat="28.0112030" lon="-15.5848601"/>
+ <node id="4075168330" visible="true" version="2" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719" lat="28.0117147" lon="-15.5851896"/>
+ <node id="4075168333" visible="true" version="1" changeset="38020157" timestamp="2016-03-23T13:19:03Z" user="ocotillo" uid="78871" lat="28.0119616" lon="-15.5851769"/>
+ <node id="4075168335" visible="true" version="1" changeset="38020157" timestamp="2016-03-23T13:19:03Z" user="ocotillo" uid="78871" lat="28.0120735" lon="-15.5851060"/>
+ <node id="4075168338" visible="true" version="1" changeset="38020157" timestamp="2016-03-23T13:19:03Z" user="ocotillo" uid="78871" lat="28.0122145" lon="-15.5848956"/>
+ <node id="4075168340" visible="true" version="1" changeset="38020157" timestamp="2016-03-23T13:19:03Z" user="ocotillo" uid="78871" lat="28.0122413" lon="-15.5843683"/>
+ <node id="4075168347" visible="true" version="1" changeset="38020157" timestamp="2016-03-23T13:19:03Z" user="ocotillo" uid="78871" lat="28.0124561" lon="-15.5839171"/>
+ <node id="4075168349" visible="true" version="2" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719" lat="28.0126031" lon="-15.5837262"/>
+ <node id="4075168355" visible="true" version="1" changeset="38020157" timestamp="2016-03-23T13:19:03Z" user="ocotillo" uid="78871" lat="28.0132953" lon="-15.5832657"/>
+ <node id="4075168358" visible="true" version="4" changeset="173784116" timestamp="2025-10-26T08:57:11Z" user="kapazao_import" uid="8770019" lat="28.0137944" lon="-15.5833874">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="4075168359" visible="true" version="1" changeset="38020157" timestamp="2016-03-23T13:19:03Z" user="ocotillo" uid="78871" lat="28.0149468" lon="-15.5836180"/>
+ <node id="4075168360" visible="true" version="1" changeset="38020157" timestamp="2016-03-23T13:19:03Z" user="ocotillo" uid="78871" lat="28.0151974" lon="-15.5835445"/>
+ <node id="4075168361" visible="true" version="1" changeset="38020157" timestamp="2016-03-23T13:19:03Z" user="ocotillo" uid="78871" lat="28.0155734" lon="-15.5830959"/>
+ <node id="13308759620" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0094632" lon="-15.5891792"/>
+ <node id="13308759621" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0094330" lon="-15.5889485"/>
+ <node id="13308759622" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0093886" lon="-15.5887125"/>
+ <node id="13308759623" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0094016" lon="-15.5885797"/>
+ <node id="13308759624" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0093975" lon="-15.5884255"/>
+ <node id="13308759625" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0093324" lon="-15.5882793"/>
+ <node id="13308759626" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0091409" lon="-15.5879277"/>
+ <node id="13308759627" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0091532" lon="-15.5871751"/>
+ <node id="13308759628" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0095784" lon="-15.5861434"/>
+ <node id="13308759629" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0092233" lon="-15.5865827"/>
+ <node id="13308759630" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0091607" lon="-15.5867914"/>
+ <node id="13308759631" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0132122" lon="-15.5832751"/>
+ <node id="13308759632" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0123433" lon="-15.5840938"/>
+ <node id="13308759633" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0117966" lon="-15.5852039"/>
+ <node id="13308759634" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0116347" lon="-15.5851600"/>
+ <node id="13308759635" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0114453" lon="-15.5850493"/>
+ <node id="13308759636" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0108866" lon="-15.5846396"/>
+ <node id="13308759637" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0106502" lon="-15.5844951"/>
+ <node id="13308759638" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0101937" lon="-15.5841935"/>
+ <node id="13308759639" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0100110" lon="-15.5841124"/>
+ <node id="13308759640" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0099095" lon="-15.5841377"/>
+ <node id="13308759641" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0097768" lon="-15.5842678"/>
+ <node id="13308759642" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0096872" lon="-15.5846015"/>
+ <node id="13308759643" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0098312" lon="-15.5851144"/>
+ <node id="13308759644" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0097745" lon="-15.5855089"/>
+ <way id="396456962" visible="true" version="5" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719">
+  <nd ref="267973018"/>
+  <nd ref="267973019"/>
+  <nd ref="13308759620"/>
+  <nd ref="1970386863"/>
+  <nd ref="13308759621"/>
+  <nd ref="4075168294"/>
+  <nd ref="1970386861"/>
+  <nd ref="13308759622"/>
+  <nd ref="13308759623"/>
+  <nd ref="4075168293"/>
+  <nd ref="13308759624"/>
+  <nd ref="1970386862"/>
+  <nd ref="13308759625"/>
+  <nd ref="1089584689"/>
+  <nd ref="1970386852"/>
+  <nd ref="13308759626"/>
+  <nd ref="1089584690"/>
+  <nd ref="4075168290"/>
+  <nd ref="13308759627"/>
+  <nd ref="1970386850"/>
+  <nd ref="13308759630"/>
+  <nd ref="4075168291"/>
+  <nd ref="13308759629"/>
+  <nd ref="519027215"/>
+  <nd ref="4075168295"/>
+  <nd ref="13308759628"/>
+  <nd ref="519027222"/>
+  <nd ref="1089584693"/>
+  <nd ref="13308759644"/>
+  <nd ref="519027226"/>
+  <nd ref="13308759643"/>
+  <nd ref="1970386879"/>
+  <nd ref="4075168296"/>
+  <nd ref="13308759642"/>
+  <nd ref="4075168297"/>
+  <nd ref="519027230"/>
+  <nd ref="13308759641"/>
+  <nd ref="1089584696"/>
+  <nd ref="13308759640"/>
+  <nd ref="4075168298"/>
+  <nd ref="13308759639"/>
+  <nd ref="267973020"/>
+  <nd ref="13308759638"/>
+  <nd ref="267973021"/>
+  <nd ref="13308759637"/>
+  <nd ref="13308759636"/>
+  <nd ref="4075168316"/>
+  <nd ref="13308759635"/>
+  <nd ref="1089584684"/>
+  <nd ref="13308759634"/>
+  <nd ref="4075168330"/>
+  <nd ref="13308759633"/>
+  <nd ref="519027232"/>
+  <nd ref="4075168333"/>
+  <nd ref="4075168335"/>
+  <nd ref="1970386905"/>
+  <nd ref="4075168338"/>
+  <nd ref="519027236"/>
+  <nd ref="4075168340"/>
+  <nd ref="1089584680"/>
+  <nd ref="13308759632"/>
+  <nd ref="4075168347"/>
+  <nd ref="4075168349"/>
+  <nd ref="519027239"/>
+  <nd ref="1970386907"/>
+  <nd ref="13308759631"/>
+  <nd ref="4075168355"/>
+  <nd ref="267973022"/>
+  <nd ref="519027242"/>
+  <nd ref="4075168358"/>
+  <nd ref="1970386909"/>
+  <nd ref="4075168359"/>
+  <nd ref="267973023"/>
+  <nd ref="4075168360"/>
+  <nd ref="1970386910"/>
+  <nd ref="4075168361"/>
+  <nd ref="267973024"/>
+  <nd ref="1970386912"/>
+  <nd ref="519027245"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lane_markings" v="no"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="Lugar Diseminado Risco Prieto"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="GC-230"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

@@ -1,0 +1,28 @@
+# Point-to-point route for event rly_sweden: forest road in Vasterbotten. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "rally_vasterbotten"
+series = "circuit"
+name = "Västerbotten forests"
+grand_prix = "Snow rally · Umeå"
+country = "Sweden"
+country_code = "SE"
+city = "Umeå"
+length_m = 8001
+
+[osm]
+open = true
+ways = [192396090, 59620331, 1127745283, 30167505]
+from = 2029583738
+to = 2337642309
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

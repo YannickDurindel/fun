@@ -1,0 +1,15 @@
+{
+  "id": "rally_otepaa",
+  "name": "South Estonia",
+  "grand_prix": "Fast gravel rally · Tartu",
+  "country": "Estonia",
+  "country_code": "EE",
+  "city": "Tartu",
+  "length_m": 7467,
+  "turns": 15,
+  "scene": "res://scenes/tracks/rally_otepaa.tscn",
+  "track_json": "res://assets/tracks/rally_otepaa/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

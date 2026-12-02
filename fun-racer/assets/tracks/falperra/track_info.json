@@ -1,0 +1,15 @@
+{
+  "id": "falperra",
+  "name": "Falperra",
+  "grand_prix": "Hill climb · Braga",
+  "country": "Portugal",
+  "country_code": "PT",
+  "city": "Braga",
+  "length_m": 4985,
+  "turns": 40,
+  "scene": "res://scenes/tracks/falperra.tscn",
+  "track_json": "res://assets/tracks/falperra/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

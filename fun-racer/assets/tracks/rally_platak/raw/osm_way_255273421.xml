@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342964 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="60306559" visible="true" version="4" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3775927" lon="14.5421441"/>
+ <node id="60306560" visible="true" version="3" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3774097" lon="14.5423593"/>
+ <node id="60306561" visible="true" version="4" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3775898" lon="14.5426158"/>
+ <node id="2443069007" visible="true" version="2" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3774671" lon="14.5425524"/>
+ <node id="2443069009" visible="true" version="3" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3774766" lon="14.5421960"/>
+ <node id="2609788698" visible="true" version="2" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3784231" lon="14.5426317"/>
+ <node id="2609788699" visible="true" version="1" changeset="19810108" timestamp="2014-01-04T18:34:18Z" user="idelac" uid="183676" lat="45.3787939" lon="14.5421181"/>
+ <node id="9425085992" visible="true" version="2" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3776575" lon="14.5426251"/>
+ <node id="9425085993" visible="true" version="2" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3775250" lon="14.5425948"/>
+ <node id="9425085994" visible="true" version="2" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3774194" lon="14.5424633"/>
+ <node id="9425085995" visible="true" version="2" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3774353" lon="14.5422549"/>
+ <node id="9425085996" visible="true" version="2" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3775312" lon="14.5421600"/>
+ <node id="10215394142" visible="true" version="1" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3782306" lon="14.5426317"/>
+ <node id="10215394143" visible="true" version="1" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3779394" lon="14.5426310"/>
+ <node id="10215394144" visible="true" version="1" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3778564" lon="14.5421223"/>
+ <node id="10215394145" visible="true" version="1" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3777158" lon="14.5421297"/>
+ <node id="10215394146" visible="true" version="1" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3775039" lon="14.5421749"/>
+ <node id="10215394147" visible="true" version="1" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3774549" lon="14.5422216"/>
+ <node id="10215394148" visible="true" version="1" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3774176" lon="14.5423055"/>
+ <node id="10215394149" visible="true" version="1" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3774107" lon="14.5424128"/>
+ <node id="10215394150" visible="true" version="1" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3774405" lon="14.5425125"/>
+ <node id="10215394151" visible="true" version="1" changeset="129340802" timestamp="2022-11-24T19:13:23Z" user="Aranc" uid="9475258" lat="45.3774961" lon="14.5425775"/>
+ <way id="255273421" visible="true" version="8" changeset="154741853" timestamp="2024-08-02T15:30:37Z" user="osm-sputnik" uid="167417">
+  <nd ref="2609788699"/>
+  <nd ref="10215394144"/>
+  <nd ref="10215394145"/>
+  <nd ref="60306559"/>
+  <nd ref="9425085996"/>
+  <nd ref="10215394146"/>
+  <nd ref="2443069009"/>
+  <nd ref="10215394147"/>
+  <nd ref="9425085995"/>
+  <nd ref="10215394148"/>
+  <nd ref="60306560"/>
+  <nd ref="10215394149"/>
+  <nd ref="9425085994"/>
+  <nd ref="10215394150"/>
+  <nd ref="2443069007"/>
+  <nd ref="10215394151"/>
+  <nd ref="9425085993"/>
+  <nd ref="60306561"/>
+  <nd ref="9425085992"/>
+  <nd ref="10215394143"/>
+  <nd ref="10215394142"/>
+  <nd ref="2609788698"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="no"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="ref" v="D3"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

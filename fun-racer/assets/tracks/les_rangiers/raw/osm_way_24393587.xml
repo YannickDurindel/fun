@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2324802 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="264750690" visible="true" version="9" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3659900" lon="7.1666443"/>
+ <node id="264750692" visible="true" version="8" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3659356" lon="7.1665946"/>
+ <node id="264750694" visible="true" version="7" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3658534" lon="7.1666425"/>
+ <node id="264750696" visible="true" version="7" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3658445" lon="7.1666639"/>
+ <node id="264750700" visible="true" version="7" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3658626" lon="7.1668096"/>
+ <node id="264750702" visible="true" version="7" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3658777" lon="7.1668265"/>
+ <node id="264750704" visible="true" version="7" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3659916" lon="7.1667892"/>
+ <node id="264750708" visible="true" version="7" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3660021" lon="7.1667577"/>
+ <node id="264750710" visible="true" version="7" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3660005" lon="7.1666725"/>
+ <node id="490176661" visible="true" version="6" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3659045" lon="7.1665952"/>
+ <node id="490176681" visible="true" version="6" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3658387" lon="7.1666875"/>
+ <node id="490176688" visible="true" version="6" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3658475" lon="7.1667814"/>
+ <node id="490176696" visible="true" version="6" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3660055" lon="7.1667004"/>
+ <node id="915673672" visible="true" version="5" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3659323" lon="7.1668431"/>
+ <node id="915673696" visible="true" version="5" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3658385" lon="7.1667481"/>
+ <node id="1532583849" visible="true" version="4" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3659134" lon="7.1668436"/>
+ <node id="7776566224" visible="true" version="3" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3660060" lon="7.1667294"/>
+ <node id="7776566229" visible="true" version="3" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3659750" lon="7.1666210"/>
+ <node id="7776566230" visible="true" version="3" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3658949" lon="7.1668380"/>
+ <node id="7776566231" visible="true" version="3" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3658676" lon="7.1666207"/>
+ <node id="7776566232" visible="true" version="3" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3659565" lon="7.1666040"/>
+ <node id="7776566233" visible="true" version="3" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3659200" lon="7.1665927"/>
+ <node id="7776566234" visible="true" version="3" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3658850" lon="7.1666047"/>
+ <node id="7776566235" visible="true" version="3" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3659755" lon="7.1668152"/>
+ <node id="7776566236" visible="true" version="3" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3659552" lon="7.1668337"/>
+ <node id="7776631922" visible="true" version="3" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3658362" lon="7.1667123"/>
+ <way id="24393587" visible="true" version="14" changeset="146557159" timestamp="2024-01-22T14:55:43Z" user="d_berger" uid="1234273">
+  <nd ref="264750690"/>
+  <nd ref="7776566229"/>
+  <nd ref="7776566232"/>
+  <nd ref="264750692"/>
+  <nd ref="7776566233"/>
+  <nd ref="490176661"/>
+  <nd ref="7776566234"/>
+  <nd ref="7776566231"/>
+  <nd ref="264750694"/>
+  <nd ref="264750696"/>
+  <nd ref="490176681"/>
+  <nd ref="7776631922"/>
+  <nd ref="915673696"/>
+  <nd ref="490176688"/>
+  <nd ref="264750700"/>
+  <nd ref="264750702"/>
+  <nd ref="7776566230"/>
+  <nd ref="1532583849"/>
+  <nd ref="915673672"/>
+  <nd ref="7776566236"/>
+  <nd ref="7776566235"/>
+  <nd ref="264750704"/>
+  <nd ref="264750708"/>
+  <nd ref="7776566224"/>
+  <nd ref="490176696"/>
+  <nd ref="264750710"/>
+  <nd ref="264750690"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="junction" v="roundabout"/>
+  <tag k="lanes" v="1"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="ref" v="249"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

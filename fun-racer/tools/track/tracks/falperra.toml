@@ -1,0 +1,28 @@
+# Point-to-point route for event hc_falperra: Falperra road above Braga. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "falperra"
+series = "circuit"
+name = "Falperra"
+grand_prix = "Hill climb · Braga"
+country = "Portugal"
+country_code = "PT"
+city = "Braga"
+length_m = 5101
+
+[osm]
+open = true
+ways = [505853840, 22820659, 22568577, 1537961148, 470131754, 311431278, 470130218, 147268407, 147268408, 1375217657, 321650893, 1270188855, 155134716, 1463239580, 21855082, 22529509, 145800620, 145800609, 727603962, 109262704, 109262699, 722387342, 147291065, 147291067, 188320686, 604471781, 604471779, 239607604, 605040574, 605040575, 81151030, 912502287, 912502286, 310418882, 912502285, 1239134603]
+from = 13470363684
+to = 12109276808
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 16.0
+
+[road]
+base_width = 6.0
+grid_width = 6.0

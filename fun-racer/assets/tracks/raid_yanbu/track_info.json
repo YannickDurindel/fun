@@ -1,0 +1,15 @@
+{
+  "id": "raid_yanbu",
+  "name": "Arabian desert",
+  "grand_prix": "Two-week desert marathon · Saudi Arabia",
+  "country": "Saudi Arabia",
+  "country_code": "SA",
+  "city": "Yanbu",
+  "length_m": 9348,
+  "turns": 2,
+  "scene": "res://scenes/tracks/raid_yanbu.tscn",
+  "track_json": "res://assets/tracks/raid_yanbu/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

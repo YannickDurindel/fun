@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2337455 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="808635626" visible="true" version="2" changeset="82885246" timestamp="2020-03-31T17:55:07Z" user="5EE" uid="31138" lat="61.7623405" lon="24.9735841"/>
+ <node id="808636440" visible="true" version="2" changeset="82885246" timestamp="2020-03-31T17:55:07Z" user="5EE" uid="31138" lat="61.7642656" lon="24.9747911"/>
+ <node id="808636895" visible="true" version="2" changeset="82885246" timestamp="2020-03-31T17:55:07Z" user="5EE" uid="31138" lat="61.7628811" lon="24.9746731"/>
+ <node id="808637435" visible="true" version="2" changeset="71118643" timestamp="2019-06-10T21:17:45Z" user="huopa" uid="234917" lat="61.7623821" lon="24.9720231"/>
+ <node id="808637627" visible="true" version="2" changeset="10668578" timestamp="2012-02-12T21:39:46Z" user="Pikari" uid="137246" lat="61.7642530" lon="24.9786139"/>
+ <node id="808638278" visible="true" version="1" changeset="5176941" timestamp="2010-07-09T20:45:23Z" user="Kekoil" uid="19652" lat="61.7639215" lon="24.9745725"/>
+ <node id="808638778" visible="true" version="2" changeset="82885246" timestamp="2020-03-31T17:55:07Z" user="5EE" uid="31138" lat="61.7624293" lon="24.9739838"/>
+ <node id="808639457" visible="true" version="1" changeset="5176941" timestamp="2010-07-09T20:45:49Z" user="Kekoil" uid="19652" lat="61.7644752" lon="24.9772844"/>
+ <node id="808639584" visible="true" version="1" changeset="5176941" timestamp="2010-07-09T20:45:51Z" user="Kekoil" uid="19652" lat="61.7644274" lon="24.9752578"/>
+ <node id="808640117" visible="true" version="1" changeset="5176941" timestamp="2010-07-09T20:46:03Z" user="Kekoil" uid="19652" lat="61.7633134" lon="24.9746503"/>
+ <node id="808640568" visible="true" version="2" changeset="82885246" timestamp="2020-03-31T17:55:07Z" user="5EE" uid="31138" lat="61.7622669" lon="24.9727473"/>
+ <node id="808640762" visible="true" version="2" changeset="10668578" timestamp="2012-02-12T21:39:51Z" user="Pikari" uid="137246" lat="61.7635614" lon="24.9795462"/>
+ <node id="808641424" visible="true" version="1" changeset="5176941" timestamp="2010-07-09T20:46:31Z" user="Kekoil" uid="19652" lat="61.7641863" lon="24.9747063"/>
+ <node id="808642155" visible="true" version="2" changeset="82885246" timestamp="2020-03-31T17:55:07Z" user="5EE" uid="31138" lat="61.7626527" lon="24.9744344"/>
+ <node id="808642863" visible="true" version="2" changeset="10668578" timestamp="2012-02-12T21:39:54Z" user="Pikari" uid="137246" lat="61.7644233" lon="24.9779143"/>
+ <node id="808642967" visible="true" version="2" changeset="12983964" timestamp="2012-09-04T16:17:30Z" user="Pikari" uid="137246" lat="61.7644843" lon="24.9756978"/>
+ <node id="808643550" visible="true" version="1" changeset="5176941" timestamp="2010-07-09T20:47:14Z" user="Kekoil" uid="19652" lat="61.7636586" lon="24.9745645"/>
+ <node id="1630508733" visible="true" version="1" changeset="10668578" timestamp="2012-02-12T21:39:23Z" user="Pikari" uid="137246" lat="61.7643585" lon="24.9782642"/>
+ <node id="5785093469" visible="true" version="1" changeset="61068102" timestamp="2018-07-25T20:48:18Z" user="user_4142" uid="4142" lat="61.7643563" lon="24.9749390"/>
+ <node id="7352007728" visible="true" version="1" changeset="82885246" timestamp="2020-03-31T17:55:07Z" user="5EE" uid="31138" lat="61.7622847" lon="24.9731845"/>
+ <node id="7352007734" visible="true" version="1" changeset="82885246" timestamp="2020-03-31T17:55:07Z" user="5EE" uid="31138" lat="61.7635655" lon="24.9745876"/>
+ <node id="11627525057" visible="true" version="1" changeset="147503131" timestamp="2024-02-15T18:22:18Z" user="Jusu05" uid="19078130" lat="61.7644772" lon="24.9769384"/>
+ <way id="77121546" visible="true" version="11" changeset="175930081" timestamp="2025-12-14T18:32:39Z" user="Sakari_N" uid="169989">
+  <nd ref="808640762"/>
+  <nd ref="808637627"/>
+  <nd ref="1630508733"/>
+  <nd ref="808642863"/>
+  <nd ref="808639457"/>
+  <nd ref="11627525057"/>
+  <nd ref="808642967"/>
+  <nd ref="808639584"/>
+  <nd ref="5785093469"/>
+  <nd ref="808636440"/>
+  <nd ref="808641424"/>
+  <nd ref="808638278"/>
+  <nd ref="808643550"/>
+  <nd ref="7352007734"/>
+  <nd ref="808640117"/>
+  <nd ref="808636895"/>
+  <nd ref="808642155"/>
+  <nd ref="808638778"/>
+  <nd ref="808635626"/>
+  <nd ref="7352007728"/>
+  <nd ref="808640568"/>
+  <nd ref="808637435"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="name" v="Ouninpohjantie"/>
+  <tag k="name:fi" v="Ouninpohjantie"/>
+  <tag k="surface" v="gravel"/>
+  <tag k="unsigned_ref" v="14249"/>
+ </way>
+</osm>

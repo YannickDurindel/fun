@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328291 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1320050893" visible="true" version="2" changeset="168449082" timestamp="2025-07-03T15:15:15Z" user="iroro" uid="18015740" lat="35.1759009" lon="137.3807520"/>
+ <node id="1320139820" visible="true" version="2" changeset="168449082" timestamp="2025-07-03T15:15:15Z" user="iroro" uid="18015740" lat="35.1755400" lon="137.3804359"/>
+ <node id="1320159295" visible="true" version="2" changeset="168449082" timestamp="2025-07-03T15:15:15Z" user="iroro" uid="18015740" lat="35.1756742" lon="137.3805006"/>
+ <node id="1320436794" visible="true" version="2" changeset="168449082" timestamp="2025-07-03T15:15:15Z" user="iroro" uid="18015740" lat="35.1749599" lon="137.3802862"/>
+ <node id="1320437314" visible="true" version="2" changeset="168449082" timestamp="2025-07-03T15:15:15Z" user="iroro" uid="18015740" lat="35.1752255" lon="137.3803553"/>
+ <node id="1320683146" visible="true" version="2" changeset="168449082" timestamp="2025-07-03T15:15:15Z" user="iroro" uid="18015740" lat="35.1757300" lon="137.3805446"/>
+ <node id="12974107286" visible="true" version="1" changeset="168449082" timestamp="2025-07-03T15:15:15Z" user="iroro" uid="18015740" lat="35.1756163" lon="137.3804598"/>
+ <way id="117262474" visible="true" version="3" changeset="168449082" timestamp="2025-07-03T15:15:15Z" user="iroro" uid="18015740">
+  <nd ref="1320436794"/>
+  <nd ref="1320437314"/>
+  <nd ref="1320139820"/>
+  <nd ref="12974107286"/>
+  <nd ref="1320159295"/>
+  <nd ref="1320683146"/>
+  <nd ref="1320050893"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="name" v="加茂広域農道"/>
+  <tag k="source" v="YahooJapan/ALPSMAP"/>
+ </way>
+</osm>

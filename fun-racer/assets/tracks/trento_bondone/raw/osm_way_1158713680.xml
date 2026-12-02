@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2281097 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="10775677012" visible="true" version="1" changeset="134345208" timestamp="2023-03-31T13:15:09Z" user="paganella31" uid="3277757" lat="46.0690389" lon="11.0634781"/>
+ <node id="10775677016" visible="true" version="1" changeset="134345208" timestamp="2023-03-31T13:15:09Z" user="paganella31" uid="3277757" lat="46.0689267" lon="11.0632955"/>
+ <way id="1158713680" visible="true" version="1" changeset="134345208" timestamp="2023-03-31T13:15:09Z" user="paganella31" uid="3277757">
+  <nd ref="10775677016"/>
+  <nd ref="10775677012"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Strada per le tre cime"/>
+  <tag k="ref" v="SP85dir"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

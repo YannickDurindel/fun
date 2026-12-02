@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342995 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="603121316" visible="true" version="4" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3642073" lon="40.2801292"/>
+ <node id="1120411310" visible="true" version="2" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3586765" lon="40.2767786"/>
+ <node id="1120411391" visible="true" version="2" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3595966" lon="40.2773272"/>
+ <node id="1120411755" visible="true" version="2" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3582171" lon="40.2763821"/>
+ <node id="1120412357" visible="true" version="2" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3606873" lon="40.2780028"/>
+ <node id="1120412572" visible="true" version="3" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3578058" lon="40.2758070"/>
+ <node id="1120412577" visible="true" version="2" changeset="33234881" timestamp="2015-08-10T09:39:31Z" user="Sal73x" uid="1293386" lat="21.3574788" lon="40.2747579"/>
+ <node id="1120412578" visible="true" version="3" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3574587" lon="40.2742708"/>
+ <node id="1120412843" visible="true" version="3" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3576009" lon="40.2752854"/>
+ <node id="3689090883" visible="true" version="1" changeset="33234881" timestamp="2015-08-10T09:39:30Z" user="Sal73x" uid="1293386" lat="21.3574453" lon="40.2744698"/>
+ <node id="3689090884" visible="true" version="2" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3575391" lon="40.2750595"/>
+ <node id="3689090885" visible="true" version="2" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3577101" lon="40.2755927"/>
+ <node id="10016375456" visible="true" version="1" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406" lat="21.3584311" lon="40.2766028"/>
+ <way id="96755095" visible="true" version="7" changeset="126059775" timestamp="2022-09-11T18:02:43Z" user="WASO" uid="348406">
+  <nd ref="1120412578"/>
+  <nd ref="3689090883"/>
+  <nd ref="1120412577"/>
+  <nd ref="3689090884"/>
+  <nd ref="1120412843"/>
+  <nd ref="3689090885"/>
+  <nd ref="1120412572"/>
+  <nd ref="1120411755"/>
+  <nd ref="10016375456"/>
+  <nd ref="1120411310"/>
+  <nd ref="1120411391"/>
+  <nd ref="1120412357"/>
+  <nd ref="603121316"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+</osm>

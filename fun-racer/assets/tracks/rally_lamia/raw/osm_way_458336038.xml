@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342998 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="991106680" visible="true" version="4" changeset="113946252" timestamp="2021-11-18T14:02:55Z" user="sheldonelectric" uid="936280" lat="38.8103870" lon="22.4424097"/>
+ <node id="991106897" visible="true" version="4" changeset="113946252" timestamp="2021-11-18T14:02:55Z" user="sheldonelectric" uid="936280" lat="38.8140889" lon="22.4422341"/>
+ <node id="2970621441" visible="true" version="3" changeset="106467437" timestamp="2021-06-16T12:27:00Z" user="LaMariscal" uid="10811204" lat="38.8173164" lon="22.4420810"/>
+ <node id="2989961981" visible="true" version="4" changeset="113946252" timestamp="2021-11-18T14:02:55Z" user="sheldonelectric" uid="936280" lat="38.8149454" lon="22.4421935"/>
+ <node id="2989965036" visible="true" version="4" changeset="113946252" timestamp="2021-11-18T14:02:55Z" user="sheldonelectric" uid="936280" lat="38.8123531" lon="22.4423165"/>
+ <node id="5664437153" visible="true" version="3" changeset="113946252" timestamp="2021-11-18T14:02:55Z" user="sheldonelectric" uid="936280" lat="38.8172464" lon="22.4420843"/>
+ <node id="8156232534" visible="true" version="2" changeset="106467437" timestamp="2021-06-16T12:27:00Z" user="LaMariscal" uid="10811204" lat="38.8087643" lon="22.4424867"/>
+ <node id="8841236746" visible="true" version="2" changeset="113946252" timestamp="2021-11-18T14:02:55Z" user="sheldonelectric" uid="936280" lat="38.8122469" lon="22.4423215"/>
+ <way id="458336038" visible="true" version="21" changeset="170032050" timestamp="2025-08-05T23:56:17Z" user="JayCBR" uid="2700471">
+  <nd ref="8156232534"/>
+  <nd ref="991106680"/>
+  <nd ref="8841236746"/>
+  <nd ref="2989965036"/>
+  <nd ref="991106897"/>
+  <nd ref="2989961981"/>
+  <nd ref="5664437153"/>
+  <nd ref="2970621441"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="int_name" v="Bralou - Lamias"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="no"/>
+  <tag k="name" v="Μπράλου - Λαμίας"/>
+  <tag k="name:el" v="Μπράλου - Λαμίας"/>
+  <tag k="name:en" v="Bralos - Lamia National Highway"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="ΕΟ3"/>
+  <tag k="source:ref" v="Ministerial Decision Γ25871/1963 (ΦΕΚ Β 319/23.07.1963)"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

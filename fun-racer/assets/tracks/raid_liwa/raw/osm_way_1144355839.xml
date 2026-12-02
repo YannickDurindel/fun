@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308715 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="10651735983" visible="true" version="2" changeset="146313614" timestamp="2024-01-16T08:45:43Z" user="Aya Samir" uid="15567285" lat="23.0908707" lon="53.7710033"/>
+ <node id="10651735984" visible="true" version="2" changeset="146313614" timestamp="2024-01-16T08:45:43Z" user="Aya Samir" uid="15567285" lat="23.0918780" lon="53.7714381"/>
+ <way id="1144355839" visible="true" version="3" changeset="137016652" timestamp="2023-06-06T14:01:18Z" user="Department of Municipalities and Transport Abu_Dhabi" uid="16903428">
+  <nd ref="10651735984"/>
+  <nd ref="10651735983"/>
+  <tag k="highway" v="service"/>
+  <tag k="name" v="ممر 4345"/>
+  <tag k="name:ar" v="ممر 4345"/>
+  <tag k="name:en" v="Lane 4345"/>
+ </way>
+</osm>

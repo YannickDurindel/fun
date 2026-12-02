@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328291 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="512680743" visible="true" version="4" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9662761" lon="-72.9364876"/>
+ <node id="512680748" visible="true" version="4" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9659824" lon="-72.9365746"/>
+ <node id="512680764" visible="true" version="5" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9653899" lon="-72.9367613"/>
+ <node id="512680770" visible="true" version="5" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9656939" lon="-72.9366644"/>
+ <node id="512680782" visible="true" version="7" changeset="125421231" timestamp="2022-08-26T19:48:44Z" user="jptolosa" uid="1975220" lat="-36.9649474" lon="-72.9368967"/>
+ <node id="2439611903" visible="true" version="2" changeset="113911736" timestamp="2021-11-17T18:55:07Z" user="CapAhab" uid="6172866" lat="-36.9644367" lon="-72.9369092"/>
+ <node id="5258762461" visible="true" version="3" changeset="72447581" timestamp="2019-07-19T22:16:25Z" user="jptolosa" uid="1975220" lat="-36.9666426" lon="-72.9364072"/>
+ <node id="5258762462" visible="true" version="4" changeset="125421231" timestamp="2022-08-26T19:48:44Z" user="jptolosa" uid="1975220" lat="-36.9646753" lon="-72.9369450"/>
+ <node id="9980456286" visible="true" version="1" changeset="125421231" timestamp="2022-08-26T19:48:44Z" user="jptolosa" uid="1975220" lat="-36.9645295" lon="-72.9369369"/>
+ <node id="9980456287" visible="true" version="1" changeset="125421231" timestamp="2022-08-26T19:48:44Z" user="jptolosa" uid="1975220" lat="-36.9646035" lon="-72.9369490"/>
+ <node id="9980456288" visible="true" version="1" changeset="125421231" timestamp="2022-08-26T19:48:44Z" user="jptolosa" uid="1975220" lat="-36.9647792" lon="-72.9369342"/>
+ <node id="9980456289" visible="true" version="1" changeset="125421231" timestamp="2022-08-26T19:48:44Z" user="jptolosa" uid="1975220" lat="-36.9653128" lon="-72.9367824">
+  <tag k="traffic_calming" v="hump"/>
+ </node>
+ <way id="464457053" visible="true" version="10" changeset="126479266" timestamp="2022-09-21T20:12:09Z" user="felipeeugenio" uid="337684">
+  <nd ref="2439611903"/>
+  <nd ref="9980456286"/>
+  <nd ref="9980456287"/>
+  <nd ref="5258762462"/>
+  <nd ref="9980456288"/>
+  <nd ref="512680782"/>
+  <nd ref="9980456289"/>
+  <nd ref="512680764"/>
+  <nd ref="512680770"/>
+  <nd ref="512680748"/>
+  <nd ref="512680743"/>
+  <nd ref="5258762461"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="El Águila"/>
+  <tag k="official_name" v="Cruce Ruta 146 (Agua de La Gloria) - El Queule - Cruce Q-652-O (Hualqui)"/>
+  <tag k="ref" v="O-680"/>
+  <tag k="source:ref" v="Vialidad"/>
+  <tag k="surface" v="concrete"/>
+  <tag k="width" v="10"/>
+ </way>
+</osm>

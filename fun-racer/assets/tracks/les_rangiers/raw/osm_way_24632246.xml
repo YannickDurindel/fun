@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2294935 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="29758067" visible="true" version="7" changeset="160565427" timestamp="2024-12-24T08:02:43Z" user="Marc Mongenet" uid="74847" lat="47.3710151" lon="7.1758464"/>
+ <node id="266838031" visible="true" version="4" changeset="88825448" timestamp="2020-08-01T21:29:42Z" user="feuerstein" uid="194843" lat="47.3699927" lon="7.1752815"/>
+ <node id="266838033" visible="true" version="7" changeset="160565427" timestamp="2024-12-24T08:02:43Z" user="Marc Mongenet" uid="74847" lat="47.3709218" lon="7.1757857"/>
+ <node id="974712009" visible="true" version="3" changeset="160565427" timestamp="2024-12-24T08:02:43Z" user="Marc Mongenet" uid="74847" lat="47.3705543" lon="7.1756274"/>
+ <node id="974712688" visible="true" version="4" changeset="160565427" timestamp="2024-12-24T08:02:43Z" user="Marc Mongenet" uid="74847" lat="47.3702264" lon="7.1754772"/>
+ <node id="2989202801" visible="true" version="2" changeset="160565427" timestamp="2024-12-24T08:02:43Z" user="Marc Mongenet" uid="74847" lat="47.3707917" lon="7.1757177"/>
+ <node id="3584227947" visible="true" version="4" changeset="181721131" timestamp="2026-04-23T14:17:38Z" user="Voonosm" uid="4378872" lat="47.3701480" lon="7.1754296"/>
+ <node id="3584227950" visible="true" version="2" changeset="160565427" timestamp="2024-12-24T08:02:43Z" user="Marc Mongenet" uid="74847" lat="47.3704108" lon="7.1755786"/>
+ <node id="7776310952" visible="true" version="2" changeset="160565427" timestamp="2024-12-24T08:02:43Z" user="Marc Mongenet" uid="74847" lat="47.3709745" lon="7.1758193"/>
+ <node id="7776392285" visible="true" version="2" changeset="160565427" timestamp="2024-12-24T08:02:43Z" user="Marc Mongenet" uid="74847" lat="47.3700548" lon="7.1753492"/>
+ <node id="7776392286" visible="true" version="2" changeset="160565427" timestamp="2024-12-24T08:02:43Z" user="Marc Mongenet" uid="74847" lat="47.3703185" lon="7.1755317"/>
+ <node id="12446978557" visible="true" version="2" changeset="181721131" timestamp="2026-04-23T14:17:38Z" user="Voonosm" uid="4378872" lat="47.3701031" lon="7.1753935"/>
+ <node id="12446978558" visible="true" version="1" changeset="160565427" timestamp="2024-12-24T08:02:43Z" user="Marc Mongenet" uid="74847" lat="47.3701885" lon="7.1754548"/>
+ <node id="12446978559" visible="true" version="1" changeset="160565427" timestamp="2024-12-24T08:02:43Z" user="Marc Mongenet" uid="74847" lat="47.3706842" lon="7.1756750"/>
+ <node id="12446978560" visible="true" version="1" changeset="160565427" timestamp="2024-12-24T08:02:43Z" user="Marc Mongenet" uid="74847" lat="47.3708591" lon="7.1757511"/>
+ <way id="24632246" visible="true" version="10" changeset="160565427" timestamp="2024-12-24T08:02:43Z" user="Marc Mongenet" uid="74847">
+  <nd ref="29758067"/>
+  <nd ref="7776310952"/>
+  <nd ref="266838033"/>
+  <nd ref="12446978560"/>
+  <nd ref="2989202801"/>
+  <nd ref="12446978559"/>
+  <nd ref="974712009"/>
+  <nd ref="3584227950"/>
+  <nd ref="7776392286"/>
+  <nd ref="974712688"/>
+  <nd ref="12446978558"/>
+  <nd ref="3584227947"/>
+  <nd ref="12446978557"/>
+  <nd ref="7776392285"/>
+  <nd ref="266838031"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="level" v="-1"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="ref" v="249"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="surface" v="paved"/>
+ </way>
+</osm>

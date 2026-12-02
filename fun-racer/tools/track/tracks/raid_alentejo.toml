@@ -1,0 +1,28 @@
+# Point-to-point route for event raid_portugal: track near Grandola. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "raid_alentejo"
+series = "circuit"
+name = "Alentejo"
+grand_prix = "Rally-raid · Portugal"
+country = "Portugal"
+country_code = "PT"
+city = "Grândola"
+length_m = 8098
+
+[osm]
+open = true
+ways = [408647999, 408648000, 408648001, 436259933, 436259934, 408648003, 83988821, 142465224, 671221194, 887518922, 142465194, 671221200, 671221205, 671221206, 671221210, 671221209, 311094033, 389437545]
+from = 3166470441
+to = 3926113876
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

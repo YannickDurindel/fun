@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2199546 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="268262997" visible="true" version="9" changeset="161524811" timestamp="2025-01-19T13:35:23Z" user="pikappa79" uid="330007" lat="46.0691147" lon="11.0569849">
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="268262998" visible="true" version="8" changeset="35114564" timestamp="2015-11-05T23:05:20Z" user="napo" uid="20610" lat="46.0685985" lon="11.0566255"/>
+ <node id="268262999" visible="true" version="8" changeset="35114564" timestamp="2015-11-05T23:05:20Z" user="napo" uid="20610" lat="46.0678486" lon="11.0571378"/>
+ <node id="268263000" visible="true" version="8" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0670108" lon="11.0602119"/>
+ <node id="268263001" visible="true" version="10" changeset="165807318" timestamp="2025-05-04T16:05:35Z" user="AlessioMela" uid="1726102" lat="46.0674130" lon="11.0610697"/>
+ <node id="277764572" visible="true" version="4" changeset="269814" timestamp="2008-12-08T19:36:46Z" user="commsrvr" uid="79359" lat="46.0702780" lon="11.0581508"/>
+ <node id="277764644" visible="true" version="7" changeset="1815775" timestamp="2009-07-13T12:12:16Z" user="user_136835" uid="136835" lat="46.0673965" lon="11.0584143"/>
+ <node id="293331231" visible="true" version="5" changeset="1815775" timestamp="2009-07-13T12:12:09Z" user="user_136835" uid="136835" lat="46.0677114" lon="11.0574554"/>
+ <node id="293338654" visible="true" version="6" changeset="35114564" timestamp="2015-11-05T23:05:20Z" user="napo" uid="20610" lat="46.0685201" lon="11.0566255"/>
+ <node id="430284323" visible="true" version="4" changeset="8607834" timestamp="2011-07-02T13:10:41Z" user="pikappa79" uid="330007" lat="46.0689069" lon="11.0632598"/>
+ <node id="430284331" visible="true" version="3" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0671196" lon="11.0592169"/>
+ <node id="430284332" visible="true" version="3" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0669885" lon="11.0598487"/>
+ <node id="430284335" visible="true" version="2" changeset="8607834" timestamp="2011-07-02T13:10:07Z" user="pikappa79" uid="330007" lat="46.0671016" lon="11.0605716"/>
+ <node id="430284344" visible="true" version="4" changeset="35114564" timestamp="2015-11-05T23:05:21Z" user="napo" uid="20610" lat="46.0688952" lon="11.0567772"/>
+ <node id="430284345" visible="true" version="3" changeset="35114564" timestamp="2015-11-05T23:05:21Z" user="napo" uid="20610" lat="46.0680846" lon="11.0568008"/>
+ <node id="441146584" visible="true" version="3" changeset="35114564" timestamp="2015-11-05T23:05:21Z" user="napo" uid="20610" lat="46.0687259" lon="11.0566700"/>
+ <node id="441146585" visible="true" version="3" changeset="35114564" timestamp="2015-11-05T23:05:21Z" user="napo" uid="20610" lat="46.0682257" lon="11.0566981"/>
+ <node id="441146587" visible="true" version="3" changeset="35114564" timestamp="2015-11-05T23:05:21Z" user="napo" uid="20610" lat="46.0679565" lon="11.0569417"/>
+ <node id="441146590" visible="true" version="3" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0670268" lon="11.0595292"/>
+ <node id="441146592" visible="true" version="3" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0669882" lon="11.0600004"/>
+ <node id="441146593" visible="true" version="3" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0670493" lon="11.0603927"/>
+ <node id="441146595" visible="true" version="1" changeset="1815775" timestamp="2009-07-13T12:11:37Z" user="user_136835" uid="136835" lat="46.0672332" lon="11.0608371"/>
+ <node id="441146596" visible="true" version="2" changeset="6376075" timestamp="2010-11-15T09:57:11Z" user="Mich74" uid="65798" lat="46.0682867" lon="11.0621891"/>
+ <node id="1363980430" visible="true" version="1" changeset="8744092" timestamp="2011-07-17T01:50:20Z" user="pikappa79" uid="330007" lat="46.0679521" lon="11.0617655"/>
+ <node id="1363980455" visible="true" version="1" changeset="8744092" timestamp="2011-07-17T01:50:21Z" user="pikappa79" uid="330007" lat="46.0687131" lon="11.0629253"/>
+ <node id="2318878186" visible="true" version="4" changeset="161524811" timestamp="2025-01-19T13:35:23Z" user="pikappa79" uid="330007" lat="46.0701534" lon="11.0580259">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="3819804130" visible="true" version="1" changeset="35114564" timestamp="2015-11-05T23:04:43Z" user="napo" uid="20610" lat="46.0680174" lon="11.0568747"/>
+ <node id="3819804149" visible="true" version="1" changeset="35114564" timestamp="2015-11-05T23:04:44Z" user="napo" uid="20610" lat="46.0683657" lon="11.0566409"/>
+ <node id="5060161279" visible="true" version="1" changeset="51458111" timestamp="2017-08-26T12:41:38Z" user="pikappa79" uid="330007" lat="46.0690604" lon="11.0569335"/>
+ <node id="10765554512" visible="true" version="6" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0672079" lon="11.0589619">
+  <tag k="crossing" v="marked"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="12986115628" visible="true" version="1" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007" lat="46.0670712" lon="11.0593660"/>
+ <way id="121967977" visible="true" version="11" changeset="168617787" timestamp="2025-07-07T18:11:01Z" user="pikappa79" uid="330007">
+  <nd ref="277764572"/>
+  <nd ref="2318878186"/>
+  <nd ref="268262997"/>
+  <nd ref="5060161279"/>
+  <nd ref="430284344"/>
+  <nd ref="441146584"/>
+  <nd ref="268262998"/>
+  <nd ref="293338654"/>
+  <nd ref="3819804149"/>
+  <nd ref="441146585"/>
+  <nd ref="430284345"/>
+  <nd ref="3819804130"/>
+  <nd ref="441146587"/>
+  <nd ref="268262999"/>
+  <nd ref="293331231"/>
+  <nd ref="277764644"/>
+  <nd ref="10765554512"/>
+  <nd ref="430284331"/>
+  <nd ref="12986115628"/>
+  <nd ref="441146590"/>
+  <nd ref="430284332"/>
+  <nd ref="441146592"/>
+  <nd ref="268263000"/>
+  <nd ref="441146593"/>
+  <nd ref="430284335"/>
+  <nd ref="441146595"/>
+  <nd ref="268263001"/>
+  <nd ref="1363980430"/>
+  <nd ref="441146596"/>
+  <nd ref="1363980455"/>
+  <nd ref="430284323"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="name" v="Strada per le tre cime"/>
+  <tag k="ref" v="SP85dir"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

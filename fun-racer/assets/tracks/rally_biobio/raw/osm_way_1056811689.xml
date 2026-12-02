@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342998 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1011856590" visible="true" version="4" changeset="143721184" timestamp="2023-11-07T06:42:56Z" user="jptolosa" uid="1975220" lat="-37.0074530" lon="-72.9106311"/>
+ <node id="4844739024" visible="true" version="3" changeset="143721184" timestamp="2023-11-07T06:42:56Z" user="jptolosa" uid="1975220" lat="-37.0075068" lon="-72.9104602"/>
+ <node id="8199705372" visible="true" version="2" changeset="143721184" timestamp="2023-11-07T06:42:56Z" user="jptolosa" uid="1975220" lat="-37.0074813" lon="-72.9105896"/>
+ <node id="11330521827" visible="true" version="1" changeset="143721184" timestamp="2023-11-07T06:42:54Z" user="jptolosa" uid="1975220" lat="-37.0075054" lon="-72.9104987"/>
+ <node id="11330521828" visible="true" version="1" changeset="143721184" timestamp="2023-11-07T06:42:54Z" user="jptolosa" uid="1975220" lat="-37.0074946" lon="-72.9105582"/>
+ <node id="11330521829" visible="true" version="1" changeset="143721184" timestamp="2023-11-07T06:42:54Z" user="jptolosa" uid="1975220" lat="-37.0074683" lon="-72.9106115"/>
+ <node id="11330521830" visible="true" version="1" changeset="143721184" timestamp="2023-11-07T06:42:54Z" user="jptolosa" uid="1975220" lat="-37.0075020" lon="-72.9105289"/>
+ <way id="1056811689" visible="true" version="5" changeset="189802230" timestamp="2026-10-01T04:28:00Z" user="jptolosa" uid="1975220">
+  <nd ref="4844739024"/>
+  <nd ref="11330521827"/>
+  <nd ref="11330521830"/>
+  <nd ref="11330521828"/>
+  <nd ref="8199705372"/>
+  <nd ref="11330521829"/>
+  <nd ref="1011856590"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="Ruta O-772"/>
+  <tag k="official_name" v="Cruce Q-60-O (Quilacoya) - San Onofre - Cruce Q-60-O (Hualqui)"/>
+  <tag k="ref" v="O-772"/>
+  <tag k="source:ref" v="Vialidad"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

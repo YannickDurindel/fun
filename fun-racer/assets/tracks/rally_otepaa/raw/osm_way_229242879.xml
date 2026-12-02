@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308715 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="281707585" visible="true" version="6" changeset="20102030" timestamp="2014-01-20T12:02:01Z" user="k__" uid="156900" lat="58.0602486" lon="26.4989397"/>
+ <node id="281707586" visible="true" version="5" changeset="136697166" timestamp="2023-05-29T12:15:32Z" user="jemm" uid="95199" lat="58.0601994" lon="26.5029617">
+  <tag k="name" v="Otepää"/>
+  <tag k="name:et" v="Otepää"/>
+  <tag k="name:vro" v="Otõmpää"/>
+  <tag k="traffic_sign" v="city_limit"/>
+ </node>
+ <node id="415514121" visible="true" version="2" changeset="16745514" timestamp="2013-06-28T21:56:07Z" user="yuryleb" uid="446083" lat="58.0601600" lon="26.5017301"/>
+ <node id="2364967827" visible="true" version="1" changeset="16745514" timestamp="2013-06-28T21:56:03Z" user="yuryleb" uid="446083" lat="58.0601633" lon="26.5022400"/>
+ <node id="2364967830" visible="true" version="2" changeset="20102030" timestamp="2014-01-20T12:02:00Z" user="k__" uid="156900" lat="58.0601984" lon="26.4984722"/>
+ <node id="2629675773" visible="true" version="1" changeset="20102030" timestamp="2014-01-20T12:01:53Z" user="k__" uid="156900" lat="58.0602294" lon="26.4986730"/>
+ <node id="12063814486" visible="true" version="1" changeset="154157656" timestamp="2024-07-19T20:09:56Z" user="Naya Kabir" uid="17267388" lat="58.0601646" lon="26.5022661"/>
+ <way id="229242879" visible="true" version="12" changeset="190608450" timestamp="2026-10-16T13:53:04Z" user="Meeliz" uid="23649774">
+  <nd ref="2364967830"/>
+  <nd ref="2629675773"/>
+  <nd ref="281707585"/>
+  <nd ref="415514121"/>
+  <nd ref="2364967827"/>
+  <nd ref="12063814486"/>
+  <nd ref="281707586"/>
+  <tag k="alt_name" v="Rõngu — Otepää — Kanepi"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="yes"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="Kanepi tee"/>
+  <tag k="ref" v="71"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

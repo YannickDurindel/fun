@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2286038 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1251308464" visible="true" version="2" changeset="10494116" timestamp="2012-01-25T16:45:33Z" user="apires" uid="11117" lat="41.5405048" lon="-8.3960792"/>
+ <node id="1251308469" visible="true" version="1" changeset="7907842" timestamp="2011-04-19T16:01:37Z" user="Nair Alves" uid="426112" lat="41.5396824" lon="-8.3959301"/>
+ <node id="1251308489" visible="true" version="1" changeset="7907842" timestamp="2011-04-19T16:01:38Z" user="Nair Alves" uid="426112" lat="41.5386251" lon="-8.3953042"/>
+ <node id="1251308499" visible="true" version="2" changeset="10494116" timestamp="2012-01-25T16:45:35Z" user="apires" uid="11117" lat="41.5399471" lon="-8.3960238"/>
+ <node id="1251308515" visible="true" version="2" changeset="10494116" timestamp="2012-01-25T16:45:34Z" user="apires" uid="11117" lat="41.5373757" lon="-8.3949924"/>
+ <node id="1251308521" visible="true" version="2" changeset="10494116" timestamp="2012-01-25T16:45:34Z" user="apires" uid="11117" lat="41.5376707" lon="-8.3950664"/>
+ <node id="1251308533" visible="true" version="2" changeset="10494116" timestamp="2012-01-25T16:45:34Z" user="apires" uid="11117" lat="41.5391470" lon="-8.3957221"/>
+ <node id="1251308542" visible="true" version="3" changeset="12983572" timestamp="2012-09-04T15:51:13Z" user="apires" uid="11117" lat="41.5406815" lon="-8.3962000"/>
+ <node id="1605179212" visible="true" version="1" changeset="10494116" timestamp="2012-01-25T16:45:31Z" user="apires" uid="11117" lat="41.5384382" lon="-8.3952478"/>
+ <node id="1605179225" visible="true" version="1" changeset="10494116" timestamp="2012-01-25T16:45:31Z" user="apires" uid="11117" lat="41.5388891" lon="-8.3955387"/>
+ <node id="1605179227" visible="true" version="1" changeset="10494116" timestamp="2012-01-25T16:45:31Z" user="apires" uid="11117" lat="41.5401785" lon="-8.3960663"/>
+ <way id="109262704" visible="true" version="5" changeset="126687208" timestamp="2022-09-27T08:40:41Z" user="Sabirassa" uid="15033142">
+  <nd ref="1251308515"/>
+  <nd ref="1251308521"/>
+  <nd ref="1605179212"/>
+  <nd ref="1251308489"/>
+  <nd ref="1605179225"/>
+  <nd ref="1251308533"/>
+  <nd ref="1251308469"/>
+  <nd ref="1251308499"/>
+  <nd ref="1605179227"/>
+  <nd ref="1251308464"/>
+  <nd ref="1251308542"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Rua do Outeiral"/>
+  <tag k="surface" v="sett"/>
+ </way>
+</osm>

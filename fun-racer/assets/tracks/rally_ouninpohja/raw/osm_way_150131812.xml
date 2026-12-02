@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342998 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="808640762" visible="true" version="2" changeset="10668578" timestamp="2012-02-12T21:39:51Z" user="Pikari" uid="137246" lat="61.7635614" lon="24.9795462"/>
+ <node id="1630508061" visible="true" version="2" changeset="12983964" timestamp="2012-09-04T16:17:28Z" user="Pikari" uid="137246" lat="61.7661306" lon="24.9796347"/>
+ <node id="1630508299" visible="true" version="1" changeset="10668578" timestamp="2012-02-12T21:39:04Z" user="Pikari" uid="137246" lat="61.7666459" lon="24.9802940"/>
+ <node id="1630508461" visible="true" version="1" changeset="10668578" timestamp="2012-02-12T21:39:08Z" user="Pikari" uid="137246" lat="61.7636185" lon="24.9797211"/>
+ <node id="1630508582" visible="true" version="2" changeset="12983964" timestamp="2012-09-04T16:17:31Z" user="Pikari" uid="137246" lat="61.7651079" lon="24.9797152"/>
+ <node id="1630508713" visible="true" version="2" changeset="12983964" timestamp="2012-09-04T16:17:29Z" user="Pikari" uid="137246" lat="61.7652475" lon="24.9798064"/>
+ <node id="1630508750" visible="true" version="2" changeset="12983964" timestamp="2012-09-04T16:17:29Z" user="Pikari" uid="137246" lat="61.7655236" lon="24.9795296"/>
+ <node id="1630508771" visible="true" version="2" changeset="12983964" timestamp="2012-09-04T16:17:29Z" user="Pikari" uid="137246" lat="61.7641648" lon="24.9798053"/>
+ <node id="1630508841" visible="true" version="2" changeset="12983964" timestamp="2012-09-04T16:17:29Z" user="Pikari" uid="137246" lat="61.7658469" lon="24.9794866"/>
+ <node id="1630508897" visible="true" version="1" changeset="10668578" timestamp="2012-02-12T21:39:30Z" user="Pikari" uid="137246" lat="61.7671128" lon="24.9807768"/>
+ <node id="1630508902" visible="true" version="1" changeset="10668578" timestamp="2012-02-12T21:39:31Z" user="Pikari" uid="137246" lat="61.7668502" lon="24.9806352"/>
+ <node id="1630508984" visible="true" version="1" changeset="10668578" timestamp="2012-02-12T21:39:33Z" user="Pikari" uid="137246" lat="61.7663921" lon="24.9799292"/>
+ <node id="1630509019" visible="true" version="1" changeset="10668578" timestamp="2012-02-12T21:39:35Z" user="Pikari" uid="137246" lat="61.7637324" lon="24.9798434"/>
+ <node id="1898563960" visible="true" version="1" changeset="12983964" timestamp="2012-09-04T16:16:47Z" user="Pikari" uid="137246" lat="61.7648841" lon="24.9794673"/>
+ <node id="1898564010" visible="true" version="1" changeset="12983964" timestamp="2012-09-04T16:16:48Z" user="Pikari" uid="137246" lat="61.7653840" lon="24.9796476"/>
+ <node id="1898564945" visible="true" version="1" changeset="12983964" timestamp="2012-09-04T16:17:06Z" user="Pikari" uid="137246" lat="61.7671972" lon="24.9809297"/>
+ <node id="1898565285" visible="true" version="1" changeset="12983964" timestamp="2012-09-04T16:17:13Z" user="Pikari" uid="137246" lat="61.7646394" lon="24.9794770"/>
+ <way id="150131812" visible="true" version="3" changeset="142803558" timestamp="2023-10-19T09:15:30Z" user="Antti Loponen" uid="11299243">
+  <nd ref="808640762"/>
+  <nd ref="1630508461"/>
+  <nd ref="1630509019"/>
+  <nd ref="1630508771"/>
+  <nd ref="1898565285"/>
+  <nd ref="1898563960"/>
+  <nd ref="1630508582"/>
+  <nd ref="1630508713"/>
+  <nd ref="1898564010"/>
+  <nd ref="1630508750"/>
+  <nd ref="1630508841"/>
+  <nd ref="1630508061"/>
+  <nd ref="1630508984"/>
+  <nd ref="1630508299"/>
+  <nd ref="1630508902"/>
+  <nd ref="1630508897"/>
+  <nd ref="1898564945"/>
+  <tag k="highway" v="track"/>
+  <tag k="mtb:scale" v="1"/>
+  <tag k="source" v="bing;survey"/>
+ </way>
+</osm>

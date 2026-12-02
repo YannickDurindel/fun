@@ -1,0 +1,28 @@
+# Point-to-point route for event raid_saudi: desert road inland of Yanbu. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "raid_yanbu"
+series = "circuit"
+name = "Arabian desert"
+grand_prix = "Two-week desert marathon · Saudi Arabia"
+country = "Saudi Arabia"
+country_code = "SA"
+city = "Yanbu"
+length_m = 9333
+
+[osm]
+open = true
+ways = [288176215, 226741560, 132921118]
+from = 2354956068
+to = 292608478
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

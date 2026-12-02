@@ -1,0 +1,15 @@
+{
+  "id": "rally_al_hada",
+  "name": "Hejaz desert roads",
+  "grand_prix": "Desert rally · Jeddah",
+  "country": "Saudi Arabia",
+  "country_code": "SA",
+  "city": "Jeddah",
+  "length_m": 10029,
+  "turns": 76,
+  "scene": "res://scenes/tracks/rally_al_hada.tscn",
+  "track_json": "res://assets/tracks/rally_al_hada/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2337458 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="60306553" visible="true" version="4" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3845571" lon="14.5399753"/>
+ <node id="2443070757" visible="true" version="2" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3841652" lon="14.5404352"/>
+ <node id="2443075727" visible="true" version="1" changeset="17637444" timestamp="2013-09-02T14:49:08Z" user="Janjko" uid="244754" lat="45.3846287" lon="14.5398102"/>
+ <node id="9595588823" visible="true" version="1" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3842534" lon="14.5403690"/>
+ <node id="9595588824" visible="true" version="1" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3843368" lon="14.5402914"/>
+ <node id="9595588825" visible="true" version="1" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3844147" lon="14.5402029"/>
+ <node id="9595588826" visible="true" version="1" changeset="118749031" timestamp="2022-03-21T19:10:22Z" user="vojtechzaboril" uid="8971394" lat="45.3844865" lon="14.5401045"/>
+ <way id="1189164709" visible="true" version="2" changeset="154741841" timestamp="2024-08-02T15:30:39Z" user="osm-sputnik" uid="167417">
+  <nd ref="2443075727"/>
+  <nd ref="60306553"/>
+  <nd ref="9595588826"/>
+  <nd ref="9595588825"/>
+  <nd ref="9595588824"/>
+  <nd ref="9595588823"/>
+  <nd ref="2443070757"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="no"/>
+  <tag k="ref" v="D3"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

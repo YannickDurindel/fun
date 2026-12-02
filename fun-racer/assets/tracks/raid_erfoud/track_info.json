@@ -1,0 +1,15 @@
+{
+  "id": "raid_erfoud",
+  "name": "Moroccan desert",
+  "grand_prix": "Desert rally-raid · Morocco",
+  "country": "Morocco",
+  "country_code": "MA",
+  "city": "Erfoud",
+  "length_m": 8101,
+  "turns": 4,
+  "scene": "res://scenes/tracks/raid_erfoud.tscn",
+  "track_json": "res://assets/tracks/raid_erfoud/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

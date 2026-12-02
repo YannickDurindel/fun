@@ -1,0 +1,28 @@
+# Point-to-point route for event raid_argentina: Quebrada de Zonda. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "raid_zonda"
+series = "circuit"
+name = "Andes foothills"
+grand_prix = "Route 40 raid · San Juan"
+country = "Argentina"
+country_code = "AR"
+city = "San Juan"
+length_m = 8226
+
+[osm]
+open = true
+ways = [394535744, 902152610, 435591356, 482068776, 435591365, 902142183, 435591362, 435591366, 482068777]
+from = 3975336206
+to = 6353544132
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

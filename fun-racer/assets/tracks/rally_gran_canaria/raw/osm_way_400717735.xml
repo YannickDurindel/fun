@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2324802 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="271397975" visible="true" version="10" changeset="37516236" timestamp="2016-02-29T08:34:08Z" user="ocotillo" uid="78871" lat="28.0376208" lon="-15.5799045"/>
+ <node id="271397976" visible="true" version="9" changeset="37516236" timestamp="2016-02-29T08:34:08Z" user="ocotillo" uid="78871" lat="28.0378255" lon="-15.5803967"/>
+ <node id="271397977" visible="true" version="10" changeset="37516236" timestamp="2016-02-29T08:34:08Z" user="ocotillo" uid="78871" lat="28.0379747" lon="-15.5808960"/>
+ <node id="271397978" visible="true" version="10" changeset="37516236" timestamp="2016-02-29T08:34:08Z" user="ocotillo" uid="78871" lat="28.0379336" lon="-15.5810417"/>
+ <node id="271397979" visible="true" version="9" changeset="37516236" timestamp="2016-02-29T08:34:08Z" user="ocotillo" uid="78871" lat="28.0377115" lon="-15.5814027"/>
+ <node id="271397980" visible="true" version="9" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0378930" lon="-15.5816202"/>
+ <node id="271397982" visible="true" version="9" changeset="37516236" timestamp="2016-02-29T08:34:08Z" user="ocotillo" uid="78871" lat="28.0385327" lon="-15.5818399"/>
+ <node id="529546986" visible="true" version="3" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0377234" lon="-15.5814948"/>
+ <node id="1970466891" visible="true" version="2" changeset="37516236" timestamp="2016-02-29T08:34:07Z" user="ocotillo" uid="78871" lat="28.0375616" lon="-15.5796441"/>
+ <node id="1970466902" visible="true" version="2" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719" lat="28.0378206" lon="-15.5815979"/>
+ <node id="1970466904" visible="true" version="3" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719" lat="28.0379629" lon="-15.5807314"/>
+ <node id="1970466908" visible="true" version="2" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719" lat="28.0380710" lon="-15.5816481"/>
+ <node id="1970466915" visible="true" version="2" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719" lat="28.0382638" lon="-15.5817490"/>
+ <node id="4032466890" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:52Z" user="ocotillo" uid="78871" lat="28.0376523" lon="-15.5799802"/>
+ <node id="4032466893" visible="true" version="1" changeset="37516236" timestamp="2016-02-29T08:33:52Z" user="ocotillo" uid="78871" lat="28.0377895" lon="-15.5812449"/>
+ <node id="13308759916" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0379809" lon="-15.5808226"/>
+ <node id="13308759917" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0379630" lon="-15.5809628"/>
+ <node id="13308759918" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0377438" lon="-15.5813244"/>
+ <node id="13308759931" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0384735" lon="-15.5818146"/>
+ <node id="13308759932" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0383701" lon="-15.5817869"/>
+ <node id="13308759933" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0381512" lon="-15.5816784"/>
+ <node id="13308759935" visible="true" version="1" changeset="174739974" timestamp="2025-11-16T18:34:53Z" user="Juan C Balboa" uid="1768719" lat="28.0377726" lon="-15.5815592"/>
+ <way id="400717735" visible="true" version="3" changeset="174739974" timestamp="2025-11-16T18:34:54Z" user="Juan C Balboa" uid="1768719">
+  <nd ref="1970466891"/>
+  <nd ref="271397975"/>
+  <nd ref="4032466890"/>
+  <nd ref="271397976"/>
+  <nd ref="1970466904"/>
+  <nd ref="13308759916"/>
+  <nd ref="271397977"/>
+  <nd ref="13308759917"/>
+  <nd ref="271397978"/>
+  <nd ref="4032466893"/>
+  <nd ref="13308759918"/>
+  <nd ref="271397979"/>
+  <nd ref="529546986"/>
+  <nd ref="13308759935"/>
+  <nd ref="1970466902"/>
+  <nd ref="271397980"/>
+  <nd ref="1970466908"/>
+  <nd ref="13308759933"/>
+  <nd ref="1970466915"/>
+  <nd ref="13308759932"/>
+  <nd ref="13308759931"/>
+  <nd ref="271397982"/>
+  <tag k="highway" v="primary"/>
+  <tag k="name" v="Calle Los Molinas"/>
+  <tag k="ref" v="GC-21"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

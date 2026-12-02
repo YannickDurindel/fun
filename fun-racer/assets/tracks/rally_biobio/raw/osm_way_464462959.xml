@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2173980 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1827859773" visible="true" version="2" changeset="13495523" timestamp="2012-10-14T17:51:17Z" user="tren_sur" uid="644163" lat="-36.9794355" lon="-72.9378412"/>
+ <node id="3656289231" visible="true" version="1" changeset="32713002" timestamp="2015-07-18T07:40:41Z" user="jptolosa" uid="1975220" lat="-36.9794641" lon="-72.9378289"/>
+ <node id="5366744053" visible="true" version="2" changeset="60159701" timestamp="2018-06-25T19:02:09Z" user="felipeeugenio" uid="337684" lat="-36.9795010" lon="-72.9378043"/>
+ <node id="5366744054" visible="true" version="2" changeset="60159701" timestamp="2018-06-25T19:02:09Z" user="felipeeugenio" uid="337684" lat="-36.9801226" lon="-72.9372500"/>
+ <node id="12926728220" visible="true" version="1" changeset="167847382" timestamp="2025-06-19T22:52:42Z" user="jptolosa" uid="1975220" lat="-36.9795442" lon="-72.9377658">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <way id="464462959" visible="true" version="6" changeset="189802230" timestamp="2026-10-01T04:28:00Z" user="jptolosa" uid="1975220">
+  <nd ref="5366744054"/>
+  <nd ref="12926728220"/>
+  <nd ref="5366744053"/>
+  <nd ref="3656289231"/>
+  <nd ref="1827859773"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="Manuel Bulnes"/>
+  <tag k="official_name" v="Cruce Q-60-O (Quilacoya) - San Onofre - Cruce Q-60-O (Hualqui)"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="O-772"/>
+  <tag k="source:ref" v="Vialidad"/>
+  <tag k="surface" v="concrete"/>
+ </way>
+</osm>

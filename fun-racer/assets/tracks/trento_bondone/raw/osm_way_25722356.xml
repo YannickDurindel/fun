@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2294934 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="280480326" visible="true" version="8" changeset="140806956" timestamp="2023-09-04T13:52:27Z" user="CCCGGG" uid="6098724" lat="46.0856335" lon="11.0693409"/>
+ <node id="280480341" visible="true" version="10" changeset="140806956" timestamp="2023-09-04T13:52:27Z" user="CCCGGG" uid="6098724" lat="46.0857442" lon="11.0694397"/>
+ <node id="442730244" visible="true" version="6" changeset="140806956" timestamp="2023-09-04T13:52:27Z" user="CCCGGG" uid="6098724" lat="46.0856828" lon="11.0694114"/>
+ <node id="4089838724" visible="true" version="4" changeset="140850145" timestamp="2023-09-05T13:17:35Z" user="CCCGGG" uid="6098724" lat="46.0857174" lon="11.0694335"/>
+ <node id="11167037248" visible="true" version="1" changeset="140806956" timestamp="2023-09-04T13:52:27Z" user="CCCGGG" uid="6098724" lat="46.0856551" lon="11.0693805"/>
+ <node id="11169573710" visible="true" version="1" changeset="140850145" timestamp="2023-09-05T13:17:35Z" user="CCCGGG" uid="6098724" lat="46.0856986" lon="11.0694291"/>
+ <way id="25722356" visible="true" version="20" changeset="175193696" timestamp="2025-11-27T11:22:38Z" user="aboc" uid="21696131">
+  <nd ref="280480326"/>
+  <nd ref="11167037248"/>
+  <nd ref="442730244"/>
+  <nd ref="11169573710"/>
+  <nd ref="4089838724"/>
+  <nd ref="280480341"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="junction" v="roundabout"/>
+  <tag k="lane_markings" v="no"/>
+  <tag k="noname" v="yes"/>
+  <tag k="old_ref" v="SS45bis"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="was:highway" v="primary"/>
+ </way>
+</osm>

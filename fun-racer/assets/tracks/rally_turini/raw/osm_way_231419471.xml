@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2305086 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="280201829" visible="true" version="6" changeset="16691064" timestamp="2013-06-24T21:13:51Z" user="sergio7826" uid="411998" lat="43.9832214" lon="7.3194076"/>
+ <node id="280201832" visible="true" version="7" changeset="92850511" timestamp="2020-10-21T19:11:57Z" user="Mg2" uid="852996" lat="43.9814703" lon="7.3173307"/>
+ <node id="280203433" visible="true" version="4" changeset="844695" timestamp="2009-03-22T16:57:05Z" user="RolandE" uid="22398" lat="43.9836864" lon="7.3195561"/>
+ <node id="280203434" visible="true" version="7" changeset="16691064" timestamp="2013-06-24T21:13:51Z" user="sergio7826" uid="411998" lat="43.9823814" lon="7.3187922"/>
+ <node id="280203435" visible="true" version="5" changeset="5289947" timestamp="2010-07-22T18:43:16Z" user="Jocelyn" uid="8834" lat="43.9817947" lon="7.3181322"/>
+ <node id="829252018" visible="true" version="2" changeset="92850511" timestamp="2020-10-21T19:11:57Z" user="Mg2" uid="852996" lat="43.9815616" lon="7.3177171"/>
+ <node id="1335335229" visible="true" version="1" changeset="8521277" timestamp="2011-06-23T05:56:39Z" user="Walter Schlögl" uid="78656" lat="43.9849701" lon="7.3197452"/>
+ <node id="1335335249" visible="true" version="2" changeset="16691064" timestamp="2013-06-24T21:13:41Z" user="sergio7826" uid="411998" lat="43.9848469" lon="7.3197024"/>
+ <node id="2359417399" visible="true" version="1" changeset="16691064" timestamp="2013-06-24T21:13:00Z" user="sergio7826" uid="411998" lat="43.9816604" lon="7.3179397"/>
+ <node id="2359417456" visible="true" version="1" changeset="16691064" timestamp="2013-06-24T21:13:00Z" user="sergio7826" uid="411998" lat="43.9820881" lon="7.3184864"/>
+ <node id="2359417537" visible="true" version="1" changeset="16691064" timestamp="2013-06-24T21:13:01Z" user="sergio7826" uid="411998" lat="43.9828054" lon="7.3190961"/>
+ <node id="2359417572" visible="true" version="1" changeset="16691064" timestamp="2013-06-24T21:13:02Z" user="sergio7826" uid="411998" lat="43.9834536" lon="7.3195061"/>
+ <node id="2359417672" visible="true" version="2" changeset="57557796" timestamp="2018-03-27T07:52:23Z" user="Pa413" uid="688484" lat="43.9841794" lon="7.3195952">
+  <tag k="name" v="Lantosque;La Bollène-Vésubie"/>
+  <tag k="traffic_sign" v="city_limit"/>
+ </node>
+ <node id="8033225534" visible="true" version="1" changeset="92850511" timestamp="2020-10-21T19:11:57Z" user="Mg2" uid="852996" lat="43.9814804" lon="7.3173910"/>
+ <node id="8033225535" visible="true" version="1" changeset="92850511" timestamp="2020-10-21T19:11:57Z" user="Mg2" uid="852996" lat="43.9815070" lon="7.3175250"/>
+ <node id="8033225536" visible="true" version="1" changeset="92850511" timestamp="2020-10-21T19:11:57Z" user="Mg2" uid="852996" lat="43.9815291" lon="7.3176149"/>
+ <node id="8033225537" visible="true" version="1" changeset="92850511" timestamp="2020-10-21T19:11:57Z" user="Mg2" uid="852996" lat="43.9816050" lon="7.3178297"/>
+ <way id="231419471" visible="true" version="5" changeset="190586116" timestamp="2026-10-16T05:03:58Z" user="Snusmumriken" uid="76269">
+  <nd ref="1335335229"/>
+  <nd ref="1335335249"/>
+  <nd ref="2359417672"/>
+  <nd ref="280203433"/>
+  <nd ref="2359417572"/>
+  <nd ref="280201829"/>
+  <nd ref="2359417537"/>
+  <nd ref="280203434"/>
+  <nd ref="2359417456"/>
+  <nd ref="280203435"/>
+  <nd ref="2359417399"/>
+  <nd ref="8033225537"/>
+  <nd ref="829252018"/>
+  <nd ref="8033225536"/>
+  <nd ref="8033225535"/>
+  <nd ref="8033225534"/>
+  <nd ref="280201832"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="ref" v="M 2565"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

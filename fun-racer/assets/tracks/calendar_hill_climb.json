@@ -14,6 +14,7 @@
   },
   {
    "id": "hc_falperra",
+   "track": "falperra",
    "name": "Falperra",
    "grand_prix": "Hill climb · Braga",
    "country": "Portugal",
@@ -57,6 +58,7 @@
   },
   {
    "id": "hc_goodwood",
+   "track": "goodwood_hill",
    "name": "Goodwood",
    "grand_prix": "Festival hill climb · Goodwood",
    "country": "United Kingdom",
@@ -67,6 +69,7 @@
   },
   {
    "id": "hc_bondone",
+   "track": "trento_bondone",
    "name": "Trento-Bondone",
    "grand_prix": "Hill climb · Trento",
    "country": "Italy",
@@ -77,6 +80,7 @@
   },
   {
    "id": "hc_rangiers",
+   "track": "les_rangiers",
    "name": "St-Ursanne – Les Rangiers",
    "grand_prix": "Hill climb · Les Rangiers",
    "country": "Switzerland",
@@ -87,6 +91,7 @@
   },
   {
    "id": "hc_osnabruck",
+   "track": "osnabrueck",
    "name": "Osnabrück",
    "grand_prix": "Hill climb · Osnabrück",
    "country": "Germany",

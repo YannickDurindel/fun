@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2173980 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="5394314005" visible="true" version="2" changeset="118174245" timestamp="2022-03-06T20:57:26Z" user="Garabus" uid="12992972" lat="43.9852403" lon="7.3523851"/>
+ <node id="5394314007" visible="true" version="2" changeset="118174245" timestamp="2022-03-06T20:57:26Z" user="Garabus" uid="12992972" lat="43.9852268" lon="7.3525790"/>
+ <node id="9559132178" visible="true" version="1" changeset="118174245" timestamp="2022-03-06T20:57:26Z" user="Garabus" uid="12992972" lat="43.9852424" lon="7.3524766"/>
+ <way id="1025953679" visible="true" version="3" changeset="164568249" timestamp="2025-04-05T20:58:59Z" user="Lulucmy" uid="2936082">
+  <nd ref="5394314005"/>
+  <nd ref="9559132178"/>
+  <nd ref="5394314007"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="layer" v="1"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="Route du Monte-Carlo"/>
+  <tag k="ref" v="M 70"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

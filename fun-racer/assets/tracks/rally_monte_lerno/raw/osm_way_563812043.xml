@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308715 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1154368816" visible="true" version="1" changeset="7294617" timestamp="2011-02-15T12:57:22Z" user="sco" uid="42918" lat="40.6122581" lon="9.1396889"/>
+ <node id="1154369276" visible="true" version="2" changeset="56631308" timestamp="2018-02-24T09:08:57Z" user="dan980" uid="1240942" lat="40.6129139" lon="9.1406363"/>
+ <node id="5432916906" visible="true" version="1" changeset="56631308" timestamp="2018-02-24T09:08:52Z" user="dan980" uid="1240942" lat="40.6127569" lon="9.1404721"/>
+ <node id="5432916907" visible="true" version="1" changeset="56631308" timestamp="2018-02-24T09:08:52Z" user="dan980" uid="1240942" lat="40.6125684" lon="9.1401290"/>
+ <node id="5432917931" visible="true" version="1" changeset="56631308" timestamp="2018-02-24T09:08:54Z" user="dan980" uid="1240942" lat="40.6120820" lon="9.1395704"/>
+ <way id="563812043" visible="true" version="1" changeset="56631308" timestamp="2018-02-24T09:08:55Z" user="dan980" uid="1240942">
+  <nd ref="1154369276"/>
+  <nd ref="5432916906"/>
+  <nd ref="5432916907"/>
+  <nd ref="1154368816"/>
+  <nd ref="5432917931"/>
+  <tag k="highway" v="track"/>
+  <tag k="surface" v="ground"/>
+  <tag k="tracktype" v="grade2"/>
+ </way>
+</osm>

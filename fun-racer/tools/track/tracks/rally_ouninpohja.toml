@@ -1,0 +1,28 @@
+# Point-to-point route for event rly_finland: roads around Ouninpohja. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "rally_ouninpohja"
+series = "circuit"
+name = "Central Finland lakes"
+grand_prix = "Flying gravel rally · Jyväskylä"
+country = "Finland"
+country_code = "FI"
+city = "Jyväskylä"
+length_m = 9004
+
+[osm]
+open = true
+ways = [786239955, 62070060, 696250441, 696250440, 77121546, 150131812, 1216743815, 179478427]
+from = 7351186141
+to = 1630507979
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2331008 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1319991998" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1982103" lon="137.4074440"/>
+ <node id="1320044460" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1977415" lon="137.4072024"/>
+ <node id="13199426733" visible="true" version="1" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1977861" lon="137.4072254"/>
+ <node id="13199426734" visible="true" version="1" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1978326" lon="137.4073280"/>
+ <node id="13199426735" visible="true" version="1" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1978748" lon="137.4074142"/>
+ <node id="13199426736" visible="true" version="1" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1979408" lon="137.4074308"/>
+ <node id="13199426737" visible="true" version="1" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277" lat="35.1980755" lon="137.4074291"/>
+ <way id="117273210" visible="true" version="2" changeset="172937497" timestamp="2025-10-07T00:35:46Z" user="taketaketake" uid="4757277">
+  <nd ref="1320044460"/>
+  <nd ref="13199426733"/>
+  <nd ref="13199426734"/>
+  <nd ref="13199426735"/>
+  <nd ref="13199426736"/>
+  <nd ref="13199426737"/>
+  <nd ref="1319991998"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="source" v="YahooJapan/ALPSMAP"/>
+ </way>
+</osm>

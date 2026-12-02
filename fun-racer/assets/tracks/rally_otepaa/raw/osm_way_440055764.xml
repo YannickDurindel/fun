@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328238 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="289013095" visible="true" version="6" changeset="110379634" timestamp="2021-08-28T13:02:07Z" user="UrSuS" uid="8335" lat="58.0624880" lon="26.5147994"/>
+ <node id="289013100" visible="true" version="4" changeset="41830805" timestamp="2016-08-31T16:34:29Z" user="juhanjuku" uid="152305" lat="58.0626061" lon="26.5149584"/>
+ <node id="345315425" visible="true" version="2" changeset="41830805" timestamp="2016-08-31T16:34:29Z" user="juhanjuku" uid="152305" lat="58.0631087" lon="26.5153718"/>
+ <node id="4377573393" visible="true" version="1" changeset="41830805" timestamp="2016-08-31T16:34:22Z" user="juhanjuku" uid="152305" lat="58.0627157" lon="26.5150608"/>
+ <node id="9043505257" visible="true" version="1" changeset="110379634" timestamp="2021-08-28T13:02:07Z" user="UrSuS" uid="8335" lat="58.0624320" lon="26.5147178"/>
+ <way id="440055764" visible="true" version="5" changeset="117932261" timestamp="2022-02-28T07:31:56Z" user="Bolt035" uid="14284945">
+  <nd ref="9043505257"/>
+  <nd ref="289013095"/>
+  <nd ref="289013100"/>
+  <nd ref="4377573393"/>
+  <nd ref="345315425"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="maxspeed:backward" v="70"/>
+  <tag k="maxspeed:forward" v="90"/>
+  <tag k="name" v="Maaritsa — Otepää"/>
+  <tag k="ref" v="18148"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

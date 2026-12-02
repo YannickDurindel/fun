@@ -1,0 +1,28 @@
+# Point-to-point route for event rly_japan: mountain road east of Toyota. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "rally_toyota"
+series = "circuit"
+name = "Aichi and Gifu mountains"
+grand_prix = "Tarmac rally · Toyota City"
+country = "Japan"
+country_code = "JP"
+city = "Toyota"
+length_m = 8002
+
+[osm]
+open = true
+ways = [117276098, 117260548, 85472006, 85391186, 1411914149, 117260477, 117262474, 117272973, 117266525, 117265941, 117258768, 117260172, 117258089, 117261540, 117260996, 1385304146, 1385304147, 117257270, 117262334, 1385304149, 117260163, 117268112, 117262364, 117273210, 117257473, 117257274]
+from = 1320276688
+to = 1320047223
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

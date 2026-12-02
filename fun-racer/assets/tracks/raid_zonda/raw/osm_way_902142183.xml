@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2305086 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="4334952530" visible="true" version="4" changeset="62923629" timestamp="2018-09-25T18:38:35Z" user="serock" uid="1810448" lat="-31.5157286" lon="-68.7159526"/>
+ <node id="5929615789" visible="true" version="1" changeset="62923629" timestamp="2018-09-25T18:38:35Z" user="serock" uid="1810448" lat="-31.5157697" lon="-68.7158534"/>
+ <way id="902142183" visible="true" version="2" changeset="118983606" timestamp="2022-03-27T14:44:19Z" user="Leo1590" uid="8808998">
+  <nd ref="4334952530"/>
+  <nd ref="5929615789"/>
+  <tag k="highway" v="primary"/>
+  <tag k="junction" v="roundabout"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="Las Moras"/>
+  <tag k="network" v="ar:provincial"/>
+  <tag k="official_name" v="Fray Justo Santa María de Oro"/>
+  <tag k="ref" v="RP12"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

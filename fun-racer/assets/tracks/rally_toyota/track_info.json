@@ -1,0 +1,15 @@
+{
+  "id": "rally_toyota",
+  "name": "Aichi and Gifu mountains",
+  "grand_prix": "Tarmac rally · Toyota City",
+  "country": "Japan",
+  "country_code": "JP",
+  "city": "Toyota",
+  "length_m": 7989,
+  "turns": 89,
+  "scene": "res://scenes/tracks/rally_toyota.tscn",
+  "track_json": "res://assets/tracks/rally_toyota/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

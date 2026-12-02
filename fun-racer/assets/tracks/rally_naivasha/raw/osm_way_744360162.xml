@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2305086 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2555391871" visible="true" version="2" changeset="71644308" timestamp="2019-06-26T16:35:45Z" user="Tongariro" uid="10074578" lat="-0.8951790" lon="36.3126321"/>
+ <node id="3196580891" visible="true" version="1" changeset="26902072" timestamp="2014-11-20T07:17:05Z" user="mathias_on_the_road" uid="343553" lat="-0.8967161" lon="36.3124712"/>
+ <node id="6966697569" visible="true" version="1" changeset="76916414" timestamp="2019-11-11T14:55:53Z" user="macabe5387" uid="2698880" lat="-0.8954564" lon="36.3125725"/>
+ <node id="6966697570" visible="true" version="1" changeset="76916414" timestamp="2019-11-11T14:55:53Z" user="macabe5387" uid="2698880" lat="-0.8964336" lon="36.3124605"/>
+ <way id="744360162" visible="true" version="1" changeset="76916414" timestamp="2019-11-11T14:55:53Z" user="macabe5387" uid="2698880">
+  <nd ref="2555391871"/>
+  <nd ref="6966697569"/>
+  <nd ref="6966697570"/>
+  <nd ref="3196580891"/>
+  <tag k="highway" v="unclassified"/>
+ </way>
+</osm>

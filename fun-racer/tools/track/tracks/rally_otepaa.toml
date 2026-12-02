@@ -1,0 +1,28 @@
+# Point-to-point route for event rly_estonia: roads east of Otepaa. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "rally_otepaa"
+series = "circuit"
+name = "South Estonia"
+grand_prix = "Fast gravel rally · Tartu"
+country = "Estonia"
+country_code = "EE"
+city = "Tartu"
+length_m = 7455
+
+[osm]
+open = true
+ways = [751323666, 1568839881, 1568839882, 751323661, 229242879, 440055765, 1035916457, 440055766, 1568839884, 440055767, 1568839850, 977343979, 440055764, 1035916458, 31061186, 1034399062, 1034399063, 35422686, 35419579, 558377302]
+from = 7023807260
+to = 5384610662
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

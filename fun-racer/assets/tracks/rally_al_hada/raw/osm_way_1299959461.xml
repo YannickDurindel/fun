@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2346181 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="610490222" visible="true" version="4" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3682458" lon="40.2606722"/>
+ <node id="610490235" visible="true" version="3" changeset="162094228" timestamp="2025-02-03T16:44:19Z" user="woy_cb" uid="284094" lat="21.3683725" lon="40.2606441"/>
+ <way id="1299959461" visible="true" version="2" changeset="187834180" timestamp="2026-08-22T10:12:03Z" user="Nadeem Aljamly" uid="16580728">
+  <nd ref="610490222"/>
+  <nd ref="610490235"/>
+  <tag k="highway" v="motorway_link"/>
+  <tag k="lane_markings" v="no"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+</osm>

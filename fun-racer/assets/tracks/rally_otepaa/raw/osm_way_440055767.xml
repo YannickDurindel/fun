@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2311829 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="281707588" visible="true" version="6" changeset="190608450" timestamp="2026-10-16T13:53:04Z" user="Meeliz" uid="23649774" lat="58.0614372" lon="26.5130169"/>
+ <node id="7330221248" visible="true" version="2" changeset="190608450" timestamp="2026-10-16T13:53:04Z" user="Meeliz" uid="23649774" lat="58.0617918" lon="26.5136706"/>
+ <node id="14290264822" visible="true" version="1" changeset="190608450" timestamp="2026-10-16T13:53:04Z" user="Meeliz" uid="23649774" lat="58.0620382" lon="26.5140840"/>
+ <way id="440055767" visible="true" version="5" changeset="190608450" timestamp="2026-10-16T13:53:04Z" user="Meeliz" uid="23649774">
+  <nd ref="281707588"/>
+  <nd ref="7330221248"/>
+  <nd ref="14290264822"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed:backward" v="70"/>
+  <tag k="maxspeed:forward" v="90"/>
+  <tag k="name" v="Rõngu — Otepää — Kanepi"/>
+  <tag k="ref" v="71"/>
+  <tag k="source" v="Maa-amet WMS 2009"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

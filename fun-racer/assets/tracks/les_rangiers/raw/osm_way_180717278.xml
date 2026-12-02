@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2324802 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="29971189" visible="true" version="5" changeset="146557159" timestamp="2024-01-22T14:55:41Z" user="d_berger" uid="1234273" lat="47.3660826" lon="7.1670599"/>
+ <node id="915673672" visible="true" version="5" changeset="177730128" timestamp="2026-01-26T17:33:36Z" user="nurdafur" uid="3172019" lat="47.3659323" lon="7.1668431"/>
+ <node id="7776481474" visible="true" version="2" changeset="146557159" timestamp="2024-01-22T14:55:42Z" user="d_berger" uid="1234273" lat="47.3660127" lon="7.1669541">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <way id="180717278" visible="true" version="9" changeset="135056615" timestamp="2023-04-18T12:10:36Z" user="tobias_portmann" uid="677011">
+  <nd ref="915673672"/>
+  <nd ref="7776481474"/>
+  <nd ref="29971189"/>
+  <tag k="foot" v="no"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="1"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="Route des Rangiers"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

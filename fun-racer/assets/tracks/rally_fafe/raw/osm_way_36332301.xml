@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2342995 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="423785039" visible="true" version="3" changeset="54003497" timestamp="2017-11-22T14:58:09Z" user="alexgonc" uid="517887" lat="41.4593302" lon="-8.1498003"/>
+ <node id="423785040" visible="true" version="2" changeset="117457418" timestamp="2022-02-16T02:35:17Z" user="hlourencoam" uid="10278844" lat="41.4594078" lon="-8.1500529"/>
+ <node id="423785041" visible="true" version="2" changeset="117457418" timestamp="2022-02-16T02:35:17Z" user="hlourencoam" uid="10278844" lat="41.4597379" lon="-8.1503932"/>
+ <node id="423785043" visible="true" version="1" changeset="1552745" timestamp="2009-06-18T09:57:52Z" user="ervano" uid="9903" lat="41.4607994" lon="-8.1507722"/>
+ <node id="423785044" visible="true" version="2" changeset="6660622" timestamp="2010-12-14T17:54:38Z" user="Rui Costa" uid="372872" lat="41.4610723" lon="-8.1508775"/>
+ <node id="423785045" visible="true" version="2" changeset="6660622" timestamp="2010-12-14T17:54:38Z" user="Rui Costa" uid="372872" lat="41.4614911" lon="-8.1513427"/>
+ <node id="423785046" visible="true" version="1" changeset="1552745" timestamp="2009-06-18T09:57:52Z" user="ervano" uid="9903" lat="41.4617507" lon="-8.1519777"/>
+ <node id="1038409291" visible="true" version="1" changeset="6660622" timestamp="2010-12-14T17:54:33Z" user="Rui Costa" uid="372872" lat="41.4611666" lon="-8.1509285"/>
+ <node id="1038409294" visible="true" version="1" changeset="6660622" timestamp="2010-12-14T17:54:34Z" user="Rui Costa" uid="372872" lat="41.4612994" lon="-8.1510525"/>
+ <node id="1038409300" visible="true" version="2" changeset="117457418" timestamp="2022-02-16T02:35:17Z" user="hlourencoam" uid="10278844" lat="41.4596085" lon="-8.1503266"/>
+ <node id="2281962296" visible="true" version="2" changeset="117457418" timestamp="2022-02-16T02:35:17Z" user="hlourencoam" uid="10278844" lat="41.4593614" lon="-8.1493866"/>
+ <node id="2842074480" visible="true" version="1" changeset="22192274" timestamp="2014-05-07T16:50:27Z" user="Patrick Bous" uid="223763" lat="41.4621749" lon="-8.1529436"/>
+ <node id="2842076501" visible="true" version="1" changeset="22192274" timestamp="2014-05-07T16:50:27Z" user="Patrick Bous" uid="223763" lat="41.4615033" lon="-8.1513724"/>
+ <node id="9126829176" visible="true" version="1" changeset="111770547" timestamp="2021-09-27T13:55:32Z" user="Maplander" uid="4703740" lat="41.4625108" lon="-8.1537084"/>
+ <node id="9509522050" visible="true" version="1" changeset="117457418" timestamp="2022-02-16T02:35:17Z" user="hlourencoam" uid="10278844" lat="41.4593583" lon="-8.1499243"/>
+ <node id="9509522051" visible="true" version="1" changeset="117457418" timestamp="2022-02-16T02:35:17Z" user="hlourencoam" uid="10278844" lat="41.4594659" lon="-8.1501610"/>
+ <node id="9509522052" visible="true" version="1" changeset="117457418" timestamp="2022-02-16T02:35:17Z" user="hlourencoam" uid="10278844" lat="41.4595406" lon="-8.1502595"/>
+ <node id="9509522053" visible="true" version="1" changeset="117457418" timestamp="2022-02-16T02:35:17Z" user="hlourencoam" uid="10278844" lat="41.4593295" lon="-8.1496325"/>
+ <node id="9509522054" visible="true" version="1" changeset="117457418" timestamp="2022-02-16T02:35:17Z" user="hlourencoam" uid="10278844" lat="41.4593497" lon="-8.1494754"/>
+ <node id="9509544925" visible="true" version="1" changeset="117457504" timestamp="2022-02-16T02:43:55Z" user="hlourencoam" uid="10278844" lat="41.4623789" lon="-8.1534081"/>
+ <way id="36332301" visible="true" version="16" changeset="123444395" timestamp="2022-07-10T19:20:09Z" user="RazorWind" uid="11152051">
+  <nd ref="2281962296"/>
+  <nd ref="9509522054"/>
+  <nd ref="9509522053"/>
+  <nd ref="423785039"/>
+  <nd ref="9509522050"/>
+  <nd ref="423785040"/>
+  <nd ref="9509522051"/>
+  <nd ref="9509522052"/>
+  <nd ref="1038409300"/>
+  <nd ref="423785041"/>
+  <nd ref="423785043"/>
+  <nd ref="423785044"/>
+  <nd ref="1038409291"/>
+  <nd ref="1038409294"/>
+  <nd ref="423785045"/>
+  <nd ref="2842076501"/>
+  <nd ref="423785046"/>
+  <nd ref="2842074480"/>
+  <nd ref="9509544925"/>
+  <nd ref="9126829176"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Avenida Ponte do Soeiro"/>
+  <tag k="old_ref" v="EN 311"/>
+  <tag k="ref" v="EM 311"/>
+ </way>
+</osm>

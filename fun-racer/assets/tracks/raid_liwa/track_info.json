@@ -1,0 +1,15 @@
+{
+  "id": "raid_liwa",
+  "name": "Liwa dunes",
+  "grand_prix": "Desert challenge · Abu Dhabi",
+  "country": "United Arab Emirates",
+  "country_code": "AE",
+  "city": "Abu Dhabi",
+  "length_m": 8086,
+  "turns": 26,
+  "scene": "res://scenes/tracks/raid_liwa.tscn",
+  "track_json": "res://assets/tracks/raid_liwa/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

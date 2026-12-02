@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308690 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="342955174" visible="true" version="5" changeset="121742875" timestamp="2022-05-31T01:38:46Z" user="jptolosa" uid="1975220" lat="-36.9793583" lon="-72.9378574">
+  <tag k="direction" v="forward"/>
+  <tag k="highway" v="stop"/>
+ </node>
+ <node id="342955181" visible="true" version="5" changeset="32713002" timestamp="2015-07-18T07:40:41Z" user="jptolosa" uid="1975220" lat="-36.9793954" lon="-72.9378522"/>
+ <node id="1827859773" visible="true" version="2" changeset="13495523" timestamp="2012-10-14T17:51:17Z" user="tren_sur" uid="644163" lat="-36.9794355" lon="-72.9378412"/>
+ <node id="5366744052" visible="true" version="2" changeset="82680491" timestamp="2020-03-26T20:09:29Z" user="Reeniz" uid="10044593" lat="-36.9787844" lon="-72.9378326"/>
+ <way id="361109541" visible="true" version="6" changeset="100123638" timestamp="2021-02-28T06:04:43Z" user="jptolosa" uid="1975220">
+  <nd ref="5366744052"/>
+  <nd ref="342955174"/>
+  <nd ref="342955181"/>
+  <nd ref="1827859773"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="Manuel Bulnes"/>
+  <tag k="oneway" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

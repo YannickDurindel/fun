@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2346184 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="369184886" visible="true" version="8" changeset="60394220" timestamp="2018-07-04T01:19:49Z" user="Hiro_C" uid="8395172" lat="35.1728270" lon="137.3784659"/>
+ <node id="369184887" visible="true" version="10" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1730846" lon="137.3786624"/>
+ <node id="369184889" visible="true" version="9" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1739450" lon="137.3793032"/>
+ <node id="369184890" visible="true" version="9" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1740057" lon="137.3793904"/>
+ <node id="369184891" visible="true" version="7" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1740792" lon="137.3795718"/>
+ <node id="369184892" visible="true" version="8" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1741802" lon="137.3801151"/>
+ <node id="369184893" visible="true" version="6" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1742305" lon="137.3805683"/>
+ <node id="369184894" visible="true" version="8" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1742658" lon="137.3808493"/>
+ <node id="990017896" visible="true" version="5" changeset="60151942" timestamp="2018-06-25T13:41:27Z" user="Hiro_C" uid="8395172" lat="35.1725418" lon="137.3779649"/>
+ <node id="5678567940" visible="true" version="3" changeset="60394220" timestamp="2018-07-04T01:19:49Z" user="Hiro_C" uid="8395172" lat="35.1726634" lon="137.3782654"/>
+ <node id="5737759246" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1741397" lon="137.3798275"/>
+ <node id="5737759247" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1740493" lon="137.3794840"/>
+ <node id="5737759248" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1741122" lon="137.3796916"/>
+ <node id="5737759250" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1737911" lon="137.3791657"/>
+ <node id="5737759251" visible="true" version="1" changeset="60394220" timestamp="2018-07-04T01:19:42Z" user="Hiro_C" uid="8395172" lat="35.1727358" lon="137.3783772"/>
+ <node id="5737759252" visible="true" version="1" changeset="60394220" timestamp="2018-07-04T01:19:42Z" user="Hiro_C" uid="8395172" lat="35.1725913" lon="137.3781267"/>
+ <node id="12825490007" visible="true" version="1" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1738834" lon="137.3792468"/>
+ <way id="1411914149" visible="true" version="1" changeset="168449082" timestamp="2025-07-03T15:15:15Z" user="iroro" uid="18015740">
+  <nd ref="990017896"/>
+  <nd ref="5737759252"/>
+  <nd ref="5678567940"/>
+  <nd ref="5737759251"/>
+  <nd ref="369184886"/>
+  <nd ref="369184887"/>
+  <nd ref="5737759250"/>
+  <nd ref="12825490007"/>
+  <nd ref="369184889"/>
+  <nd ref="369184890"/>
+  <nd ref="5737759247"/>
+  <nd ref="369184891"/>
+  <nd ref="5737759248"/>
+  <nd ref="5737759246"/>
+  <nd ref="369184892"/>
+  <nd ref="369184893"/>
+  <nd ref="369184894"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="2"/>
+  <tag k="name" v="国道153号"/>
+  <tag k="name:en" v="National Highway Route 153"/>
+  <tag k="name:ja" v="国道153号"/>
+  <tag k="ref" v="153"/>
+  <tag k="source" v="YahooJapan/ALPSMAP"/>
+  <tag k="surface" v="paved"/>
+ </way>
+</osm>

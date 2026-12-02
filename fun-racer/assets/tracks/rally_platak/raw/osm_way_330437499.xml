@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2349373 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="616065897" visible="true" version="5" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3773296" lon="14.5230660"/>
+ <node id="616065898" visible="true" version="5" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3773593" lon="14.5224641"/>
+ <node id="616065900" visible="true" version="4" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3773966" lon="14.5223181"/>
+ <node id="616065901" visible="true" version="3" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3775580" lon="14.5219431"/>
+ <node id="616065908" visible="true" version="4" changeset="116255247" timestamp="2022-01-17T13:40:16Z" user="Laci" uid="134881" lat="45.3775077" lon="14.5256820"/>
+ <node id="616065909" visible="true" version="5" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3775318" lon="14.5252623"/>
+ <node id="1156639313" visible="true" version="3" changeset="68413757" timestamp="2019-03-22T14:36:26Z" user="Badojo" uid="8189075" lat="45.3775417" lon="14.5254179"/>
+ <node id="1156639331" visible="true" version="5" changeset="116255247" timestamp="2022-01-17T13:40:16Z" user="Laci" uid="134881" lat="45.3774598" lon="14.5258127"/>
+ <node id="1156639349" visible="true" version="3" changeset="68413757" timestamp="2019-03-22T14:36:25Z" user="Badojo" uid="8189075" lat="45.3775384" lon="14.5255510"/>
+ <node id="6354606415" visible="true" version="2" changeset="116255247" timestamp="2022-01-17T13:40:16Z" user="Laci" uid="134881" lat="45.3774833" lon="14.5257550"/>
+ <node id="6354606436" visible="true" version="2" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3773224" lon="14.5229150"/>
+ <node id="6354606437" visible="true" version="2" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3773355" lon="14.5226177"/>
+ <node id="6354606438" visible="true" version="2" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3774366" lon="14.5221992"/>
+ <node id="12373552842" visible="true" version="2" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3774636" lon="14.5245018">
+  <tag k="description" v="Promjenjiva dnamička signalizacija u slučaju zimskih uvjeta na D3 Kikovica - Gornje Jelenje - Delnice i zabrane za prikoličare"/>
+  <tag k="traffic_sign" v="variable_message"/>
+  <tag k="traffic_sign:direction" v="backward"/>
+ </node>
+ <node id="13509255964" visible="true" version="1" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3774896" lon="14.5220755"/>
+ <node id="13509255965" visible="true" version="1" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3773267" lon="14.5227397"/>
+ <node id="13509255966" visible="true" version="1" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3774020" lon="14.5238671"/>
+ <node id="13509255967" visible="true" version="1" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213" lat="45.3775248" lon="14.5256233"/>
+ <way id="330437499" visible="true" version="9" changeset="177844018" timestamp="2026-01-29T11:55:04Z" user="pehar_11" uid="20805213">
+  <nd ref="1156639331"/>
+  <nd ref="6354606415"/>
+  <nd ref="616065908"/>
+  <nd ref="13509255967"/>
+  <nd ref="1156639349"/>
+  <nd ref="1156639313"/>
+  <nd ref="616065909"/>
+  <nd ref="12373552842"/>
+  <nd ref="13509255966"/>
+  <nd ref="616065897"/>
+  <nd ref="6354606436"/>
+  <nd ref="13509255965"/>
+  <nd ref="6354606437"/>
+  <nd ref="616065898"/>
+  <nd ref="616065900"/>
+  <nd ref="6354606438"/>
+  <nd ref="13509255964"/>
+  <nd ref="616065901"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lanes:backward" v="1"/>
+  <tag k="lit" v="no"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="D3"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

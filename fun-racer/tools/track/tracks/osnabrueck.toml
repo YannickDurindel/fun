@@ -1,0 +1,28 @@
+# Point-to-point route for event hc_osnabruck: stand-in road at Uphoefen / Borgloh. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "osnabrueck"
+series = "circuit"
+name = "Osnabrück"
+grand_prix = "Hill climb · Osnabrück"
+country = "Germany"
+country_code = "DE"
+city = "Osnabrück"
+length_m = 2030
+
+[osm]
+open = true
+ways = [375613614, 1264315887, 1264315889, 1264315888, 53278252, 1264315892, 485285940, 849402087, 849402090, 27544437, 1264315884, 401300591]
+from = 3789691603
+to = 302366280
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

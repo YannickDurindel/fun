@@ -1,0 +1,2072 @@
+{
+ "id": "rally_turini",
+ "recipe": "tools/track/tracks/rally_turini.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   71127566,
+   1428679502,
+   69121982,
+   69121980,
+   167902213,
+   231419471,
+   231419472,
+   237011919,
+   863112128,
+   237011920,
+   558807566,
+   573446751,
+   166817409,
+   558807590,
+   901074808,
+   558807591,
+   558807592,
+   558807587,
+   558807601,
+   558807602,
+   226897247,
+   604601237,
+   355771192,
+   1375101056,
+   558631798,
+   558631802,
+   1025953678,
+   1037821107,
+   1037821106,
+   1025953679,
+   133758658,
+   1375101057,
+   1035843568
+  ],
+  "raw_length_m": 10019.1,
+  "length_m": 10279.389,
+  "official_length_m": 10279.389,
+  "length_error": 0.0,
+  "candidates": []
+ },
+ "start_finish_source": "recipe from / to nodes",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 705.49,
+  "max_grade": 0.6687,
+  "min_grade": -0.5335,
+  "origin_m": 548.68
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "right",
+    "s_apex": 130.0,
+    "min_radius": 19.4
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2",
+    "direction": "left",
+    "s_apex": 160.0,
+    "min_radius": 25.0
+   },
+   {
+    "id": "T3",
+    "name": "Turn 3",
+    "direction": "right",
+    "s_apex": 276.0,
+    "min_radius": 115.0
+   },
+   {
+    "id": "T4",
+    "name": "Turn 4",
+    "direction": "left",
+    "s_apex": 354.0,
+    "min_radius": 32.1
+   },
+   {
+    "id": "T5",
+    "name": "Turn 5",
+    "direction": "right",
+    "s_apex": 392.0,
+    "min_radius": 29.7
+   },
+   {
+    "id": "T6",
+    "name": "Turn 6",
+    "direction": "left",
+    "s_apex": 446.0,
+    "min_radius": 43.3
+   },
+   {
+    "id": "T7",
+    "name": "Turn 7",
+    "direction": "left",
+    "s_apex": 514.0,
+    "min_radius": 19.2
+   },
+   {
+    "id": "T8",
+    "name": "Turn 8",
+    "direction": "right",
+    "s_apex": 618.0,
+    "min_radius": 57.6
+   },
+   {
+    "id": "T9",
+    "name": "Turn 9",
+    "direction": "left",
+    "s_apex": 672.0,
+    "min_radius": 121.0
+   },
+   {
+    "id": "T10",
+    "name": "Turn 10",
+    "direction": "right",
+    "s_apex": 748.0,
+    "min_radius": 135.9
+   },
+   {
+    "id": "T11",
+    "name": "Turn 11 (kink)",
+    "direction": "left",
+    "s_apex": 804.0,
+    "min_radius": 146.7
+   },
+   {
+    "id": "T12",
+    "name": "Turn 12",
+    "direction": "right",
+    "s_apex": 893.9,
+    "min_radius": 66.9
+   },
+   {
+    "id": "T13",
+    "name": "Turn 13",
+    "direction": "left",
+    "s_apex": 945.9,
+    "min_radius": 27.6
+   },
+   {
+    "id": "T14",
+    "name": "Turn 14",
+    "direction": "right",
+    "s_apex": 1005.9,
+    "min_radius": 42.1
+   },
+   {
+    "id": "T15",
+    "name": "Turn 15",
+    "direction": "left",
+    "s_apex": 1061.9,
+    "min_radius": 17.6
+   },
+   {
+    "id": "T16",
+    "name": "Turn 16",
+    "direction": "left",
+    "s_apex": 1103.9,
+    "min_radius": 11.8
+   },
+   {
+    "id": "T17",
+    "name": "Turn 17",
+    "direction": "left",
+    "s_apex": 1301.9,
+    "min_radius": 85.5
+   },
+   {
+    "id": "T18",
+    "name": "Turn 18 (kink)",
+    "direction": "left",
+    "s_apex": 1411.9,
+    "min_radius": 181.7
+   },
+   {
+    "id": "T19",
+    "name": "Turn 19",
+    "direction": "left",
+    "s_apex": 1519.9,
+    "min_radius": 130.6
+   },
+   {
+    "id": "T20",
+    "name": "Turn 20",
+    "direction": "left",
+    "s_apex": 1761.9,
+    "min_radius": 59.6
+   },
+   {
+    "id": "T21",
+    "name": "Turn 21",
+    "direction": "right",
+    "s_apex": 1893.9,
+    "min_radius": 44.7
+   },
+   {
+    "id": "T22",
+    "name": "Turn 22",
+    "direction": "left",
+    "s_apex": 1953.9,
+    "min_radius": 97.2
+   },
+   {
+    "id": "T23",
+    "name": "Turn 23 (kink)",
+    "direction": "right",
+    "s_apex": 2179.9,
+    "min_radius": 251.1
+   },
+   {
+    "id": "T24",
+    "name": "Turn 24",
+    "direction": "right",
+    "s_apex": 2329.9,
+    "min_radius": 43.8
+   },
+   {
+    "id": "T25",
+    "name": "Turn 25 (kink)",
+    "direction": "left",
+    "s_apex": 2435.9,
+    "min_radius": 143.9
+   },
+   {
+    "id": "T26",
+    "name": "Turn 26",
+    "direction": "right",
+    "s_apex": 2537.8,
+    "min_radius": 7.1
+   },
+   {
+    "id": "T27",
+    "name": "Turn 27",
+    "direction": "left",
+    "s_apex": 2573.8,
+    "min_radius": 23.8
+   },
+   {
+    "id": "T28",
+    "name": "Turn 28",
+    "direction": "right",
+    "s_apex": 2605.8,
+    "min_radius": 35.3
+   },
+   {
+    "id": "T29",
+    "name": "Turn 29",
+    "direction": "left",
+    "s_apex": 2685.8,
+    "min_radius": 7.1
+   },
+   {
+    "id": "T30",
+    "name": "Turn 30",
+    "direction": "right",
+    "s_apex": 2761.8,
+    "min_radius": 53.9
+   },
+   {
+    "id": "T31",
+    "name": "Turn 31",
+    "direction": "left",
+    "s_apex": 2783.8,
+    "min_radius": 36.4
+   },
+   {
+    "id": "T32",
+    "name": "Turn 32",
+    "direction": "right",
+    "s_apex": 2877.8,
+    "min_radius": 62.4
+   },
+   {
+    "id": "T33",
+    "name": "Turn 33",
+    "direction": "left",
+    "s_apex": 2909.8,
+    "min_radius": 32.1
+   },
+   {
+    "id": "T34",
+    "name": "Turn 34",
+    "direction": "right",
+    "s_apex": 2935.8,
+    "min_radius": 37.9
+   },
+   {
+    "id": "T35",
+    "name": "Turn 35",
+    "direction": "right",
+    "s_apex": 3017.8,
+    "min_radius": 6.9
+   },
+   {
+    "id": "T36",
+    "name": "Turn 36",
+    "direction": "left",
+    "s_apex": 3093.8,
+    "min_radius": 37.0
+   },
+   {
+    "id": "T37",
+    "name": "Turn 37",
+    "direction": "right",
+    "s_apex": 3133.8,
+    "min_radius": 28.5
+   },
+   {
+    "id": "T38",
+    "name": "Turn 38",
+    "direction": "left",
+    "s_apex": 3207.8,
+    "min_radius": 31.0
+   },
+   {
+    "id": "T39",
+    "name": "Turn 39",
+    "direction": "right",
+    "s_apex": 3249.8,
+    "min_radius": 22.6
+   },
+   {
+    "id": "T40",
+    "name": "Turn 40",
+    "direction": "left",
+    "s_apex": 3309.8,
+    "min_radius": 53.9
+   },
+   {
+    "id": "T41",
+    "name": "Turn 41",
+    "direction": "left",
+    "s_apex": 3461.8,
+    "min_radius": 32.6
+   },
+   {
+    "id": "T42",
+    "name": "Turn 42",
+    "direction": "right",
+    "s_apex": 3537.8,
+    "min_radius": 57.4
+   },
+   {
+    "id": "T43",
+    "name": "Turn 43",
+    "direction": "left",
+    "s_apex": 3703.8,
+    "min_radius": 18.6
+   },
+   {
+    "id": "T44",
+    "name": "Turn 44",
+    "direction": "left",
+    "s_apex": 3779.8,
+    "min_radius": 68.5
+   },
+   {
+    "id": "T45",
+    "name": "Turn 45",
+    "direction": "right",
+    "s_apex": 3861.8,
+    "min_radius": 28.6
+   },
+   {
+    "id": "T46",
+    "name": "Turn 46",
+    "direction": "left",
+    "s_apex": 4047.8,
+    "min_radius": 76.3
+   },
+   {
+    "id": "T47",
+    "name": "Turn 47",
+    "direction": "right",
+    "s_apex": 4133.8,
+    "min_radius": 32.5
+   },
+   {
+    "id": "T48",
+    "name": "Turn 48",
+    "direction": "left",
+    "s_apex": 4253.7,
+    "min_radius": 44.7
+   },
+   {
+    "id": "T49",
+    "name": "Turn 49",
+    "direction": "right",
+    "s_apex": 4289.7,
+    "min_radius": 57.4
+   },
+   {
+    "id": "T50",
+    "name": "Turn 50",
+    "direction": "left",
+    "s_apex": 4369.7,
+    "min_radius": 6.9
+   },
+   {
+    "id": "T51",
+    "name": "Turn 51",
+    "direction": "right",
+    "s_apex": 4451.7,
+    "min_radius": 64.9
+   },
+   {
+    "id": "T52",
+    "name": "Turn 52",
+    "direction": "right",
+    "s_apex": 4633.7,
+    "min_radius": 8.2
+   },
+   {
+    "id": "T53",
+    "name": "Turn 53",
+    "direction": "left",
+    "s_apex": 4669.7,
+    "min_radius": 50.2
+   },
+   {
+    "id": "T54",
+    "name": "Turn 54",
+    "direction": "left",
+    "s_apex": 4813.7,
+    "min_radius": 7.0
+   },
+   {
+    "id": "T55",
+    "name": "Turn 55",
+    "direction": "right",
+    "s_apex": 4859.7,
+    "min_radius": 29.5
+   },
+   {
+    "id": "T56",
+    "name": "Turn 56",
+    "direction": "right",
+    "s_apex": 4939.7,
+    "min_radius": 71.2
+   },
+   {
+    "id": "T57",
+    "name": "Turn 57",
+    "direction": "right",
+    "s_apex": 5073.7,
+    "min_radius": 8.2
+   },
+   {
+    "id": "T58",
+    "name": "Turn 58",
+    "direction": "left",
+    "s_apex": 5127.7,
+    "min_radius": 6.3
+   },
+   {
+    "id": "T59",
+    "name": "Turn 59",
+    "direction": "right",
+    "s_apex": 5163.7,
+    "min_radius": 34.6
+   },
+   {
+    "id": "T60",
+    "name": "Turn 60",
+    "direction": "left",
+    "s_apex": 5227.7,
+    "min_radius": 12.9
+   },
+   {
+    "id": "T61",
+    "name": "Turn 61",
+    "direction": "right",
+    "s_apex": 5301.7,
+    "min_radius": 39.5
+   },
+   {
+    "id": "T62",
+    "name": "Turn 62",
+    "direction": "left",
+    "s_apex": 5355.7,
+    "min_radius": 45.6
+   },
+   {
+    "id": "T63",
+    "name": "Turn 63 (kink)",
+    "direction": "right",
+    "s_apex": 5391.7,
+    "min_radius": 81.6
+   },
+   {
+    "id": "T64",
+    "name": "Turn 64",
+    "direction": "left",
+    "s_apex": 5437.7,
+    "min_radius": 35.5
+   },
+   {
+    "id": "T65",
+    "name": "Turn 65",
+    "direction": "right",
+    "s_apex": 5489.7,
+    "min_radius": 10.0
+   },
+   {
+    "id": "T66",
+    "name": "Turn 66",
+    "direction": "left",
+    "s_apex": 5629.7,
+    "min_radius": 24.1
+   },
+   {
+    "id": "T67",
+    "name": "Turn 67",
+    "direction": "right",
+    "s_apex": 5779.7,
+    "min_radius": 32.5
+   },
+   {
+    "id": "T68",
+    "name": "Turn 68",
+    "direction": "right",
+    "s_apex": 5847.7,
+    "min_radius": 72.6
+   },
+   {
+    "id": "T69",
+    "name": "Turn 69",
+    "direction": "left",
+    "s_apex": 5891.6,
+    "min_radius": 138.1
+   },
+   {
+    "id": "T70",
+    "name": "Turn 70 (kink)",
+    "direction": "left",
+    "s_apex": 6045.6,
+    "min_radius": 129.0
+   },
+   {
+    "id": "T71",
+    "name": "Turn 71",
+    "direction": "right",
+    "s_apex": 6071.6,
+    "min_radius": 97.4
+   },
+   {
+    "id": "T72",
+    "name": "Turn 72",
+    "direction": "left",
+    "s_apex": 6147.6,
+    "min_radius": 57.1
+   },
+   {
+    "id": "T73",
+    "name": "Turn 73",
+    "direction": "right",
+    "s_apex": 6223.6,
+    "min_radius": 64.1
+   },
+   {
+    "id": "T74",
+    "name": "Turn 74",
+    "direction": "left",
+    "s_apex": 6325.6,
+    "min_radius": 22.6
+   },
+   {
+    "id": "T75",
+    "name": "Turn 75",
+    "direction": "left",
+    "s_apex": 6447.6,
+    "min_radius": 50.8
+   },
+   {
+    "id": "T76",
+    "name": "Turn 76",
+    "direction": "right",
+    "s_apex": 6519.6,
+    "min_radius": 33.9
+   },
+   {
+    "id": "T77",
+    "name": "Turn 77",
+    "direction": "left",
+    "s_apex": 6599.6,
+    "min_radius": 25.0
+   },
+   {
+    "id": "T78",
+    "name": "Turn 78",
+    "direction": "right",
+    "s_apex": 6741.6,
+    "min_radius": 37.0
+   },
+   {
+    "id": "T79",
+    "name": "Turn 79",
+    "direction": "left",
+    "s_apex": 6785.6,
+    "min_radius": 32.3
+   },
+   {
+    "id": "T80",
+    "name": "Turn 80",
+    "direction": "right",
+    "s_apex": 6811.6,
+    "min_radius": 36.5
+   },
+   {
+    "id": "T81",
+    "name": "Turn 81",
+    "direction": "left",
+    "s_apex": 6835.6,
+    "min_radius": 27.6
+   },
+   {
+    "id": "T82",
+    "name": "Turn 82",
+    "direction": "right",
+    "s_apex": 6859.6,
+    "min_radius": 14.7
+   },
+   {
+    "id": "T83",
+    "name": "Turn 83",
+    "direction": "left",
+    "s_apex": 6907.6,
+    "min_radius": 30.8
+   },
+   {
+    "id": "T84",
+    "name": "Turn 84",
+    "direction": "left",
+    "s_apex": 7029.6,
+    "min_radius": 25.8
+   },
+   {
+    "id": "T85",
+    "name": "Turn 85",
+    "direction": "right",
+    "s_apex": 7057.6,
+    "min_radius": 24.9
+   },
+   {
+    "id": "T86",
+    "name": "Turn 86",
+    "direction": "left",
+    "s_apex": 7213.6,
+    "min_radius": 14.4
+   },
+   {
+    "id": "T87",
+    "name": "Turn 87",
+    "direction": "right",
+    "s_apex": 7283.6,
+    "min_radius": 48.5
+   },
+   {
+    "id": "T88",
+    "name": "Turn 88",
+    "direction": "left",
+    "s_apex": 7361.6,
+    "min_radius": 24.8
+   },
+   {
+    "id": "T89",
+    "name": "Turn 89",
+    "direction": "right",
+    "s_apex": 7507.6,
+    "min_radius": 51.9
+   },
+   {
+    "id": "T90",
+    "name": "Turn 90 (kink)",
+    "direction": "left",
+    "s_apex": 7529.6,
+    "min_radius": 74.7
+   },
+   {
+    "id": "T91",
+    "name": "Turn 91",
+    "direction": "right",
+    "s_apex": 7641.5,
+    "min_radius": 73.5
+   },
+   {
+    "id": "T92",
+    "name": "Turn 92",
+    "direction": "left",
+    "s_apex": 7669.5,
+    "min_radius": 26.9
+   },
+   {
+    "id": "T93",
+    "name": "Turn 93",
+    "direction": "right",
+    "s_apex": 7697.5,
+    "min_radius": 20.0
+   },
+   {
+    "id": "T94",
+    "name": "Turn 94",
+    "direction": "left",
+    "s_apex": 7747.5,
+    "min_radius": 19.3
+   },
+   {
+    "id": "T95",
+    "name": "Turn 95",
+    "direction": "right",
+    "s_apex": 7783.5,
+    "min_radius": 22.7
+   },
+   {
+    "id": "T96",
+    "name": "Turn 96",
+    "direction": "left",
+    "s_apex": 7843.5,
+    "min_radius": 36.9
+   },
+   {
+    "id": "T97",
+    "name": "Turn 97",
+    "direction": "right",
+    "s_apex": 7955.5,
+    "min_radius": 21.2
+   },
+   {
+    "id": "T98",
+    "name": "Turn 98",
+    "direction": "left",
+    "s_apex": 8027.5,
+    "min_radius": 30.4
+   },
+   {
+    "id": "T99",
+    "name": "Turn 99",
+    "direction": "left",
+    "s_apex": 8101.5,
+    "min_radius": 33.8
+   },
+   {
+    "id": "T100",
+    "name": "Turn 100",
+    "direction": "right",
+    "s_apex": 8143.5,
+    "min_radius": 83.1
+   },
+   {
+    "id": "T101",
+    "name": "Turn 101",
+    "direction": "left",
+    "s_apex": 8283.5,
+    "min_radius": 66.0
+   },
+   {
+    "id": "T102",
+    "name": "Turn 102",
+    "direction": "right",
+    "s_apex": 8309.5,
+    "min_radius": 18.7
+   },
+   {
+    "id": "T103",
+    "name": "Turn 103",
+    "direction": "left",
+    "s_apex": 8393.5,
+    "min_radius": 23.6
+   },
+   {
+    "id": "T104",
+    "name": "Turn 104",
+    "direction": "right",
+    "s_apex": 8453.5,
+    "min_radius": 68.5
+   },
+   {
+    "id": "T105",
+    "name": "Turn 105",
+    "direction": "right",
+    "s_apex": 8557.5,
+    "min_radius": 43.6
+   },
+   {
+    "id": "T106",
+    "name": "Turn 106",
+    "direction": "left",
+    "s_apex": 8633.5,
+    "min_radius": 48.9
+   },
+   {
+    "id": "T107",
+    "name": "Turn 107",
+    "direction": "right",
+    "s_apex": 8657.5,
+    "min_radius": 25.3
+   },
+   {
+    "id": "T108",
+    "name": "Turn 108",
+    "direction": "left",
+    "s_apex": 8703.5,
+    "min_radius": 30.9
+   },
+   {
+    "id": "T109",
+    "name": "Turn 109",
+    "direction": "left",
+    "s_apex": 8765.5,
+    "min_radius": 9.8
+   },
+   {
+    "id": "T110",
+    "name": "Turn 110",
+    "direction": "right",
+    "s_apex": 8823.5,
+    "min_radius": 30.6
+   },
+   {
+    "id": "T111",
+    "name": "Turn 111",
+    "direction": "left",
+    "s_apex": 8897.5,
+    "min_radius": 21.7
+   },
+   {
+    "id": "T112",
+    "name": "Turn 112",
+    "direction": "right",
+    "s_apex": 8961.5,
+    "min_radius": 26.3
+   },
+   {
+    "id": "T113",
+    "name": "Turn 113",
+    "direction": "left",
+    "s_apex": 8999.5,
+    "min_radius": 31.6
+   },
+   {
+    "id": "T114",
+    "name": "Turn 114",
+    "direction": "right",
+    "s_apex": 9135.5,
+    "min_radius": 7.4
+   },
+   {
+    "id": "T115",
+    "name": "Turn 115",
+    "direction": "left",
+    "s_apex": 9169.5,
+    "min_radius": 34.1
+   },
+   {
+    "id": "T116",
+    "name": "Turn 116",
+    "direction": "right",
+    "s_apex": 9241.5,
+    "min_radius": 42.7
+   },
+   {
+    "id": "T117",
+    "name": "Turn 117",
+    "direction": "left",
+    "s_apex": 9309.4,
+    "min_radius": 23.7
+   },
+   {
+    "id": "T118",
+    "name": "Turn 118",
+    "direction": "right",
+    "s_apex": 9373.4,
+    "min_radius": 32.0
+   },
+   {
+    "id": "T119",
+    "name": "Turn 119",
+    "direction": "left",
+    "s_apex": 9411.4,
+    "min_radius": 37.9
+   },
+   {
+    "id": "T120",
+    "name": "Turn 120",
+    "direction": "left",
+    "s_apex": 9495.4,
+    "min_radius": 8.2
+   },
+   {
+    "id": "T121",
+    "name": "Turn 121",
+    "direction": "right",
+    "s_apex": 9549.4,
+    "min_radius": 30.3
+   },
+   {
+    "id": "T122",
+    "name": "Turn 122",
+    "direction": "left",
+    "s_apex": 9651.4,
+    "min_radius": 32.4
+   },
+   {
+    "id": "T123",
+    "name": "Turn 123",
+    "direction": "right",
+    "s_apex": 9695.4,
+    "min_radius": 9.1
+   },
+   {
+    "id": "T124",
+    "name": "Turn 124",
+    "direction": "left",
+    "s_apex": 9735.4,
+    "min_radius": 56.7
+   },
+   {
+    "id": "T125",
+    "name": "Turn 125",
+    "direction": "right",
+    "s_apex": 9795.4,
+    "min_radius": 35.1
+   },
+   {
+    "id": "T126",
+    "name": "Turn 126",
+    "direction": "left",
+    "s_apex": 9839.4,
+    "min_radius": 28.6
+   },
+   {
+    "id": "T127",
+    "name": "Turn 127",
+    "direction": "left",
+    "s_apex": 9927.4,
+    "min_radius": 39.7
+   },
+   {
+    "id": "T128",
+    "name": "Turn 128",
+    "direction": "right",
+    "s_apex": 9967.4,
+    "min_radius": 75.3
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 130.0,
+    "direction": "right",
+    "angle_deg": 108.8,
+    "kind": "corner",
+    "min_radius": 19.4,
+    "used": true
+   },
+   {
+    "s_apex": 160.0,
+    "direction": "left",
+    "angle_deg": 54.7,
+    "kind": "corner",
+    "min_radius": 25.0,
+    "used": true
+   },
+   {
+    "s_apex": 276.0,
+    "direction": "right",
+    "angle_deg": 19.0,
+    "kind": "corner",
+    "min_radius": 115.0,
+    "used": true
+   },
+   {
+    "s_apex": 354.0,
+    "direction": "left",
+    "angle_deg": 29.4,
+    "kind": "corner",
+    "min_radius": 32.1,
+    "used": true
+   },
+   {
+    "s_apex": 392.0,
+    "direction": "right",
+    "angle_deg": 91.5,
+    "kind": "corner",
+    "min_radius": 29.7,
+    "used": true
+   },
+   {
+    "s_apex": 446.0,
+    "direction": "left",
+    "angle_deg": 24.7,
+    "kind": "corner",
+    "min_radius": 43.3,
+    "used": true
+   },
+   {
+    "s_apex": 470.0,
+    "direction": "right",
+    "angle_deg": 6.8,
+    "kind": "kink",
+    "min_radius": 79.5,
+    "used": false
+   },
+   {
+    "s_apex": 514.0,
+    "direction": "left",
+    "angle_deg": 122.1,
+    "kind": "corner",
+    "min_radius": 19.2,
+    "used": true
+   },
+   {
+    "s_apex": 618.0,
+    "direction": "right",
+    "angle_deg": 77.5,
+    "kind": "corner",
+    "min_radius": 57.6,
+    "used": true
+   },
+   {
+    "s_apex": 672.0,
+    "direction": "left",
+    "angle_deg": 15.9,
+    "kind": "corner",
+    "min_radius": 121.0,
+    "used": true
+   },
+   {
+    "s_apex": 748.0,
+    "direction": "right",
+    "angle_deg": 15.6,
+    "kind": "corner",
+    "min_radius": 135.9,
+    "used": true
+   },
+   {
+    "s_apex": 804.0,
+    "direction": "left",
+    "angle_deg": 11.2,
+    "kind": "kink",
+    "min_radius": 146.7,
+    "used": true
+   },
+   {
+    "s_apex": 893.9,
+    "direction": "right",
+    "angle_deg": 57.4,
+    "kind": "corner",
+    "min_radius": 66.9,
+    "used": true
+   },
+   {
+    "s_apex": 945.9,
+    "direction": "left",
+    "angle_deg": 40.8,
+    "kind": "corner",
+    "min_radius": 27.6,
+    "used": true
+   },
+   {
+    "s_apex": 1005.9,
+    "direction": "right",
+    "angle_deg": 40.1,
+    "kind": "corner",
+    "min_radius": 42.1,
+    "used": true
+   },
+   {
+    "s_apex": 1061.9,
+    "direction": "left",
+    "angle_deg": 79.8,
+    "kind": "corner",
+    "min_radius": 17.6,
+    "used": true
+   },
+   {
+    "s_apex": 1103.9,
+    "direction": "left",
+    "angle_deg": 70.6,
+    "kind": "corner",
+    "min_radius": 11.8,
+    "used": true
+   },
+   {
+    "s_apex": 1121.9,
+    "direction": "right",
+    "angle_deg": 4.2,
+    "kind": "kink",
+    "min_radius": 129.9,
+    "used": false
+   },
+   {
+    "s_apex": 1301.9,
+    "direction": "left",
+    "angle_deg": 50.6,
+    "kind": "corner",
+    "min_radius": 85.5,
+    "used": true
+   },
+   {
+    "s_apex": 1411.9,
+    "direction": "left",
+    "angle_deg": 12.2,
+    "kind": "kink",
+    "min_radius": 181.7,
+    "used": true
+   },
+   {
+    "s_apex": 1519.9,
+    "direction": "left",
+    "angle_deg": 26.4,
+    "kind": "corner",
+    "min_radius": 130.6,
+    "used": true
+   },
+   {
+    "s_apex": 1659.9,
+    "direction": "right",
+    "angle_deg": 7.8,
+    "kind": "kink",
+    "min_radius": 171.9,
+    "used": false
+   },
+   {
+    "s_apex": 1761.9,
+    "direction": "left",
+    "angle_deg": 28.4,
+    "kind": "corner",
+    "min_radius": 59.6,
+    "used": true
+   },
+   {
+    "s_apex": 1893.9,
+    "direction": "right",
+    "angle_deg": 56.8,
+    "kind": "corner",
+    "min_radius": 44.7,
+    "used": true
+   },
+   {
+    "s_apex": 1953.9,
+    "direction": "left",
+    "angle_deg": 19.1,
+    "kind": "corner",
+    "min_radius": 97.2,
+    "used": true
+   },
+   {
+    "s_apex": 2179.9,
+    "direction": "right",
+    "angle_deg": 11.2,
+    "kind": "kink",
+    "min_radius": 251.1,
+    "used": true
+   },
+   {
+    "s_apex": 2329.9,
+    "direction": "right",
+    "angle_deg": 45.7,
+    "kind": "corner",
+    "min_radius": 43.8,
+    "used": true
+   },
+   {
+    "s_apex": 2435.9,
+    "direction": "left",
+    "angle_deg": 11.9,
+    "kind": "kink",
+    "min_radius": 143.9,
+    "used": true
+   },
+   {
+    "s_apex": 2537.8,
+    "direction": "right",
+    "angle_deg": 207.7,
+    "kind": "corner",
+    "min_radius": 7.1,
+    "used": true
+   },
+   {
+    "s_apex": 2573.8,
+    "direction": "left",
+    "angle_deg": 50.0,
+    "kind": "corner",
+    "min_radius": 23.8,
+    "used": true
+   },
+   {
+    "s_apex": 2605.8,
+    "direction": "right",
+    "angle_deg": 30.9,
+    "kind": "corner",
+    "min_radius": 35.3,
+    "used": true
+   },
+   {
+    "s_apex": 2657.8,
+    "direction": "right",
+    "angle_deg": 6.2,
+    "kind": "kink",
+    "min_radius": 127.2,
+    "used": false
+   },
+   {
+    "s_apex": 2685.8,
+    "direction": "left",
+    "angle_deg": 183.7,
+    "kind": "corner",
+    "min_radius": 7.1,
+    "used": true
+   },
+   {
+    "s_apex": 2761.8,
+    "direction": "right",
+    "angle_deg": 16.1,
+    "kind": "corner",
+    "min_radius": 53.9,
+    "used": true
+   },
+   {
+    "s_apex": 2783.8,
+    "direction": "left",
+    "angle_deg": 28.1,
+    "kind": "corner",
+    "min_radius": 36.4,
+    "used": true
+   },
+   {
+    "s_apex": 2877.8,
+    "direction": "right",
+    "angle_deg": 18.8,
+    "kind": "corner",
+    "min_radius": 62.4,
+    "used": true
+   },
+   {
+    "s_apex": 2909.8,
+    "direction": "left",
+    "angle_deg": 39.5,
+    "kind": "corner",
+    "min_radius": 32.1,
+    "used": true
+   },
+   {
+    "s_apex": 2935.8,
+    "direction": "right",
+    "angle_deg": 26.0,
+    "kind": "corner",
+    "min_radius": 37.9,
+    "used": true
+   },
+   {
+    "s_apex": 3017.8,
+    "direction": "right",
+    "angle_deg": 180.9,
+    "kind": "corner",
+    "min_radius": 6.9,
+    "used": true
+   },
+   {
+    "s_apex": 3093.8,
+    "direction": "left",
+    "angle_deg": 43.2,
+    "kind": "corner",
+    "min_radius": 37.0,
+    "used": true
+   },
+   {
+    "s_apex": 3133.8,
+    "direction": "right",
+    "angle_deg": 53.2,
+    "kind": "corner",
+    "min_radius": 28.5,
+    "used": true
+   },
+   {
+    "s_apex": 3207.8,
+    "direction": "left",
+    "angle_deg": 67.5,
+    "kind": "corner",
+    "min_radius": 31.0,
+    "used": true
+   },
+   {
+    "s_apex": 3249.8,
+    "direction": "right",
+    "angle_deg": 76.6,
+    "kind": "corner",
+    "min_radius": 22.6,
+    "used": true
+   },
+   {
+    "s_apex": 3309.8,
+    "direction": "left",
+    "angle_deg": 41.2,
+    "kind": "corner",
+    "min_radius": 53.9,
+    "used": true
+   },
+   {
+    "s_apex": 3461.8,
+    "direction": "left",
+    "angle_deg": 110.3,
+    "kind": "corner",
+    "min_radius": 32.6,
+    "used": true
+   },
+   {
+    "s_apex": 3537.8,
+    "direction": "right",
+    "angle_deg": 51.8,
+    "kind": "corner",
+    "min_radius": 57.4,
+    "used": true
+   },
+   {
+    "s_apex": 3703.8,
+    "direction": "left",
+    "angle_deg": 169.6,
+    "kind": "corner",
+    "min_radius": 18.6,
+    "used": true
+   },
+   {
+    "s_apex": 3779.8,
+    "direction": "left",
+    "angle_deg": 37.9,
+    "kind": "corner",
+    "min_radius": 68.5,
+    "used": true
+   },
+   {
+    "s_apex": 3861.8,
+    "direction": "right",
+    "angle_deg": 109.0,
+    "kind": "corner",
+    "min_radius": 28.6,
+    "used": true
+   },
+   {
+    "s_apex": 4047.8,
+    "direction": "left",
+    "angle_deg": 27.5,
+    "kind": "corner",
+    "min_radius": 76.3,
+    "used": true
+   },
+   {
+    "s_apex": 4133.8,
+    "direction": "right",
+    "angle_deg": 98.7,
+    "kind": "corner",
+    "min_radius": 32.5,
+    "used": true
+   },
+   {
+    "s_apex": 4253.7,
+    "direction": "left",
+    "angle_deg": 38.0,
+    "kind": "corner",
+    "min_radius": 44.7,
+    "used": true
+   },
+   {
+    "s_apex": 4289.7,
+    "direction": "right",
+    "angle_deg": 45.2,
+    "kind": "corner",
+    "min_radius": 57.4,
+    "used": true
+   },
+   {
+    "s_apex": 4369.7,
+    "direction": "left",
+    "angle_deg": 168.9,
+    "kind": "corner",
+    "min_radius": 6.9,
+    "used": true
+   },
+   {
+    "s_apex": 4451.7,
+    "direction": "right",
+    "angle_deg": 55.1,
+    "kind": "corner",
+    "min_radius": 64.9,
+    "used": true
+   },
+   {
+    "s_apex": 4633.7,
+    "direction": "right",
+    "angle_deg": 203.9,
+    "kind": "corner",
+    "min_radius": 8.2,
+    "used": true
+   },
+   {
+    "s_apex": 4669.7,
+    "direction": "left",
+    "angle_deg": 36.0,
+    "kind": "corner",
+    "min_radius": 50.2,
+    "used": true
+   },
+   {
+    "s_apex": 4813.7,
+    "direction": "left",
+    "angle_deg": 204.9,
+    "kind": "corner",
+    "min_radius": 7.0,
+    "used": true
+   },
+   {
+    "s_apex": 4859.7,
+    "direction": "right",
+    "angle_deg": 43.3,
+    "kind": "corner",
+    "min_radius": 29.5,
+    "used": true
+   },
+   {
+    "s_apex": 4939.7,
+    "direction": "right",
+    "angle_deg": 23.0,
+    "kind": "corner",
+    "min_radius": 71.2,
+    "used": true
+   },
+   {
+    "s_apex": 5041.7,
+    "direction": "left",
+    "angle_deg": 7.3,
+    "kind": "kink",
+    "min_radius": 141.8,
+    "used": false
+   },
+   {
+    "s_apex": 5073.7,
+    "direction": "right",
+    "angle_deg": 176.3,
+    "kind": "corner",
+    "min_radius": 8.2,
+    "used": true
+   },
+   {
+    "s_apex": 5127.7,
+    "direction": "left",
+    "angle_deg": 148.2,
+    "kind": "corner",
+    "min_radius": 6.3,
+    "used": true
+   },
+   {
+    "s_apex": 5163.7,
+    "direction": "right",
+    "angle_deg": 44.1,
+    "kind": "corner",
+    "min_radius": 34.6,
+    "used": true
+   },
+   {
+    "s_apex": 5227.7,
+    "direction": "left",
+    "angle_deg": 81.5,
+    "kind": "corner",
+    "min_radius": 12.9,
+    "used": true
+   },
+   {
+    "s_apex": 5277.7,
+    "direction": "left",
+    "angle_deg": 8.8,
+    "kind": "kink",
+    "min_radius": 124.3,
+    "used": false
+   },
+   {
+    "s_apex": 5301.7,
+    "direction": "right",
+    "angle_deg": 53.9,
+    "kind": "corner",
+    "min_radius": 39.5,
+    "used": true
+   },
+   {
+    "s_apex": 5355.7,
+    "direction": "left",
+    "angle_deg": 26.3,
+    "kind": "corner",
+    "min_radius": 45.6,
+    "used": true
+   },
+   {
+    "s_apex": 5391.7,
+    "direction": "right",
+    "angle_deg": 12.6,
+    "kind": "kink",
+    "min_radius": 81.6,
+    "used": true
+   },
+   {
+    "s_apex": 5437.7,
+    "direction": "left",
+    "angle_deg": 53.3,
+    "kind": "corner",
+    "min_radius": 35.5,
+    "used": true
+   },
+   {
+    "s_apex": 5489.7,
+    "direction": "right",
+    "angle_deg": 207.2,
+    "kind": "corner",
+    "min_radius": 10.0,
+    "used": true
+   },
+   {
+    "s_apex": 5629.7,
+    "direction": "left",
+    "angle_deg": 130.1,
+    "kind": "corner",
+    "min_radius": 24.1,
+    "used": true
+   },
+   {
+    "s_apex": 5779.7,
+    "direction": "right",
+    "angle_deg": 82.7,
+    "kind": "corner",
+    "min_radius": 32.5,
+    "used": true
+   },
+   {
+    "s_apex": 5847.7,
+    "direction": "right",
+    "angle_deg": 19.9,
+    "kind": "corner",
+    "min_radius": 72.6,
+    "used": true
+   },
+   {
+    "s_apex": 5891.6,
+    "direction": "left",
+    "angle_deg": 22.9,
+    "kind": "corner",
+    "min_radius": 138.1,
+    "used": true
+   },
+   {
+    "s_apex": 5981.6,
+    "direction": "right",
+    "angle_deg": 9.2,
+    "kind": "kink",
+    "min_radius": 234.1,
+    "used": false
+   },
+   {
+    "s_apex": 6045.6,
+    "direction": "left",
+    "angle_deg": 12.4,
+    "kind": "kink",
+    "min_radius": 129.0,
+    "used": true
+   },
+   {
+    "s_apex": 6071.6,
+    "direction": "right",
+    "angle_deg": 15.9,
+    "kind": "corner",
+    "min_radius": 97.4,
+    "used": true
+   },
+   {
+    "s_apex": 6147.6,
+    "direction": "left",
+    "angle_deg": 22.3,
+    "kind": "corner",
+    "min_radius": 57.1,
+    "used": true
+   },
+   {
+    "s_apex": 6223.6,
+    "direction": "right",
+    "angle_deg": 49.1,
+    "kind": "corner",
+    "min_radius": 64.1,
+    "used": true
+   },
+   {
+    "s_apex": 6325.6,
+    "direction": "left",
+    "angle_deg": 129.2,
+    "kind": "corner",
+    "min_radius": 22.6,
+    "used": true
+   },
+   {
+    "s_apex": 6447.6,
+    "direction": "left",
+    "angle_deg": 21.5,
+    "kind": "corner",
+    "min_radius": 50.8,
+    "used": true
+   },
+   {
+    "s_apex": 6519.6,
+    "direction": "right",
+    "angle_deg": 97.2,
+    "kind": "corner",
+    "min_radius": 33.9,
+    "used": true
+   },
+   {
+    "s_apex": 6599.6,
+    "direction": "left",
+    "angle_deg": 110.7,
+    "kind": "corner",
+    "min_radius": 25.0,
+    "used": true
+   },
+   {
+    "s_apex": 6741.6,
+    "direction": "right",
+    "angle_deg": 75.3,
+    "kind": "corner",
+    "min_radius": 37.0,
+    "used": true
+   },
+   {
+    "s_apex": 6785.6,
+    "direction": "left",
+    "angle_deg": 43.7,
+    "kind": "corner",
+    "min_radius": 32.3,
+    "used": true
+   },
+   {
+    "s_apex": 6811.6,
+    "direction": "right",
+    "angle_deg": 25.7,
+    "kind": "corner",
+    "min_radius": 36.5,
+    "used": true
+   },
+   {
+    "s_apex": 6835.6,
+    "direction": "left",
+    "angle_deg": 27.1,
+    "kind": "corner",
+    "min_radius": 27.6,
+    "used": true
+   },
+   {
+    "s_apex": 6859.6,
+    "direction": "right",
+    "angle_deg": 113.4,
+    "kind": "corner",
+    "min_radius": 14.7,
+    "used": true
+   },
+   {
+    "s_apex": 6907.6,
+    "direction": "left",
+    "angle_deg": 47.4,
+    "kind": "corner",
+    "min_radius": 30.8,
+    "used": true
+   },
+   {
+    "s_apex": 6953.6,
+    "direction": "right",
+    "angle_deg": 5.7,
+    "kind": "kink",
+    "min_radius": 163.3,
+    "used": false
+   },
+   {
+    "s_apex": 7029.6,
+    "direction": "left",
+    "angle_deg": 42.9,
+    "kind": "corner",
+    "min_radius": 25.8,
+    "used": true
+   },
+   {
+    "s_apex": 7057.6,
+    "direction": "right",
+    "angle_deg": 124.6,
+    "kind": "corner",
+    "min_radius": 24.9,
+    "used": true
+   },
+   {
+    "s_apex": 7213.6,
+    "direction": "left",
+    "angle_deg": 154.3,
+    "kind": "corner",
+    "min_radius": 14.4,
+    "used": true
+   },
+   {
+    "s_apex": 7283.6,
+    "direction": "right",
+    "angle_deg": 45.9,
+    "kind": "corner",
+    "min_radius": 48.5,
+    "used": true
+   },
+   {
+    "s_apex": 7361.6,
+    "direction": "left",
+    "angle_deg": 106.7,
+    "kind": "corner",
+    "min_radius": 24.8,
+    "used": true
+   },
+   {
+    "s_apex": 7507.6,
+    "direction": "right",
+    "angle_deg": 62.0,
+    "kind": "corner",
+    "min_radius": 51.9,
+    "used": true
+   },
+   {
+    "s_apex": 7529.6,
+    "direction": "left",
+    "angle_deg": 11.3,
+    "kind": "kink",
+    "min_radius": 74.7,
+    "used": true
+   },
+   {
+    "s_apex": 7641.5,
+    "direction": "right",
+    "angle_deg": 15.3,
+    "kind": "corner",
+    "min_radius": 73.5,
+    "used": true
+   },
+   {
+    "s_apex": 7669.5,
+    "direction": "left",
+    "angle_deg": 34.1,
+    "kind": "corner",
+    "min_radius": 26.9,
+    "used": true
+   },
+   {
+    "s_apex": 7697.5,
+    "direction": "right",
+    "angle_deg": 80.7,
+    "kind": "corner",
+    "min_radius": 20.0,
+    "used": true
+   },
+   {
+    "s_apex": 7747.5,
+    "direction": "left",
+    "angle_deg": 75.5,
+    "kind": "corner",
+    "min_radius": 19.3,
+    "used": true
+   },
+   {
+    "s_apex": 7783.5,
+    "direction": "right",
+    "angle_deg": 65.6,
+    "kind": "corner",
+    "min_radius": 22.7,
+    "used": true
+   },
+   {
+    "s_apex": 7843.5,
+    "direction": "left",
+    "angle_deg": 66.4,
+    "kind": "corner",
+    "min_radius": 36.9,
+    "used": true
+   },
+   {
+    "s_apex": 7899.5,
+    "direction": "right",
+    "angle_deg": 6.7,
+    "kind": "kink",
+    "min_radius": 183.4,
+    "used": false
+   },
+   {
+    "s_apex": 7955.5,
+    "direction": "right",
+    "angle_deg": 99.0,
+    "kind": "corner",
+    "min_radius": 21.2,
+    "used": true
+   },
+   {
+    "s_apex": 8027.5,
+    "direction": "left",
+    "angle_deg": 60.3,
+    "kind": "corner",
+    "min_radius": 30.4,
+    "used": true
+   },
+   {
+    "s_apex": 8101.5,
+    "direction": "left",
+    "angle_deg": 55.3,
+    "kind": "corner",
+    "min_radius": 33.8,
+    "used": true
+   },
+   {
+    "s_apex": 8143.5,
+    "direction": "right",
+    "angle_deg": 29.1,
+    "kind": "corner",
+    "min_radius": 83.1,
+    "used": true
+   },
+   {
+    "s_apex": 8283.5,
+    "direction": "left",
+    "angle_deg": 27.2,
+    "kind": "corner",
+    "min_radius": 66.0,
+    "used": true
+   },
+   {
+    "s_apex": 8309.5,
+    "direction": "right",
+    "angle_deg": 131.3,
+    "kind": "corner",
+    "min_radius": 18.7,
+    "used": true
+   },
+   {
+    "s_apex": 8393.5,
+    "direction": "left",
+    "angle_deg": 118.1,
+    "kind": "corner",
+    "min_radius": 23.6,
+    "used": true
+   },
+   {
+    "s_apex": 8453.5,
+    "direction": "right",
+    "angle_deg": 23.0,
+    "kind": "corner",
+    "min_radius": 68.5,
+    "used": true
+   },
+   {
+    "s_apex": 8557.5,
+    "direction": "right",
+    "angle_deg": 31.4,
+    "kind": "corner",
+    "min_radius": 43.6,
+    "used": true
+   },
+   {
+    "s_apex": 8633.5,
+    "direction": "left",
+    "angle_deg": 26.6,
+    "kind": "corner",
+    "min_radius": 48.9,
+    "used": true
+   },
+   {
+    "s_apex": 8657.5,
+    "direction": "right",
+    "angle_deg": 79.0,
+    "kind": "corner",
+    "min_radius": 25.3,
+    "used": true
+   },
+   {
+    "s_apex": 8703.5,
+    "direction": "left",
+    "angle_deg": 33.7,
+    "kind": "corner",
+    "min_radius": 30.9,
+    "used": true
+   },
+   {
+    "s_apex": 8733.5,
+    "direction": "right",
+    "angle_deg": 7.6,
+    "kind": "kink",
+    "min_radius": 81.5,
+    "used": false
+   },
+   {
+    "s_apex": 8765.5,
+    "direction": "left",
+    "angle_deg": 202.5,
+    "kind": "corner",
+    "min_radius": 9.8,
+    "used": true
+   },
+   {
+    "s_apex": 8823.5,
+    "direction": "right",
+    "angle_deg": 52.7,
+    "kind": "corner",
+    "min_radius": 30.6,
+    "used": true
+   },
+   {
+    "s_apex": 8897.5,
+    "direction": "left",
+    "angle_deg": 97.2,
+    "kind": "corner",
+    "min_radius": 21.7,
+    "used": true
+   },
+   {
+    "s_apex": 8961.5,
+    "direction": "right",
+    "angle_deg": 84.3,
+    "kind": "corner",
+    "min_radius": 26.3,
+    "used": true
+   },
+   {
+    "s_apex": 8999.5,
+    "direction": "left",
+    "angle_deg": 69.9,
+    "kind": "corner",
+    "min_radius": 31.6,
+    "used": true
+   },
+   {
+    "s_apex": 9135.5,
+    "direction": "right",
+    "angle_deg": 210.6,
+    "kind": "corner",
+    "min_radius": 7.4,
+    "used": true
+   },
+   {
+    "s_apex": 9169.5,
+    "direction": "left",
+    "angle_deg": 42.5,
+    "kind": "corner",
+    "min_radius": 34.1,
+    "used": true
+   },
+   {
+    "s_apex": 9241.5,
+    "direction": "right",
+    "angle_deg": 43.2,
+    "kind": "corner",
+    "min_radius": 42.7,
+    "used": true
+   },
+   {
+    "s_apex": 9309.4,
+    "direction": "left",
+    "angle_deg": 74.0,
+    "kind": "corner",
+    "min_radius": 23.7,
+    "used": true
+   },
+   {
+    "s_apex": 9373.4,
+    "direction": "right",
+    "angle_deg": 75.7,
+    "kind": "corner",
+    "min_radius": 32.0,
+    "used": true
+   },
+   {
+    "s_apex": 9411.4,
+    "direction": "left",
+    "angle_deg": 58.8,
+    "kind": "corner",
+    "min_radius": 37.9,
+    "used": true
+   },
+   {
+    "s_apex": 9459.4,
+    "direction": "right",
+    "angle_deg": 5.6,
+    "kind": "kink",
+    "min_radius": 112.5,
+    "used": false
+   },
+   {
+    "s_apex": 9495.4,
+    "direction": "left",
+    "angle_deg": 182.6,
+    "kind": "corner",
+    "min_radius": 8.2,
+    "used": true
+   },
+   {
+    "s_apex": 9549.4,
+    "direction": "right",
+    "angle_deg": 64.7,
+    "kind": "corner",
+    "min_radius": 30.3,
+    "used": true
+   },
+   {
+    "s_apex": 9651.4,
+    "direction": "left",
+    "angle_deg": 85.0,
+    "kind": "corner",
+    "min_radius": 32.4,
+    "used": true
+   },
+   {
+    "s_apex": 9695.4,
+    "direction": "right",
+    "angle_deg": 208.0,
+    "kind": "corner",
+    "min_radius": 9.1,
+    "used": true
+   },
+   {
+    "s_apex": 9735.4,
+    "direction": "left",
+    "angle_deg": 15.0,
+    "kind": "corner",
+    "min_radius": 56.7,
+    "used": true
+   },
+   {
+    "s_apex": 9795.4,
+    "direction": "right",
+    "angle_deg": 67.1,
+    "kind": "corner",
+    "min_radius": 35.1,
+    "used": true
+   },
+   {
+    "s_apex": 9839.4,
+    "direction": "left",
+    "angle_deg": 71.4,
+    "kind": "corner",
+    "min_radius": 28.6,
+    "used": true
+   },
+   {
+    "s_apex": 9927.4,
+    "direction": "left",
+    "angle_deg": 32.6,
+    "kind": "corner",
+    "min_radius": 39.7,
+    "used": true
+   },
+   {
+    "s_apex": 9967.4,
+    "direction": "right",
+    "angle_deg": 24.5,
+    "kind": "corner",
+    "min_radius": 75.3,
+    "used": true
+   }
+  ]
+ },
+ "warnings": []
+}

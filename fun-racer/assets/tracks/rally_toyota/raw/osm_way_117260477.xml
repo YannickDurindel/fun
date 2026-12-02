@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308715 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="369184894" visible="true" version="8" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1742658" lon="137.3808493"/>
+ <node id="1320034775" visible="true" version="1" changeset="8405318" timestamp="2011-06-11T12:34:53Z" user="Tom_G3X" uid="146930" lat="35.1748490" lon="137.3805120"/>
+ <node id="1320129473" visible="true" version="2" changeset="168449082" timestamp="2025-07-03T15:15:15Z" user="iroro" uid="18015740" lat="35.1749245" lon="137.3803762"/>
+ <node id="1320286109" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1747201" lon="137.3805896"/>
+ <node id="1320436794" visible="true" version="2" changeset="168449082" timestamp="2025-07-03T15:15:15Z" user="iroro" uid="18015740" lat="35.1749599" lon="137.3802862"/>
+ <node id="12974107281" visible="true" version="1" changeset="168449082" timestamp="2025-07-03T15:15:15Z" user="iroro" uid="18015740" lat="35.1748828" lon="137.3804620"/>
+ <way id="117260477" visible="true" version="2" changeset="168449082" timestamp="2025-07-03T15:15:15Z" user="iroro" uid="18015740">
+  <nd ref="369184894"/>
+  <nd ref="1320286109"/>
+  <nd ref="1320034775"/>
+  <nd ref="12974107281"/>
+  <nd ref="1320129473"/>
+  <nd ref="1320436794"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="平沢御蔵線"/>
+  <tag k="ref" v="357"/>
+  <tag k="source" v="YahooJapan/ALPSMAP"/>
+ </way>
+</osm>

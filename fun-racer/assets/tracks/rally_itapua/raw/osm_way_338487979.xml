@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2286038 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3455664693" visible="true" version="1" changeset="30214745" timestamp="2015-04-14T15:03:05Z" user="user_16881" uid="16881" lat="-27.1325564" lon="-55.8398688"/>
+ <node id="3455664771" visible="true" version="1" changeset="30214745" timestamp="2015-04-14T15:03:06Z" user="user_16881" uid="16881" lat="-27.1119114" lon="-55.8630324"/>
+ <node id="3455664775" visible="true" version="1" changeset="30214745" timestamp="2015-04-14T15:03:06Z" user="user_16881" uid="16881" lat="-27.1138595" lon="-55.8608866"/>
+ <node id="3455664873" visible="true" version="1" changeset="30214745" timestamp="2015-04-14T15:03:08Z" user="user_16881" uid="16881" lat="-27.1197420" lon="-55.8542669"/>
+ <node id="3455664920" visible="true" version="1" changeset="30214745" timestamp="2015-04-14T15:03:09Z" user="user_16881" uid="16881" lat="-27.0953410" lon="-55.8816142"/>
+ <node id="3455664926" visible="true" version="1" changeset="30214745" timestamp="2015-04-14T15:03:09Z" user="user_16881" uid="16881" lat="-27.1271520" lon="-55.8459092"/>
+ <node id="3455664950" visible="true" version="2" changeset="30214745" timestamp="2015-04-14T15:08:23Z" user="user_16881" uid="16881" lat="-27.0905093" lon="-55.8870301"/>
+ <node id="3455664952" visible="true" version="1" changeset="30214745" timestamp="2015-04-14T15:03:09Z" user="user_16881" uid="16881" lat="-27.1029245" lon="-55.8731599"/>
+ <node id="3455665008" visible="true" version="1" changeset="30214745" timestamp="2015-04-14T15:03:11Z" user="user_16881" uid="16881" lat="-27.1069185" lon="-55.8686114"/>
+ <node id="5147838530" visible="true" version="2" changeset="60196485" timestamp="2018-06-26T23:33:36Z" user="Red_Ranger" uid="7149978" lat="-27.1455269" lon="-55.8255022"/>
+ <node id="5147838593" visible="true" version="1" changeset="52627865" timestamp="2017-10-04T14:56:24Z" user="Mirasolera" uid="3512468" lat="-27.0940130" lon="-55.8831028"/>
+ <node id="9016236290" visible="true" version="1" changeset="109855906" timestamp="2021-08-18T07:55:06Z" user="miroslavuzice87" uid="4611642" lat="-27.1432342" lon="-55.8280418"/>
+ <node id="9016236308" visible="true" version="1" changeset="109855906" timestamp="2021-08-18T07:55:06Z" user="miroslavuzice87" uid="4611642" lat="-27.1403650" lon="-55.8312199"/>
+ <node id="14279903149" visible="true" version="1" changeset="190445639" timestamp="2026-10-13T10:31:36Z" user="HoaBinhLake" uid="23470804" lat="-27.1446152" lon="-55.8265198"/>
+ <node id="14286917089" visible="true" version="1" changeset="190558366" timestamp="2026-10-15T13:26:23Z" user="HoaBinhLake" uid="23470804" lat="-27.1452066" lon="-55.8258514"/>
+ <way id="338487979" visible="true" version="8" changeset="190558366" timestamp="2026-10-15T13:26:23Z" user="HoaBinhLake" uid="23470804">
+  <nd ref="3455664950"/>
+  <nd ref="5147838593"/>
+  <nd ref="3455664920"/>
+  <nd ref="3455664952"/>
+  <nd ref="3455665008"/>
+  <nd ref="3455664771"/>
+  <nd ref="3455664775"/>
+  <nd ref="3455664873"/>
+  <nd ref="3455664926"/>
+  <nd ref="3455664693"/>
+  <nd ref="9016236308"/>
+  <nd ref="9016236290"/>
+  <nd ref="14279903149"/>
+  <nd ref="14286917089"/>
+  <nd ref="5147838530"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="loc_name" v="Ruta Departamental 54"/>
+  <tag k="name" v="Ruta Departamental 54"/>
+  <tag k="network" v="PY:departamental"/>
+  <tag k="official_name" v="Ruta Departamental N° 054"/>
+  <tag k="oneway" v="no"/>
+  <tag k="ref" v="D054"/>
+  <tag k="source:name" v="Resolución Nº 600/2020 MOPC"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

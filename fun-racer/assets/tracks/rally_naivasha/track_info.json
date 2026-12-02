@@ -1,0 +1,15 @@
+{
+  "id": "rally_naivasha",
+  "name": "Rift Valley",
+  "grand_prix": "Safari rally · Naivasha",
+  "country": "Kenya",
+  "country_code": "KE",
+  "city": "Naivasha",
+  "length_m": 8077,
+  "turns": 57,
+  "scene": "res://scenes/tracks/rally_naivasha.tscn",
+  "track_json": "res://assets/tracks/rally_naivasha/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

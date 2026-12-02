@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308693 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1320071603" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1977670" lon="137.4017287"/>
+ <node id="1320139479" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1977461" lon="137.4016579"/>
+ <node id="1320151411" visible="true" version="2" changeset="166060974" timestamp="2025-05-10T09:38:04Z" user="ChizuKatsu" uid="11882293" lat="35.1978267" lon="137.4017950"/>
+ <node id="1320681651" visible="true" version="1" changeset="8409013" timestamp="2011-06-11T19:39:58Z" user="Tom_G3X" uid="146930" lat="35.1980490" lon="137.4019640"/>
+ <node id="1320708454" visible="true" version="1" changeset="8409013" timestamp="2011-06-11T19:55:15Z" user="Tom_G3X" uid="146930" lat="35.1982070" lon="137.4021430"/>
+ <way id="117260163" visible="true" version="1" changeset="8409013" timestamp="2011-06-11T20:34:57Z" user="Tom_G3X" uid="146930">
+  <nd ref="1320139479"/>
+  <nd ref="1320071603"/>
+  <nd ref="1320151411"/>
+  <nd ref="1320681651"/>
+  <nd ref="1320708454"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="source" v="YahooJapan/ALPSMAP"/>
+  <tag k="yh:STRUCTURE" v="地上"/>
+  <tag k="yh:TOTYUMONO" v="供用中"/>
+  <tag k="yh:TYPE" v="その他一般道"/>
+  <tag k="yh:WIDTH" v="3.0m〜5.5m"/>
+  <tag k="yh:WIDTH_RANK" v="3"/>
+ </way>
+</osm>

@@ -1,0 +1,15 @@
+{
+  "id": "rally_gran_canaria",
+  "name": "Gran Canaria",
+  "grand_prix": "Tarmac rally · Las Palmas",
+  "country": "Spain",
+  "country_code": "ES",
+  "city": "Las Palmas",
+  "length_m": 8990,
+  "turns": 119,
+  "scene": "res://scenes/tracks/rally_gran_canaria.tscn",
+  "track_json": "res://assets/tracks/rally_gran_canaria/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

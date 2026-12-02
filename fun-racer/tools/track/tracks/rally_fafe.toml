@@ -1,0 +1,28 @@
+# Point-to-point route for event rly_portugal: roads east of Fafe. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "rally_fafe"
+series = "circuit"
+name = "Northern Portugal"
+grand_prix = "Gravel rally · Matosinhos"
+country = "Portugal"
+country_code = "PT"
+city = "Matosinhos"
+length_m = 6523
+
+[osm]
+open = true
+ways = [36332301, 1031882468, 107957552, 1077506327, 359609606, 361734430, 314043559, 267288438, 314046915]
+from = 423785041
+to = 11077426748
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

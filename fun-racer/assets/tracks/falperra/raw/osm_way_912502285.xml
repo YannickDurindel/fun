@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328238 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2622594990" visible="true" version="2" changeset="100225000" timestamp="2021-03-01T18:33:55Z" user="foliveira_pt" uid="2407467" lat="41.5219877" lon="-8.3821770"/>
+ <node id="8476789911" visible="true" version="1" changeset="100225000" timestamp="2021-03-01T18:33:55Z" user="foliveira_pt" uid="2407467" lat="41.5221042" lon="-8.3819587"/>
+ <node id="8476789912" visible="true" version="1" changeset="100225000" timestamp="2021-03-01T18:33:55Z" user="foliveira_pt" uid="2407467" lat="41.5221924" lon="-8.3817696"/>
+ <node id="8476789913" visible="true" version="1" changeset="100225000" timestamp="2021-03-01T18:33:55Z" user="foliveira_pt" uid="2407467" lat="41.5222133" lon="-8.3816766"/>
+ <node id="8476789914" visible="true" version="1" changeset="100225000" timestamp="2021-03-01T18:33:55Z" user="foliveira_pt" uid="2407467" lat="41.5222063" lon="-8.3815495"/>
+ <node id="8476789915" visible="true" version="1" changeset="100225000" timestamp="2021-03-01T18:33:55Z" user="foliveira_pt" uid="2407467" lat="41.5221599" lon="-8.3814596"/>
+ <node id="8476789916" visible="true" version="1" changeset="100225000" timestamp="2021-03-01T18:33:55Z" user="foliveira_pt" uid="2407467" lat="41.5220903" lon="-8.3813634"/>
+ <node id="8476794117" visible="true" version="1" changeset="100225000" timestamp="2021-03-01T18:33:55Z" user="foliveira_pt" uid="2407467" lat="41.5220090" lon="-8.3813045"/>
+ <node id="8476794118" visible="true" version="1" changeset="100225000" timestamp="2021-03-01T18:33:55Z" user="foliveira_pt" uid="2407467" lat="41.5219348" lon="-8.3812549"/>
+ <node id="8476794119" visible="true" version="1" changeset="100225000" timestamp="2021-03-01T18:33:55Z" user="foliveira_pt" uid="2407467" lat="41.5218721" lon="-8.3812084"/>
+ <node id="8476794120" visible="true" version="1" changeset="100225000" timestamp="2021-03-01T18:33:55Z" user="foliveira_pt" uid="2407467" lat="41.5218233" lon="-8.3811309"/>
+ <node id="8476794121" visible="true" version="2" changeset="155216250" timestamp="2024-08-13T22:11:28Z" user="Mahe_Ke" uid="13155408" lat="41.5217661" lon="-8.3810198"/>
+ <node id="8476794122" visible="true" version="2" changeset="155216250" timestamp="2024-08-13T22:11:28Z" user="Mahe_Ke" uid="13155408" lat="41.5217048" lon="-8.3808929"/>
+ <node id="8476794123" visible="true" version="2" changeset="155216250" timestamp="2024-08-13T22:11:28Z" user="Mahe_Ke" uid="13155408" lat="41.5216399" lon="-8.3806952"/>
+ <way id="912502285" visible="true" version="1" changeset="100225000" timestamp="2021-03-01T18:33:55Z" user="foliveira_pt" uid="2407467">
+  <nd ref="2622594990"/>
+  <nd ref="8476789911"/>
+  <nd ref="8476789912"/>
+  <nd ref="8476789913"/>
+  <nd ref="8476789914"/>
+  <nd ref="8476789915"/>
+  <nd ref="8476789916"/>
+  <nd ref="8476794117"/>
+  <nd ref="8476794118"/>
+  <nd ref="8476794119"/>
+  <nd ref="8476794120"/>
+  <nd ref="8476794121"/>
+  <nd ref="8476794122"/>
+  <nd ref="8476794123"/>
+  <tag k="highway" v="track"/>
+ </way>
+</osm>

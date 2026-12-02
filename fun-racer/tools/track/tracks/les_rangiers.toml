@@ -1,0 +1,28 @@
+# Point-to-point route for event hc_rangiers: St-Ursanne to Les Rangiers. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "les_rangiers"
+series = "circuit"
+name = "St-Ursanne – Les Rangiers"
+grand_prix = "Hill climb · Les Rangiers"
+country = "Switzerland"
+country_code = "CH"
+city = "Saint-Ursanne"
+length_m = 5025
+
+[osm]
+open = true
+ways = [962634636, 962634637, 962634634, 962634633, 34342431, 24393587, 180717278, 245436641, 37436533, 24632245, 24632246, 833047252, 57687666, 136734604, 1466515241, 1466515240, 119515002, 136734625]
+from = 8904604689
+to = 1500186019
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308715 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="280476427" visible="true" version="7" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0853280" lon="11.0712903"/>
+ <node id="280476451" visible="true" version="6" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0854223" lon="11.0713156"/>
+ <node id="280476453" visible="true" version="6" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0860312" lon="11.0707205"/>
+ <node id="280480143" visible="true" version="9" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0861399" lon="11.0700659"/>
+ <node id="280480351" visible="true" version="6" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0860897" lon="11.0706416"/>
+ <node id="280480353" visible="true" version="6" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0861754" lon="11.0703008"/>
+ <node id="280480384" visible="true" version="7" changeset="140878909" timestamp="2023-09-06T06:40:03Z" user="CCCGGG" uid="6098724" lat="46.0861686" lon="11.0703991"/>
+ <node id="827411220" visible="true" version="2" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0855440" lon="11.0712831"/>
+ <node id="4214564507" visible="true" version="2" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0854837" lon="11.0713085"/>
+ <node id="11166963080" visible="true" version="1" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0861715" lon="11.0701843"/>
+ <node id="11166963081" visible="true" version="1" changeset="140804810" timestamp="2023-09-04T13:08:58Z" user="CCCGGG" uid="6098724" lat="46.0861394" lon="11.0705163"/>
+ <way id="229060005" visible="true" version="6" changeset="141577933" timestamp="2023-09-21T21:05:15Z" user="CCCGGG" uid="6098724">
+  <nd ref="280476427"/>
+  <nd ref="280476451"/>
+  <nd ref="4214564507"/>
+  <nd ref="827411220"/>
+  <nd ref="280476453"/>
+  <nd ref="280480351"/>
+  <nd ref="11166963081"/>
+  <nd ref="280480384"/>
+  <nd ref="280480353"/>
+  <nd ref="11166963080"/>
+  <nd ref="280480143"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="trunk_link"/>
+  <tag k="lanes" v="2"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

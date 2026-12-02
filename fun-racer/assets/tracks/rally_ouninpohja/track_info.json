@@ -1,0 +1,15 @@
+{
+  "id": "rally_ouninpohja",
+  "name": "Central Finland lakes",
+  "grand_prix": "Flying gravel rally · Jyväskylä",
+  "country": "Finland",
+  "country_code": "FI",
+  "city": "Jyväskylä",
+  "length_m": 9020,
+  "turns": 79,
+  "scene": "res://scenes/tracks/rally_ouninpohja.tscn",
+  "track_json": "res://assets/tracks/rally_ouninpohja/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

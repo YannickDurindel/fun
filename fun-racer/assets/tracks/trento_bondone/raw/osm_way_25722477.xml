@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2311829 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="277877943" visible="true" version="1" changeset="464696" timestamp="2008-07-12T09:57:10Z" user="mrgrass" uid="46925" lat="46.0576741" lon="11.0730820"/>
+ <node id="280485078" visible="true" version="2" changeset="8753375" timestamp="2011-07-17T22:44:37Z" user="pikappa79" uid="330007" lat="46.0571292" lon="11.0759966"/>
+ <node id="280485079" visible="true" version="3" changeset="8753375" timestamp="2011-07-17T22:44:37Z" user="pikappa79" uid="330007" lat="46.0571999" lon="11.0758782"/>
+ <node id="280485082" visible="true" version="3" changeset="8753375" timestamp="2011-07-17T22:44:37Z" user="pikappa79" uid="330007" lat="46.0572750" lon="11.0757019"/>
+ <node id="280485086" visible="true" version="1" changeset="578736" timestamp="2008-07-23T15:37:40Z" user="mrgrass" uid="46925" lat="46.0571926" lon="11.0749515"/>
+ <node id="280485088" visible="true" version="1" changeset="578736" timestamp="2008-07-23T15:37:40Z" user="mrgrass" uid="46925" lat="46.0572045" lon="11.0743679"/>
+ <node id="280485091" visible="true" version="1" changeset="578736" timestamp="2008-07-23T15:37:40Z" user="mrgrass" uid="46925" lat="46.0572819" lon="11.0742306"/>
+ <node id="280485092" visible="true" version="1" changeset="578736" timestamp="2008-07-23T15:37:40Z" user="mrgrass" uid="46925" lat="46.0573534" lon="11.0741962"/>
+ <node id="280485094" visible="true" version="1" changeset="578736" timestamp="2008-07-23T15:37:40Z" user="mrgrass" uid="46925" lat="46.0574368" lon="11.0742306"/>
+ <node id="280485095" visible="true" version="1" changeset="578736" timestamp="2008-07-23T15:37:40Z" user="mrgrass" uid="46925" lat="46.0575321" lon="11.0742306"/>
+ <node id="280485097" visible="true" version="1" changeset="578736" timestamp="2008-07-23T15:37:40Z" user="mrgrass" uid="46925" lat="46.0576155" lon="11.0742134"/>
+ <node id="280485098" visible="true" version="1" changeset="578736" timestamp="2008-07-23T15:37:40Z" user="mrgrass" uid="46925" lat="46.0576750" lon="11.0741533"/>
+ <node id="280485099" visible="true" version="1" changeset="578736" timestamp="2008-07-23T15:37:40Z" user="mrgrass" uid="46925" lat="46.0577108" lon="11.0740332"/>
+ <node id="280485100" visible="true" version="1" changeset="578736" timestamp="2008-07-23T15:37:40Z" user="mrgrass" uid="46925" lat="46.0577227" lon="11.0739130"/>
+ <node id="280485104" visible="true" version="1" changeset="578736" timestamp="2008-07-23T15:37:40Z" user="mrgrass" uid="46925" lat="46.0577227" lon="11.0735525"/>
+ <node id="280485112" visible="true" version="1" changeset="578736" timestamp="2008-07-23T15:37:41Z" user="mrgrass" uid="46925" lat="46.0577822" lon="11.0725740"/>
+ <node id="280485114" visible="true" version="1" changeset="578736" timestamp="2008-07-23T15:37:41Z" user="mrgrass" uid="46925" lat="46.0578001" lon="11.0724281"/>
+ <node id="280485117" visible="true" version="2" changeset="68726339" timestamp="2019-03-31T14:40:10Z" user="pikappa79" uid="330007" lat="46.0578262" lon="11.0721218"/>
+ <node id="280485119" visible="true" version="2" changeset="68726339" timestamp="2019-03-31T14:40:10Z" user="pikappa79" uid="330007" lat="46.0578065" lon="11.0716874"/>
+ <node id="6374008733" visible="true" version="1" changeset="68726339" timestamp="2019-03-31T14:40:07Z" user="pikappa79" uid="330007" lat="46.0571648" lon="11.0759370"/>
+ <node id="6374008736" visible="true" version="1" changeset="68726339" timestamp="2019-03-31T14:40:07Z" user="pikappa79" uid="330007" lat="46.0575069" lon="11.0716009"/>
+ <node id="6374008737" visible="true" version="1" changeset="68726339" timestamp="2019-03-31T14:40:07Z" user="pikappa79" uid="330007" lat="46.0576130" lon="11.0716116"/>
+ <node id="6374008738" visible="true" version="1" changeset="68726339" timestamp="2019-03-31T14:40:07Z" user="pikappa79" uid="330007" lat="46.0577042" lon="11.0716304"/>
+ <node id="6374008739" visible="true" version="1" changeset="68726339" timestamp="2019-03-31T14:40:07Z" user="pikappa79" uid="330007" lat="46.0578475" lon="11.0718155"/>
+ <node id="6374008746" visible="true" version="1" changeset="68726339" timestamp="2019-03-31T14:40:07Z" user="pikappa79" uid="330007" lat="46.0577898" lon="11.0725119"/>
+ <way id="25722477" visible="true" version="8" changeset="134345208" timestamp="2023-03-31T13:15:09Z" user="paganella31" uid="3277757">
+  <nd ref="6374008736"/>
+  <nd ref="6374008737"/>
+  <nd ref="6374008738"/>
+  <nd ref="280485119"/>
+  <nd ref="6374008739"/>
+  <nd ref="280485117"/>
+  <nd ref="280485114"/>
+  <nd ref="6374008746"/>
+  <nd ref="280485112"/>
+  <nd ref="277877943"/>
+  <nd ref="280485104"/>
+  <nd ref="280485100"/>
+  <nd ref="280485099"/>
+  <nd ref="280485098"/>
+  <nd ref="280485097"/>
+  <nd ref="280485095"/>
+  <nd ref="280485094"/>
+  <nd ref="280485092"/>
+  <nd ref="280485091"/>
+  <nd ref="280485088"/>
+  <nd ref="280485086"/>
+  <nd ref="280485082"/>
+  <nd ref="280485079"/>
+  <nd ref="6374008733"/>
+  <nd ref="280485078"/>
+  <tag k="highway" v="residential"/>
+  <tag k="lanes" v="1"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="Via del Lavàchel"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

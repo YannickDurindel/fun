@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2281097 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1605241733" visible="true" version="2" changeset="25764712" timestamp="2014-09-30T12:14:24Z" user="apires" uid="11117" lat="41.5343385" lon="-8.3960807"/>
+ <node id="1605241735" visible="true" version="1" changeset="10494116" timestamp="2012-01-25T17:16:51Z" user="apires" uid="11117" lat="41.5354407" lon="-8.3954993"/>
+ <node id="1605246502" visible="true" version="2" changeset="12983572" timestamp="2012-09-04T16:18:13Z" user="apires" uid="11117" lat="41.5346471" lon="-8.3959105"/>
+ <way id="147291067" visible="true" version="5" changeset="171306800" timestamp="2025-09-01T10:07:01Z" user="Duracellpt" uid="9222739">
+  <nd ref="1605241735"/>
+  <nd ref="1605246502"/>
+  <nd ref="1605241733"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Rua de Paio Peres"/>
+  <tag k="surface" v="sett"/>
+ </way>
+</osm>

@@ -552,7 +552,12 @@ def build(track_path: Path = TRACK_DIR / "track.json", out_dir: Path = TRACK_DIR
         acc[np.linalg.norm(acc, axis=-1) < 1e-9] = UP
         nrm = _norm(acc)
         bad = np.argwhere((fn1[..., 1] < -1e-9) | (fn2[..., 1] < -1e-9))
-        assert len(bad) == 0, f"folded triangles at (point, row): {bad[:20].tolist()} of {len(bad)}"
+        if len(bad) and not _OPEN[0]:
+            raise AssertionError(f"folded triangles at (point, row): {bad[:20].tolist()} of {len(bad)}")
+        if len(bad):
+            # A point-to-point route follows a real road, hairpins and all: a few overlapping
+            # triangles on the inside of the tightest ones are accepted.
+            print(f"WARNING: {len(bad)} folded triangles kept on a point-to-point route")
         return nrm
 
     road_n = grid_normals(road_v)

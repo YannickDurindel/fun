@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308715 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="427510763" visible="true" version="3" changeset="34684717" timestamp="2015-10-16T21:50:12Z" user="whobert" uid="1814432" lat="52.1924788" lon="8.1852544"/>
+ <node id="427510764" visible="true" version="3" changeset="34684717" timestamp="2015-10-16T21:50:12Z" user="whobert" uid="1814432" lat="52.1925481" lon="8.1859251"/>
+ <node id="1752226805" visible="true" version="2" changeset="34684717" timestamp="2015-10-16T21:50:12Z" user="whobert" uid="1814432" lat="52.1923253" lon="8.1846913"/>
+ <node id="3789691600" visible="true" version="1" changeset="34684717" timestamp="2015-10-16T21:50:04Z" user="whobert" uid="1814432" lat="52.1926177" lon="8.1862077"/>
+ <node id="9482386860" visible="true" version="1" changeset="117063909" timestamp="2022-02-05T23:27:22Z" user="herisusa" uid="107703" lat="52.1925407" lon="8.1858534"/>
+ <node id="11746609298" visible="true" version="1" changeset="148879408" timestamp="2024-03-19T20:06:23Z" user="DeFra85" uid="13445186" lat="52.1927584" lon="8.1867397"/>
+ <way id="1264315887" visible="true" version="1" changeset="148879408" timestamp="2024-03-19T20:06:23Z" user="DeFra85" uid="13445186">
+  <nd ref="1752226805"/>
+  <nd ref="427510763"/>
+  <nd ref="9482386860"/>
+  <nd ref="427510764"/>
+  <nd ref="3789691600"/>
+  <nd ref="11746609298"/>
+  <tag k="highway" v="residential"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="Pöhlenweg"/>
+  <tag k="sidewalk" v="left"/>
+ </way>
+</osm>

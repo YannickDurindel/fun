@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2324802 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="29971193" visible="true" version="4" changeset="88368770" timestamp="2020-07-22T21:00:17Z" user="feuerstein" uid="194843" lat="47.3668547" lon="7.1694140"/>
+ <node id="29971194" visible="true" version="5" changeset="88368770" timestamp="2020-07-22T21:00:17Z" user="feuerstein" uid="194843" lat="47.3671129" lon="7.1700115"/>
+ <node id="29971195" visible="true" version="6" changeset="181721131" timestamp="2026-04-23T14:17:38Z" user="Voonosm" uid="4378872" lat="47.3678961" lon="7.1710127"/>
+ <node id="29971196" visible="true" version="6" changeset="181721131" timestamp="2026-04-23T14:17:38Z" user="Voonosm" uid="4378872" lat="47.3679986" lon="7.1712068"/>
+ <node id="29971197" visible="true" version="3" changeset="181721131" timestamp="2026-04-23T14:17:38Z" user="Voonosm" uid="4378872" lat="47.3685714" lon="7.1725632"/>
+ <node id="268852261" visible="true" version="4" changeset="181721131" timestamp="2026-04-23T14:17:38Z" user="Voonosm" uid="4378872" lat="47.3678445" lon="7.1709309"/>
+ <node id="276059612" visible="true" version="5" changeset="181721131" timestamp="2026-04-23T14:17:38Z" user="Voonosm" uid="4378872" lat="47.3688449" lon="7.1731726"/>
+ <node id="279576687" visible="true" version="4" changeset="181721131" timestamp="2026-04-23T14:17:38Z" user="Voonosm" uid="4378872" lat="47.3679483" lon="7.1711065"/>
+ <node id="279576688" visible="true" version="4" changeset="181721131" timestamp="2026-04-23T14:17:38Z" user="Voonosm" uid="4378872" lat="47.3688201" lon="7.1731200"/>
+ <node id="849195512" visible="true" version="4" changeset="149964706" timestamp="2024-04-13T18:30:31Z" user="mottiger" uid="7504544" lat="47.3666422" lon="7.1686563">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:markings:colour" v="yellow"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="974708257" visible="true" version="3" changeset="181721131" timestamp="2026-04-23T14:17:38Z" user="Voonosm" uid="4378872" lat="47.3677845" lon="7.1708489"/>
+ <node id="974708636" visible="true" version="2" changeset="88368770" timestamp="2020-07-22T21:00:17Z" user="feuerstein" uid="194843" lat="47.3669718" lon="7.1697436"/>
+ <node id="1186909933" visible="true" version="4" changeset="90253137" timestamp="2020-09-01T15:16:59Z" user="feuerstein" uid="194843" lat="47.3667879" lon="7.1691762"/>
+ <node id="1186909951" visible="true" version="2" changeset="90253137" timestamp="2020-09-01T15:16:59Z" user="feuerstein" uid="194843" lat="47.3671798" lon="7.1701050"/>
+ <node id="1186910085" visible="true" version="2" changeset="90253137" timestamp="2020-09-01T15:16:59Z" user="feuerstein" uid="194843" lat="47.3670393" lon="7.1698827"/>
+ <node id="1532583979" visible="true" version="3" changeset="88826606" timestamp="2020-08-01T22:52:24Z" user="feuerstein" uid="194843" lat="47.3666838" lon="7.1688054"/>
+ <node id="1532584039" visible="true" version="2" changeset="90253137" timestamp="2020-09-01T15:16:59Z" user="feuerstein" uid="194843" lat="47.3669403" lon="7.1696667"/>
+ <node id="1532584058" visible="true" version="2" changeset="90253137" timestamp="2020-09-01T15:16:59Z" user="feuerstein" uid="194843" lat="47.3670752" lon="7.1699477"/>
+ <node id="1532584143" visible="true" version="3" changeset="181721131" timestamp="2026-04-23T14:17:38Z" user="Voonosm" uid="4378872" lat="47.3676788" lon="7.1707179"/>
+ <node id="7738082194" visible="true" version="1" changeset="88368770" timestamp="2020-07-22T21:00:17Z" user="feuerstein" uid="194843" lat="47.3669121" lon="7.1695890"/>
+ <node id="7776575727" visible="true" version="1" changeset="88826606" timestamp="2020-08-01T22:52:24Z" user="feuerstein" uid="194843" lat="47.3671451" lon="7.1700583"/>
+ <node id="7776575729" visible="true" version="1" changeset="88826606" timestamp="2020-08-01T22:52:24Z" user="feuerstein" uid="194843" lat="47.3670057" lon="7.1698169"/>
+ <node id="7776575731" visible="true" version="1" changeset="88826606" timestamp="2020-08-01T22:52:24Z" user="feuerstein" uid="194843" lat="47.3668835" lon="7.1695058"/>
+ <node id="7776575761" visible="true" version="2" changeset="90253137" timestamp="2020-09-01T15:16:59Z" user="feuerstein" uid="194843" lat="47.3667653" lon="7.1690973"/>
+ <node id="13755289093" visible="true" version="1" changeset="181721131" timestamp="2026-04-23T14:17:38Z" user="Voonosm" uid="4378872" lat="47.3680724" lon="7.1713748"/>
+ <node id="13755289094" visible="true" version="1" changeset="181721131" timestamp="2026-04-23T14:17:38Z" user="Voonosm" uid="4378872" lat="47.3687245" lon="7.1729097"/>
+ <way id="37436533" visible="true" version="17" changeset="181721131" timestamp="2026-04-23T14:17:38Z" user="Voonosm" uid="4378872">
+  <nd ref="276059612"/>
+  <nd ref="279576688"/>
+  <nd ref="13755289094"/>
+  <nd ref="29971197"/>
+  <nd ref="13755289093"/>
+  <nd ref="29971196"/>
+  <nd ref="279576687"/>
+  <nd ref="29971195"/>
+  <nd ref="268852261"/>
+  <nd ref="974708257"/>
+  <nd ref="1532584143"/>
+  <nd ref="1186909951"/>
+  <nd ref="7776575727"/>
+  <nd ref="29971194"/>
+  <nd ref="1532584058"/>
+  <nd ref="1186910085"/>
+  <nd ref="7776575729"/>
+  <nd ref="974708636"/>
+  <nd ref="1532584039"/>
+  <nd ref="7738082194"/>
+  <nd ref="7776575731"/>
+  <nd ref="29971193"/>
+  <nd ref="1186909933"/>
+  <nd ref="7776575761"/>
+  <nd ref="1532583979"/>
+  <nd ref="849195512"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="Route des Rangiers"/>
+  <tag k="ref" v="249"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="surface" v="paved"/>
+ </way>
+</osm>

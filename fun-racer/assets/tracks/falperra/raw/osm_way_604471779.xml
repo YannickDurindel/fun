@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2324822 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="213748336" visible="true" version="9" changeset="158474283" timestamp="2024-10-28T21:05:06Z" user="manuel-128" uid="8357704" lat="41.5325736" lon="-8.3951133"/>
+ <node id="213748337" visible="true" version="9" changeset="13685181" timestamp="2012-10-30T11:12:05Z" user="Aifos Siarom" uid="998618" lat="41.5324175" lon="-8.3947952"/>
+ <node id="213748339" visible="true" version="7" changeset="13685181" timestamp="2012-10-30T11:12:05Z" user="Aifos Siarom" uid="998618" lat="41.5322945" lon="-8.3946308"/>
+ <node id="213748342" visible="true" version="8" changeset="158474283" timestamp="2024-10-28T21:05:06Z" user="manuel-128" uid="8357704" lat="41.5319706" lon="-8.3944109"/>
+ <node id="213748343" visible="true" version="8" changeset="158474283" timestamp="2024-10-28T21:05:06Z" user="manuel-128" uid="8357704" lat="41.5315535" lon="-8.3943206"/>
+ <node id="213748345" visible="true" version="7" changeset="13685181" timestamp="2012-10-30T11:12:05Z" user="Aifos Siarom" uid="998618" lat="41.5304904" lon="-8.3941749"/>
+ <node id="213748347" visible="true" version="6" changeset="13685181" timestamp="2012-10-30T11:12:06Z" user="Aifos Siarom" uid="998618" lat="41.5302321" lon="-8.3940749"/>
+ <node id="213748348" visible="true" version="7" changeset="13685181" timestamp="2012-10-30T11:12:06Z" user="Aifos Siarom" uid="998618" lat="41.5301194" lon="-8.3939629"/>
+ <node id="213748350" visible="true" version="6" changeset="13685181" timestamp="2012-10-30T11:12:06Z" user="Aifos Siarom" uid="998618" lat="41.5298338" lon="-8.3935857"/>
+ <node id="213748352" visible="true" version="7" changeset="13685181" timestamp="2012-10-30T11:12:06Z" user="Aifos Siarom" uid="998618" lat="41.5292271" lon="-8.3924454"/>
+ <node id="213748355" visible="true" version="8" changeset="158474283" timestamp="2024-10-28T21:05:06Z" user="manuel-128" uid="8357704" lat="41.5291684" lon="-8.3921369"/>
+ <node id="213748357" visible="true" version="7" changeset="13685181" timestamp="2012-10-30T11:12:06Z" user="Aifos Siarom" uid="998618" lat="41.5294453" lon="-8.3903087"/>
+ <node id="213748359" visible="true" version="7" changeset="13685181" timestamp="2012-10-30T11:12:06Z" user="Aifos Siarom" uid="998618" lat="41.5294326" lon="-8.3900046"/>
+ <node id="1595009193" visible="true" version="3" changeset="158474283" timestamp="2024-10-28T21:05:06Z" user="manuel-128" uid="8357704" lat="41.5291766" lon="-8.3922867"/>
+ <node id="1595009222" visible="true" version="2" changeset="13685181" timestamp="2012-10-30T11:12:04Z" user="Aifos Siarom" uid="998618" lat="41.5293751" lon="-8.3898944"/>
+ <node id="1595009226" visible="true" version="2" changeset="13685181" timestamp="2012-10-30T11:12:04Z" user="Aifos Siarom" uid="998618" lat="41.5303359" lon="-8.3941317"/>
+ <node id="1595009227" visible="true" version="4" changeset="158474283" timestamp="2024-10-28T21:05:06Z" user="manuel-128" uid="8357704" lat="41.5321281" lon="-8.3944788"/>
+ <node id="1595009231" visible="true" version="2" changeset="13685181" timestamp="2012-10-30T11:12:04Z" user="Aifos Siarom" uid="998618" lat="41.5295554" lon="-8.3931110"/>
+ <node id="1595009235" visible="true" version="4" changeset="13685181" timestamp="2012-10-30T11:12:04Z" user="Aifos Siarom" uid="998618" lat="41.5324949" lon="-8.3949295"/>
+ <node id="1595009241" visible="true" version="2" changeset="13685181" timestamp="2012-10-30T11:12:04Z" user="Aifos Siarom" uid="998618" lat="41.5294571" lon="-8.3901434"/>
+ <node id="1595009242" visible="true" version="2" changeset="13685181" timestamp="2012-10-30T11:12:04Z" user="Aifos Siarom" uid="998618" lat="41.5296594" lon="-8.3933217"/>
+ <node id="1898405810" visible="true" version="3" changeset="158474283" timestamp="2024-10-28T21:05:06Z" user="manuel-128" uid="8357704" lat="41.5326085" lon="-8.3952437"/>
+ <node id="1927253341" visible="true" version="2" changeset="13685181" timestamp="2012-10-30T11:12:05Z" user="Aifos Siarom" uid="998618" lat="41.5293433" lon="-8.3898514"/>
+ <node id="1927253592" visible="true" version="2" changeset="13685181" timestamp="2012-10-30T11:12:05Z" user="Aifos Siarom" uid="998618" lat="41.5310286" lon="-8.3942455"/>
+ <way id="604471779" visible="true" version="4" changeset="158474283" timestamp="2024-10-28T21:05:06Z" user="manuel-128" uid="8357704">
+  <nd ref="1898405810"/>
+  <nd ref="213748336"/>
+  <nd ref="1595009235"/>
+  <nd ref="213748337"/>
+  <nd ref="213748339"/>
+  <nd ref="1595009227"/>
+  <nd ref="213748342"/>
+  <nd ref="213748343"/>
+  <nd ref="1927253592"/>
+  <nd ref="213748345"/>
+  <nd ref="1595009226"/>
+  <nd ref="213748347"/>
+  <nd ref="213748348"/>
+  <nd ref="213748350"/>
+  <nd ref="1595009242"/>
+  <nd ref="1595009231"/>
+  <nd ref="213748352"/>
+  <nd ref="1595009193"/>
+  <nd ref="213748355"/>
+  <nd ref="213748357"/>
+  <nd ref="1595009241"/>
+  <nd ref="213748359"/>
+  <nd ref="1595009222"/>
+  <nd ref="1927253341"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Via da Falperra"/>
+  <tag k="ref" v="EN 309"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

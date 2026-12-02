@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2319850 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="13450633387" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3828991" lon="7.2076579"/>
+ <node id="13450633388" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3831630" lon="7.2016607"/>
+ <node id="13450633389" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3831796" lon="7.2017829"/>
+ <node id="13450633390" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3831905" lon="7.2019890"/>
+ <node id="13450633391" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3832380" lon="7.2024420"/>
+ <node id="13450633392" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3832409" lon="7.2025882"/>
+ <node id="13450633393" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3832330" lon="7.2027606"/>
+ <node id="13450633394" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3831855" lon="7.2031947"/>
+ <node id="13450633395" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3831499" lon="7.2038480"/>
+ <node id="13450633396" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3830905" lon="7.2044705"/>
+ <node id="13450633397" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3830608" lon="7.2047862"/>
+ <node id="13450633398" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3829381" lon="7.2057084"/>
+ <node id="13450633399" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3829114" lon="7.2062082"/>
+ <node id="13450633400" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3829193" lon="7.2065151"/>
+ <node id="13450633401" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3828985" lon="7.2067899"/>
+ <node id="13450633402" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3828590" lon="7.2074213"/>
+ <node id="13450633403" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872" lat="47.3828629" lon="7.2075353"/>
+ <way id="1466515241" visible="true" version="1" changeset="177144451" timestamp="2026-01-12T16:03:48Z" user="Voonosm" uid="4378872">
+  <nd ref="13450633388"/>
+  <nd ref="13450633389"/>
+  <nd ref="13450633390"/>
+  <nd ref="13450633391"/>
+  <nd ref="13450633392"/>
+  <nd ref="13450633393"/>
+  <nd ref="13450633394"/>
+  <nd ref="13450633395"/>
+  <nd ref="13450633396"/>
+  <nd ref="13450633397"/>
+  <nd ref="13450633398"/>
+  <nd ref="13450633399"/>
+  <nd ref="13450633400"/>
+  <nd ref="13450633401"/>
+  <nd ref="13450633402"/>
+  <nd ref="13450633403"/>
+  <nd ref="13450633387"/>
+  <tag k="highway" v="track"/>
+ </way>
+</osm>

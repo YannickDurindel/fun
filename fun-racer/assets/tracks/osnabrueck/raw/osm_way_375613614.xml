@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2328238 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3789691600" visible="true" version="1" changeset="34684717" timestamp="2015-10-16T21:50:04Z" user="whobert" uid="1814432" lat="52.1926177" lon="8.1862077"/>
+ <node id="3789691603" visible="true" version="1" changeset="34684717" timestamp="2015-10-16T21:50:04Z" user="whobert" uid="1814432" lat="52.1932368" lon="8.1861383">
+  <tag k="highway" v="turning_circle"/>
+ </node>
+ <node id="11241840808" visible="true" version="1" changeset="142199473" timestamp="2023-10-05T17:15:43Z" user="DonPasquale" uid="40706" lat="52.1926470" lon="8.1862044"/>
+ <way id="375613614" visible="true" version="2" changeset="142199473" timestamp="2023-10-05T17:15:43Z" user="DonPasquale" uid="40706">
+  <nd ref="3789691600"/>
+  <nd ref="11241840808"/>
+  <nd ref="3789691603"/>
+  <tag k="highway" v="living_street"/>
+  <tag k="name" v="Am Ährenfeld"/>
+ </way>
+</osm>

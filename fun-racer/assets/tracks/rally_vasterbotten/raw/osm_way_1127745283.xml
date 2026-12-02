@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308690 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="332422073" visible="true" version="1" changeset="796734" timestamp="2009-01-16T16:24:30Z" user="Cohan" uid="53931" lat="64.2021631" lon="19.7222055"/>
+ <node id="332422075" visible="true" version="3" changeset="50437015" timestamp="2017-07-20T16:23:00Z" user="MMN-o" uid="313637" lat="64.2020091" lon="19.7247962"/>
+ <node id="332422078" visible="true" version="2" changeset="50437015" timestamp="2017-07-20T16:23:00Z" user="MMN-o" uid="313637" lat="64.2019822" lon="19.7287532"/>
+ <node id="332422079" visible="true" version="1" changeset="796734" timestamp="2009-01-16T16:24:32Z" user="Cohan" uid="53931" lat="64.2019322" lon="19.7355620"/>
+ <node id="332422080" visible="true" version="2" changeset="14009697" timestamp="2012-11-24T09:11:53Z" user="Adrianod" uid="454771" lat="64.2019065" lon="19.7405989"/>
+ <node id="332422081" visible="true" version="2" changeset="14009697" timestamp="2012-11-24T09:11:53Z" user="Adrianod" uid="454771" lat="64.2020908" lon="19.7423416"/>
+ <node id="332422082" visible="true" version="2" changeset="14009540" timestamp="2012-11-24T08:49:06Z" user="Adrianod" uid="454771" lat="64.2031123" lon="19.7450318"/>
+ <node id="739574227" visible="true" version="6" changeset="123992058" timestamp="2022-07-23T22:32:59Z" user="stefanct" uid="303158" lat="64.2023598" lon="19.7205502"/>
+ <node id="2029564683" visible="true" version="2" changeset="14009697" timestamp="2012-11-24T09:11:52Z" user="Adrianod" uid="454771" lat="64.2019302" lon="19.7417066"/>
+ <node id="2029583792" visible="true" version="1" changeset="14009697" timestamp="2012-11-24T09:11:32Z" user="Adrianod" uid="454771" lat="64.2019089" lon="19.7412669"/>
+ <node id="2029583794" visible="true" version="1" changeset="14009697" timestamp="2012-11-24T09:11:32Z" user="Adrianod" uid="454771" lat="64.2019975" lon="19.7420486"/>
+ <node id="2029583796" visible="true" version="2" changeset="50437015" timestamp="2017-07-20T16:23:01Z" user="MMN-o" uid="313637" lat="64.2019599" lon="19.7305872"/>
+ <node id="2029583800" visible="true" version="2" changeset="50437015" timestamp="2017-07-20T16:23:01Z" user="MMN-o" uid="313637" lat="64.2019999" lon="19.7275640"/>
+ <node id="2029583803" visible="true" version="2" changeset="50437015" timestamp="2017-07-20T16:23:01Z" user="MMN-o" uid="313637" lat="64.2020144" lon="19.7240490"/>
+ <node id="2029583808" visible="true" version="2" changeset="50437015" timestamp="2017-07-20T16:23:01Z" user="MMN-o" uid="313637" lat="64.2020373" lon="19.7232255"/>
+ <node id="2029583810" visible="true" version="2" changeset="50437015" timestamp="2017-07-20T16:23:01Z" user="MMN-o" uid="313637" lat="64.2020520" lon="19.7230639"/>
+ <node id="4983198319" visible="true" version="1" changeset="50437015" timestamp="2017-07-20T16:22:56Z" user="MMN-o" uid="313637" lat="64.2019364" lon="19.7343337"/>
+ <node id="4983198320" visible="true" version="1" changeset="50437015" timestamp="2017-07-20T16:22:56Z" user="MMN-o" uid="313637" lat="64.2019609" lon="19.7319895"/>
+ <node id="4983198476" visible="true" version="1" changeset="50437015" timestamp="2017-07-20T16:22:57Z" user="MMN-o" uid="313637" lat="64.2020128" lon="19.7241789"/>
+ <node id="4983198477" visible="true" version="1" changeset="50437015" timestamp="2017-07-20T16:22:57Z" user="MMN-o" uid="313637" lat="64.2020202" lon="19.7236331"/>
+ <node id="4983198478" visible="true" version="1" changeset="50437015" timestamp="2017-07-20T16:22:57Z" user="MMN-o" uid="313637" lat="64.2020667" lon="19.7229398"/>
+ <node id="7506776473" visible="true" version="1" changeset="85024117" timestamp="2020-05-11T12:02:52Z" user="chas678" uid="206339" lat="64.2019330" lon="19.7353346"/>
+ <node id="7506776474" visible="true" version="1" changeset="85024117" timestamp="2020-05-11T12:02:52Z" user="chas678" uid="206339" lat="64.2019105" lon="19.7398085"/>
+ <node id="7506776477" visible="true" version="1" changeset="85024117" timestamp="2020-05-11T12:02:52Z" user="chas678" uid="206339" lat="64.2019252" lon="19.7369384"/>
+ <node id="9884038812" visible="true" version="1" changeset="123540063" timestamp="2022-07-13T00:29:03Z" user="X3CD" uid="5846468" lat="64.2019076" lon="19.7403829"/>
+ <way id="1127745283" visible="true" version="1" changeset="130945302" timestamp="2023-01-06T12:20:21Z" user="moaxed" uid="1263088">
+  <nd ref="739574227"/>
+  <nd ref="332422073"/>
+  <nd ref="4983198478"/>
+  <nd ref="2029583810"/>
+  <nd ref="2029583808"/>
+  <nd ref="4983198477"/>
+  <nd ref="2029583803"/>
+  <nd ref="4983198476"/>
+  <nd ref="332422075"/>
+  <nd ref="2029583800"/>
+  <nd ref="332422078"/>
+  <nd ref="2029583796"/>
+  <nd ref="4983198320"/>
+  <nd ref="4983198319"/>
+  <nd ref="7506776473"/>
+  <nd ref="332422079"/>
+  <nd ref="7506776477"/>
+  <nd ref="7506776474"/>
+  <nd ref="9884038812"/>
+  <nd ref="332422080"/>
+  <nd ref="2029583792"/>
+  <nd ref="2029564683"/>
+  <nd ref="2029583794"/>
+  <nd ref="332422081"/>
+  <nd ref="332422082"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Karlsgårdsvägen"/>
+  <tag k="ref" v="AC 620"/>
+  <tag k="reg_ref" v="620"/>
+ </way>
+</osm>

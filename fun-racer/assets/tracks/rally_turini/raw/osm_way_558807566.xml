@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2346181 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="5389760528" visible="true" version="2" changeset="120486186" timestamp="2022-05-03T05:37:03Z" user="Patchi" uid="591881" lat="43.9892163" lon="7.3208007"/>
+ <node id="5389760529" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:37Z" user="FERINA365" uid="2496484" lat="43.9894141" lon="7.3209404"/>
+ <node id="5389760530" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:37Z" user="FERINA365" uid="2496484" lat="43.9894869" lon="7.3209894"/>
+ <node id="5389760531" visible="true" version="4" changeset="147759687" timestamp="2024-02-22T07:00:03Z" user="Snusmumriken" uid="76269" lat="43.9895773" lon="7.3210445">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="La Bollène"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="5389760532" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:37Z" user="FERINA365" uid="2496484" lat="43.9896787" lon="7.3211027"/>
+ <node id="5389760547" visible="true" version="1" changeset="56084727" timestamp="2018-02-05T13:17:37Z" user="FERINA365" uid="2496484" lat="43.9898220" lon="7.3211854"/>
+ <way id="558807566" visible="true" version="8" changeset="164568249" timestamp="2025-04-05T20:58:59Z" user="Lulucmy" uid="2936082">
+  <nd ref="5389760528"/>
+  <nd ref="5389760529"/>
+  <nd ref="5389760530"/>
+  <nd ref="5389760531"/>
+  <nd ref="5389760532"/>
+  <nd ref="5389760547"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="1"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="Montée de la Ribaye"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="M 70"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

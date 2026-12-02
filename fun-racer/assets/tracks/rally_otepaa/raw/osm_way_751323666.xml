@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2349270 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="7023807260" visible="true" version="1" changeset="77785405" timestamp="2019-12-01T16:24:23Z" user="enedaniel" uid="357111" lat="58.0598482" lon="26.4991500"/>
+ <node id="7023807266" visible="true" version="1" changeset="77785405" timestamp="2019-12-01T16:24:23Z" user="enedaniel" uid="357111" lat="58.0595046" lon="26.4978868"/>
+ <node id="7023816286" visible="true" version="1" changeset="77785405" timestamp="2019-12-01T16:24:23Z" user="enedaniel" uid="357111" lat="58.0596580" lon="26.4984097"/>
+ <node id="7023816316" visible="true" version="1" changeset="77785405" timestamp="2019-12-01T16:24:23Z" user="enedaniel" uid="357111" lat="58.0595445" lon="26.4981415"/>
+ <way id="751323666" visible="true" version="2" changeset="125635705" timestamp="2022-09-01T05:11:22Z" user="Chris Kerr" uid="22485">
+  <nd ref="7023807260"/>
+  <nd ref="7023816286"/>
+  <nd ref="7023816316"/>
+  <nd ref="7023807266"/>
+  <tag k="highway" v="service"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2337458 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3166394862" visible="true" version="2" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1680419" lon="-8.5524973"/>
+ <node id="3166394881" visible="true" version="3" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1679235" lon="-8.5521677">
+  <tag k="highway" v="motorway_junction"/>
+ </node>
+ <node id="6285710416" visible="true" version="2" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977" lat="38.1681084" lon="-8.5527055"/>
+ <way id="671221205" visible="true" version="5" changeset="189763700" timestamp="2026-09-30T09:11:43Z" user="eyw27" uid="22879977">
+  <nd ref="6285710416"/>
+  <nd ref="3166394862"/>
+  <nd ref="3166394881"/>
+  <tag k="access" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxheight" v="5.9"/>
+  <tag k="old_ref" v="EN 259"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="IC 1"/>
+  <tag k="turn:lanes" v="through|slight_right"/>
+ </way>
+</osm>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2271574 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1675639768" visible="true" version="6" changeset="144365486" timestamp="2023-11-23T11:40:34Z" user="Duracellpt" uid="9222739" lat="41.5417643" lon="-8.4015328"/>
+ <node id="1704390801" visible="true" version="3" changeset="176686840" timestamp="2025-12-31T21:26:13Z" user="zorothepirate" uid="21311424" lat="41.5419747" lon="-8.3995917"/>
+ <node id="1774105329" visible="true" version="8" changeset="176686840" timestamp="2025-12-31T21:26:13Z" user="zorothepirate" uid="21311424" lat="41.5419829" lon="-8.3993845">
+  <tag k="crossing:markings" v="yes"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+ </node>
+ <node id="6206465073" visible="true" version="5" changeset="177280011" timestamp="2026-01-16T01:25:31Z" user="zorothepirate" uid="21311424" lat="41.5419872" lon="-8.3994584">
+  <tag k="crossing" v="marked"/>
+  <tag k="crossing:island" v="yes"/>
+  <tag k="crossing:markings" v="yes"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="kerb" v="flush"/>
+  <tag k="tactile_paving" v="yes"/>
+ </node>
+ <node id="6315714572" visible="true" version="3" changeset="177280011" timestamp="2026-01-16T01:25:31Z" user="zorothepirate" uid="21311424" lat="41.5417613" lon="-8.4013174">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="10049098897" visible="true" version="3" changeset="176686840" timestamp="2025-12-31T21:26:13Z" user="zorothepirate" uid="21311424" lat="41.5419659" lon="-8.3996691"/>
+ <node id="11793823667" visible="true" version="1" changeset="149625819" timestamp="2024-04-05T17:22:32Z" user="André Veiga" uid="12798749" lat="41.5417636" lon="-8.4014713"/>
+ <node id="11793823673" visible="true" version="2" changeset="177280011" timestamp="2026-01-16T01:25:31Z" user="zorothepirate" uid="21311424" lat="41.5418155" lon="-8.4008946"/>
+ <node id="13008964848" visible="true" version="2" changeset="176686840" timestamp="2025-12-31T21:26:13Z" user="zorothepirate" uid="21311424" lat="41.5419847" lon="-8.3994261">
+  <tag k="highway" v="give_way"/>
+ </node>
+ <way id="155134716" visible="true" version="17" changeset="180918290" timestamp="2026-04-06T00:23:15Z" user="zorothepirate" uid="21311424">
+  <nd ref="1675639768"/>
+  <nd ref="11793823667"/>
+  <nd ref="6315714572"/>
+  <nd ref="11793823673"/>
+  <nd ref="10049098897"/>
+  <nd ref="1704390801"/>
+  <nd ref="6206465073"/>
+  <nd ref="13008964848"/>
+  <nd ref="1774105329"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="Avenida Robert Smith"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

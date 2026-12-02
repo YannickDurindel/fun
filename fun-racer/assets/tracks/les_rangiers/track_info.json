@@ -1,0 +1,15 @@
+{
+  "id": "les_rangiers",
+  "name": "St-Ursanne – Les Rangiers",
+  "grand_prix": "Hill climb · Les Rangiers",
+  "country": "Switzerland",
+  "country_code": "CH",
+  "city": "Saint-Ursanne",
+  "length_m": 5021,
+  "turns": 41,
+  "scene": "res://scenes/tracks/les_rangiers.tscn",
+  "track_json": "res://assets/tracks/les_rangiers/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

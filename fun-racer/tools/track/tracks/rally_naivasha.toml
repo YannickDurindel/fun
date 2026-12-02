@@ -1,0 +1,28 @@
+# Point-to-point route for event rly_kenya: track south of Lake Naivasha. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "rally_naivasha"
+series = "circuit"
+name = "Rift Valley"
+grand_prix = "Safari rally · Naivasha"
+country = "Kenya"
+country_code = "KE"
+city = "Naivasha"
+length_m = 8051
+
+[osm]
+open = true
+ways = [1219946774, 1219946775, 282427807, 371236496, 313650276, 1156273388, 744360162, 313650279, 696720242]
+from = 11303878659
+to = 6966697548
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0

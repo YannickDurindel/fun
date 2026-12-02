@@ -1,0 +1,28 @@
+# Point-to-point route for event raid_abu_dhabi: Liwa dunes road to Moreeb. A representative road found as the
+# shortest path between estimated places, not a surveyed or official stage.
+
+id = "raid_liwa"
+series = "circuit"
+name = "Liwa dunes"
+grand_prix = "Desert challenge · Abu Dhabi"
+country = "United Arab Emirates"
+country_code = "AE"
+city = "Abu Dhabi"
+length_m = 8085
+
+[osm]
+open = true
+ways = [1144355839, 199696986, 1240096756, 1240102911, 1240102909, 1240102905, 31831180]
+from = 10651735983
+to = 10620462973
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 7.0
+grid_width = 7.0
