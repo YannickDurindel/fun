@@ -1,8 +1,9 @@
 {
- "note": "Rallycross events: mixed tarmac and gravel, joker lap, current season in calendar order. Every event is coming soon: entries carry no \"track\", since a built circuit would make them playable with the wrong car.",
+ "note": "Rallycross events: mixed tarmac and gravel, joker lap, current season in calendar order. \"track\": the built circuit the event is raced on with the rallycross car; events without one are coming soon.",
  "tracks": [
   {
    "id": "rx_montalegre",
+   "track": "montalegre_rx",
    "name": "Montalegre",
    "grand_prix": "Rallycross · Montalegre",
    "country": "Portugal",
@@ -13,6 +14,7 @@
   },
   {
    "id": "rx_hell",
+   "track": "hell_rx",
    "name": "Hell, Trøndelag",
    "grand_prix": "Rallycross · Hell",
    "country": "Norway",
@@ -33,6 +35,7 @@
   },
   {
    "id": "rx_loheac",
+   "track": "loheac_rx",
    "name": "Lohéac",
    "grand_prix": "Rallycross · Lohéac",
    "country": "France",
@@ -43,6 +46,7 @@
   },
   {
    "id": "rx_riga",
+   "track": "riga_rx",
    "name": "Riga",
    "grand_prix": "Rallycross · Riga",
    "country": "Latvia",
@@ -53,6 +57,7 @@
   },
   {
    "id": "rx_mettet",
+   "track": "mettet_rx",
    "name": "Mettet",
    "grand_prix": "Rallycross · Mettet",
    "country": "Belgium",

@@ -1,0 +1,15 @@
+{
+  "id": "montalegre_rx",
+  "name": "Montalegre",
+  "grand_prix": "Rallycross · Montalegre",
+  "country": "Portugal",
+  "country_code": "PT",
+  "city": "Montalegre",
+  "length_m": 1180,
+  "turns": 14,
+  "scene": "res://scenes/tracks/montalegre_rx.tscn",
+  "track_json": "res://assets/tracks/montalegre_rx/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2281094 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="279576055" visible="true" version="5" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9668208" lon="24.2252779"/>
+ <node id="279576057" visible="true" version="6" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9668509" lon="24.2258079"/>
+ <node id="1080377926" visible="true" version="3" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9670024" lon="24.2266758"/>
+ <node id="1080377982" visible="true" version="3" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9667877" lon="24.2248679"/>
+ <node id="5363424525" visible="true" version="2" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9668079" lon="24.2250540"/>
+ <node id="5363424528" visible="true" version="2" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9670155" lon="24.2268193"/>
+ <way id="945640986" visible="true" version="6" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="1080377982"/>
+  <nd ref="5363424525"/>
+  <nd ref="279576055"/>
+  <nd ref="279576057"/>
+  <nd ref="1080377926"/>
+  <nd ref="5363424528"/>
+  <tag k="area" v="no"/>
+  <tag k="bicycle" v="yes"/>
+  <tag k="foot" v="yes"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="lit" v="yes"/>
+  <tag k="motor_vehicle" v="no"/>
+  <tag k="name" v="Biķernieku trase"/>
+  <tag k="piste:difficulty" v="novice"/>
+  <tag k="ski" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

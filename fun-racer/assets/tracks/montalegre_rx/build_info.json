@@ -1,0 +1,306 @@
+{
+ "id": "montalegre_rx",
+ "recipe": "tools/track/tracks/montalegre_rx.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   1096210264,
+   532046956,
+   1096210265,
+   532046958
+  ],
+  "raw_length_m": 1135.6,
+  "length_m": 1132.7,
+  "official_length_m": 1180.0,
+  "length_error": -0.04008,
+  "candidates": [
+   {
+    "length_m": 1135.6,
+    "ways": [
+     1096210264,
+     532046956,
+     1096210265,
+     532046958
+    ]
+   },
+   {
+    "length_m": 1137.8,
+    "ways": [
+     1096210263,
+     1096210264,
+     532046958,
+     1096210265,
+     532046956,
+     1096210264
+    ]
+   },
+   {
+    "length_m": 1025.7,
+    "ways": [
+     1096210264,
+     532046955,
+     532046956,
+     1096210265,
+     532046958
+    ]
+   },
+   {
+    "length_m": 1027.9,
+    "ways": [
+     1096210263,
+     1096210264,
+     532046958,
+     1096210265,
+     532046956,
+     532046955,
+     1096210264
+    ]
+   },
+   {
+    "length_m": 319.5,
+    "ways": [
+     1096210263,
+     1096210264
+    ]
+   },
+   {
+    "length_m": 210.8,
+    "ways": [
+     532046955,
+     1096210264
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 11.12,
+  "max_grade": 0.0426,
+  "min_grade": -0.0467,
+  "origin_m": 1049.06
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "left",
+    "s_apex": 175.1,
+    "min_radius": 24.9
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2",
+    "direction": "right",
+    "s_apex": 206.4,
+    "min_radius": 21.5
+   },
+   {
+    "id": "T3",
+    "name": "Turn 3",
+    "direction": "left",
+    "s_apex": 283.5,
+    "min_radius": 20.9
+   },
+   {
+    "id": "T4",
+    "name": "Turn 4",
+    "direction": "right",
+    "s_apex": 321.1,
+    "min_radius": 18.1
+   },
+   {
+    "id": "T5",
+    "name": "Turn 5",
+    "direction": "left",
+    "s_apex": 371.1,
+    "min_radius": 18.8
+   },
+   {
+    "id": "T6",
+    "name": "Turn 6",
+    "direction": "left",
+    "s_apex": 494.1,
+    "min_radius": 25.2
+   },
+   {
+    "id": "T7",
+    "name": "Turn 7",
+    "direction": "right",
+    "s_apex": 550.4,
+    "min_radius": 23.2
+   },
+   {
+    "id": "T8",
+    "name": "Turn 8",
+    "direction": "left",
+    "s_apex": 625.4,
+    "min_radius": 26.2
+   },
+   {
+    "id": "T9",
+    "name": "Turn 9",
+    "direction": "right",
+    "s_apex": 700.5,
+    "min_radius": 25.3
+   },
+   {
+    "id": "T10",
+    "name": "Turn 10",
+    "direction": "left",
+    "s_apex": 802.7,
+    "min_radius": 24.4
+   },
+   {
+    "id": "T11",
+    "name": "Turn 11",
+    "direction": "right",
+    "s_apex": 836.0,
+    "min_radius": 32.5
+   },
+   {
+    "id": "T12",
+    "name": "Turn 12",
+    "direction": "right",
+    "s_apex": 900.6,
+    "min_radius": 28.4
+   },
+   {
+    "id": "T13",
+    "name": "Turn 13",
+    "direction": "left",
+    "s_apex": 934.0,
+    "min_radius": 22.1
+   },
+   {
+    "id": "T14",
+    "name": "Turn 14",
+    "direction": "left",
+    "s_apex": 1017.4,
+    "min_radius": 21.2
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 175.1,
+    "direction": "left",
+    "angle_deg": 65.3,
+    "kind": "corner",
+    "min_radius": 24.9,
+    "used": true
+   },
+   {
+    "s_apex": 206.4,
+    "direction": "right",
+    "angle_deg": 77.5,
+    "kind": "corner",
+    "min_radius": 21.5,
+    "used": true
+   },
+   {
+    "s_apex": 283.5,
+    "direction": "left",
+    "angle_deg": 67.8,
+    "kind": "corner",
+    "min_radius": 20.9,
+    "used": true
+   },
+   {
+    "s_apex": 321.1,
+    "direction": "right",
+    "angle_deg": 70.9,
+    "kind": "corner",
+    "min_radius": 18.1,
+    "used": true
+   },
+   {
+    "s_apex": 371.1,
+    "direction": "left",
+    "angle_deg": 151.4,
+    "kind": "corner",
+    "min_radius": 18.8,
+    "used": true
+   },
+   {
+    "s_apex": 494.1,
+    "direction": "left",
+    "angle_deg": 107.2,
+    "kind": "corner",
+    "min_radius": 25.2,
+    "used": true
+   },
+   {
+    "s_apex": 550.4,
+    "direction": "right",
+    "angle_deg": 75.5,
+    "kind": "corner",
+    "min_radius": 23.2,
+    "used": true
+   },
+   {
+    "s_apex": 625.4,
+    "direction": "left",
+    "angle_deg": 78.6,
+    "kind": "corner",
+    "min_radius": 26.2,
+    "used": true
+   },
+   {
+    "s_apex": 700.5,
+    "direction": "right",
+    "angle_deg": 88.7,
+    "kind": "corner",
+    "min_radius": 25.3,
+    "used": true
+   },
+   {
+    "s_apex": 802.7,
+    "direction": "left",
+    "angle_deg": 61.8,
+    "kind": "corner",
+    "min_radius": 24.4,
+    "used": true
+   },
+   {
+    "s_apex": 836.0,
+    "direction": "right",
+    "angle_deg": 40.6,
+    "kind": "corner",
+    "min_radius": 32.5,
+    "used": true
+   },
+   {
+    "s_apex": 900.6,
+    "direction": "right",
+    "angle_deg": 47.4,
+    "kind": "corner",
+    "min_radius": 28.4,
+    "used": true
+   },
+   {
+    "s_apex": 934.0,
+    "direction": "left",
+    "angle_deg": 63.4,
+    "kind": "corner",
+    "min_radius": 22.1,
+    "used": true
+   },
+   {
+    "s_apex": 1017.4,
+    "direction": "left",
+    "angle_deg": 160.4,
+    "kind": "corner",
+    "min_radius": 21.2,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "the loop's ways carry no oneway tags, so the driving direction is a guess; set [layout] direction in the recipe",
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (41.845229, -7.755975). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "the OSM loop is -4.0 % off the official length (1133 m vs 1180 m): check that it is the right layout"
+ ]
+}

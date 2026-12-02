@@ -1,0 +1,18 @@
+# Minimal build (shape and elevation only) for event rx_montalegre. Layout picked automatically from the map ways, unverified.
+
+id = "montalegre_rx"
+series = "circuit"
+name = "Montalegre"
+grand_prix = "Rallycross · Montalegre"
+country = "Portugal"
+country_code = "PT"
+city = "Montalegre"
+length_m = 1180
+
+[osm]
+bbox = [-7.7654, 41.8410, -7.7494, 41.8510]
+ignore_oneway = true
+length_tolerance = 0.08
+
+[elevation]
+dataset = "terrarium"

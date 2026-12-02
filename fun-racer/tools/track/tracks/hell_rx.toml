@@ -1,0 +1,19 @@
+# Minimal build (shape and elevation only) for event rx_hell. Layout picked automatically from the map ways, unverified.
+
+id = "hell_rx"
+series = "circuit"
+name = "Hell, Trøndelag"
+grand_prix = "Rallycross · Hell"
+country = "Norway"
+country_code = "NO"
+city = "Stjørdal"
+length_m = 1035
+
+[osm]
+bbox = [10.9110, 63.4010, 10.9270, 63.4110]
+ignore_oneway = true
+length_tolerance = 0.08
+exclude_ways = [1069396457, 1069396458, 1069396459, 1069396460, 1069396461, 1069396462, 1069407296, 1069407297, 1069407301]
+
+[elevation]
+dataset = "terrarium"

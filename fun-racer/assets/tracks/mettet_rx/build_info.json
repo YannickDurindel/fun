@@ -1,0 +1,229 @@
+{
+ "id": "mettet_rx",
+ "recipe": "tools/track/tracks/mettet_rx.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   178384322,
+   178384358,
+   178384335,
+   178384356,
+   178384337,
+   178240080,
+   178240082,
+   178240077,
+   178240074,
+   178384349,
+   178384323,
+   178384345
+  ],
+  "raw_length_m": 1144.9,
+  "length_m": 1044.3,
+  "official_length_m": 1140.0,
+  "length_error": -0.08394,
+  "candidates": [
+   {
+    "length_m": 1144.9,
+    "ways": [
+     178384322,
+     178384358,
+     178384335,
+     178384356,
+     178384337,
+     178240080,
+     178240082,
+     178240077,
+     178240074,
+     178384349,
+     178384323,
+     178384345
+    ]
+   },
+   {
+    "length_m": 1117.9,
+    "ways": [
+     178384322,
+     178384358,
+     178384335,
+     178384356,
+     178384337,
+     178240080,
+     178240082,
+     178240074,
+     178240078,
+     178240074,
+     178384349,
+     178384323,
+     178384345
+    ]
+   },
+   {
+    "length_m": 1174.5,
+    "ways": [
+     178384322,
+     178384358,
+     178384335,
+     178384356,
+     178384337,
+     178240080,
+     178240082,
+     178240074,
+     178240078,
+     178240077,
+     178240074,
+     178384349,
+     178384323,
+     178384345
+    ]
+   },
+   {
+    "length_m": 1175.9,
+    "ways": [
+     178384322,
+     178384358,
+     178384335,
+     178384356,
+     178384337,
+     178240080,
+     178240082,
+     178240074,
+     178384349,
+     178384323,
+     178384345
+    ]
+   },
+   {
+    "length_m": 1088.3,
+    "ways": [
+     178384322,
+     178384358,
+     178384335,
+     178384356,
+     178384337,
+     178240080,
+     178240082,
+     178240077,
+     178240078,
+     178240074,
+     178384349,
+     178384323,
+     178384345
+    ]
+   },
+   {
+    "length_m": 1205.5,
+    "ways": [
+     178384322,
+     178384358,
+     178384335,
+     178384356,
+     178384337,
+     178240080,
+     178240082,
+     178240077,
+     178240078,
+     178240074,
+     178384349,
+     178384323,
+     178384345
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 6.08,
+  "max_grade": 0.0252,
+  "min_grade": -0.0403,
+  "origin_m": 257.27
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "left",
+    "s_apex": 176.9,
+    "min_radius": 10.6
+   },
+   {
+    "id": "T2",
+    "name": "Circuit Jules Tacheny",
+    "direction": "left",
+    "s_apex": 524.1,
+    "min_radius": 51.0
+   },
+   {
+    "id": "T3",
+    "name": "Circuit Jules Tacheny",
+    "direction": "right",
+    "s_apex": 633.3,
+    "min_radius": 10.1
+   },
+   {
+    "id": "T4",
+    "name": "Circuit Jules Tacheny",
+    "direction": "left",
+    "s_apex": 679.2,
+    "min_radius": 11.3
+   },
+   {
+    "id": "T5",
+    "name": "Giacomo Agostini",
+    "direction": "right",
+    "s_apex": 982.8,
+    "min_radius": 57.1
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 176.9,
+    "direction": "left",
+    "angle_deg": 179.7,
+    "kind": "corner",
+    "min_radius": 10.6,
+    "used": true
+   },
+   {
+    "s_apex": 524.1,
+    "direction": "left",
+    "angle_deg": 39.4,
+    "kind": "corner",
+    "min_radius": 51.0,
+    "used": true
+   },
+   {
+    "s_apex": 633.3,
+    "direction": "right",
+    "angle_deg": 139.0,
+    "kind": "corner",
+    "min_radius": 10.1,
+    "used": true
+   },
+   {
+    "s_apex": 679.2,
+    "direction": "left",
+    "angle_deg": 333.1,
+    "kind": "corner",
+    "min_radius": 11.3,
+    "used": true
+   },
+   {
+    "s_apex": 982.8,
+    "direction": "right",
+    "angle_deg": 52.6,
+    "kind": "corner",
+    "min_radius": 57.1,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "the loop's ways carry no oneway tags, so the driving direction is a guess; set [layout] direction in the recipe",
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (50.300932, 4.651441). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "the OSM loop is -8.4 % off the official length (1044 m vs 1140 m): check that it is the right layout"
+ ]
+}

@@ -1,0 +1,19 @@
+# Minimal build (shape and elevation only) for event rx_loheac. Layout picked automatically from the map ways, unverified.
+
+id = "loheac_rx"
+series = "circuit"
+name = "Lohéac"
+grand_prix = "Rallycross · Lohéac"
+country = "France"
+country_code = "FR"
+city = "Lohéac"
+length_m = 1350
+
+[osm]
+bbox = [-1.9015, 47.8590, -1.8855, 47.8690]
+ignore_oneway = true
+length_tolerance = 0.08
+exclude_ways = [1172931995, 1172931998, 1528593486, 203778623, 204921986, 205739330]
+
+[elevation]
+dataset = "terrarium"

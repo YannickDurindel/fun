@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2173980 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1531634904" visible="true" version="3" changeset="182937394" timestamp="2026-05-20T16:38:48Z" user="HellMap" uid="1887022" lat="56.9652654" lon="24.2223657"/>
+ <node id="1974320476" visible="true" version="2" changeset="182937394" timestamp="2026-05-20T16:38:48Z" user="HellMap" uid="1887022" lat="56.9654037" lon="24.2167255"/>
+ <node id="1974320479" visible="true" version="1" changeset="13561885" timestamp="2012-10-19T21:09:09Z" user="aldisk" uid="762191" lat="56.9662834" lon="24.2181744"/>
+ <node id="1974320482" visible="true" version="1" changeset="13561885" timestamp="2012-10-19T21:09:09Z" user="aldisk" uid="762191" lat="56.9653141" lon="24.2138047"/>
+ <node id="1974320485" visible="true" version="2" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9654179" lon="24.2156807"/>
+ <node id="1974320496" visible="true" version="7" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022" lat="56.9652190" lon="24.2130215">
+  <tag k="barrier" v="gate"/>
+  <tag k="bicycle" v="yes"/>
+  <tag k="foot" v="yes"/>
+ </node>
+ <node id="1974320498" visible="true" version="3" changeset="182937394" timestamp="2026-05-20T16:38:48Z" user="HellMap" uid="1887022" lat="56.9653869" lon="24.2161192"/>
+ <node id="1974320500" visible="true" version="3" changeset="161103861" timestamp="2025-01-07T17:08:05Z" user="HellMap" uid="1887022" lat="56.9657640" lon="24.2201043"/>
+ <node id="1974320515" visible="true" version="2" changeset="16490028" timestamp="2013-06-10T01:23:35Z" user="iav" uid="80180" lat="56.9652823" lon="24.2133971"/>
+ <node id="1974320517" visible="true" version="2" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9654113" lon="24.2146576"/>
+ <node id="1974320519" visible="true" version="2" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9662780" lon="24.2182759"/>
+ <node id="1974320520" visible="true" version="3" changeset="183987208" timestamp="2026-06-11T19:26:43Z" user="HellMap" uid="1887022" lat="56.9654199" lon="24.2213325"/>
+ <node id="1974320523" visible="true" version="5" changeset="129834269" timestamp="2022-12-07T20:01:38Z" user="HellMap" uid="1887022" lat="56.9651779" lon="24.2129114"/>
+ <node id="1974320524" visible="true" version="3" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9659368" lon="24.2194820"/>
+ <node id="1974320527" visible="true" version="2" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9660968" lon="24.2189593"/>
+ <node id="6935060105" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9660217" lon="24.2177417"/>
+ <node id="6935060131" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9652595" lon="24.2132507"/>
+ <node id="6935060139" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9653507" lon="24.2141259"/>
+ <node id="6935070093" visible="true" version="2" changeset="183987208" timestamp="2026-06-11T19:26:43Z" user="HellMap" uid="1887022" lat="56.9654833" lon="24.2210878"/>
+ <node id="13929684050" visible="true" version="1" changeset="183987208" timestamp="2026-06-11T19:26:43Z" user="HellMap" uid="1887022" lat="56.9654715" lon="24.2211327">
+  <tag k="barrier" v="log"/>
+ </node>
+ <node id="13929684053" visible="true" version="1" changeset="183987208" timestamp="2026-06-11T19:26:43Z" user="HellMap" uid="1887022" lat="56.9655256" lon="24.2209369"/>
+ <way id="186690974" visible="true" version="4" changeset="183987208" timestamp="2026-06-11T19:26:43Z" user="HellMap" uid="1887022">
+  <nd ref="1974320523"/>
+  <nd ref="1974320496"/>
+  <nd ref="6935060131"/>
+  <nd ref="1974320515"/>
+  <nd ref="1974320482"/>
+  <nd ref="6935060139"/>
+  <nd ref="1974320517"/>
+  <nd ref="1974320485"/>
+  <nd ref="1974320498"/>
+  <nd ref="1974320476"/>
+  <nd ref="6935060105"/>
+  <nd ref="1974320479"/>
+  <nd ref="1974320519"/>
+  <nd ref="1974320527"/>
+  <nd ref="1974320524"/>
+  <nd ref="1974320500"/>
+  <nd ref="13929684053"/>
+  <nd ref="6935070093"/>
+  <nd ref="13929684050"/>
+  <nd ref="1974320520"/>
+  <nd ref="1531634904"/>
+  <tag k="highway" v="path"/>
+  <tag k="surface" v="ground"/>
+ </way>
+</osm>

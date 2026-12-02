@@ -1,0 +1,335 @@
+{
+ "id": "riga_rx",
+ "recipe": "tools/track/tracks/riga_rx.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   139400326,
+   740733989,
+   740733997,
+   740733996
+  ],
+  "raw_length_m": 1309.4,
+  "length_m": 1304.1,
+  "official_length_m": 1290.0,
+  "length_error": 0.01091,
+  "candidates": [
+   {
+    "length_m": 1309.3,
+    "ways": [
+     139400326,
+     740733989,
+     740733997,
+     740733996
+    ]
+   },
+   {
+    "length_m": 1264.3,
+    "ways": [
+     139400326,
+     740733989,
+     740733997,
+     186690974,
+     740733996,
+     225052885
+    ]
+   },
+   {
+    "length_m": 1341.0,
+    "ways": [
+     139400326,
+     740733989,
+     740733997,
+     186690974,
+     740733996
+    ]
+   },
+   {
+    "length_m": 1238.9,
+    "ways": [
+     139400326,
+     740733989,
+     740733997,
+     186690974,
+     225052885
+    ]
+   },
+   {
+    "length_m": 1232.6,
+    "ways": [
+     139400326,
+     740733989,
+     740733997,
+     740733996,
+     225052885
+    ]
+   },
+   {
+    "length_m": 1207.1,
+    "ways": [
+     139400326,
+     740733989,
+     740733997,
+     740733996,
+     186690974,
+     225052885
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 11.01,
+  "max_grade": 0.0605,
+  "min_grade": -0.0774,
+  "origin_m": 21.61
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "right",
+    "s_apex": 61.3,
+    "min_radius": 21.5
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2",
+    "direction": "right",
+    "s_apex": 233.5,
+    "min_radius": 56.5
+   },
+   {
+    "id": "T3",
+    "name": "Turn 3",
+    "direction": "left",
+    "s_apex": 263.1,
+    "min_radius": 71.2
+   },
+   {
+    "id": "T4",
+    "name": "Turn 4 (kink)",
+    "direction": "right",
+    "s_apex": 296.8,
+    "min_radius": 123.5
+   },
+   {
+    "id": "T5",
+    "name": "Turn 5",
+    "direction": "left",
+    "s_apex": 399.7,
+    "min_radius": 191.9
+   },
+   {
+    "id": "T6",
+    "name": "Turn 6",
+    "direction": "right",
+    "s_apex": 472.9,
+    "min_radius": 9.8
+   },
+   {
+    "id": "T7",
+    "name": "Turn 7",
+    "direction": "right",
+    "s_apex": 593.6,
+    "min_radius": 19.5
+   },
+   {
+    "id": "T8",
+    "name": "Turn 8",
+    "direction": "left",
+    "s_apex": 726.1,
+    "min_radius": 47.4
+   },
+   {
+    "id": "T9",
+    "name": "Turn 9",
+    "direction": "left",
+    "s_apex": 787.5,
+    "min_radius": 20.1
+   },
+   {
+    "id": "T10",
+    "name": "Turn 10",
+    "direction": "right",
+    "s_apex": 927.9,
+    "min_radius": 72.4
+   },
+   {
+    "id": "T11",
+    "name": "Turn 11",
+    "direction": "right",
+    "s_apex": 1028.8,
+    "min_radius": 9.2
+   },
+   {
+    "id": "T12",
+    "name": "Turn 12",
+    "direction": "left",
+    "s_apex": 1090.2,
+    "min_radius": 31.3
+   },
+   {
+    "id": "T13",
+    "name": "Turn 13",
+    "direction": "right",
+    "s_apex": 1230.6,
+    "min_radius": 30.8
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 61.3,
+    "direction": "right",
+    "angle_deg": 56.4,
+    "kind": "corner",
+    "min_radius": 21.5,
+    "used": true
+   },
+   {
+    "s_apex": 233.5,
+    "direction": "right",
+    "angle_deg": 36.1,
+    "kind": "corner",
+    "min_radius": 56.5,
+    "used": true
+   },
+   {
+    "s_apex": 263.1,
+    "direction": "left",
+    "angle_deg": 15.4,
+    "kind": "corner",
+    "min_radius": 71.2,
+    "used": true
+   },
+   {
+    "s_apex": 296.8,
+    "direction": "right",
+    "angle_deg": 11.9,
+    "kind": "kink",
+    "min_radius": 123.5,
+    "used": true
+   },
+   {
+    "s_apex": 399.7,
+    "direction": "left",
+    "angle_deg": 15.0,
+    "kind": "corner",
+    "min_radius": 191.9,
+    "used": true
+   },
+   {
+    "s_apex": 472.9,
+    "direction": "right",
+    "angle_deg": 113.1,
+    "kind": "corner",
+    "min_radius": 9.8,
+    "used": true
+   },
+   {
+    "s_apex": 498.6,
+    "direction": "left",
+    "angle_deg": 7.3,
+    "kind": "kink",
+    "min_radius": 124.4,
+    "used": false
+   },
+   {
+    "s_apex": 593.6,
+    "direction": "right",
+    "angle_deg": 76.8,
+    "kind": "corner",
+    "min_radius": 19.5,
+    "used": true
+   },
+   {
+    "s_apex": 726.1,
+    "direction": "left",
+    "angle_deg": 23.0,
+    "kind": "corner",
+    "min_radius": 47.4,
+    "used": true
+   },
+   {
+    "s_apex": 747.9,
+    "direction": "right",
+    "angle_deg": 6.6,
+    "kind": "kink",
+    "min_radius": 170.9,
+    "used": false
+   },
+   {
+    "s_apex": 787.5,
+    "direction": "left",
+    "angle_deg": 53.4,
+    "kind": "corner",
+    "min_radius": 20.1,
+    "used": true
+   },
+   {
+    "s_apex": 831.0,
+    "direction": "right",
+    "angle_deg": 8.7,
+    "kind": "kink",
+    "min_radius": 128.5,
+    "used": false
+   },
+   {
+    "s_apex": 854.7,
+    "direction": "left",
+    "angle_deg": 6.3,
+    "kind": "kink",
+    "min_radius": 169.0,
+    "used": false
+   },
+   {
+    "s_apex": 927.9,
+    "direction": "right",
+    "angle_deg": 41.3,
+    "kind": "corner",
+    "min_radius": 72.4,
+    "used": true
+   },
+   {
+    "s_apex": 1028.8,
+    "direction": "right",
+    "angle_deg": 135.8,
+    "kind": "corner",
+    "min_radius": 9.2,
+    "used": true
+   },
+   {
+    "s_apex": 1050.6,
+    "direction": "left",
+    "angle_deg": 5.8,
+    "kind": "kink",
+    "min_radius": 91.9,
+    "used": false
+   },
+   {
+    "s_apex": 1090.2,
+    "direction": "left",
+    "angle_deg": 50.4,
+    "kind": "corner",
+    "min_radius": 31.3,
+    "used": true
+   },
+   {
+    "s_apex": 1230.6,
+    "direction": "right",
+    "angle_deg": 53.1,
+    "kind": "corner",
+    "min_radius": 30.8,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "the loop's ways carry no oneway tags, so the driving direction is a guess; set [layout] direction in the recipe",
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (56.963421, 24.222148). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

@@ -1,0 +1,26 @@
+# Minimal build (shape and elevation only) for event rx_mettet. Layout picked automatically from the map ways, unverified.
+
+id = "mettet_rx"
+series = "circuit"
+name = "Mettet"
+grand_prix = "Rallycross · Mettet"
+country = "Belgium"
+country_code = "BE"
+city = "Mettet"
+length_m = 1140
+
+[osm]
+bbox = [4.6437, 50.2964, 4.6597, 50.3064]
+ignore_oneway = true
+length_tolerance = 0.08
+exclude_ways = [1262325680, 178240075]
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+plan_sigma_m = 20.0
+
+[road]
+base_width = 6.0
+grid_width = 6.0

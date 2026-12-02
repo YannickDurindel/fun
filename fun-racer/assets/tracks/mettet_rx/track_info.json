@@ -1,0 +1,15 @@
+{
+  "id": "mettet_rx",
+  "name": "Mettet",
+  "grand_prix": "Rallycross · Mettet",
+  "country": "Belgium",
+  "country_code": "BE",
+  "city": "Mettet",
+  "length_m": 1140,
+  "turns": 5,
+  "scene": "res://scenes/tracks/mettet_rx.tscn",
+  "track_json": "res://assets/tracks/mettet_rx/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

@@ -1,0 +1,525 @@
+<?xml version='1.0' encoding='utf-8'?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2281100 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/"><node id="277946516" visible="true" version="5" changeset="86661994" timestamp="2020-06-15T10:02:09Z" user="HellMap" uid="1887022" lat="56.9665868" lon="24.2244342" />
+ <node id="277946517" visible="true" version="3" changeset="6848136" timestamp="2011-01-03T11:00:34Z" user="Kaste" uid="344644" lat="56.9668635" lon="24.2240495" />
+ <node id="277946518" visible="true" version="3" changeset="6848136" timestamp="2011-01-03T11:00:35Z" user="Kaste" uid="344644" lat="56.9672511" lon="24.2232792" />
+ <node id="277946519" visible="true" version="5" changeset="93225601" timestamp="2020-10-29T09:18:08Z" user="UrSuS" uid="8335" lat="56.9682904" lon="24.2212297" />
+ <node id="277946520" visible="true" version="6" changeset="55632599" timestamp="2018-01-21T16:54:03Z" user="HellMap" uid="1887022" lat="56.9694293" lon="24.2172778" />
+ <node id="277946521" visible="true" version="6" changeset="126295026" timestamp="2022-09-17T11:37:24Z" user="HellMap" uid="1887022" lat="56.9696619" lon="24.2166956" />
+ <node id="277946522" visible="true" version="6" changeset="126295026" timestamp="2022-09-17T11:37:24Z" user="HellMap" uid="1887022" lat="56.9698366" lon="24.2166212" />
+ <node id="277946523" visible="true" version="5" changeset="126295026" timestamp="2022-09-17T11:37:24Z" user="HellMap" uid="1887022" lat="56.9700994" lon="24.2166916" />
+ <node id="277946848" visible="true" version="4" changeset="129828639" timestamp="2022-12-07T16:28:34Z" user="HellMap" uid="1887022" lat="56.9666956" lon="24.2136412" />
+ <node id="277946849" visible="true" version="7" changeset="129828639" timestamp="2022-12-07T16:28:34Z" user="HellMap" uid="1887022" lat="56.9669800" lon="24.2139769" />
+ <node id="277946850" visible="true" version="6" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9670824" lon="24.2141900" />
+ <node id="277946851" visible="true" version="6" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9671660" lon="24.2143798" />
+ <node id="277946852" visible="true" version="6" changeset="129828639" timestamp="2022-12-07T16:28:34Z" user="HellMap" uid="1887022" lat="56.9674200" lon="24.2147199" />
+ <node id="277946853" visible="true" version="5" changeset="55214025" timestamp="2018-01-06T15:26:04Z" user="HellMap" uid="1887022" lat="56.9674916" lon="24.2146938" />
+ <node id="277946854" visible="true" version="6" changeset="164426126" timestamp="2025-04-02T15:07:28Z" user="HellMap" uid="1887022" lat="56.9676499" lon="24.2145110" />
+ <node id="277946855" visible="true" version="4" changeset="164426126" timestamp="2025-04-02T15:07:28Z" user="HellMap" uid="1887022" lat="56.9678456" lon="24.2140258" />
+ <node id="277946856" visible="true" version="5" changeset="55214025" timestamp="2018-01-06T15:26:04Z" user="HellMap" uid="1887022" lat="56.9679812" lon="24.2138192" />
+ <node id="277946857" visible="true" version="9" changeset="164426126" timestamp="2025-04-02T15:07:28Z" user="HellMap" uid="1887022" lat="56.9681532" lon="24.2137275" />
+ <node id="277946858" visible="true" version="6" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9683797" lon="24.2138633" />
+ <node id="277946859" visible="true" version="6" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9686131" lon="24.2142499" />
+ <node id="277946860" visible="true" version="5" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9686733" lon="24.2145158" />
+ <node id="277946861" visible="true" version="6" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9686887" lon="24.2148879" />
+ <node id="277946862" visible="true" version="6" changeset="55632984" timestamp="2018-01-21T17:08:46Z" user="HellMap" uid="1887022" lat="56.9685720" lon="24.2156325" />
+ <node id="277946863" visible="true" version="4" changeset="55214025" timestamp="2018-01-06T15:26:03Z" user="HellMap" uid="1887022" lat="56.9684270" lon="24.2157911" />
+ <node id="277946864" visible="true" version="4" changeset="55214025" timestamp="2018-01-06T15:26:03Z" user="HellMap" uid="1887022" lat="56.9682676" lon="24.2158485" />
+ <node id="277946865" visible="true" version="8" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9680991" lon="24.2159277" />
+ <node id="277946866" visible="true" version="6" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9679329" lon="24.2163572" />
+ <node id="277946867" visible="true" version="5" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9672227" lon="24.2196083" />
+ <node id="277946868" visible="true" version="5" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9669871" lon="24.2198043" />
+ <node id="277946869" visible="true" version="4" changeset="55658272" timestamp="2018-01-22T15:38:52Z" user="HellMap" uid="1887022" lat="56.9667856" lon="24.2198257" />
+ <node id="277946870" visible="true" version="5" changeset="55658272" timestamp="2018-01-22T15:38:52Z" user="HellMap" uid="1887022" lat="56.9665500" lon="24.2197483" />
+ <node id="277946871" visible="true" version="6" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9663534" lon="24.2197026" />
+ <node id="277946872" visible="true" version="3" changeset="130184417" timestamp="2022-12-17T12:30:37Z" user="HellMap" uid="1887022" lat="56.9660812" lon="24.2198533" />
+ <node id="277946873" visible="true" version="4" changeset="130184417" timestamp="2022-12-17T12:30:37Z" user="HellMap" uid="1887022" lat="56.9659494" lon="24.2201503" />
+ <node id="279575136" visible="true" version="5" changeset="103405383" timestamp="2021-04-22T10:48:46Z" user="HellMap" uid="1887022" lat="56.9736007" lon="24.2206276" />
+ <node id="279575178" visible="true" version="5" changeset="103405383" timestamp="2021-04-22T10:48:46Z" user="HellMap" uid="1887022" lat="56.9735599" lon="24.2210481" />
+ <node id="279576049" visible="true" version="6" changeset="143276696" timestamp="2023-10-28T18:23:37Z" user="HellMap" uid="1887022" lat="56.9704042" lon="24.2259479" />
+ <node id="279576055" visible="true" version="5" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9668208" lon="24.2252779" />
+ <node id="279576057" visible="true" version="6" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9668509" lon="24.2258079" />
+ <node id="279576068" visible="true" version="3" changeset="143276696" timestamp="2023-10-28T18:23:37Z" user="HellMap" uid="1887022" lat="56.9700765" lon="24.2268832" />
+ <node id="279576069" visible="true" version="4" changeset="143276696" timestamp="2023-10-28T18:23:37Z" user="HellMap" uid="1887022" lat="56.9702391" lon="24.2265049" />
+ <node id="279576070" visible="true" version="5" changeset="143276696" timestamp="2023-10-28T18:23:37Z" user="HellMap" uid="1887022" lat="56.9704947" lon="24.2255529" />
+ <node id="279576342" visible="true" version="4" changeset="55740511" timestamp="2018-01-25T13:17:18Z" user="HellMap" uid="1887022" lat="56.9706760" lon="24.2250404" />
+ <node id="279576343" visible="true" version="3" changeset="6848136" timestamp="2011-01-03T11:01:09Z" user="Kaste" uid="344644" lat="56.9708711" lon="24.2247600" />
+ <node id="279576344" visible="true" version="3" changeset="6848136" timestamp="2011-01-03T11:01:09Z" user="Kaste" uid="344644" lat="56.9711864" lon="24.2245854" />
+ <node id="279576345" visible="true" version="3" changeset="6848136" timestamp="2011-01-03T11:00:34Z" user="Kaste" uid="344644" lat="56.9714099" lon="24.2245583" />
+ <node id="279576346" visible="true" version="3" changeset="6848136" timestamp="2011-01-03T11:00:50Z" user="Kaste" uid="344644" lat="56.9716290" lon="24.2245508" />
+ <node id="279576347" visible="true" version="4" changeset="55740511" timestamp="2018-01-25T13:17:18Z" user="HellMap" uid="1887022" lat="56.9717701" lon="24.2245289" />
+ <node id="279576348" visible="true" version="4" changeset="55740511" timestamp="2018-01-25T13:17:18Z" user="HellMap" uid="1887022" lat="56.9719114" lon="24.2244610" />
+ <node id="279576349" visible="true" version="4" changeset="55740511" timestamp="2018-01-25T13:17:18Z" user="HellMap" uid="1887022" lat="56.9719773" lon="24.2244026" />
+ <node id="279576350" visible="true" version="3" changeset="6848136" timestamp="2011-01-03T11:00:33Z" user="Kaste" uid="344644" lat="56.9727861" lon="24.2231641" />
+ <node id="279576351" visible="true" version="4" changeset="103405383" timestamp="2021-04-22T10:48:46Z" user="HellMap" uid="1887022" lat="56.9733895" lon="24.2217048" />
+ <node id="279576352" visible="true" version="5" changeset="103405383" timestamp="2021-04-22T10:48:46Z" user="HellMap" uid="1887022" lat="56.9735567" lon="24.2201009" />
+ <node id="279579974" visible="true" version="7" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9674667" lon="24.2190198" />
+ <node id="279579984" visible="true" version="6" changeset="55632599" timestamp="2018-01-21T16:54:03Z" user="HellMap" uid="1887022" lat="56.9684699" lon="24.2207438" />
+ <node id="395215926" visible="true" version="6" changeset="130184417" timestamp="2022-12-17T12:30:37Z" user="HellMap" uid="1887022" lat="56.9662154" lon="24.2197296" />
+ <node id="395215927" visible="true" version="7" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9658348" lon="24.2213508" />
+ <node id="1080377866" visible="true" version="4" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9679950" lon="24.2161245" />
+ <node id="1080377868" visible="true" version="4" changeset="55632984" timestamp="2018-01-21T17:08:46Z" user="HellMap" uid="1887022" lat="56.9686678" lon="24.2153657" />
+ <node id="1080377888" visible="true" version="2" changeset="143276696" timestamp="2023-10-28T18:23:37Z" user="HellMap" uid="1887022" lat="56.9703517" lon="24.2261168" />
+ <node id="1080377906" visible="true" version="2" changeset="55740511" timestamp="2018-01-25T13:17:18Z" user="HellMap" uid="1887022" lat="56.9709486" lon="24.2246786" />
+ <node id="1080377909" visible="true" version="4" changeset="126295026" timestamp="2022-09-17T11:37:24Z" user="HellMap" uid="1887022" lat="56.9695171" lon="24.2169654" />
+ <node id="1080377914" visible="true" version="2" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9667607" lon="24.2247205" />
+ <node id="1080377926" visible="true" version="3" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9670024" lon="24.2266758" />
+ <node id="1080377948" visible="true" version="2" changeset="55214025" timestamp="2018-01-06T15:26:03Z" user="HellMap" uid="1887022" lat="56.9678788" lon="24.2166909" />
+ <node id="1080377982" visible="true" version="3" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9667877" lon="24.2248679" />
+ <node id="1080378014" visible="true" version="3" changeset="103405383" timestamp="2021-04-22T10:48:46Z" user="HellMap" uid="1887022" lat="56.9731219" lon="24.2224737" />
+ <node id="1080378016" visible="true" version="6" changeset="126295026" timestamp="2022-09-17T11:37:24Z" user="HellMap" uid="1887022" lat="56.9700013" lon="24.2166427" />
+ <node id="1080702854" visible="true" version="4" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9663362" lon="24.2260046" />
+ <node id="1831681877" visible="true" version="6" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9657924" lon="24.2218588" />
+ <node id="2624172327" visible="true" version="4" changeset="93225601" timestamp="2020-10-29T09:18:08Z" user="UrSuS" uid="8335" lat="56.9682591" lon="24.2213015" />
+ <node id="2625351031" visible="true" version="3" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9684821" lon="24.2139802" />
+ <node id="2625351123" visible="true" version="5" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022" lat="56.9667821" lon="24.2258360">
+  <tag k="barrier" v="gate" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="motor_vehicle" v="no" />
+ </node>
+ <node id="2625352442" visible="true" version="4" changeset="129838641" timestamp="2022-12-07T22:57:54Z" user="HellMap" uid="1887022" lat="56.9734815" lon="24.2197908" />
+ <node id="5323855899" visible="true" version="1" changeset="55214025" timestamp="2018-01-06T15:26:02Z" user="HellMap" uid="1887022" lat="56.9680612" lon="24.2137620" />
+ <node id="5323855900" visible="true" version="3" changeset="164426126" timestamp="2025-04-02T15:07:28Z" user="HellMap" uid="1887022" lat="56.9682589" lon="24.2137681" />
+ <node id="5323855901" visible="true" version="1" changeset="55214025" timestamp="2018-01-06T15:26:02Z" user="HellMap" uid="1887022" lat="56.9675814" lon="24.2146334" />
+ <node id="5323855902" visible="true" version="2" changeset="129828639" timestamp="2022-12-07T16:28:34Z" user="HellMap" uid="1887022" lat="56.9673275" lon="24.2146689" />
+ <node id="5323871754" visible="true" version="3" changeset="129828639" timestamp="2022-12-07T16:28:34Z" user="HellMap" uid="1887022" lat="56.9672406" lon="24.2145386" />
+ <node id="5323871755" visible="true" version="2" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9675570" lon="24.2185107" />
+ <node id="5351047424" visible="true" version="2" changeset="55770449" timestamp="2018-01-26T12:44:53Z" user="HellMap" uid="1887022" lat="56.9667574" lon="24.2242161" />
+ <node id="5352931697" visible="true" version="2" changeset="126295026" timestamp="2022-09-17T11:37:24Z" user="HellMap" uid="1887022" lat="56.9697488" lon="24.2166411" />
+ <node id="5352931698" visible="true" version="2" changeset="126295026" timestamp="2022-09-17T11:37:24Z" user="HellMap" uid="1887022" lat="56.9699215" lon="24.2166251" />
+ <node id="5352931699" visible="true" version="1" changeset="55632599" timestamp="2018-01-21T16:54:03Z" user="HellMap" uid="1887022" lat="56.9683698" lon="24.2210496" />
+ <node id="5352948888" visible="true" version="1" changeset="55632984" timestamp="2018-01-21T17:08:44Z" user="HellMap" uid="1887022" lat="56.9686292" lon="24.2155175" />
+ <node id="5352948889" visible="true" version="2" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9686789" lon="24.2151876" />
+ <node id="5352948890" visible="true" version="1" changeset="55632984" timestamp="2018-01-21T17:08:44Z" user="HellMap" uid="1887022" lat="56.9684910" lon="24.2157373" />
+ <node id="5352948891" visible="true" version="2" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9686877" lon="24.2146434" />
+ <node id="5352948892" visible="true" version="2" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9686534" lon="24.2143856" />
+ <node id="5354867244" visible="true" version="1" changeset="55658272" timestamp="2018-01-22T15:38:51Z" user="HellMap" uid="1887022" lat="56.9666885" lon="24.2198032" />
+ <node id="5354867245" visible="true" version="2" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9668877" lon="24.2198315" />
+ <node id="5354867246" visible="true" version="2" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9671088" lon="24.2197239" />
+ <node id="5354867258" visible="true" version="2" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9664420" lon="24.2197215" />
+ <node id="5354867262" visible="true" version="2" changeset="130184417" timestamp="2022-12-17T12:30:37Z" user="HellMap" uid="1887022" lat="56.9660071" lon="24.2199906" />
+ <node id="5354867263" visible="true" version="2" changeset="130184417" timestamp="2022-12-17T12:30:37Z" user="HellMap" uid="1887022" lat="56.9661410" lon="24.2197763" />
+ <node id="5354867264" visible="true" version="2" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9662795" lon="24.2197064" />
+ <node id="5354867265" visible="true" version="2" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9659014" lon="24.2205385" />
+ <node id="5354867266" visible="true" version="4" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9658065" lon="24.2216851" />
+ <node id="5360996037" visible="true" version="2" changeset="103405383" timestamp="2021-04-22T10:48:46Z" user="HellMap" uid="1887022" lat="56.9734972" lon="24.2213501" />
+ <node id="5360996038" visible="true" version="2" changeset="103405383" timestamp="2021-04-22T10:48:46Z" user="HellMap" uid="1887022" lat="56.9735875" lon="24.2208409" />
+ <node id="5360996039" visible="true" version="2" changeset="103405383" timestamp="2021-04-22T10:48:46Z" user="HellMap" uid="1887022" lat="56.9735868" lon="24.2203465" />
+ <node id="5360996040" visible="true" version="2" changeset="103405383" timestamp="2021-04-22T10:48:46Z" user="HellMap" uid="1887022" lat="56.9735163" lon="24.2199076" />
+ <node id="5360996041" visible="true" version="2" changeset="103405383" timestamp="2021-04-22T10:48:46Z" user="HellMap" uid="1887022" lat="56.9733173" lon="24.2195289" />
+ <node id="5360996042" visible="true" version="2" changeset="103405383" timestamp="2021-04-22T10:48:46Z" user="HellMap" uid="1887022" lat="56.9733944" lon="24.2196246" />
+ <node id="5360996074" visible="true" version="2" changeset="143276696" timestamp="2023-10-28T18:23:37Z" user="HellMap" uid="1887022" lat="56.9705974" lon="24.2252047" />
+ <node id="5360996075" visible="true" version="1" changeset="55740511" timestamp="2018-01-25T13:17:15Z" user="HellMap" uid="1887022" lat="56.9707703" lon="24.2248824" />
+ <node id="5360996076" visible="true" version="1" changeset="55740511" timestamp="2018-01-25T13:17:16Z" user="HellMap" uid="1887022" lat="56.9710653" lon="24.2246201" />
+ <node id="5360996077" visible="true" version="1" changeset="55740511" timestamp="2018-01-25T13:17:16Z" user="HellMap" uid="1887022" lat="56.9718380" lon="24.2245039" />
+ <node id="5360996078" visible="true" version="1" changeset="55740511" timestamp="2018-01-25T13:17:16Z" user="HellMap" uid="1887022" lat="56.9720829" lon="24.2242805" />
+ <node id="5360996079" visible="true" version="2" changeset="103405383" timestamp="2021-04-22T10:48:46Z" user="HellMap" uid="1887022" lat="56.9729678" lon="24.2228105" />
+ <node id="5363424521" visible="true" version="2" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9667019" lon="24.2245682" />
+ <node id="5363424524" visible="true" version="2" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9667354" lon="24.2246443" />
+ <node id="5363424525" visible="true" version="2" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9668079" lon="24.2250540" />
+ <node id="5363424526" visible="true" version="1" changeset="55770449" timestamp="2018-01-26T12:44:51Z" user="HellMap" uid="1887022" lat="56.9666751" lon="24.2243157" />
+ <node id="5363424528" visible="true" version="2" changeset="102936096" timestamp="2021-04-14T14:20:38Z" user="HellMap" uid="1887022" lat="56.9670155" lon="24.2268193" />
+ <node id="8434288200" visible="true" version="5" changeset="159084545" timestamp="2024-11-13T10:32:58Z" user="HellMap" uid="1887022" lat="56.9674182" lon="24.2192274" />
+ <node id="10027752036" visible="true" version="2" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9673694" lon="24.2193614" />
+ <node id="10027752037" visible="true" version="2" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9672977" lon="24.2195006" />
+ <node id="10031359297" visible="true" version="1" changeset="126295026" timestamp="2022-09-17T11:37:24Z" user="HellMap" uid="1887022" lat="56.9695940" lon="24.2167813" />
+ <node id="10244603837" visible="true" version="1" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9681613" lon="24.2158775" />
+ <node id="10244603838" visible="true" version="1" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9680473" lon="24.2160103" />
+ <node id="10244603853" visible="true" version="1" changeset="129821773" timestamp="2022-12-07T13:07:49Z" user="UrSuS" uid="8335" lat="56.9683101" lon="24.2138035" />
+ <node id="10244603854" visible="true" version="2" changeset="164426126" timestamp="2025-04-02T15:07:28Z" user="HellMap" uid="1887022" lat="56.9685700" lon="24.2141192" />
+ <node id="10245093349" visible="true" version="1" changeset="129829039" timestamp="2022-12-07T16:41:00Z" user="HellMap" uid="1887022" lat="56.9679044" lon="24.2219974" />
+ <node id="10245107052" visible="true" version="1" changeset="129828639" timestamp="2022-12-07T16:28:34Z" user="HellMap" uid="1887022" lat="56.9668426" lon="24.2137853" />
+ <node id="10245137920" visible="true" version="1" changeset="129829382" timestamp="2022-12-07T16:52:00Z" user="HellMap" uid="1887022" lat="56.9670047" lon="24.2237688" />
+ <node id="10269459578" visible="true" version="2" changeset="130184644" timestamp="2022-12-17T12:39:21Z" user="HellMap" uid="1887022" lat="56.9659254" lon="24.2202826" />
+ <node id="12723598793" visible="true" version="1" changeset="164426126" timestamp="2025-04-02T15:07:28Z" user="HellMap" uid="1887022" lat="56.9681891" lon="24.2137361" />
+ <node id="12723598799" visible="true" version="1" changeset="164426126" timestamp="2025-04-02T15:07:28Z" user="HellMap" uid="1887022" lat="56.9681044" lon="24.2137404" />
+ <node id="12723598800" visible="true" version="1" changeset="164426126" timestamp="2025-04-02T15:07:28Z" user="HellMap" uid="1887022" lat="56.9682236" lon="24.2137492" />
+ <node id="12723604105" visible="true" version="1" changeset="164426126" timestamp="2025-04-02T15:07:28Z" user="HellMap" uid="1887022" lat="56.9685264" lon="24.2140460" />
+ <node id="12723604106" visible="true" version="1" changeset="164426126" timestamp="2025-04-02T15:07:28Z" user="HellMap" uid="1887022" lat="56.9679118" lon="24.2139124" />
+ <way id="25507796" visible="true" version="41" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="5360996078" />
+  <nd ref="279576350" />
+  <nd ref="5360996079" />
+  <nd ref="1080378014" />
+  <nd ref="279576351" />
+  <nd ref="5360996037" />
+  <nd ref="279575178" />
+  <nd ref="5360996038" />
+  <nd ref="279575136" />
+  <nd ref="5360996039" />
+  <nd ref="279576352" />
+  <nd ref="5360996040" />
+  <nd ref="2625352442" />
+  <nd ref="5360996042" />
+  <nd ref="5360996041" />
+  <nd ref="277946523" />
+  <nd ref="1080378016" />
+  <nd ref="5352931698" />
+  <nd ref="277946522" />
+  <nd ref="5352931697" />
+  <nd ref="277946521" />
+  <nd ref="10031359297" />
+  <nd ref="1080377909" />
+  <nd ref="277946520" />
+  <nd ref="279579984" />
+  <nd ref="5352931699" />
+  <nd ref="277946519" />
+  <nd ref="2624172327" />
+  <tag k="area" v="no" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="lit" v="limited" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="novice" />
+  <tag k="ski" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="93229457" visible="true" version="5" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="1080702854" />
+  <nd ref="2625351123" />
+  <nd ref="279576057" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="551272480" visible="true" version="6" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="5323871754" />
+  <nd ref="5323855902" />
+  <nd ref="277946852" />
+  <nd ref="277946853" />
+  <nd ref="5323855901" />
+  <nd ref="277946854" />
+  <nd ref="277946855" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="incline" v="down" />
+  <tag k="lit" v="limited" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="intermediate" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="551272481" visible="true" version="8" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="277946855" />
+  <nd ref="12723604106" />
+  <nd ref="277946856" />
+  <nd ref="5323855899" />
+  <nd ref="12723598799" />
+  <nd ref="277946857" />
+  <nd ref="12723598793" />
+  <nd ref="12723598800" />
+  <nd ref="5323855900" />
+  <nd ref="10244603853" />
+  <nd ref="277946858" />
+  <nd ref="2625351031" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="incline" v="up" />
+  <tag k="lit" v="limited" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="intermediate" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="551272482" visible="true" version="9" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="2625351031" />
+  <nd ref="12723604105" />
+  <nd ref="10244603854" />
+  <nd ref="277946859" />
+  <nd ref="5352948892" />
+  <nd ref="277946860" />
+  <nd ref="5352948891" />
+  <nd ref="277946861" />
+  <nd ref="5352948889" />
+  <nd ref="1080377868" />
+  <nd ref="5352948888" />
+  <nd ref="277946862" />
+  <nd ref="5352948890" />
+  <nd ref="277946863" />
+  <nd ref="277946864" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="incline" v="down" />
+  <tag k="lit" v="limited" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="easy" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="551272483" visible="true" version="6" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="277946864" />
+  <nd ref="10244603837" />
+  <nd ref="277946865" />
+  <nd ref="10244603838" />
+  <nd ref="1080377866" />
+  <nd ref="277946866" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="incline" v="up" />
+  <tag k="lit" v="no" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="intermediate" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="551272484" visible="true" version="5" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="277946866" />
+  <nd ref="1080377948" />
+  <nd ref="5323871755" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="incline" v="down" />
+  <tag k="lit" v="yes" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="easy" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="551272486" visible="true" version="10" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="8434288200" />
+  <nd ref="10027752036" />
+  <nd ref="10027752037" />
+  <nd ref="277946867" />
+  <nd ref="5354867246" />
+  <nd ref="277946868" />
+  <nd ref="5354867245" />
+  <nd ref="277946869" />
+  <nd ref="5354867244" />
+  <nd ref="277946870" />
+  <nd ref="5354867258" />
+  <nd ref="277946871" />
+  <nd ref="5354867264" />
+  <nd ref="395215926" />
+  <nd ref="5354867263" />
+  <nd ref="277946872" />
+  <nd ref="5354867262" />
+  <nd ref="277946873" />
+  <nd ref="10269459578" />
+  <nd ref="5354867265" />
+  <nd ref="395215927" />
+  <nd ref="5354867266" />
+  <nd ref="1831681877" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="lit" v="yes" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="novice" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="945640986" visible="true" version="6" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="1080377982" />
+  <nd ref="5363424525" />
+  <nd ref="279576055" />
+  <nd ref="279576057" />
+  <nd ref="1080377926" />
+  <nd ref="5363424528" />
+  <tag k="area" v="no" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="lit" v="yes" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="novice" />
+  <tag k="ski" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1120160410" visible="true" version="5" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="277946848" />
+  <nd ref="10245107052" />
+  <nd ref="277946849" />
+  <nd ref="277946850" />
+  <nd ref="277946851" />
+  <nd ref="5323871754" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="incline" v="up" />
+  <tag k="lit" v="limited" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="easy" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1120160990" visible="true" version="4" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="277946516" />
+  <nd ref="5363424521" />
+  <nd ref="5363424524" />
+  <nd ref="1080377914" />
+  <nd ref="1080377982" />
+  <tag k="area" v="no" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="lit" v="yes" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="novice" />
+  <tag k="ski" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1120160991" visible="true" version="5" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="277946517" />
+  <nd ref="5351047424" />
+  <nd ref="5363424526" />
+  <nd ref="277946516" />
+  <tag k="area" v="no" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="incline" v="down" />
+  <tag k="lit" v="yes" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="easy" />
+  <tag k="ski" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1120162439" visible="true" version="4" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="10245093349" />
+  <nd ref="277946518" />
+  <nd ref="10245137920" />
+  <tag k="area" v="no" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="incline" v="up" />
+  <tag k="lit" v="yes" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="easy" />
+  <tag k="ski" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1120162442" visible="true" version="4" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="279576068" />
+  <nd ref="279576069" />
+  <nd ref="1080377888" />
+  <nd ref="279576049" />
+  <nd ref="279576070" />
+  <nd ref="5360996074" />
+  <nd ref="279576342" />
+  <tag k="area" v="no" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="lit" v="yes" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="novice" />
+  <tag k="ski" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1120162443" visible="true" version="5" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="279576342" />
+  <nd ref="5360996075" />
+  <nd ref="279576343" />
+  <nd ref="1080377906" />
+  <nd ref="5360996076" />
+  <nd ref="279576344" />
+  <nd ref="279576345" />
+  <nd ref="279576346" />
+  <tag k="area" v="no" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="incline" v="up" />
+  <tag k="lit" v="limited" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="easy" />
+  <tag k="ski" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1120163596" visible="true" version="2" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="2624172327" />
+  <nd ref="10245093349" />
+  <tag k="area" v="no" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="lit" v="yes" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="novice" />
+  <tag k="ski" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1120163937" visible="true" version="2" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="10245137920" />
+  <nd ref="277946517" />
+  <tag k="area" v="no" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="incline" v="down" />
+  <tag k="lit" v="yes" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="easy" />
+  <tag k="ski" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1120163939" visible="true" version="3" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="279576346" />
+  <nd ref="279576347" />
+  <nd ref="5360996077" />
+  <nd ref="279576348" />
+  <nd ref="279576349" />
+  <nd ref="5360996078" />
+  <tag k="area" v="no" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="incline" v="up" />
+  <tag k="lit" v="limited" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="novice" />
+  <tag k="ski" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1363313249" visible="true" version="2" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="5323871755" />
+  <nd ref="279579974" />
+  <nd ref="8434288200" />
+  <tag k="bicycle" v="yes" />
+  <tag k="foot" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="lit" v="yes" />
+  <tag k="motor_vehicle" v="no" />
+  <tag k="name" v="Biķernieku trase" />
+  <tag k="piste:difficulty" v="novice" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ </osm>

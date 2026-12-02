@@ -1,0 +1,222 @@
+{
+ "id": "loheac_rx",
+ "recipe": "tools/track/tracks/loheac_rx.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   205739329,
+   203158899
+  ],
+  "raw_length_m": 1403.3,
+  "length_m": 1400.2,
+  "official_length_m": 1350.0,
+  "length_error": 0.0372,
+  "candidates": [
+   {
+    "length_m": 1403.3,
+    "ways": [
+     205739329,
+     203158899
+    ]
+   },
+   {
+    "length_m": 1471.1,
+    "ways": [
+     203158898,
+     205739329,
+     203158899,
+     205739329
+    ]
+   },
+   {
+    "length_m": 1607.6,
+    "ways": [
+     205739329,
+     203158900
+    ]
+   },
+   {
+    "length_m": 1081.1,
+    "ways": [
+     205739329,
+     203158899,
+     205739329,
+     1330728244
+    ]
+   },
+   {
+    "length_m": 1080.4,
+    "ways": [
+     787615501,
+     787615505,
+     787615506,
+     787615504,
+     787615503
+    ]
+   },
+   {
+    "length_m": 1056.1,
+    "ways": [
+     205739329,
+     203158899
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 6.35,
+  "max_grade": 0.0253,
+  "min_grade": -0.03,
+  "origin_m": 45.16
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Circuit du Manoir de l'Automobile",
+    "direction": "left",
+    "s_apex": 133.1,
+    "min_radius": 71.4
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2",
+    "direction": "left",
+    "s_apex": 416.6,
+    "min_radius": 46.1
+   },
+   {
+    "id": "T3",
+    "name": "Turn 3",
+    "direction": "right",
+    "s_apex": 543.9,
+    "min_radius": 59.9
+   },
+   {
+    "id": "T4",
+    "name": "Turn 4",
+    "direction": "left",
+    "s_apex": 601.7,
+    "min_radius": 37.7
+   },
+   {
+    "id": "T5",
+    "name": "Turn 5",
+    "direction": "left",
+    "s_apex": 702.0,
+    "min_radius": 16.3
+   },
+   {
+    "id": "T6",
+    "name": "Turn 6",
+    "direction": "right",
+    "s_apex": 1000.9,
+    "min_radius": 53.8
+   },
+   {
+    "id": "T7",
+    "name": "Turn 7",
+    "direction": "left",
+    "s_apex": 1099.3,
+    "min_radius": 27.4
+   },
+   {
+    "id": "T8",
+    "name": "Turn 8",
+    "direction": "right",
+    "s_apex": 1137.9,
+    "min_radius": 29.8
+   },
+   {
+    "id": "T9",
+    "name": "Turn 9",
+    "direction": "left",
+    "s_apex": 1234.3,
+    "min_radius": 17.9
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 133.1,
+    "direction": "left",
+    "angle_deg": 111.1,
+    "kind": "corner",
+    "min_radius": 71.4,
+    "used": true
+   },
+   {
+    "s_apex": 416.6,
+    "direction": "left",
+    "angle_deg": 76.2,
+    "kind": "corner",
+    "min_radius": 46.1,
+    "used": true
+   },
+   {
+    "s_apex": 543.9,
+    "direction": "right",
+    "angle_deg": 20.7,
+    "kind": "corner",
+    "min_radius": 59.9,
+    "used": true
+   },
+   {
+    "s_apex": 601.7,
+    "direction": "left",
+    "angle_deg": 73.7,
+    "kind": "corner",
+    "min_radius": 37.7,
+    "used": true
+   },
+   {
+    "s_apex": 702.0,
+    "direction": "left",
+    "angle_deg": 119.7,
+    "kind": "corner",
+    "min_radius": 16.3,
+    "used": true
+   },
+   {
+    "s_apex": 1000.9,
+    "direction": "right",
+    "angle_deg": 220.9,
+    "kind": "corner",
+    "min_radius": 53.8,
+    "used": true
+   },
+   {
+    "s_apex": 1099.3,
+    "direction": "left",
+    "angle_deg": 78.4,
+    "kind": "corner",
+    "min_radius": 27.4,
+    "used": true
+   },
+   {
+    "s_apex": 1137.9,
+    "direction": "right",
+    "angle_deg": 40.7,
+    "kind": "corner",
+    "min_radius": 29.8,
+    "used": true
+   },
+   {
+    "s_apex": 1234.3,
+    "direction": "left",
+    "angle_deg": 179.6,
+    "kind": "corner",
+    "min_radius": 17.9,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "the loop's ways carry no oneway tags, so the driving direction is a guess; set [layout] direction in the recipe",
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (47.864007, -1.899219). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "the OSM loop is +3.7 % off the official length (1400 m vs 1350 m): check that it is the right layout"
+ ]
+}

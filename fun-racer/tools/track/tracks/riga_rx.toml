@@ -1,0 +1,26 @@
+# Minimal build (shape and elevation only) for event rx_riga. Layout picked automatically from the map ways, unverified.
+
+id = "riga_rx"
+series = "circuit"
+name = "Riga"
+grand_prix = "Rallycross · Riga"
+country = "Latvia"
+country_code = "LV"
+city = "Riga"
+length_m = 1290
+
+[osm]
+extra_ways = [1122881763, 139400326, 186690974, 225052885, 25507828, 740733989, 740733996, 740733997, 93229457, 945640986]
+bbox = [24.2101, 56.9667, 24.2261, 56.9767]
+ignore_oneway = true
+length_tolerance = 0.08
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+plan_sigma_m = 6.0
+
+[road]
+base_width = 8.0
+grid_width = 8.0

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2236395 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="6935060117" visible="true" version="2" changeset="132886559" timestamp="2023-02-22T15:08:04Z" user="HellMap" uid="1887022" lat="56.9645841" lon="24.2153974"/>
+ <node id="6935060118" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9630216" lon="24.2214519"/>
+ <node id="6935060119" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9630349" lon="24.2210126"/>
+ <node id="6935060120" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9630934" lon="24.2204547"/>
+ <node id="6935060121" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9631606" lon="24.2196554"/>
+ <node id="6935060122" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9633303" lon="24.2186469"/>
+ <node id="6935060123" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9635174" lon="24.2182821"/>
+ <node id="6935060124" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9636754" lon="24.2177725"/>
+ <node id="6935060125" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9641170" lon="24.2168069"/>
+ <node id="6935060126" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9641930" lon="24.2166138"/>
+ <node id="6935060127" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9643714" lon="24.2160827"/>
+ <node id="6935060129" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9649358" lon="24.2142963"/>
+ <node id="6935060130" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9651493" lon="24.2135292"/>
+ <node id="6935060131" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9652595" lon="24.2132507"/>
+ <node id="6935070105" visible="true" version="1" changeset="76453637" timestamp="2019-10-31T14:08:00Z" user="Reinis Bērziņš" uid="8722638" lat="56.9639064" lon="24.2172629"/>
+ <node id="10686116515" visible="true" version="1" changeset="132886559" timestamp="2023-02-22T15:08:04Z" user="HellMap" uid="1887022" lat="56.9646135" lon="24.2150814"/>
+ <way id="740733989" visible="true" version="3" changeset="163009904" timestamp="2025-02-27T12:17:52Z" user="HellMap" uid="1887022">
+  <nd ref="6935060131"/>
+  <nd ref="6935060130"/>
+  <nd ref="6935060129"/>
+  <nd ref="10686116515"/>
+  <nd ref="6935060117"/>
+  <nd ref="6935060127"/>
+  <nd ref="6935060126"/>
+  <nd ref="6935060125"/>
+  <nd ref="6935070105"/>
+  <nd ref="6935060124"/>
+  <nd ref="6935060123"/>
+  <nd ref="6935060122"/>
+  <nd ref="6935060121"/>
+  <nd ref="6935060120"/>
+  <nd ref="6935060119"/>
+  <nd ref="6935060118"/>
+  <tag k="highway" v="path"/>
+  <tag k="surface" v="ground"/>
+  <tag k="trail_visibility" v="bad"/>
+ </way>
+</osm>

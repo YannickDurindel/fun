@@ -1,0 +1,15 @@
+{
+  "id": "hell_rx",
+  "name": "Hell, Trøndelag",
+  "grand_prix": "Rallycross · Hell",
+  "country": "Norway",
+  "country_code": "NO",
+  "city": "Stjørdal",
+  "length_m": 1035,
+  "turns": 9,
+  "scene": "res://scenes/tracks/hell_rx.tscn",
+  "track_json": "res://assets/tracks/hell_rx/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

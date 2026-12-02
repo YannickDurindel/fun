@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2281097 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="277946844" visible="true" version="5" changeset="129834269" timestamp="2022-12-07T20:01:38Z" user="HellMap" uid="1887022" lat="56.9653113" lon="24.2125180"/>
+ <node id="277946845" visible="true" version="4" changeset="55632984" timestamp="2018-01-21T17:08:46Z" user="HellMap" uid="1887022" lat="56.9654178" lon="24.2125136"/>
+ <node id="277946846" visible="true" version="4" changeset="55632984" timestamp="2018-01-21T17:08:46Z" user="HellMap" uid="1887022" lat="56.9654959" lon="24.2125710"/>
+ <node id="277946847" visible="true" version="3" changeset="55632984" timestamp="2018-01-21T17:08:46Z" user="HellMap" uid="1887022" lat="56.9657665" lon="24.2128184"/>
+ <node id="277946848" visible="true" version="4" changeset="129828639" timestamp="2022-12-07T16:28:34Z" user="HellMap" uid="1887022" lat="56.9666956" lon="24.2136412"/>
+ <node id="1080714300" visible="true" version="2" changeset="55632984" timestamp="2018-01-21T17:08:46Z" user="HellMap" uid="1887022" lat="56.9653455" lon="24.2125002"/>
+ <node id="5352948915" visible="true" version="1" changeset="55632984" timestamp="2018-01-21T17:08:44Z" user="HellMap" uid="1887022" lat="56.9653817" lon="24.2124985"/>
+ <way id="1122881763" visible="true" version="3" changeset="177143863" timestamp="2026-01-12T15:48:02Z" user="HellMap" uid="1887022">
+  <nd ref="277946844"/>
+  <nd ref="1080714300"/>
+  <nd ref="5352948915"/>
+  <nd ref="277946845"/>
+  <nd ref="277946846"/>
+  <nd ref="277946847"/>
+  <nd ref="277946848"/>
+  <tag k="bicycle" v="yes"/>
+  <tag k="foot" v="yes"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="lit" v="limited"/>
+  <tag k="motor_vehicle" v="no"/>
+  <tag k="name" v="Biķernieku trase"/>
+  <tag k="piste:difficulty" v="novice"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

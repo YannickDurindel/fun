@@ -1,0 +1,235 @@
+{
+ "id": "hell_rx",
+ "recipe": "tools/track/tracks/hell_rx.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   1069390967,
+   1069390977,
+   1069390978,
+   1069390968
+  ],
+  "raw_length_m": 1022.5,
+  "length_m": 1019.8,
+  "official_length_m": 1035.0,
+  "length_error": -0.01473,
+  "candidates": [
+   {
+    "length_m": 1022.5,
+    "ways": [
+     1069390967,
+     1069390977,
+     1069390978,
+     1069390968
+    ]
+   },
+   {
+    "length_m": 1014.4,
+    "ways": [
+     1069390967,
+     1069390977,
+     1069390968
+    ]
+   },
+   {
+    "length_m": 1040.6,
+    "ways": [
+     1069390967,
+     1069390977,
+     1069390967,
+     1069390969
+    ]
+   },
+   {
+    "length_m": 1048.7,
+    "ways": [
+     1069390967,
+     1069390977,
+     1069390978,
+     1069390977,
+     1069390967,
+     1069390969
+    ]
+   },
+   {
+    "length_m": 959.9,
+    "ways": [
+     1069390967,
+     1069390977,
+     1069390978,
+     1069390977
+    ]
+   },
+   {
+    "length_m": 951.9,
+    "ways": [
+     1069390967,
+     1069390977
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 20.5,
+  "max_grade": 0.0601,
+  "min_grade": -0.0735,
+  "origin_m": 161.61
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "left",
+    "s_apex": 40.6,
+    "min_radius": 70.4
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2 (kink)",
+    "direction": "right",
+    "s_apex": 115.7,
+    "min_radius": 166.7
+   },
+   {
+    "id": "T3",
+    "name": "Turn 3",
+    "direction": "left",
+    "s_apex": 213.1,
+    "min_radius": 22.0
+   },
+   {
+    "id": "T4",
+    "name": "Turn 4",
+    "direction": "right",
+    "s_apex": 314.6,
+    "min_radius": 39.2
+   },
+   {
+    "id": "T5",
+    "name": "Turn 5",
+    "direction": "left",
+    "s_apex": 438.4,
+    "min_radius": 229.5
+   },
+   {
+    "id": "T6",
+    "name": "Turn 6",
+    "direction": "left",
+    "s_apex": 580.4,
+    "min_radius": 21.8
+   },
+   {
+    "id": "T7",
+    "name": "Turn 7",
+    "direction": "left",
+    "s_apex": 692.0,
+    "min_radius": 61.6
+   },
+   {
+    "id": "T8",
+    "name": "Turn 8",
+    "direction": "right",
+    "s_apex": 805.7,
+    "min_radius": 13.9
+   },
+   {
+    "id": "T9",
+    "name": "Turn 9",
+    "direction": "left",
+    "s_apex": 911.2,
+    "min_radius": 27.3
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 40.6,
+    "direction": "left",
+    "angle_deg": 15.6,
+    "kind": "corner",
+    "min_radius": 70.4,
+    "used": true
+   },
+   {
+    "s_apex": 71.0,
+    "direction": "left",
+    "angle_deg": 6.8,
+    "kind": "kink",
+    "min_radius": 138.6,
+    "used": false
+   },
+   {
+    "s_apex": 115.7,
+    "direction": "right",
+    "angle_deg": 10.4,
+    "kind": "kink",
+    "min_radius": 166.7,
+    "used": true
+   },
+   {
+    "s_apex": 213.1,
+    "direction": "left",
+    "angle_deg": 176.2,
+    "kind": "corner",
+    "min_radius": 22.0,
+    "used": true
+   },
+   {
+    "s_apex": 314.6,
+    "direction": "right",
+    "angle_deg": 72.9,
+    "kind": "corner",
+    "min_radius": 39.2,
+    "used": true
+   },
+   {
+    "s_apex": 438.4,
+    "direction": "left",
+    "angle_deg": 18.3,
+    "kind": "corner",
+    "min_radius": 229.5,
+    "used": true
+   },
+   {
+    "s_apex": 580.4,
+    "direction": "left",
+    "angle_deg": 164.3,
+    "kind": "corner",
+    "min_radius": 21.8,
+    "used": true
+   },
+   {
+    "s_apex": 692.0,
+    "direction": "left",
+    "angle_deg": 49.7,
+    "kind": "corner",
+    "min_radius": 61.6,
+    "used": true
+   },
+   {
+    "s_apex": 805.7,
+    "direction": "right",
+    "angle_deg": 153.6,
+    "kind": "corner",
+    "min_radius": 13.9,
+    "used": true
+   },
+   {
+    "s_apex": 911.2,
+    "direction": "left",
+    "angle_deg": 170.0,
+    "kind": "corner",
+    "min_radius": 27.3,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "the loop's ways carry no oneway tags, so the driving direction is a guess; set [layout] direction in the recipe",
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (63.404767, 10.918777). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}
