@@ -1,0 +1,15 @@
+{
+  "id": "excel",
+  "name": "Docklands, London",
+  "grand_prix": "Indoor double-header · London",
+  "country": "United Kingdom",
+  "country_code": "GB",
+  "city": "London",
+  "length_m": 2085,
+  "turns": 20,
+  "scene": "res://scenes/tracks/excel.tscn",
+  "track_json": "res://assets/tracks/excel/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

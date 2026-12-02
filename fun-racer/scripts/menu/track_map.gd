@@ -140,7 +140,8 @@ func _draw() -> void:
 		_draw_placeholder()
 		return
 	var closed := _poly.duplicate()
-	closed.append(_poly[0])
+	if data.closed:
+		closed.append(_poly[0])
 	draw_polyline(closed, OUTLINE_COLOR, line_width + 5.0, true)
 	if show_sectors and _sector_bounds().size() > 1:
 		_draw_sectors()

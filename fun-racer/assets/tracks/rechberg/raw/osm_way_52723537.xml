@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2281097 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="34816860" visible="true" version="5" changeset="4166270" timestamp="2010-03-18T22:49:43Z" user="gzin" uid="35673" lat="47.2703003" lon="15.4530312"/>
+ <node id="34816861" visible="true" version="7" changeset="51040620" timestamp="2017-08-11T17:36:15Z" user="IceAgeMike" uid="3059817" lat="47.2708551" lon="15.4543380"/>
+ <node id="34816862" visible="true" version="9" changeset="51040620" timestamp="2017-08-11T17:36:15Z" user="IceAgeMike" uid="3059817" lat="47.2711372" lon="15.4562039"/>
+ <node id="34816863" visible="true" version="6" changeset="51040620" timestamp="2017-08-11T17:36:15Z" user="IceAgeMike" uid="3059817" lat="47.2711018" lon="15.4573002"/>
+ <node id="328215244" visible="true" version="9" changeset="51040620" timestamp="2017-08-11T17:36:16Z" user="IceAgeMike" uid="3059817" lat="47.2709919" lon="15.4549179"/>
+ <node id="328242164" visible="true" version="8" changeset="11213162" timestamp="2012-04-07T12:12:58Z" user="a_uller" uid="9605" lat="47.2700172" lon="15.4521118"/>
+ <node id="669180649" visible="true" version="4" changeset="85397176" timestamp="2020-05-18T17:57:56Z" user="gebux" uid="1870749" lat="47.2699705" lon="15.4520074"/>
+ <node id="669180650" visible="true" version="3" changeset="61234900" timestamp="2018-07-31T16:05:59Z" user="IceAgeMike" uid="3059817" lat="47.2710137" lon="15.4550622"/>
+ <node id="669180651" visible="true" version="2" changeset="51040620" timestamp="2017-08-11T17:36:17Z" user="IceAgeMike" uid="3059817" lat="47.2711592" lon="15.4568289"/>
+ <node id="669180652" visible="true" version="3" changeset="51040620" timestamp="2017-08-11T17:36:17Z" user="IceAgeMike" uid="3059817" lat="47.2709574" lon="15.4577721"/>
+ <node id="1240599460" visible="true" version="4" changeset="61234900" timestamp="2018-07-31T16:05:58Z" user="IceAgeMike" uid="3059817" lat="47.2705431" lon="15.4587017">
+  <tag k="direction" v="backward"/>
+  <tag k="name" v="Tulwitz"/>
+  <tag k="traffic_sign" v="city_limit"/>
+ </node>
+ <node id="1705656884" visible="true" version="4" changeset="126226083" timestamp="2022-09-15T13:57:18Z" user="bamheli" uid="12676989" lat="47.2700818" lon="15.4522739">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="Tulwitz Lacknerhans"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="1705656885" visible="true" version="4" changeset="137205214" timestamp="2023-06-11T13:34:18Z" user="Nielkrokodil" uid="571107" lat="47.2702784" lon="15.4529589">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="Tulwitz Lacknerhans"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="5029196981" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:10Z" user="IceAgeMike" uid="3059817" lat="47.2708916" lon="15.4579441"/>
+ <node id="5029196982" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:10Z" user="IceAgeMike" uid="3059817" lat="47.2707542" lon="15.4582486"/>
+ <node id="5029196983" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:10Z" user="IceAgeMike" uid="3059817" lat="47.2710326" lon="15.4575558"/>
+ <node id="5029196984" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:10Z" user="IceAgeMike" uid="3059817" lat="47.2711622" lon="15.4566869"/>
+ <node id="5029196985" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:10Z" user="IceAgeMike" uid="3059817" lat="47.2711403" lon="15.4570617"/>
+ <node id="5029196986" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:10Z" user="IceAgeMike" uid="3059817" lat="47.2711622" lon="15.4566390"/>
+ <node id="5029196987" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:10Z" user="IceAgeMike" uid="3059817" lat="47.2704148" lon="15.4533302"/>
+ <node id="5029196988" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:10Z" user="IceAgeMike" uid="3059817" lat="47.2705660" lon="15.4536780"/>
+ <node id="5029197188" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:14Z" user="IceAgeMike" uid="3059817" lat="47.2702127" lon="15.4527416"/>
+ <node id="5029197196" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:14Z" user="IceAgeMike" uid="3059817" lat="47.2711048" lon="15.4558636"/>
+ <node id="5029197197" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:14Z" user="IceAgeMike" uid="3059817" lat="47.2709401" lon="15.4546302"/>
+ <node id="5029197199" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:14Z" user="IceAgeMike" uid="3059817" lat="47.2711571" lon="15.4564458"/>
+ <node id="5799283222" visible="true" version="1" changeset="61234900" timestamp="2018-07-31T16:05:55Z" user="IceAgeMike" uid="3059817" lat="47.2707036" lon="15.4539795"/>
+ <node id="5799283223" visible="true" version="1" changeset="61234900" timestamp="2018-07-31T16:05:55Z" user="IceAgeMike" uid="3059817" lat="47.2709092" lon="15.4545052"/>
+ <node id="7533613563" visible="true" version="1" changeset="85397176" timestamp="2020-05-18T17:57:56Z" user="gebux" uid="1870749" lat="47.2708193" lon="15.4542533"/>
+ <node id="10969193743" visible="true" version="1" changeset="137205214" timestamp="2023-06-11T13:34:18Z" user="Nielkrokodil" uid="571107" lat="47.2701243" lon="15.4524174"/>
+ <way id="52723537" visible="true" version="18" changeset="153731725" timestamp="2024-07-09T07:20:56Z" user="FabioCordenons" uid="21733024">
+  <nd ref="1240599460"/>
+  <nd ref="5029196982"/>
+  <nd ref="5029196981"/>
+  <nd ref="669180652"/>
+  <nd ref="5029196983"/>
+  <nd ref="34816863"/>
+  <nd ref="5029196985"/>
+  <nd ref="669180651"/>
+  <nd ref="5029196984"/>
+  <nd ref="5029196986"/>
+  <nd ref="5029197199"/>
+  <nd ref="34816862"/>
+  <nd ref="5029197196"/>
+  <nd ref="669180650"/>
+  <nd ref="328215244"/>
+  <nd ref="5029197197"/>
+  <nd ref="5799283223"/>
+  <nd ref="34816861"/>
+  <nd ref="7533613563"/>
+  <nd ref="5799283222"/>
+  <nd ref="5029196988"/>
+  <nd ref="5029196987"/>
+  <nd ref="34816860"/>
+  <nd ref="1705656885"/>
+  <nd ref="5029197188"/>
+  <nd ref="10969193743"/>
+  <nd ref="1705656884"/>
+  <nd ref="328242164"/>
+  <nd ref="669180649"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="incline" v="up"/>
+  <tag k="incline:traffic_sign" v="no"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="100"/>
+  <tag k="maxweight" v="7.5"/>
+  <tag k="maxweight:conditional" v="none @ destination"/>
+  <tag k="name" v="Rechbergstraße"/>
+  <tag k="ref" v="B64"/>
+  <tag k="source:maxspeed" v="AT:rural"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

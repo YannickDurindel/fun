@@ -1,0 +1,15 @@
+{
+  "id": "madring",
+  "name": "Madrid",
+  "grand_prix": "Feature race · Madrid",
+  "country": "Spain",
+  "country_code": "ES",
+  "city": "Madrid",
+  "length_m": 5474,
+  "turns": 22,
+  "scene": "res://scenes/tracks/madring.tscn",
+  "track_json": "res://assets/tracks/madring/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

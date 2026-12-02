@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2311842 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="328215395" visible="true" version="5" changeset="37554637" timestamp="2016-03-01T20:52:29Z" user="gebux" uid="1870749" lat="47.2693711" lon="15.4598737"/>
+ <node id="328215399" visible="true" version="5" changeset="51040620" timestamp="2017-08-11T17:36:16Z" user="IceAgeMike" uid="3059817" lat="47.2695830" lon="15.4603235"/>
+ <node id="1240599439" visible="true" version="2" changeset="51040620" timestamp="2017-08-11T17:36:17Z" user="IceAgeMike" uid="3059817" lat="47.2699410" lon="15.4607330"/>
+ <node id="4031649285" visible="true" version="2" changeset="51040620" timestamp="2017-08-11T17:36:18Z" user="IceAgeMike" uid="3059817" lat="47.2696638" lon="15.4604345"/>
+ <node id="4031707389" visible="true" version="2" changeset="51040620" timestamp="2017-08-11T17:36:18Z" user="IceAgeMike" uid="3059817" lat="47.2698069" lon="15.4606249"/>
+ <node id="5029196960" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:09Z" user="IceAgeMike" uid="3059817" lat="47.2694031" lon="15.4599801"/>
+ <node id="5029196961" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:09Z" user="IceAgeMike" uid="3059817" lat="47.2695331" lon="15.4602414"/>
+ <node id="5029196962" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:09Z" user="IceAgeMike" uid="3059817" lat="47.2694589" lon="15.4600998"/>
+ <node id="5029196963" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:09Z" user="IceAgeMike" uid="3059817" lat="47.2697556" lon="15.4605392"/>
+ <node id="5029196964" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:09Z" user="IceAgeMike" uid="3059817" lat="47.2698397" lon="15.4606808"/>
+ <node id="5029196965" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:09Z" user="IceAgeMike" uid="3059817" lat="47.2698694" lon="15.4606974"/>
+ <way id="29785047" visible="true" version="8" changeset="59477381" timestamp="2018-06-02T05:46:30Z" user="JM82" uid="2641694">
+  <nd ref="328215395"/>
+  <nd ref="5029196960"/>
+  <nd ref="5029196962"/>
+  <nd ref="5029196961"/>
+  <nd ref="328215399"/>
+  <nd ref="4031649285"/>
+  <nd ref="5029196963"/>
+  <nd ref="4031707389"/>
+  <nd ref="5029196964"/>
+  <nd ref="5029196965"/>
+  <nd ref="1240599439"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="name" v="Leisenbergweg"/>
+  <tag k="source" v="plan.at 2009"/>
+ </way>
+</osm>

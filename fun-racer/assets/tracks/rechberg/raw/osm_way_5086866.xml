@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2311819 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="34817068" visible="true" version="17" changeset="11826182" timestamp="2012-06-07T15:19:15Z" user="greenpanther" uid="524081" lat="47.2668180" lon="15.4278459"/>
+ <node id="669178312" visible="true" version="4" changeset="126226083" timestamp="2022-09-15T13:57:18Z" user="bamheli" uid="12676989" lat="47.2670576" lon="15.4277342">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="Schitterdorf Ort"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="1705656842" visible="true" version="2" changeset="11826182" timestamp="2012-06-07T15:19:15Z" user="greenpanther" uid="524081" lat="47.2669801" lon="15.4277922"/>
+ <node id="1779319644" visible="true" version="1" changeset="11826182" timestamp="2012-06-07T15:19:14Z" user="greenpanther" uid="524081" lat="47.2668486" lon="15.4278485"/>
+ <node id="1779319646" visible="true" version="1" changeset="11826182" timestamp="2012-06-07T15:19:14Z" user="greenpanther" uid="524081" lat="47.2668852" lon="15.4278428"/>
+ <node id="1779319647" visible="true" version="1" changeset="11826182" timestamp="2012-06-07T15:19:14Z" user="greenpanther" uid="524081" lat="47.2669240" lon="15.4278273"/>
+ <way id="5086866" visible="true" version="32" changeset="96421564" timestamp="2020-12-25T13:14:54Z" user="Gadsch" uid="3192497">
+  <nd ref="34817068"/>
+  <nd ref="1779319644"/>
+  <nd ref="1779319646"/>
+  <nd ref="1779319647"/>
+  <nd ref="1705656842"/>
+  <nd ref="669178312"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="100"/>
+  <tag k="name" v="Rechbergstraße"/>
+  <tag k="ref" v="B64"/>
+  <tag k="source:maxspeed" v="AT:rural"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

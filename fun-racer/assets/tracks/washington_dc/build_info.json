@@ -1,0 +1,137 @@
+{
+ "id": "washington_dc",
+ "recipe": "tools/track/tracks/washington_dc.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [],
+  "raw_length_m": 2632.8,
+  "length_m": 2611.7,
+  "official_length_m": 2672.0,
+  "length_error": -0.02257,
+  "candidates": []
+ },
+ "start_finish_source": "recipe",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 4.21,
+  "max_grade": 0.0109,
+  "min_grade": -0.0127,
+  "origin_m": 2.88
+ },
+ "turns": {
+  "official": 7,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "left",
+    "s_apex": 223.0,
+    "min_radius": 16.8
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2",
+    "direction": "left",
+    "s_apex": 1035.2,
+    "min_radius": 9.8
+   },
+   {
+    "id": "T3",
+    "name": "Turn 3",
+    "direction": "left",
+    "s_apex": 1229.6,
+    "min_radius": 12.0
+   },
+   {
+    "id": "T4",
+    "name": "Turn 4",
+    "direction": "right",
+    "s_apex": 1407.6,
+    "min_radius": 12.4
+   },
+   {
+    "id": "T5",
+    "name": "Turn 5",
+    "direction": "left",
+    "s_apex": 1917.0,
+    "min_radius": 12.4
+   },
+   {
+    "id": "T6",
+    "name": "Turn 6",
+    "direction": "left",
+    "s_apex": 2338.5,
+    "min_radius": 59.9
+   },
+   {
+    "id": "T7",
+    "name": "Turn 7",
+    "direction": "left",
+    "s_apex": 2524.7,
+    "min_radius": 17.7
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 223.0,
+    "direction": "left",
+    "angle_deg": 71.2,
+    "kind": "corner",
+    "min_radius": 16.8,
+    "used": true
+   },
+   {
+    "s_apex": 1035.2,
+    "direction": "left",
+    "angle_deg": 108.0,
+    "kind": "corner",
+    "min_radius": 9.8,
+    "used": true
+   },
+   {
+    "s_apex": 1229.6,
+    "direction": "left",
+    "angle_deg": 92.7,
+    "kind": "corner",
+    "min_radius": 12.0,
+    "used": true
+   },
+   {
+    "s_apex": 1407.6,
+    "direction": "right",
+    "angle_deg": 90.8,
+    "kind": "corner",
+    "min_radius": 12.4,
+    "used": true
+   },
+   {
+    "s_apex": 1917.0,
+    "direction": "left",
+    "angle_deg": 90.8,
+    "kind": "corner",
+    "min_radius": 12.4,
+    "used": true
+   },
+   {
+    "s_apex": 2338.5,
+    "direction": "left",
+    "angle_deg": 22.1,
+    "kind": "corner",
+    "min_radius": 59.9,
+    "used": true
+   },
+   {
+    "s_apex": 2524.7,
+    "direction": "left",
+    "angle_deg": 69.0,
+    "kind": "corner",
+    "min_radius": 17.7,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "the OSM loop is -2.3 % off the official length (2612 m vs 2672 m): check that it is the right layout"
+ ]
+}

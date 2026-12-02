@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2275179 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="452805018" visible="true" version="5" changeset="162574145" timestamp="2025-02-16T14:59:58Z" user="PeetTheEngineer" uid="68661" lat="38.8399513" lon="-105.0439343"/>
+ <node id="452805022" visible="true" version="4" changeset="100442489" timestamp="2021-03-04T19:35:19Z" user="TrailTrailer" uid="11855836" lat="38.8400512" lon="-105.0434595"/>
+ <node id="452805023" visible="true" version="3" changeset="100442181" timestamp="2021-03-04T19:26:32Z" user="TrailTrailer" uid="11855836" lat="38.8401119" lon="-105.0432003"/>
+ <node id="452805033" visible="true" version="4" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8403497" lon="-105.0441953"/>
+ <node id="452805034" visible="true" version="5" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8402215" lon="-105.0441437"/>
+ <node id="452805035" visible="true" version="4" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8400517" lon="-105.0440595"/>
+ <node id="8486879757" visible="true" version="3" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8406158" lon="-105.0440436"/>
+ <node id="8486879758" visible="true" version="1" changeset="100442181" timestamp="2021-03-04T19:26:32Z" user="TrailTrailer" uid="11855836" lat="38.8404955" lon="-105.0441926"/>
+ <node id="9354171280" visible="true" version="3" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8405766" lon="-105.0441251"/>
+ <node id="9354171285" visible="true" version="1" changeset="115184030" timestamp="2021-12-20T22:40:53Z" user="sdoorex" uid="51136" lat="38.8404431" lon="-105.0442270"/>
+ <node id="9354171295" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8400215" lon="-105.0440383"/>
+ <node id="9354171324" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8401111" lon="-105.0440862"/>
+ <node id="9354171327" visible="true" version="1" changeset="115184030" timestamp="2021-12-20T22:40:53Z" user="sdoorex" uid="51136" lat="38.8401595" lon="-105.0430595"/>
+ <node id="9354171329" visible="true" version="3" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8402518" lon="-105.0428719"/>
+ <node id="9354171330" visible="true" version="3" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8403549" lon="-105.0428187"/>
+ <node id="9354171334" visible="true" version="3" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8404703" lon="-105.0427581"/>
+ <node id="9354171343" visible="true" version="3" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8406665" lon="-105.0438954"/>
+ <node id="9354171344" visible="true" version="3" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8407169" lon="-105.0436061"/>
+ <node id="9354171382" visible="true" version="6" changeset="184109226" timestamp="2026-06-14T19:54:40Z" user="StackKorora" uid="3009398" lat="38.8401817" lon="-105.0430262">
+  <tag k="crossing:markings" v="no"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="kerb" v="flush"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="9354171383" visible="true" version="5" changeset="184109226" timestamp="2026-06-14T19:55:17Z" user="StackKorora" uid="3009398" lat="38.8400160" lon="-105.0439876">
+  <tag k="crossing:markings" v="no"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="kerb" v="flush"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="9354171384" visible="true" version="6" changeset="184109226" timestamp="2026-06-14T19:55:10Z" user="StackKorora" uid="3009398" lat="38.8405452" lon="-105.0441648">
+  <tag k="crossing:markings" v="no"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="kerb" v="flush"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="9354171395" visible="true" version="1" changeset="115184030" timestamp="2021-12-20T22:40:53Z" user="sdoorex" uid="51136" lat="38.8400651" lon="-105.0433997"/>
+ <node id="9354171400" visible="true" version="1" changeset="115184030" timestamp="2021-12-20T22:40:53Z" user="sdoorex" uid="51136" lat="38.8401482" lon="-105.0430929"/>
+ <node id="9354171401" visible="true" version="1" changeset="115184030" timestamp="2021-12-20T22:40:53Z" user="sdoorex" uid="51136" lat="38.8400912" lon="-105.0432883"/>
+ <node id="12593132871" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8406369" lon="-105.0427513"/>
+ <node id="12593132872" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8405550" lon="-105.0427485"/>
+ <node id="12593132896" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8406893" lon="-105.0437365"/>
+ <node id="12593132899" visible="true" version="1" changeset="162574145" timestamp="2025-02-16T14:59:58Z" user="PeetTheEngineer" uid="68661" lat="38.8400337" lon="-105.0435221"/>
+ <node id="12593132900" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8400124" lon="-105.0437119"/>
+ <node id="13298509499" visible="true" version="1" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8407129" lon="-105.0427951"/>
+ <node id="13298509500" visible="true" version="1" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8407803" lon="-105.0428709"/>
+ <node id="13298514601" visible="true" version="1" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8408170" lon="-105.0429427"/>
+ <node id="13298514602" visible="true" version="1" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8408377" lon="-105.0430372"/>
+ <node id="13298514603" visible="true" version="1" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8408121" lon="-105.0431645"/>
+ <node id="13298514604" visible="true" version="1" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8407729" lon="-105.0433637"/>
+ <node id="13298514681" visible="true" version="5" changeset="184109224" timestamp="2026-06-14T19:55:07Z" user="StackKorora" uid="3009398" lat="38.8405043" lon="-105.0441877">
+  <tag k="crossing:markings" v="no"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="13298514703" visible="true" version="5" changeset="184109224" timestamp="2026-06-14T19:54:37Z" user="StackKorora" uid="3009398" lat="38.8402032" lon="-105.0429887">
+  <tag k="crossing:markings" v="no"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="13298514759" visible="true" version="1" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8403252" lon="-105.0441854"/>
+ <way id="38340853" visible="true" version="17" changeset="184108877" timestamp="2026-06-14T19:55:26Z" user="StackKorora" uid="3009398">
+  <nd ref="8486879757"/>
+  <nd ref="9354171280"/>
+  <nd ref="9354171384"/>
+  <nd ref="13298514681"/>
+  <nd ref="8486879758"/>
+  <nd ref="9354171285"/>
+  <nd ref="452805033"/>
+  <nd ref="13298514759"/>
+  <nd ref="452805034"/>
+  <nd ref="9354171324"/>
+  <nd ref="452805035"/>
+  <nd ref="9354171295"/>
+  <nd ref="9354171383"/>
+  <nd ref="452805018"/>
+  <nd ref="12593132900"/>
+  <nd ref="12593132899"/>
+  <nd ref="452805022"/>
+  <nd ref="9354171395"/>
+  <nd ref="9354171401"/>
+  <nd ref="452805023"/>
+  <nd ref="9354171400"/>
+  <nd ref="9354171327"/>
+  <nd ref="9354171382"/>
+  <nd ref="13298514703"/>
+  <nd ref="9354171329"/>
+  <nd ref="9354171330"/>
+  <nd ref="9354171334"/>
+  <nd ref="12593132872"/>
+  <nd ref="12593132871"/>
+  <nd ref="13298509499"/>
+  <nd ref="13298509500"/>
+  <nd ref="13298514601"/>
+  <nd ref="13298514602"/>
+  <nd ref="13298514603"/>
+  <nd ref="13298514604"/>
+  <nd ref="9354171344"/>
+  <nd ref="12593132896"/>
+  <nd ref="9354171343"/>
+  <nd ref="8486879757"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lane_markings" v="no"/>
+  <tag k="lit" v="no"/>
+  <tag k="maxspeed" v="10 mph"/>
+  <tag k="maxspeed:type" v="sign"/>
+  <tag k="noname" v="yes"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="toll" v="yes"/>
+ </way>
+</osm>

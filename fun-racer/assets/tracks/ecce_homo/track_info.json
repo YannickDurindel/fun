@@ -1,0 +1,15 @@
+{
+  "id": "ecce_homo",
+  "name": "Ecce Homo, Šternberk",
+  "grand_prix": "Hill climb · Šternberk",
+  "country": "Czechia",
+  "country_code": "CZ",
+  "city": "Šternberk",
+  "length_m": 7822,
+  "turns": 50,
+  "scene": "res://scenes/tracks/ecce_homo.tscn",
+  "track_json": "res://assets/tracks/ecce_homo/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

@@ -217,7 +217,10 @@ def make_corridor(track, profile):
         up_y = [1.0 / math.sqrt(1.0 + g * g) for g in grades]
     tangents = []
     for i in range(n):
-        a, b = pts[i - 1], pts[(i + 1) % n]
+        if track.get("closed", True):
+            a, b = pts[i - 1], pts[(i + 1) % n]
+        else:
+            a, b = pts[max(i - 1, 0)], pts[min(i + 1, n - 1)]
         dx, dz = b[0] - a[0], b[2] - a[2]
         l = math.hypot(dx, dz)
         tangents.append((dx / l, dz / l))

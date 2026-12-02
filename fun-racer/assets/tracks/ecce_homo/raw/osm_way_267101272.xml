@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2281097 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="339860314" visible="true" version="2" changeset="21180872" timestamp="2014-03-18T20:00:00Z" user="pege" uid="204219" lat="49.7357928" lon="17.3023548"/>
+ <node id="2725737908" visible="true" version="1" changeset="21180872" timestamp="2014-03-18T19:59:46Z" user="pege" uid="204219" lat="49.7358450" lon="17.3022168"/>
+ <node id="2725737914" visible="true" version="2" changeset="25546064" timestamp="2014-09-19T17:46:00Z" user="caybro" uid="417676" lat="49.7359505" lon="17.3018930"/>
+ <node id="3086378326" visible="true" version="1" changeset="25546064" timestamp="2014-09-19T17:45:53Z" user="caybro" uid="417676" lat="49.7361080" lon="17.3014902"/>
+ <node id="3086379233" visible="true" version="1" changeset="25546064" timestamp="2014-09-19T17:45:53Z" user="caybro" uid="417676" lat="49.7362888" lon="17.3008797"/>
+ <node id="3086379235" visible="true" version="1" changeset="25546064" timestamp="2014-09-19T17:45:53Z" user="caybro" uid="417676" lat="49.7364251" lon="17.3006356"/>
+ <node id="3703987678" visible="true" version="1" changeset="33429490" timestamp="2015-08-19T02:31:18Z" user="caybro" uid="417676" lat="49.7360717" lon="17.3015831"/>
+ <node id="4196888414" visible="true" version="1" changeset="39447226" timestamp="2016-05-20T10:27:12Z" user="OprEmanuel" uid="3635377" lat="49.7366254" lon="17.3003625"/>
+ <way id="267101272" visible="true" version="6" changeset="167916697" timestamp="2025-06-21T14:36:38Z" user="LiMr" uid="21763219">
+  <nd ref="339860314"/>
+  <nd ref="2725737908"/>
+  <nd ref="2725737914"/>
+  <nd ref="3703987678"/>
+  <nd ref="3086378326"/>
+  <nd ref="3086379233"/>
+  <nd ref="3086379235"/>
+  <nd ref="4196888414"/>
+  <tag k="highway" v="track"/>
+  <tag k="surface" v="dirt"/>
+  <tag k="tracktype" v="grade3"/>
+ </way>
+</osm>

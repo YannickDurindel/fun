@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2281087 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="328215319" visible="true" version="8" changeset="51040620" timestamp="2017-08-11T17:36:16Z" user="IceAgeMike" uid="3059817" lat="47.2702703" lon="15.4594669"/>
+ <node id="1240599460" visible="true" version="4" changeset="61234900" timestamp="2018-07-31T16:05:58Z" user="IceAgeMike" uid="3059817" lat="47.2705431" lon="15.4587017">
+  <tag k="direction" v="backward"/>
+  <tag k="name" v="Tulwitz"/>
+  <tag k="traffic_sign" v="city_limit"/>
+ </node>
+ <node id="1705656900" visible="true" version="4" changeset="126226083" timestamp="2022-09-15T13:57:18Z" user="bamheli" uid="12676989" lat="47.2703527" lon="15.4591874">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="Tulwitz Ort"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="5029196979" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:10Z" user="IceAgeMike" uid="3059817" lat="47.2703017" lon="15.4593497"/>
+ <node id="5029196980" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:10Z" user="IceAgeMike" uid="3059817" lat="47.2704409" lon="15.4589394"/>
+ <way id="400631042" visible="true" version="8" changeset="153731725" timestamp="2024-07-09T07:20:56Z" user="FabioCordenons" uid="21733024">
+  <nd ref="328215319"/>
+  <nd ref="5029196979"/>
+  <nd ref="1705656900"/>
+  <nd ref="5029196980"/>
+  <nd ref="1240599460"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="maxweight" v="7.5"/>
+  <tag k="maxweight:conditional" v="none @ destination"/>
+  <tag k="name" v="Rechbergstraße"/>
+  <tag k="ref" v="B64"/>
+  <tag k="source:maxspeed" v="AT:urban"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

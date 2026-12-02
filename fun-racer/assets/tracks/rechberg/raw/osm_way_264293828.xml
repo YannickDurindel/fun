@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2271559 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="344467245" visible="true" version="5" changeset="12058015" timestamp="2012-06-29T16:06:01Z" user="greenpanther" uid="524081" lat="47.2694002" lon="15.4432674"/>
+ <node id="669180642" visible="true" version="3" changeset="12058015" timestamp="2012-06-29T16:06:02Z" user="greenpanther" uid="524081" lat="47.2691880" lon="15.4440125"/>
+ <node id="1705656871" visible="true" version="2" changeset="12058015" timestamp="2012-06-29T16:06:01Z" user="greenpanther" uid="524081" lat="47.2693982" lon="15.4430561"/>
+ <node id="1806242423" visible="true" version="1" changeset="12058015" timestamp="2012-06-29T16:05:40Z" user="greenpanther" uid="524081" lat="47.2692135" lon="15.4439000"/>
+ <node id="1806242424" visible="true" version="1" changeset="12058015" timestamp="2012-06-29T16:05:40Z" user="greenpanther" uid="524081" lat="47.2692395" lon="15.4438044"/>
+ <node id="1806242426" visible="true" version="1" changeset="12058015" timestamp="2012-06-29T16:05:40Z" user="greenpanther" uid="524081" lat="47.2693443" lon="15.4434981"/>
+ <node id="1806242428" visible="true" version="1" changeset="12058015" timestamp="2012-06-29T16:05:40Z" user="greenpanther" uid="524081" lat="47.2693805" lon="15.4433714"/>
+ <node id="1806242429" visible="true" version="1" changeset="12058015" timestamp="2012-06-29T16:05:40Z" user="greenpanther" uid="524081" lat="47.2694053" lon="15.4431600"/>
+ <node id="2699841463" visible="true" version="2" changeset="51040620" timestamp="2017-08-11T17:36:17Z" user="IceAgeMike" uid="3059817" lat="47.2693667" lon="15.4429098"/>
+ <node id="5029197159" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:13Z" user="IceAgeMike" uid="3059817" lat="47.2693833" lon="15.4429616"/>
+ <way id="264293828" visible="true" version="7" changeset="153731725" timestamp="2024-07-09T07:20:56Z" user="FabioCordenons" uid="21733024">
+  <nd ref="2699841463"/>
+  <nd ref="5029197159"/>
+  <nd ref="1705656871"/>
+  <nd ref="1806242429"/>
+  <nd ref="344467245"/>
+  <nd ref="1806242428"/>
+  <nd ref="1806242426"/>
+  <nd ref="1806242424"/>
+  <nd ref="1806242423"/>
+  <nd ref="669180642"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="incline" v="down"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxweight" v="7.5"/>
+  <tag k="maxweight:conditional" v="none @ destination"/>
+  <tag k="name" v="Rechbergstraße"/>
+  <tag k="ref" v="B64"/>
+  <tag k="source" v="geoimage.at"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

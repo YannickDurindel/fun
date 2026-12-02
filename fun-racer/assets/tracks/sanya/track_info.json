@@ -1,0 +1,15 @@
+{
+  "id": "sanya",
+  "name": "Sanya",
+  "grand_prix": "City race · Sanya",
+  "country": "China",
+  "country_code": "CN",
+  "city": "Sanya",
+  "length_m": 2520,
+  "turns": 12,
+  "scene": "res://scenes/tracks/sanya.tscn",
+  "track_json": "res://assets/tracks/sanya/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

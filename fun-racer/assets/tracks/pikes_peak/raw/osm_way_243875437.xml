@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2281087 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="452805523" visible="true" version="2" changeset="18595076" timestamp="2013-10-29T02:54:13Z" user="richlv" uid="47892" lat="38.9003632" lon="-105.0654460"/>
+ <node id="452805524" visible="true" version="2" changeset="18595076" timestamp="2013-10-29T02:54:13Z" user="richlv" uid="47892" lat="38.9010988" lon="-105.0651110"/>
+ <node id="452805525" visible="true" version="2" changeset="18595076" timestamp="2013-10-29T02:54:13Z" user="richlv" uid="47892" lat="38.9015774" lon="-105.0648430"/>
+ <node id="452805527" visible="true" version="2" changeset="18595076" timestamp="2013-10-29T02:54:13Z" user="richlv" uid="47892" lat="38.9020889" lon="-105.0643851"/>
+ <node id="452805528" visible="true" version="1" changeset="1999423" timestamp="2009-08-01T00:50:50Z" user="Ahlzen" uid="81285" lat="38.9022540" lon="-105.0641786"/>
+ <node id="452805529" visible="true" version="1" changeset="1999423" timestamp="2009-08-01T00:50:50Z" user="Ahlzen" uid="81285" lat="38.9024025" lon="-105.0639226"/>
+ <node id="452805530" visible="true" version="1" changeset="1999423" timestamp="2009-08-01T00:50:50Z" user="Ahlzen" uid="81285" lat="38.9025202" lon="-105.0635745"/>
+ <node id="452805531" visible="true" version="1" changeset="1999423" timestamp="2009-08-01T00:50:50Z" user="Ahlzen" uid="81285" lat="38.9025458" lon="-105.0631648"/>
+ <node id="452805532" visible="true" version="1" changeset="1999423" timestamp="2009-08-01T00:50:50Z" user="Ahlzen" uid="81285" lat="38.9026073" lon="-105.0621459"/>
+ <node id="452805533" visible="true" version="2" changeset="18595076" timestamp="2013-10-29T02:54:13Z" user="richlv" uid="47892" lat="38.9026725" lon="-105.0616676"/>
+ <node id="452805534" visible="true" version="2" changeset="18595076" timestamp="2013-10-29T02:54:13Z" user="richlv" uid="47892" lat="38.9027749" lon="-105.0613860"/>
+ <node id="452805535" visible="true" version="2" changeset="18595076" timestamp="2013-10-29T02:54:13Z" user="richlv" uid="47892" lat="38.9029029" lon="-105.0612017"/>
+ <node id="452805536" visible="true" version="2" changeset="18595076" timestamp="2013-10-29T02:54:13Z" user="richlv" uid="47892" lat="38.9031662" lon="-105.0610152"/>
+ <node id="1024108179" visible="true" version="2" changeset="18595076" timestamp="2013-10-29T02:54:12Z" user="richlv" uid="47892" lat="38.9017377" lon="-105.0647089"/>
+ <node id="2512381311" visible="true" version="1" changeset="18595076" timestamp="2013-10-29T02:53:54Z" user="richlv" uid="47892" lat="38.9013889" lon="-105.0649790"/>
+ <way id="243875437" visible="true" version="10" changeset="184108816" timestamp="2026-06-14T19:44:37Z" user="StackKorora" uid="3009398">
+  <nd ref="452805523"/>
+  <nd ref="452805524"/>
+  <nd ref="2512381311"/>
+  <nd ref="452805525"/>
+  <nd ref="1024108179"/>
+  <nd ref="452805527"/>
+  <nd ref="452805528"/>
+  <nd ref="452805529"/>
+  <nd ref="452805530"/>
+  <nd ref="452805531"/>
+  <nd ref="452805532"/>
+  <nd ref="452805533"/>
+  <nd ref="452805534"/>
+  <nd ref="452805535"/>
+  <nd ref="452805536"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lane_markings" v="yes"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="no"/>
+  <tag k="maxspeed" v="30 mph"/>
+  <tag k="name" v="Pikes Peak Highway"/>
+  <tag k="name_1" v="Forest Service Road 334"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="toll" v="yes"/>
+ </way>
+</osm>

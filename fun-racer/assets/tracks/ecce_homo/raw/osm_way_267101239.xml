@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2281100 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="269762200" visible="true" version="2" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7470669" lon="17.3049122"/>
+ <node id="269762223" visible="true" version="3" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7476577" lon="17.3051055"/>
+ <node id="6256070582" visible="true" version="2" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7474291" lon="17.3050566"/>
+ <node id="8972846321" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7472485" lon="17.3050010"/>
+ <way id="267101239" visible="true" version="5" changeset="140214532" timestamp="2023-08-22T07:31:07Z" user="Antonín Žák" uid="5561036">
+  <nd ref="269762223"/>
+  <nd ref="6256070582"/>
+  <nd ref="8972846321"/>
+  <nd ref="269762200"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="Dolní Žleb"/>
+  <tag k="ref" v="44429"/>
+  <tag k="source:ref" v="rsd_cr"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

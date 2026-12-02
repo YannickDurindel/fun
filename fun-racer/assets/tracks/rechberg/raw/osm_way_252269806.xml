@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2271574 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="34817618" visible="true" version="12" changeset="19497958" timestamp="2013-12-17T12:47:32Z" user="a_uller" uid="9605" lat="47.2692022" lon="15.4254984"/>
+ <node id="34817619" visible="true" version="12" changeset="4166228" timestamp="2010-03-18T22:42:20Z" user="gzin" uid="35673" lat="47.2689396" lon="15.4256389"/>
+ <node id="669178326" visible="true" version="3" changeset="80859367" timestamp="2020-02-11T15:53:08Z" user="ggrab" uid="1776511" lat="47.2693362" lon="15.4253623">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="2583626073" visible="true" version="1" changeset="19497958" timestamp="2013-12-17T12:47:15Z" user="a_uller" uid="9605" lat="47.2686415" lon="15.4257951"/>
+ <node id="2583626074" visible="true" version="1" changeset="19497958" timestamp="2013-12-17T12:47:15Z" user="a_uller" uid="9605" lat="47.2692889" lon="15.4254260"/>
+ <node id="2928972748" visible="true" version="2" changeset="51040620" timestamp="2017-08-11T17:36:17Z" user="IceAgeMike" uid="3059817" lat="47.2687345" lon="15.4257502"/>
+ <node id="5029197077" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:12Z" user="IceAgeMike" uid="3059817" lat="47.2690598" lon="15.4255751"/>
+ <way id="252269806" visible="true" version="10" changeset="153731725" timestamp="2024-07-09T07:20:56Z" user="FabioCordenons" uid="21733024">
+  <nd ref="669178326"/>
+  <nd ref="2583626074"/>
+  <nd ref="34817618"/>
+  <nd ref="5029197077"/>
+  <nd ref="34817619"/>
+  <nd ref="2928972748"/>
+  <nd ref="2583626073"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="incline" v="down"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="100"/>
+  <tag k="maxweight" v="7.5"/>
+  <tag k="maxweight:conditional" v="none @ destination"/>
+  <tag k="name" v="Rechbergstraße"/>
+  <tag k="ref" v="B64"/>
+  <tag k="source:maxspeed" v="AT:rural"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

@@ -130,6 +130,16 @@ PAIR_GAP = 1.5           # m between the tarmac edges of a [[road.pair]]: the ro
 UP = np.array([0.0, 1.0, 0.0])
 
 
+_OPEN = [False]   # set by build(): a point-to-point road ("closed": false in track.json)
+
+
+def _roll(a: np.ndarray, k: int, axis: int = 0) -> np.ndarray:
+    """np.roll along the road (axis 0). On an open road nothing wraps: the end row repeats."""
+    if not _OPEN[0]:
+        return np.roll(a, k, axis)
+    return a[np.clip(np.arange(len(a)) - k, 0, len(a) - 1)]
+
+
 def _norm(v: np.ndarray) -> np.ndarray:
     return v / np.linalg.norm(v, axis=-1, keepdims=True)
 
@@ -138,11 +148,11 @@ _cyclic_smooth = banking.cyclic_smooth
 
 
 def _cyclic_min_filter(a: np.ndarray, r: int) -> np.ndarray:
-    return np.min(np.stack([np.roll(a, k) for k in range(-r, r + 1)]), axis=0)
+    return np.min(np.stack([_roll(a, k) for k in range(-r, r + 1)]), axis=0)
 
 
 def _cyclic_box(a: np.ndarray, r: int) -> np.ndarray:
-    return np.mean(np.stack([np.roll(a, k) for k in range(-r, r + 1)]), axis=0)
+    return np.mean(np.stack([_roll(a, k) for k in range(-r, r + 1)]), axis=0)
 
 
 def verge_extent(P: np.ndarray, edge: np.ndarray, out_dir: np.ndarray, hw: np.ndarray,
@@ -152,8 +162,11 @@ def verge_extent(P: np.ndarray, edge: np.ndarray, out_dir: np.ndarray, hw: np.nd
     and the offset curve cannot fold on the inside of a bend (offset < 0.75 * local radius).
     ``side`` is -1 for the left verge, +1 for the right one."""
     n = len(P)
-    t = _norm(np.roll(P, -1, 0) - P)
-    k_right = -np.cross(np.roll(t, 1, 0), t)[:, 1] / step     # signed plan curvature, + = right
+    ahead = _roll(P, -1, 0) - P
+    if _OPEN[0]:
+        ahead[-1] = ahead[-2]
+    t = _norm(ahead)
+    k_right = -np.cross(_roll(t, 1, 0), t)[:, 1] / step     # signed plan curvature, + = right
     inner = np.maximum(side * k_right, 1e-6)
     fold_limit = _cyclic_min_filter(0.75 / inner - hw, 3)
     ds = np.arange(0.0, VERGE_WIDTH + 1e-6, 1.0)
@@ -325,7 +338,7 @@ def corner_infills(P: np.ndarray, s: np.ndarray, outer: np.ndarray, ext: np.ndar
             k += 1
         run = [(start + q) % n for q in range(i - 1, k + 1)]   # include full-width ends
         i = k
-        if len(run) < 4:
+        if len(run) < 4 or (_OPEN[0] and np.any(np.diff(run) != 1)):
             continue
         poly3 = outer[run]
         poly = poly3[:, [0, 2]]
@@ -377,7 +390,7 @@ def wall_feet(P: np.ndarray, outer: np.ndarray) -> np.ndarray:
     alone would make "lower". The edge's own height where there is none."""
     n = len(P)
     cxz, cy = P[:, [0, 2]], P[:, 1]
-    t = np.roll(cxz, -1, 0) - np.roll(cxz, 1, 0)
+    t = _roll(cxz, -1, 0) - _roll(cxz, 1, 0)
     t = t / np.linalg.norm(t, axis=1, keepdims=True)
     idx = np.arange(n)
     low = np.empty(len(outer))
@@ -427,8 +440,8 @@ def racing_line(P: np.ndarray, step: float, hw: np.ndarray) -> np.ndarray:
     """Cheap racing-line estimate (lateral offset, + right): inside at apexes, outside on
     entry/exit, from band-passed signed curvature. Only used for the rubbered-in look."""
     n = len(P)
-    t = _norm(np.roll(P, -1, 0) - np.roll(P, 1, 0))
-    k_right = -np.cross(t, np.roll(t, -1, 0))[:, 1] / step
+    t = _norm(_roll(P, -1, 0) - _roll(P, 1, 0))
+    k_right = -np.cross(t, _roll(t, -1, 0))[:, 1] / step
     sig1 = 12.0 / step
     sig2 = 45.0 / step
     band = _cyclic_smooth(k_right, sig1) - 0.85 * _cyclic_smooth(k_right, sig2)
@@ -443,13 +456,14 @@ def build(track_path: Path = TRACK_DIR / "track.json", out_dir: Path = TRACK_DIR
     track_path, out_dir = Path(track_path), Path(out_dir)
     track_id = track_id or track_path.parent.name
     d = json.loads(track_path.read_text(encoding="utf-8"))
+    _OPEN[0] = d.get("closed", True) is False
     P = np.array([p["p"] for p in d["points"]], dtype=float)
     n = len(P)
     step = float(d["step"])
     length = float(d["length"])
     s = np.arange(n) * step
 
-    T = _norm(np.roll(P, -1, 0) - np.roll(P, 1, 0))
+    T = _norm(_roll(P, -1, 0) - _roll(P, 1, 0))
     Rh = _norm(np.cross(T, UP))
     U0 = _norm(np.cross(Rh, T))
     curvature = np.array([p.get("curvature", 0.0) for p in d["points"]], dtype=float)
@@ -524,7 +538,7 @@ def build(track_path: Path = TRACK_DIR / "track.json", out_dir: Path = TRACK_DIR
     def grid_normals(v: np.ndarray) -> np.ndarray:
         """Area-weighted vertex normals of a closed-loop (cyclic in axis 0) grid."""
         a = v
-        b = np.roll(v, -1, 0)
+        b = _roll(v, -1, 0)
         e_lat = a[:, 1:] - a[:, :-1]
         e_fwd = b[:, :-1] - a[:, :-1]
         fn1 = np.cross(e_lat, e_fwd)                          # tri (A,B,C)
@@ -533,7 +547,7 @@ def build(track_path: Path = TRACK_DIR / "track.json", out_dir: Path = TRACK_DIR
         tmp = np.zeros_like(v)
         tmp[:, :-1] += quad
         tmp[:, 1:] += quad
-        acc = tmp + np.roll(tmp, 1, 0)          # quads before and after each cross-section
+        acc = tmp + _roll(tmp, 1, 0)          # quads before and after each cross-section
         # Zero-extent verge rows collapse to one point: fall back to straight up.
         acc[np.linalg.norm(acc, axis=-1) < 1e-9] = UP
         nrm = _norm(acc)
@@ -570,7 +584,8 @@ def build(track_path: Path = TRACK_DIR / "track.json", out_dir: Path = TRACK_DIR
         infills += corner_infills(P, s, outer, ext, hw, rl, side)
 
     nchunks = int(np.ceil(n / CHUNK_POINTS))
-    bounds = np.linspace(0, n, nchunks + 1).round().astype(int)
+    # An open road has no strip from its last cross-section back to the first.
+    bounds = np.linspace(0, n - 1 if _OPEN[0] else n, nchunks + 1).round().astype(int)
     chunks = []
     tri_total = 0
     for c in range(nchunks):
@@ -630,6 +645,7 @@ def build(track_path: Path = TRACK_DIR / "track.json", out_dir: Path = TRACK_DIR
         "step": step,
         "verge_width": VERGE_WIDTH,
         "verge_drop": VERGE_DROP,
+        **({"closed": False} if _OPEN[0] else {}),
         "chunks": [[int(bounds[c]), int(bounds[c + 1])] for c in range(nchunks)],
         "width": np.round(width, 4).tolist(),
         "bank": np.round(bank, 6).tolist(),

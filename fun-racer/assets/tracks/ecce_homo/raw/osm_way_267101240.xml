@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2302079 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="29130226" visible="true" version="2" changeset="131188" timestamp="2008-06-11T21:08:16Z" user="walley" uid="5013" lat="49.7502743" lon="17.3062919">
+  <tag k="created_by" v="JOSM"/>
+ </node>
+ <node id="29130227" visible="true" version="2" changeset="131188" timestamp="2008-06-11T21:08:17Z" user="walley" uid="5013" lat="49.7512176" lon="17.3070150">
+  <tag k="created_by" v="JOSM"/>
+ </node>
+ <node id="29130228" visible="true" version="2" changeset="131188" timestamp="2008-06-11T21:08:18Z" user="walley" uid="5013" lat="49.7515561" lon="17.3073578">
+  <tag k="created_by" v="JOSM"/>
+ </node>
+ <node id="29130229" visible="true" version="2" changeset="131188" timestamp="2008-06-11T21:08:19Z" user="walley" uid="5013" lat="49.7517780" lon="17.3076309">
+  <tag k="created_by" v="JOSM"/>
+ </node>
+ <node id="29130230" visible="true" version="3" changeset="21180872" timestamp="2014-03-18T20:00:00Z" user="pege" uid="204219" lat="49.7520255" lon="17.3082441"/>
+ <node id="8149769673" visible="true" version="2" changeset="94597780" timestamp="2020-11-22T20:29:58Z" user="phlustik" uid="842813" lat="49.7510875" lon="17.3069128"/>
+ <node id="14210305232" visible="true" version="1" changeset="189467634" timestamp="2026-09-23T20:06:36Z" user="Daniel Kastner" uid="24404497" lat="49.7518777" lon="17.3078429"/>
+ <node id="14210305233" visible="true" version="1" changeset="189467634" timestamp="2026-09-23T20:06:36Z" user="Daniel Kastner" uid="24404497" lat="49.7518170" lon="17.3077139"/>
+ <node id="14210305236" visible="true" version="1" changeset="189467634" timestamp="2026-09-23T20:06:36Z" user="Daniel Kastner" uid="24404497" lat="49.7516426" lon="17.3074643"/>
+ <way id="267101240" visible="true" version="6" changeset="189467634" timestamp="2026-09-23T20:06:36Z" user="Daniel Kastner" uid="24404497">
+  <nd ref="29130230"/>
+  <nd ref="14210305232"/>
+  <nd ref="14210305233"/>
+  <nd ref="29130229"/>
+  <nd ref="14210305236"/>
+  <nd ref="29130228"/>
+  <nd ref="29130227"/>
+  <nd ref="8149769673"/>
+  <nd ref="29130226"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="name" v="Dolní Žleb"/>
+  <tag k="ref" v="44429"/>
+  <tag k="source:ref" v="rsd_cr"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

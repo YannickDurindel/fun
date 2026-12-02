@@ -1,0 +1,27 @@
+# Minimal build (shape and elevation only) for event fe_tokyo, from a traced outline.
+
+id = "tokyo"
+series = "circuit"
+name = "Tokyo Bay"
+grand_prix = "Double-header · Tokyo"
+country = "Japan"
+country_code = "JP"
+city = "Tokyo"
+length_m = 2575
+turns = 18
+
+[osm]
+trace = "traces/tokyo.json"
+length_tolerance = 0.1
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 250.0
+
+[layout]
+finish = [35.6339349, 139.8031101]
+plan_sigma_m = 3.0
+
+[road]
+base_width = 9.0
+grid_width = 9.0

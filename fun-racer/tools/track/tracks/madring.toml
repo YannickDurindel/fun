@@ -1,0 +1,26 @@
+# Minimal build (shape and elevation only) for event jnr_madrid, from a traced outline.
+
+id = "madring"
+series = "circuit"
+name = "Madrid"
+grand_prix = "Feature race · Madrid"
+country = "Spain"
+country_code = "ES"
+city = "Madrid"
+length_m = 5474
+turns = 22
+
+[osm]
+trace = "traces/madring.json"
+length_tolerance = 0.07
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+finish = [40.465178, -3.616887]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 11.0
+grid_width = 11.0

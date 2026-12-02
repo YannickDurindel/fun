@@ -612,7 +612,7 @@ func _build_edge_lines() -> void:
 	var n := _data.points.size()
 	for side: float in [-1.0, 1.0]:
 		var prev: Array = []
-		for i in n + 1:
+		for i in (n + 1 if _data.closed else n):
 			var s := (i % n) * _data.step
 			var on := true
 			for k in kerbs:
@@ -736,6 +736,8 @@ func _build_barriers() -> void:
 				acc += snaps[(i + k + m) % m]
 			pts[i].y += acc / 5.0
 		for i in m:
+			if not _data.closed and i == m - 1:
+				continue   # a route: no barrier from its end back to its start
 			var j := (i + 1) % m
 			if _pair_skip(i * stride, (j * stride) % n, side):
 				continue   # the other carriageway of a pair builds the wall between the two

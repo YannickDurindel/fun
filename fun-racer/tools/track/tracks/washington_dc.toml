@@ -1,0 +1,26 @@
+# Minimal build (shape and elevation only) for event aow_washington, from a traced outline.
+
+id = "washington_dc"
+series = "circuit"
+name = "Washington streets"
+grand_prix = "Street race · Washington"
+country = "United States"
+country_code = "US"
+city = "Washington"
+length_m = 2672
+turns = 7
+
+[osm]
+trace = "traces/washington_dc.json"
+length_tolerance = 0.07
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+finish = [38.8895, -77.01521]
+plan_sigma_m = 8.0
+
+[road]
+base_width = 9.0
+grid_width = 9.0

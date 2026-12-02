@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2311829 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="339860310" visible="true" version="1" changeset="26756" timestamp="2009-02-01T21:20:18Z" user="walley" uid="5013" lat="49.7351901" lon="17.3025973"/>
+ <node id="339860311" visible="true" version="1" changeset="26756" timestamp="2009-02-01T21:20:18Z" user="walley" uid="5013" lat="49.7352723" lon="17.3025000"/>
+ <node id="339860312" visible="true" version="1" changeset="26756" timestamp="2009-02-01T21:20:18Z" user="walley" uid="5013" lat="49.7353836" lon="17.3024663"/>
+ <node id="339860314" visible="true" version="2" changeset="21180872" timestamp="2014-03-18T20:00:00Z" user="pege" uid="204219" lat="49.7357928" lon="17.3023548"/>
+ <way id="233756757" visible="true" version="3" changeset="167916244" timestamp="2025-06-21T14:35:06Z" user="LiMr" uid="21763219">
+  <nd ref="339860310"/>
+  <nd ref="339860311"/>
+  <nd ref="339860312"/>
+  <nd ref="339860314"/>
+  <tag k="highway" v="residential"/>
+  <tag k="lane_markings" v="no"/>
+  <tag k="name" v="Ořechová"/>
+  <tag k="source:highway" v="uhul:ortofoto"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

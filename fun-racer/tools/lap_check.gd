@@ -64,7 +64,11 @@ func _run() -> void:
 	var length: float = data.get(&"length")
 	var limit := 60.0 + length / 25.0 * 2.2   # generous: two laps at ~25 m/s average
 	var stuck := 0.0
-	while t < limit and laps.size() < 2:
+	# A point-to-point route is one run, timed by the race itself.
+	var closed: bool = data.get(&"closed")
+	var want := 2 if closed else 1
+	var race := track.get_node_or_null("Race")
+	while t < limit and laps.size() < want:
 		await physics_frame
 		t += TICK
 		var pos := car.global_position
@@ -94,13 +98,14 @@ func _run() -> void:
 			break
 		if int(t / TICK) % 4800 == 0:
 			print("  .. t=%.0fs s=%.0f progress=%.0f speed=%.0fkm/h laps=%d" % [t, s, progress, speed * 3.6, int(pilot.get(&"laps_completed"))])
-		if int(pilot.get(&"laps_completed")) > laps.size():
-			laps.append(float(pilot.get(&"lap_time")))
-	var ok := laps.size() == 2 and worst_edge > 0.0 and impacts == 0
+		var timer: Object = pilot if closed else race
+		if int(timer.get(&"laps_completed")) > laps.size():
+			laps.append(float(pilot.get(&"lap_time")) if closed else float(race.get(&"last_lap")))
+	var ok := laps.size() == want and worst_edge > 0.0 and impacts == 0
 	print("LAPCHECK %s [%s] %s laps=%s top=%.0fkm/h min_edge=%.2fm@s=%.0f impacts=%d%s progress=%.0fm/%.0fm sim=%.0fs" % [
 		id, str(car.get(&"handling")), "OK" if ok else "FAIL", str(laps.map(func(x: float) -> String: return "%d:%06.3f" % [int(x) / 60, fmod(x, 60.0)])),
 		top * 3.6, worst_edge, worst_s, impacts, (" at s=" + str(impact_s.slice(0, 5))) if impacts > 0 else "",
-		progress, length * 2.0, t])
+		progress, length * 2.0 if closed else float(data.get(&"finish_s")), t])
 	if laps.size() > 0 and "--lap-report" in OS.get_cmdline_user_args():
 		print(pilot.call(&"report"))
 	quit(0 if ok else 1)

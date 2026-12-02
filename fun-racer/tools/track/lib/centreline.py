@@ -20,6 +20,7 @@ import json
 import math
 import os
 
+from pathlib import Path
 from . import geom, info as info_mod, layout, net, osm, turns as turns_mod
 from .net import BuildError
 
@@ -362,11 +363,31 @@ def width_tag_warnings(width_tags, built, step):
     return out
 
 
+def _trace(recipe):
+    """(OsmData, Loop, source) of a recipe with [osm] trace: a closed outline in a JSON file
+    (``latlon`` in driving order, ``source``), for circuits that OpenStreetMap does not map."""
+    path = Path(__file__).resolve().parents[1] / "tracks" / recipe.osm_trace
+    d = json.loads(path.read_text(encoding="utf-8"))
+    data = osm.OsmData()
+    ids = [str(i) for i in range(1, len(d["latlon"]) + 1)]
+    data.nodes = {i: tuple(p) for i, p in zip(ids, d["latlon"])}
+    pts = list(data.nodes.values())
+    kx = 111320.0 * math.cos(math.radians(pts[0][0]))
+    raw = sum(math.hypot((a[0] - b[0]) * 111320.0, (a[1] - b[1]) * kx)
+              for a, b in zip(pts, pts[1:] + pts[:1]))
+    loop = osm.Loop(ids, [""] * len(ids), [], raw, True, [])
+    return data, loop, d["source"]
+
+
 def build(recipe, fetcher, log=print):
     """Returns (track dict for track.json, build info dict)."""
     warnings = []
-    data = osm.fetch(recipe, fetcher)
-    loop = osm.find_loop(data, recipe, log)
+    traced = _trace(recipe) if recipe.osm_trace else None
+    data = traced[0] if traced else osm.fetch(recipe, fetcher)
+    if recipe.osm_open:
+        from . import route
+        return route.build(recipe, data, fetcher, log)
+    loop = traced[1] if traced else osm.find_loop(data, recipe, log)
     warnings += loop.warnings
     if recipe.osm_round:
         osm.round_corners(data, loop, recipe.osm_round, log)
@@ -555,7 +576,8 @@ def build(recipe, fetcher, log=print):
         "turns": turn_list,
         "elevation_range": round(max(y) - min(y), 2),
         "points": pts_out,
-        "attribution": f"Centreline (c) OpenStreetMap contributors (ODbL 1.0), {src}. "
+        "attribution": (f"Centreline: {traced[2]}. " if traced else
+                        f"Centreline (c) OpenStreetMap contributors (ODbL 1.0), {src}. ")
                        + net.attribution(dataset),
     }
     if crossings:

@@ -147,7 +147,8 @@ func _exit_tree() -> void:
 func _ready() -> void:
 	var n := clampi(bot_count if bot_count >= 0 else Game.config.bots, 0, MAX_BOTS)
 	track = get_tree().get_first_node_in_group(&"track") as Track
-	if n == 0 or track == null or track.data == null:
+	# A point-to-point route is one car against the clock: no bots there.
+	if n == 0 or track == null or track.data == null or not track.data.closed:
 		set_process(false)
 		set_physics_process(false)
 		return

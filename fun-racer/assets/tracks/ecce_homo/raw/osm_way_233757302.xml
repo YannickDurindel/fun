@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2294935 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2420955444" visible="true" version="2" changeset="189353921" timestamp="2026-09-21T15:10:51Z" user="Daniel Kastner" uid="24404497" lat="49.7368136" lon="17.3046129"/>
+ <node id="2420955445" visible="true" version="2" changeset="69021237" timestamp="2019-04-08T20:03:59Z" user="Minimalis" uid="665336" lat="49.7371007" lon="17.3048931"/>
+ <node id="14203775690" visible="true" version="1" changeset="189353921" timestamp="2026-09-21T15:10:51Z" user="Daniel Kastner" uid="24404497" lat="49.7366115" lon="17.3050506"/>
+ <node id="14203775691" visible="true" version="1" changeset="189353921" timestamp="2026-09-21T15:10:51Z" user="Daniel Kastner" uid="24404497" lat="49.7365120" lon="17.3051774"/>
+ <way id="233757302" visible="true" version="2" changeset="189353921" timestamp="2026-09-21T15:10:51Z" user="Daniel Kastner" uid="24404497">
+  <nd ref="2420955445"/>
+  <nd ref="2420955444"/>
+  <nd ref="14203775690"/>
+  <nd ref="14203775691"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Sojkova"/>
+ </way>
+</osm>

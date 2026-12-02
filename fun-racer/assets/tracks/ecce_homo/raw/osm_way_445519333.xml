@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2281100 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="269762400" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:33Z" user="walley" uid="5013" lat="49.7677192" lon="17.3180686"/>
+ <node id="269762401" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:33Z" user="walley" uid="5013" lat="49.7678936" lon="17.3181568"/>
+ <node id="269762408" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:33Z" user="walley" uid="5013" lat="49.7680288" lon="17.3182946"/>
+ <node id="269762409" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:33Z" user="walley" uid="5013" lat="49.7681890" lon="17.3185205"/>
+ <node id="269762410" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:33Z" user="walley" uid="5013" lat="49.7683776" lon="17.3187244"/>
+ <node id="269762411" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:34Z" user="walley" uid="5013" lat="49.7686125" lon="17.3188567"/>
+ <node id="269762412" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:34Z" user="walley" uid="5013" lat="49.7689756" lon="17.3190551"/>
+ <node id="269762413" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:34Z" user="walley" uid="5013" lat="49.7692283" lon="17.3191598"/>
+ <node id="269762414" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:35Z" user="walley" uid="5013" lat="49.7694846" lon="17.3192094"/>
+ <node id="269762415" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:35Z" user="walley" uid="5013" lat="49.7697230" lon="17.3191708"/>
+ <node id="269762416" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:36Z" user="walley" uid="5013" lat="49.7699473" lon="17.3191102"/>
+ <node id="269762417" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:36Z" user="walley" uid="5013" lat="49.7701964" lon="17.3189779"/>
+ <node id="269762418" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:36Z" user="walley" uid="5013" lat="49.7703285" lon="17.3188938"/>
+ <node id="269762419" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:36Z" user="walley" uid="5013" lat="49.7705572" lon="17.3187898"/>
+ <node id="269762420" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:37Z" user="walley" uid="5013" lat="49.7706894" lon="17.3187541"/>
+ <node id="269762421" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:37Z" user="walley" uid="5013" lat="49.7708007" lon="17.3187476"/>
+ <node id="269762422" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:40Z" user="walley" uid="5013" lat="49.7710336" lon="17.3187996"/>
+ <node id="269762423" visible="true" version="2" changeset="20299686" timestamp="2014-01-31T13:29:24Z" user="caybro" uid="417676" lat="49.7711813" lon="17.3188489"/>
+ <node id="2150902956" visible="true" version="2" changeset="20299686" timestamp="2014-01-31T13:29:24Z" user="caybro" uid="417676" lat="49.7712740" lon="17.3188534"/>
+ <way id="445519333" visible="true" version="2" changeset="87260129" timestamp="2020-06-28T20:07:33Z" user="szulik" uid="233529">
+  <nd ref="2150902956"/>
+  <nd ref="269762423"/>
+  <nd ref="269762422"/>
+  <nd ref="269762421"/>
+  <nd ref="269762420"/>
+  <nd ref="269762419"/>
+  <nd ref="269762418"/>
+  <nd ref="269762417"/>
+  <nd ref="269762416"/>
+  <nd ref="269762415"/>
+  <nd ref="269762414"/>
+  <nd ref="269762413"/>
+  <nd ref="269762412"/>
+  <nd ref="269762411"/>
+  <nd ref="269762410"/>
+  <nd ref="269762409"/>
+  <nd ref="269762408"/>
+  <nd ref="269762401"/>
+  <nd ref="269762400"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="ref" v="44429"/>
+  <tag k="source:ref" v="rsd_cr"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

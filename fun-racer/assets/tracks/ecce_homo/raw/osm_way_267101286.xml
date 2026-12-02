@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2302251 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="269762316" visible="true" version="2" changeset="21180872" timestamp="2014-03-18T20:00:00Z" user="pege" uid="204219" lat="49.7581562" lon="17.3150232"/>
+ <node id="269762318" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:23Z" user="walley" uid="5013" lat="49.7586597" lon="17.3150763"/>
+ <node id="8149585359" visible="true" version="1" changeset="94558219" timestamp="2020-11-21T19:16:57Z" user="phlustik" uid="842813" lat="49.7582279" lon="17.3150308"/>
+ <way id="267101286" visible="true" version="3" changeset="125738957" timestamp="2022-09-03T13:47:47Z" user="CRCulver" uid="340741">
+  <nd ref="269762318"/>
+  <nd ref="8149585359"/>
+  <nd ref="269762316"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="ref" v="44429"/>
+  <tag k="source:ref" v="rsd_cr"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

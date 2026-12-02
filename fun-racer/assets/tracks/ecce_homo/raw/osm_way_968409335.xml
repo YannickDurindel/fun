@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2286038 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="269762235" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:17Z" user="walley" uid="5013" lat="49.7529127" lon="17.3099290"/>
+ <node id="269762246" visible="true" version="2" changeset="108806365" timestamp="2021-07-29T08:29:13Z" user="LeoBardonaro" uid="573826" lat="49.7532030" lon="17.3102642"/>
+ <node id="269762249" visible="true" version="2" changeset="108806365" timestamp="2021-07-29T08:29:13Z" user="LeoBardonaro" uid="573826" lat="49.7534468" lon="17.3107837"/>
+ <node id="8959340209" visible="true" version="1" changeset="108806365" timestamp="2021-07-29T08:29:13Z" user="LeoBardonaro" uid="573826" lat="49.7535463" lon="17.3109822"/>
+ <node id="8959340210" visible="true" version="1" changeset="108806365" timestamp="2021-07-29T08:29:13Z" user="LeoBardonaro" uid="573826" lat="49.7530736" lon="17.3101238"/>
+ <node id="8959340211" visible="true" version="1" changeset="108806365" timestamp="2021-07-29T08:29:13Z" user="LeoBardonaro" uid="573826" lat="49.7532969" lon="17.3104295"/>
+ <way id="968409335" visible="true" version="2" changeset="125738957" timestamp="2022-09-03T13:47:47Z" user="CRCulver" uid="340741">
+  <nd ref="8959340209"/>
+  <nd ref="269762249"/>
+  <nd ref="8959340211"/>
+  <nd ref="269762246"/>
+  <nd ref="8959340210"/>
+  <nd ref="269762235"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="name" v="Dolní Žleb"/>
+  <tag k="ref" v="44429"/>
+  <tag k="source" v="cuzk:ruian"/>
+  <tag k="source:ref" v="rsd_cr"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

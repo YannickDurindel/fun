@@ -1,0 +1,15 @@
+{
+  "id": "rechberg",
+  "name": "Rechberg",
+  "grand_prix": "Hill climb · Rechberg",
+  "country": "Austria",
+  "country_code": "AT",
+  "city": "Frohnleiten",
+  "length_m": 4926,
+  "turns": 33,
+  "scene": "res://scenes/tracks/rechberg.tscn",
+  "track_json": "res://assets/tracks/rechberg/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

@@ -1,0 +1,26 @@
+# Minimal build (shape and elevation only) for event rx_holjes, from a traced outline.
+
+id = "holjes"
+series = "circuit"
+name = "Höljes"
+grand_prix = "Rallycross · Höljes"
+country = "Sweden"
+country_code = "SE"
+city = "Höljes"
+length_m = 1210
+turns = 10
+
+[osm]
+trace = "traces/holjes.json"
+length_tolerance = 0.1
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+finish = [60.9156355, 12.5576799]
+plan_sigma_m = 3.0
+
+[road]
+base_width = 9.0
+grid_width = 9.0

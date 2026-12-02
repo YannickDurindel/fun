@@ -179,13 +179,14 @@
   },
   {
    "id": "stk_san_diego",
+   "track": "coronado",
    "name": "Coronado, San Diego",
    "grand_prix": "Street race · San Diego",
    "country": "United States",
    "country_code": "US",
    "city": "Coronado",
-   "length_m": 0,
-   "turns": 0
+   "length_m": 5472,
+   "turns": 16
   },
   {
    "id": "stk_sonoma",

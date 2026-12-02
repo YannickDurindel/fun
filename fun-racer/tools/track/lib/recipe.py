@@ -55,7 +55,7 @@ SECTION_KEYS = {
     "surroundings": {"margin_m", "far_margin_m", "default_levels", "level_height_m", "tree_density",
                      "tree_species", "building", "exclude", "add", "roof"},
     "osm": {"relation", "ways", "bbox", "exclude_ways", "extra_ways", "avoid_nodes", "avoid_names",
-            "ignore_oneway", "length_tolerance", "round"},
+            "ignore_oneway", "length_tolerance", "round", "open", "from", "to", "trace"},
     "layout": {"direction", "finish", "start", "start_offset_m", "sectors", "spline", "plan_sigma_m", "shift"},
     "elevation": {"dataset", "smooth_sigma_m", "override", "key", "key_join_m", "smooth"},
     "road": {"base_width", "grid_width", "crossfall", "camber_gain", "bank_keys", "width_keys",
@@ -99,6 +99,10 @@ class Recipe:
     avoid_nodes: list = field(default_factory=list)  # nodes the lap must not pass through
     avoid_names: list = field(default_factory=list)
     ignore_oneway: bool = False
+    osm_trace: str = ""         # a hand-made outline (JSON file next to the recipes)
+    osm_open: bool = False      # a point-to-point route (lib/route.py), not a lap
+    osm_from: int | None = None # its two ends: OSM node ids on the ways
+    osm_to: int | None = None
     length_tolerance: float = 0.03
     osm_round: list = field(default_factory=list)   # [[osm.round]]: {node, reach_m, to_node, note}
     # [layout]
@@ -229,6 +233,7 @@ def from_dict(track_id, data, overrides=None, calendar_path=CALENDAR, source="")
         avoid_nodes=list(osm.get("avoid_nodes", [])),
         avoid_names=list(osm.get("avoid_names", [])),
         ignore_oneway=bool(osm.get("ignore_oneway", False)),
+        osm_trace=str(osm.get("trace", "")), osm_open=bool(osm.get("open", False)), osm_from=osm.get("from"), osm_to=osm.get("to"),
         length_tolerance=float(osm.get("length_tolerance", 0.03)),
         osm_round=osm.get("round", []),
         direction=lay.get("direction"), finish=_latlon("layout.finish", lay.get("finish")),
@@ -378,9 +383,11 @@ def validate(r):
     validate_surroundings(r)
     if r.turns is not None and (not isinstance(r.turns, int) or r.turns < 1):
         raise BuildError("recipe: turns must be a positive integer")
-    if sum(bool(x) for x in (r.osm_relation, r.osm_ways, r.osm_bbox)) == 0:
+    if sum(bool(x) for x in (r.osm_relation, r.osm_ways, r.osm_bbox, r.osm_trace)) == 0:
         raise BuildError(f"no OSM source for '{r.id}': give --osm-relation N, or [osm] relation / "
                          "ways / bbox in the recipe (see tools/track/README.md)")
+    if r.osm_open and not (r.osm_ways and isinstance(r.osm_from, int) and isinstance(r.osm_to, int)):
+        raise BuildError("recipe: osm.open needs osm.ways and the node ids osm.from and osm.to")
     if r.osm_bbox is not None:
         b = r.osm_bbox
         if (not isinstance(b, list) or len(b) != 4 or not all(isinstance(x, (int, float)) for x in b)

@@ -1,0 +1,15 @@
+{
+  "id": "arlington",
+  "name": "Arlington streets",
+  "grand_prix": "Street race · Arlington",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Arlington",
+  "length_m": 4394,
+  "turns": 14,
+  "scene": "res://scenes/tracks/arlington.tscn",
+  "track_json": "res://assets/tracks/arlington/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

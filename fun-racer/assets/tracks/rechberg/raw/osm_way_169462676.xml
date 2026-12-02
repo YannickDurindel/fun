@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2302117 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="34816865" visible="true" version="9" changeset="126226083" timestamp="2022-09-15T13:57:18Z" user="bamheli" uid="12676989" lat="47.2701055" lon="15.4601019">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="Tulwitz Ort"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="328215319" visible="true" version="8" changeset="51040620" timestamp="2017-08-11T17:36:16Z" user="IceAgeMike" uid="3059817" lat="47.2702703" lon="15.4594669"/>
+ <node id="1240599439" visible="true" version="2" changeset="51040620" timestamp="2017-08-11T17:36:17Z" user="IceAgeMike" uid="3059817" lat="47.2699410" lon="15.4607330"/>
+ <node id="1705656882" visible="true" version="1" changeset="11213162" timestamp="2012-04-07T12:12:23Z" user="a_uller" uid="9605" lat="47.2700107" lon="15.4604737"/>
+ <node id="4031707411" visible="true" version="2" changeset="51040620" timestamp="2017-08-11T17:36:18Z" user="IceAgeMike" uid="3059817" lat="47.2701461" lon="15.4599313">
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="4031707413" visible="true" version="1" changeset="37506098" timestamp="2016-02-28T19:15:42Z" user="gebux" uid="1870749" lat="47.2701743" lon="15.4598267"/>
+ <node id="5029196967" visible="true" version="2" changeset="61234900" timestamp="2018-07-31T16:05:59Z" user="IceAgeMike" uid="3059817" lat="47.2700475" lon="15.4603268"/>
+ <node id="5799283215" visible="true" version="1" changeset="61234900" timestamp="2018-07-31T16:05:55Z" user="IceAgeMike" uid="3059817" lat="47.2700766" lon="15.4602156"/>
+ <way id="169462676" visible="true" version="10" changeset="153731725" timestamp="2024-07-09T07:20:56Z" user="FabioCordenons" uid="21733024">
+  <nd ref="1240599439"/>
+  <nd ref="1705656882"/>
+  <nd ref="5029196967"/>
+  <nd ref="5799283215"/>
+  <nd ref="34816865"/>
+  <nd ref="4031707411"/>
+  <nd ref="4031707413"/>
+  <nd ref="328215319"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="maxweight" v="7.5"/>
+  <tag k="maxweight:conditional" v="none @ destination"/>
+  <tag k="name" v="Rechbergstraße"/>
+  <tag k="ref" v="B64"/>
+  <tag k="sidewalk" v="both"/>
+  <tag k="sidewalk:both:surface" v="asphalt"/>
+  <tag k="source:maxspeed" v="AT:urban"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

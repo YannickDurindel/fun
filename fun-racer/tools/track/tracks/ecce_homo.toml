@@ -1,0 +1,28 @@
+# Point-to-point hill climb for event hc_sternberk (lib/route.py). The roads and both ends were
+# found as the shortest road path between estimated places: unverified.
+
+id = "ecce_homo"
+series = "circuit"
+name = "Ecce Homo, Šternberk"
+grand_prix = "Hill climb · Šternberk"
+country = "Czechia"
+country_code = "CZ"
+city = "Šternberk"
+length_m = 7830
+
+[osm]
+open = true
+ways = [233757302, 233756382, 267101244, 30730494, 233756753, 233756757, 267101272, 419672744, 267101278, 267101263, 267101246, 1562285276, 304124316, 259093331, 267101239, 267101241, 1562285277, 267101240, 205120568, 968409335, 968409336, 681227067, 1091618727, 1091618728, 259093329, 267101286, 205120570, 445519333, 205203357, 4604110]
+from = 2420955445
+to = 269762758
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 7.0
+
+[road]
+base_width = 8.0
+grid_width = 8.0

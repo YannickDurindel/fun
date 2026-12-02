@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308715 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="29130225" visible="true" version="2" changeset="131188" timestamp="2008-06-11T21:08:17Z" user="walley" uid="5013" lat="49.7497140" lon="17.3056896">
+  <tag k="created_by" v="JOSM"/>
+ </node>
+ <node id="269762223" visible="true" version="3" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7476577" lon="17.3051055"/>
+ <node id="269762226" visible="true" version="2" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7480431" lon="17.3051542"/>
+ <node id="269762228" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:16Z" user="walley" uid="5013" lat="49.7486721" lon="17.3051779"/>
+ <node id="269762230" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:16Z" user="walley" uid="5013" lat="49.7490644" lon="17.3052541"/>
+ <node id="269762232" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:17Z" user="walley" uid="5013" lat="49.7493270" lon="17.3053552"/>
+ <node id="8972846322" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7478414" lon="17.3051254"/>
+ <node id="14210305229" visible="true" version="1" changeset="189467634" timestamp="2026-09-23T20:06:36Z" user="Daniel Kastner" uid="24404497" lat="49.7498482" lon="17.3058339"/>
+ <node id="14210305230" visible="true" version="1" changeset="189467634" timestamp="2026-09-23T20:06:36Z" user="Daniel Kastner" uid="24404497" lat="49.7479977" lon="17.3051477">
+  <tag k="highway" v="crossing"/>
+ </node>
+ <way id="267101241" visible="true" version="6" changeset="189561746" timestamp="2026-09-25T20:21:34Z" user="Daniel Kastner" uid="24404497">
+  <nd ref="14210305229"/>
+  <nd ref="29130225"/>
+  <nd ref="269762232"/>
+  <nd ref="269762230"/>
+  <nd ref="269762228"/>
+  <nd ref="269762226"/>
+  <nd ref="14210305230"/>
+  <nd ref="8972846322"/>
+  <nd ref="269762223"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="Dolní Žleb"/>
+  <tag k="ref" v="44429"/>
+  <tag k="source:ref" v="rsd_cr"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

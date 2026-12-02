@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2305081 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="269762745" visible="true" version="3" changeset="39819357" timestamp="2016-06-05T15:40:44Z" user="phlustik" uid="842813" lat="49.7788411" lon="17.3320237"/>
+ <node id="269762747" visible="true" version="2" changeset="39819357" timestamp="2016-06-05T15:40:44Z" user="phlustik" uid="842813" lat="49.7789415" lon="17.3320291"/>
+ <node id="269762753" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:07:44Z" user="walley" uid="5013" lat="49.7790178" lon="17.3320523"/>
+ <node id="269762754" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:07:44Z" user="walley" uid="5013" lat="49.7791178" lon="17.3321211"/>
+ <node id="269762755" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:07:44Z" user="walley" uid="5013" lat="49.7795199" lon="17.3326131"/>
+ <node id="269762757" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:07:44Z" user="walley" uid="5013" lat="49.7798848" lon="17.3330380"/>
+ <node id="269762758" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:07:45Z" user="walley" uid="5013" lat="49.7802546" lon="17.3332520"/>
+ <node id="269762759" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:07:45Z" user="walley" uid="5013" lat="49.7808115" lon="17.3335227"/>
+ <node id="269762760" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:07:45Z" user="walley" uid="5013" lat="49.7809619" lon="17.3336045"/>
+ <node id="269762761" visible="true" version="2" changeset="172819140" timestamp="2025-10-04T07:38:39Z" user="phlustik" uid="842813" lat="49.7811741" lon="17.3337638"/>
+ <node id="269762762" visible="true" version="2" changeset="172819140" timestamp="2025-10-04T07:38:39Z" user="phlustik" uid="842813" lat="49.7813692" lon="17.3339994"/>
+ <node id="269762763" visible="true" version="2" changeset="172819140" timestamp="2025-10-04T07:38:39Z" user="phlustik" uid="842813" lat="49.7814733" lon="17.3341659"/>
+ <node id="269762764" visible="true" version="2" changeset="172819140" timestamp="2025-10-04T07:38:39Z" user="phlustik" uid="842813" lat="49.7815566" lon="17.3343403"/>
+ <node id="269762765" visible="true" version="2" changeset="172819140" timestamp="2025-10-04T07:38:39Z" user="phlustik" uid="842813" lat="49.7816452" lon="17.3345554"/>
+ <node id="269762766" visible="true" version="3" changeset="172819140" timestamp="2025-10-04T07:38:39Z" user="phlustik" uid="842813" lat="49.7817380" lon="17.3347789"/>
+ <way id="4604110" visible="true" version="6" changeset="15005935" timestamp="2013-02-12T12:42:35Z" user="pege" uid="204219">
+  <nd ref="269762766"/>
+  <nd ref="269762765"/>
+  <nd ref="269762764"/>
+  <nd ref="269762763"/>
+  <nd ref="269762762"/>
+  <nd ref="269762761"/>
+  <nd ref="269762760"/>
+  <nd ref="269762759"/>
+  <nd ref="269762758"/>
+  <nd ref="269762757"/>
+  <nd ref="269762755"/>
+  <nd ref="269762754"/>
+  <nd ref="269762753"/>
+  <nd ref="269762747"/>
+  <nd ref="269762745"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="ref" v="44429"/>
+  <tag k="source:ref" v="rsd_cr"/>
+ </way>
+</osm>

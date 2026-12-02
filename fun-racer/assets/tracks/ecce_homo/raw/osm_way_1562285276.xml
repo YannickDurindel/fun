@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2302251 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="269762168" visible="true" version="2" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7418260" lon="17.3015255"/>
+ <node id="8972846263" visible="true" version="2" changeset="125738957" timestamp="2022-09-03T13:47:47Z" user="CRCulver" uid="340741" lat="49.7417675" lon="17.3015722">
+  <tag k="direction" v="forward"/>
+  <tag k="highway" v="give_way"/>
+ </node>
+ <node id="8972846264" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7417204" lon="17.3015931"/>
+ <node id="8972846265" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7416680" lon="17.3015986"/>
+ <way id="1562285276" visible="true" version="1" changeset="189561746" timestamp="2026-09-25T20:21:34Z" user="Daniel Kastner" uid="24404497">
+  <nd ref="8972846265"/>
+  <nd ref="8972846264"/>
+  <nd ref="8972846263"/>
+  <nd ref="269762168"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Světlov"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

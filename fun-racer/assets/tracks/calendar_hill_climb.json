@@ -1,8 +1,9 @@
 {
- "note": "Hill climbs: one car at a time against the clock, uphill, current season in calendar order. Every event is coming soon: entries carry no \"track\", since a built circuit would make them playable with the wrong car.",
+ "note": "Hill climbs: one car at a time against the clock, uphill, current season in calendar order. \"track\": the built route the event is run on with the hill-climb car (a point-to-point track.json, \"closed\": false); events without one are coming soon.",
  "tracks": [
   {
    "id": "hc_rechberg",
+   "track": "rechberg",
    "name": "Rechberg",
    "grand_prix": "Hill climb · Rechberg",
    "country": "Austria",
@@ -23,6 +24,7 @@
   },
   {
    "id": "hc_sternberk",
+   "track": "ecce_homo",
    "name": "Ecce Homo, Šternberk",
    "grand_prix": "Hill climb · Šternberk",
    "country": "Czechia",
@@ -33,6 +35,7 @@
   },
   {
    "id": "hc_pikes_peak",
+   "track": "pikes_peak",
    "name": "Pikes Peak",
    "grand_prix": "Race to the summit · Pikes Peak",
    "country": "United States",
@@ -43,6 +46,7 @@
   },
   {
    "id": "hc_shelsley_walsh",
+   "track": "shelsley_walsh",
    "name": "Shelsley Walsh",
    "grand_prix": "Historic hill climb · Shelsley Walsh",
    "country": "United Kingdom",

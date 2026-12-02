@@ -137,16 +137,18 @@ func begin(p_car: Car, grid: Transform3D) -> void:
 
 func _build_checkpoints() -> void:
 	var bounds: Array[float] = []
+	var from := 0.0 if data.closed else data.start_s
+	var to := data.length if data.closed else data.finish_s
 	for b in data.sectors:
-		if b > 0.5 and b < data.length - 0.5:
+		if b > from + 0.5 and b < to - 0.5:
 			bounds.append(b)
 	bounds.sort()
 	sector_count = bounds.size() + 1
 	checkpoints.clear()
 	checkpoint_sector.clear()
-	var edges: Array[float] = [0.0]
+	var edges: Array[float] = [from]
 	edges.append_array(bounds)
-	edges.append(data.length)
+	edges.append(to)
 	for k in edges.size() - 1:
 		var a := edges[k]
 		var b := edges[k + 1]
@@ -196,7 +198,10 @@ func restart() -> void:
 	s = data.closest_s(_grid.origin)
 	# Grid (around start_s): standing-start lap 1 from GO. Just behind the line: the lap starts
 	# at s = 0. Anywhere else (--spawn_s mid-lap): an out lap until the line is crossed.
-	out_lap = data.delta_s(0.0, s) > 0.0 and absf(data.delta_s(data.start_s, s)) > GRID_ZONE
+	if data.closed:
+		out_lap = data.delta_s(0.0, s) > 0.0 and absf(data.delta_s(data.start_s, s)) > GRID_ZONE
+	else:
+		out_lap = s > data.start_s + GRID_ZONE   # spawned part way up: that run does not count
 	_reset_lap_progress()
 	_set_wrong_way(false)
 	_upside_timer = 0.0
@@ -383,12 +388,13 @@ func _tick_race(delta: float) -> void:
 ## Lines in (from, from + d] are crossed this tick, in order.
 func _check_crossings(from: float, d: float, t0: float, delta: float) -> void:
 	while true:
-		var line := checkpoints[next_checkpoint] if next_checkpoint < checkpoints.size() else 0.0
-		var ahead := fposmod(line - from, data.length)
+		var finish := 0.0 if data.closed else data.finish_s
+		var line := checkpoints[next_checkpoint] if next_checkpoint < checkpoints.size() else finish
+		var ahead := fposmod(line - from, data.length) if data.closed else line - from
 		var crossed := ahead > 0.0 and ahead <= d
 		if not crossed:
 			# The finish can also be crossed with checkpoints still missing: invalid lap.
-			var to_finish := fposmod(-from, data.length)
+			var to_finish := fposmod(-from, data.length) if data.closed else finish - from
 			if next_checkpoint < checkpoints.size() and to_finish > 0.0 and to_finish <= d:
 				_finish_crossed(t0 + delta * to_finish / d)
 			return
@@ -465,11 +471,17 @@ func _finish_crossed(t: float) -> void:
 		if car.sim != null:
 			car.sim.powertrain.new_lap(car.sim.state, car.sim.spec)   # per-lap energy limits
 		lap_completed.emit(laps_completed, lt, dlt, has_delta, is_best)
-		if target_laps > 0 and laps_completed >= target_laps:
+		# A route is one run: it ends at its finish line, whatever the mode.
+		if not data.closed or (target_laps > 0 and laps_completed >= target_laps):
 			_finish()
 			return
 	elif not out_lap and next_checkpoint > 0:
 		lap_invalidated.emit()   # crossed the line with checkpoints missing
+	if not data.closed:
+		# Over the finish line without a valid run: nothing to count, restart to try again.
+		if state == State.RACING:
+			_finish()
+		return
 	out_lap = false
 	lap_start_time = t
 	_reset_lap_progress()

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2311846 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="269762287" visible="true" version="2" changeset="108806365" timestamp="2021-07-29T08:29:13Z" user="LeoBardonaro" uid="573826" lat="49.7551325" lon="17.3137010"/>
+ <node id="269762289" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:21Z" user="walley" uid="5013" lat="49.7551708" lon="17.3139521"/>
+ <node id="269762292" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:21Z" user="walley" uid="5013" lat="49.7552064" lon="17.3140402"/>
+ <node id="269762295" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:21Z" user="walley" uid="5013" lat="49.7553595" lon="17.3142497"/>
+ <node id="269762297" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:21Z" user="walley" uid="5013" lat="49.7556906" lon="17.3145638"/>
+ <node id="269762299" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:22Z" user="walley" uid="5013" lat="49.7560751" lon="17.3148889"/>
+ <node id="269762302" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:22Z" user="walley" uid="5013" lat="49.7563136" lon="17.3150432"/>
+ <node id="269762304" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:22Z" user="walley" uid="5013" lat="49.7565628" lon="17.3151204"/>
+ <node id="269762306" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:22Z" user="walley" uid="5013" lat="49.7567942" lon="17.3151534"/>
+ <node id="269762309" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:22Z" user="walley" uid="5013" lat="49.7570185" lon="17.3151369"/>
+ <node id="269762311" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:23Z" user="walley" uid="5013" lat="49.7574066" lon="17.3151038"/>
+ <node id="269762314" visible="true" version="1" changeset="131188" timestamp="2008-06-11T21:06:23Z" user="walley" uid="5013" lat="49.7579762" lon="17.3150267"/>
+ <node id="269762316" visible="true" version="2" changeset="21180872" timestamp="2014-03-18T20:00:00Z" user="pege" uid="204219" lat="49.7581562" lon="17.3150232"/>
+ <node id="8149619133" visible="true" version="1" changeset="94558359" timestamp="2020-11-21T19:20:58Z" user="phlustik" uid="842813" lat="49.7554571" lon="17.3143422"/>
+ <node id="8149778222" visible="true" version="1" changeset="94560984" timestamp="2020-11-21T20:40:51Z" user="phlustik" uid="842813" lat="49.7563560" lon="17.3150563"/>
+ <way id="259093329" visible="true" version="6" changeset="125738957" timestamp="2022-09-03T13:47:47Z" user="CRCulver" uid="340741">
+  <nd ref="269762316"/>
+  <nd ref="269762314"/>
+  <nd ref="269762311"/>
+  <nd ref="269762309"/>
+  <nd ref="269762306"/>
+  <nd ref="269762304"/>
+  <nd ref="8149778222"/>
+  <nd ref="269762302"/>
+  <nd ref="269762299"/>
+  <nd ref="269762297"/>
+  <nd ref="8149619133"/>
+  <nd ref="269762295"/>
+  <nd ref="269762292"/>
+  <nd ref="269762289"/>
+  <nd ref="269762287"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="name" v="Dolní Žleb"/>
+  <tag k="ref" v="44429"/>
+  <tag k="source:ref" v="rsd_cr"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

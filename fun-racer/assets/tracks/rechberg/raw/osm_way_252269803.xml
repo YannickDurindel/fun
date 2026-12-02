@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2294934 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="34817615" visible="true" version="13" changeset="10242819" timestamp="2011-12-30T08:44:02Z" user="tomtom08" uid="337989" lat="47.2687394" lon="15.4249370"/>
+ <node id="34817616" visible="true" version="13" changeset="10242819" timestamp="2011-12-30T08:44:02Z" user="tomtom08" uid="337989" lat="47.2689581" lon="15.4249701"/>
+ <node id="34817617" visible="true" version="13" changeset="10242819" timestamp="2011-12-30T08:44:14Z" user="tomtom08" uid="337989" lat="47.2693518" lon="15.4251375"/>
+ <node id="669178324" visible="true" version="3" changeset="51040620" timestamp="2017-08-11T17:36:17Z" user="IceAgeMike" uid="3059817" lat="47.2692583" lon="15.4249860"/>
+ <node id="669178326" visible="true" version="3" changeset="80859367" timestamp="2020-02-11T15:53:08Z" user="ggrab" uid="1776511" lat="47.2693362" lon="15.4253623">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="1568916849" visible="true" version="2" changeset="19497958" timestamp="2013-12-17T12:47:32Z" user="a_uller" uid="9605" lat="47.2685158" lon="15.4248047"/>
+ <node id="1568916850" visible="true" version="1" changeset="10242819" timestamp="2011-12-30T08:44:02Z" user="tomtom08" uid="337989" lat="47.2690996" lon="15.4249535"/>
+ <node id="1568916851" visible="true" version="1" changeset="10242819" timestamp="2011-12-30T08:44:02Z" user="tomtom08" uid="337989" lat="47.2693555" lon="15.4252450"/>
+ <node id="1568916852" visible="true" version="1" changeset="10242819" timestamp="2011-12-30T08:44:02Z" user="tomtom08" uid="337989" lat="47.2693267" lon="15.4250652"/>
+ <node id="1705656865" visible="true" version="1" changeset="11213162" timestamp="2012-04-07T12:12:22Z" user="a_uller" uid="9605" lat="47.2691883" lon="15.4249605"/>
+ <node id="5029197076" visible="true" version="1" changeset="51040620" timestamp="2017-08-11T17:36:12Z" user="IceAgeMike" uid="3059817" lat="47.2688690" lon="15.4249691"/>
+ <way id="252269803" visible="true" version="9" changeset="153731725" timestamp="2024-07-09T07:20:56Z" user="FabioCordenons" uid="21733024">
+  <nd ref="1568916849"/>
+  <nd ref="34817615"/>
+  <nd ref="5029197076"/>
+  <nd ref="34817616"/>
+  <nd ref="1568916850"/>
+  <nd ref="1705656865"/>
+  <nd ref="669178324"/>
+  <nd ref="1568916852"/>
+  <nd ref="34817617"/>
+  <nd ref="1568916851"/>
+  <nd ref="669178326"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="incline" v="down"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="100"/>
+  <tag k="maxweight" v="7.5"/>
+  <tag k="maxweight:conditional" v="none @ destination"/>
+  <tag k="name" v="Rechbergstraße"/>
+  <tag k="ref" v="B64"/>
+  <tag k="source:maxspeed" v="AT:rural"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

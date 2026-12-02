@@ -1,0 +1,26 @@
+# Minimal build (shape and elevation only) for event fe_london, from a traced outline.
+
+id = "excel"
+series = "circuit"
+name = "Docklands, London"
+grand_prix = "Indoor double-header · London"
+country = "United Kingdom"
+country_code = "GB"
+city = "London"
+length_m = 2085
+turns = 20
+
+[osm]
+trace = "traces/excel.json"
+length_tolerance = 0.1
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+finish = [51.5075911, 0.0300668]
+plan_sigma_m = 3.0
+
+[road]
+base_width = 9.0
+grid_width = 9.0

@@ -1,0 +1,25 @@
+# Point-to-point hill climb for event hc_shelsley_walsh: from the bottom of the mapped hill
+# to the turning loop at the top (lib/route.py).
+
+id = "shelsley_walsh"
+series = "circuit"
+name = "Shelsley Walsh"
+grand_prix = "Shelsley Walsh"
+country = "United Kingdom"
+country_code = "GB"
+city = "Shelsley Walsh"
+length_m = 914
+
+[osm]
+open = true
+ways = [661290386, 306501331]
+from = 3114562809
+to = 2537296446
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 20.0
+
+[road]
+base_width = 7.0
+grid_width = 8.0

@@ -1,0 +1,15 @@
+{
+  "id": "holjes",
+  "name": "Höljes",
+  "grand_prix": "Rallycross · Höljes",
+  "country": "Sweden",
+  "country_code": "SE",
+  "city": "Höljes",
+  "length_m": 1210,
+  "turns": 10,
+  "scene": "res://scenes/tracks/holjes.tscn",
+  "track_json": "res://assets/tracks/holjes/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

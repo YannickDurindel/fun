@@ -25,13 +25,14 @@
   },
   {
    "id": "aow_arlington",
+   "track": "arlington",
    "name": "Arlington streets",
    "grand_prix": "Street race · Arlington",
    "country": "United States",
    "country_code": "US",
    "city": "Arlington",
-   "length_m": 0,
-   "turns": 0
+   "length_m": 4394,
+   "turns": 14
   },
   {
    "id": "aow_barber",
@@ -156,13 +157,14 @@
   },
   {
    "id": "aow_washington",
+   "track": "washington_dc",
    "name": "Washington streets",
    "grand_prix": "Street race · Washington",
    "country": "United States",
    "country_code": "US",
    "city": "Washington",
-   "length_m": 0,
-   "turns": 0
+   "length_m": 2672,
+   "turns": 7
   },
   {
    "id": "aow_milwaukee",

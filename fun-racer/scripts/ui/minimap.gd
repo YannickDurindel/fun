@@ -88,7 +88,8 @@ func _set_track(data: TrackData) -> void:
 	_scale = minf((BOX.x - PAD * 2.0) / span.x, (BOX.y - PAD * 2.0) / span.y)
 	for i in range(0, n, stride):
 		_line.append(to_map(data.points[i]))
-	_line.append(_line[0])
+	if data.closed:
+		_line.append(_line[0])
 	_track.queue_redraw()
 
 ## World position -> design pixels inside the box.

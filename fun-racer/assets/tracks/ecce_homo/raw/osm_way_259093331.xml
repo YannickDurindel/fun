@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308715 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="29130223" visible="true" version="4" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7446632" lon="17.3025561"/>
+ <node id="269762184" visible="true" version="3" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7439069" lon="17.3025072"/>
+ <node id="269762187" visible="true" version="3" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7442882" lon="17.3024467"/>
+ <node id="269762189" visible="true" version="2" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7451777" lon="17.3030355"/>
+ <node id="269762191" visible="true" version="2" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7462832" lon="17.3041385"/>
+ <node id="269762194" visible="true" version="2" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7468096" lon="17.3047084"/>
+ <node id="269762200" visible="true" version="2" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7470669" lon="17.3049122"/>
+ <node id="8972846292" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7441469" lon="17.3024657"/>
+ <node id="8972846293" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7443641" lon="17.3024421"/>
+ <node id="8972846294" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7444545" lon="17.3024584"/>
+ <node id="8972846295" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7445353" lon="17.3024863"/>
+ <node id="8972846296" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7446032" lon="17.3025178"/>
+ <node id="8972846297" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7447574" lon="17.3026375"/>
+ <node id="8972846298" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7455243" lon="17.3033591"/>
+ <node id="8972846299" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7457666" lon="17.3035877"/>
+ <node id="8972846300" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7459768" lon="17.3037952"/>
+ <node id="8972846301" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7460778" lon="17.3039039"/>
+ <node id="8972846319" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7467161" lon="17.3046097"/>
+ <node id="8972846320" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7469330" lon="17.3048215"/>
+ <way id="259093331" visible="true" version="5" changeset="140214477" timestamp="2023-08-22T07:30:02Z" user="Antonín Žák" uid="5561036">
+  <nd ref="269762200"/>
+  <nd ref="8972846320"/>
+  <nd ref="269762194"/>
+  <nd ref="8972846319"/>
+  <nd ref="269762191"/>
+  <nd ref="8972846301"/>
+  <nd ref="8972846300"/>
+  <nd ref="8972846299"/>
+  <nd ref="8972846298"/>
+  <nd ref="269762189"/>
+  <nd ref="8972846297"/>
+  <nd ref="29130223"/>
+  <nd ref="8972846296"/>
+  <nd ref="8972846295"/>
+  <nd ref="8972846294"/>
+  <nd ref="8972846293"/>
+  <nd ref="269762187"/>
+  <nd ref="8972846292"/>
+  <nd ref="269762184"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="ref" v="44429"/>
+  <tag k="source:ref" v="rsd_cr"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

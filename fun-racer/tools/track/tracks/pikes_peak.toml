@@ -1,0 +1,28 @@
+# Point-to-point hill climb for event hc_pikes_peak (lib/route.py). The roads and both ends were
+# found as the shortest road path between estimated places: unverified.
+
+id = "pikes_peak"
+series = "circuit"
+name = "Pikes Peak"
+grand_prix = "Race to the summit · Pikes Peak"
+country = "United States"
+country_code = "US"
+city = "Cascade"
+length_m = 19990
+
+[osm]
+open = true
+ways = [1546863127, 480330056, 243875436, 243875438, 243875437, 38340858, 38340857, 243875435, 243875440, 38340855, 38340854, 1013894019, 38340853, 7673921]
+from = 4733305921
+to = 9354171284
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 7.0
+
+[road]
+base_width = 8.0
+grid_width = 8.0

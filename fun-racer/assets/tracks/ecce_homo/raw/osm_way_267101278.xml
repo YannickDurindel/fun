@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308690 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2725737924" visible="true" version="1" changeset="21180872" timestamp="2014-03-18T19:59:47Z" user="pege" uid="204219" lat="49.7375982" lon="17.2992944"/>
+ <node id="2725737927" visible="true" version="1" changeset="21180872" timestamp="2014-03-18T19:59:47Z" user="pege" uid="204219" lat="49.7378269" lon="17.2991554"/>
+ <node id="2725737931" visible="true" version="1" changeset="21180872" timestamp="2014-03-18T19:59:47Z" user="pege" uid="204219" lat="49.7380373" lon="17.2991459"/>
+ <node id="2725737935" visible="true" version="2" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7383994" lon="17.2993319"/>
+ <node id="2725737938" visible="true" version="3" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7385171" lon="17.2991978"/>
+ <node id="3086379244" visible="true" version="1" changeset="25546064" timestamp="2014-09-19T17:45:54Z" user="caybro" uid="417676" lat="49.7370161" lon="17.2998409"/>
+ <node id="3086379246" visible="true" version="1" changeset="25546064" timestamp="2014-09-19T17:45:54Z" user="caybro" uid="417676" lat="49.7373246" lon="17.2995235"/>
+ <node id="8972846248" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7384856" lon="17.2992582"/>
+ <node id="8972846249" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7384427" lon="17.2993119"/>
+ <node id="8972846250" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7383432" lon="17.2993181"/>
+ <node id="8972846251" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7380862" lon="17.2991611"/>
+ <node id="8972846252" visible="true" version="1" changeset="108987997" timestamp="2021-08-01T21:12:43Z" user="LeoBardonaro" uid="573826" lat="49.7379655" lon="17.2991323"/>
+ <node id="13689305952" visible="true" version="1" changeset="180600668" timestamp="2026-03-29T19:29:13Z" user="Michal Polášek" uid="212570" lat="49.7384211" lon="17.2993219"/>
+ <way id="267101278" visible="true" version="4" changeset="180600668" timestamp="2026-03-29T19:29:13Z" user="Michal Polášek" uid="212570">
+  <nd ref="2725737938"/>
+  <nd ref="8972846248"/>
+  <nd ref="8972846249"/>
+  <nd ref="13689305952"/>
+  <nd ref="2725737935"/>
+  <nd ref="8972846250"/>
+  <nd ref="8972846251"/>
+  <nd ref="2725737931"/>
+  <nd ref="8972846252"/>
+  <nd ref="2725737927"/>
+  <nd ref="2725737924"/>
+  <nd ref="3086379246"/>
+  <nd ref="3086379244"/>
+  <tag k="highway" v="residential"/>
+ </way>
+</osm>

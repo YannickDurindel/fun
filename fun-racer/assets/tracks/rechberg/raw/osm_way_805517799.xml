@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2302251 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="669180649" visible="true" version="4" changeset="85397176" timestamp="2020-05-18T17:57:56Z" user="gebux" uid="1870749" lat="47.2699705" lon="15.4520074"/>
+ <node id="1705656879" visible="true" version="2" changeset="51040620" timestamp="2017-08-11T17:36:17Z" user="IceAgeMike" uid="3059817" lat="47.2698457" lon="15.4518446"/>
+ <node id="5029197189" visible="true" version="2" changeset="85397176" timestamp="2020-05-18T17:57:56Z" user="gebux" uid="1870749" lat="47.2699099" lon="15.4519160"/>
+ <way id="805517799" visible="true" version="4" changeset="96421564" timestamp="2020-12-25T13:13:52Z" user="Gadsch" uid="3192497">
+  <nd ref="669180649"/>
+  <nd ref="5029197189"/>
+  <nd ref="1705656879"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="incline" v="up"/>
+  <tag k="incline:traffic_sign" v="no"/>
+  <tag k="lanes" v="2"/>
+  <tag k="layer" v="1"/>
+  <tag k="maxspeed" v="100"/>
+  <tag k="name" v="Rechbergstraße"/>
+  <tag k="ref" v="B64"/>
+  <tag k="source:maxspeed" v="AT:rural"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

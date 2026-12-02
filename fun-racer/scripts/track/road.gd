@@ -250,6 +250,8 @@ func _build_ribbon() -> void:
 		var verge_quads := 0
 		for k in count:
 			var i := first + k
+			if not data.closed and i == n - 1:
+				continue
 			var j := (i + 1) % n
 			var s0 := i * data.step
 			var s1 := s0 + data.step if j != 0 else data.length
@@ -460,7 +462,7 @@ func _mesh_point(i: int, j: int, f: float, u: float) -> Vector3:
 ## Vertex of column k of the measured cross-section at centreline point i.
 func _column_point(i: int, k: int) -> Vector3:
 	var n := data.points.size()
-	var t := (data.points[(i + 1) % n] - data.points[(i - 1 + n) % n]).normalized()
+	var t := (data.points[data.index(i + 1)] - data.points[data.index(i - 1)]).normalized()
 	var rh := t.cross(Vector3.UP).normalized()
 	var lateral := 0.5 * widths[i] * (-1.0 + 2.0 * k / (xsec_columns - 1))
 	return data.points[i] + rh * lateral + Vector3.UP * xsec[i * xsec_columns + k]
@@ -469,7 +471,7 @@ func _column_point(i: int, k: int) -> Vector3:
 func _section_point(i: int, lateral: float) -> Vector3:
 	var n := data.points.size()
 	var p := data.points[i]
-	var t := (data.points[(i + 1) % n] - data.points[(i - 1 + n) % n]).normalized()
+	var t := (data.points[data.index(i + 1)] - data.points[data.index(i - 1)]).normalized()
 	var rh := t.cross(Vector3.UP).normalized()
 	var u0 := rh.cross(t).normalized()
 	var bank := banks[i]
@@ -505,13 +507,13 @@ func verge_rise(i: int, side: float, d: float) -> float:
 ## Unbanked road normal of the cross-section at centreline point i.
 func _section_up_flat(i: int) -> Vector3:
 	var n := data.points.size()
-	var t := (data.points[(i + 1) % n] - data.points[(i - 1 + n) % n]).normalized()
+	var t := (data.points[data.index(i + 1)] - data.points[data.index(i - 1)]).normalized()
 	return t.cross(Vector3.UP).normalized().cross(t).normalized()
 
 ## Road normal of the cross-section at centreline point i.
 func _section_up(i: int) -> Vector3:
 	var n := data.points.size()
-	var t := (data.points[(i + 1) % n] - data.points[(i - 1 + n) % n]).normalized()
+	var t := (data.points[data.index(i + 1)] - data.points[data.index(i - 1)]).normalized()
 	var rh := t.cross(Vector3.UP).normalized()
 	var u0 := rh.cross(t).normalized()
 	return u0 * cos(banks[i]) + rh * sin(banks[i])

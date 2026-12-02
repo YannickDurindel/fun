@@ -1,0 +1,15 @@
+{
+  "id": "tempelhof",
+  "name": "Tempelhof Airport, Berlin",
+  "grand_prix": "Double-header · Berlin",
+  "country": "Germany",
+  "country_code": "DE",
+  "city": "Berlin",
+  "length_m": 2343,
+  "turns": 15,
+  "scene": "res://scenes/tracks/tempelhof.tscn",
+  "track_json": "res://assets/tracks/tempelhof/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

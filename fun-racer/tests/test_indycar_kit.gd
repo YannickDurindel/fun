@@ -83,7 +83,8 @@ static func _race_check(t: TestCase, series: String, kit: String, glb: String, m
 	await t.physics_frames(3)
 	var cars: Array[Car] = [scene.get_node("Car") as Car]
 	cars.append_array((scene.get_node("Bots") as BotManager).bots)
-	t.assert_true(cars.size() == 2, "player and one bot")
+	var data := (scene.get_node("Track") as Track).data
+	t.assert_true(cars.size() == (2 if data.closed else 1), "player and one bot (alone on a point-to-point route)")
 	for car in cars:
 		t.assert_true(car.kit == kit, "%s wears the %s kit" % [car.name, kit])
 		var body := car.get_node_or_null(^"BodyVisual/Body")

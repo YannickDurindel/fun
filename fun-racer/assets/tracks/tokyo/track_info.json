@@ -1,0 +1,15 @@
+{
+  "id": "tokyo",
+  "name": "Tokyo Bay",
+  "grand_prix": "Double-header · Tokyo",
+  "country": "Japan",
+  "country_code": "JP",
+  "city": "Tokyo",
+  "length_m": 2575,
+  "turns": 18,
+  "scene": "res://scenes/tracks/tokyo.tscn",
+  "track_json": "res://assets/tracks/tokyo/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

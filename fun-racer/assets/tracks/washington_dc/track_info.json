@@ -1,0 +1,15 @@
+{
+  "id": "washington_dc",
+  "name": "Washington streets",
+  "grand_prix": "Street race · Washington",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Washington",
+  "length_m": 2672,
+  "turns": 7,
+  "scene": "res://scenes/tracks/washington_dc.tscn",
+  "track_json": "res://assets/tracks/washington_dc/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

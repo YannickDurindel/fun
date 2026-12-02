@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2261153 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="32330183" visible="true" version="3" changeset="3463042" timestamp="2009-12-27T14:05:56Z" user="aquark" uid="211836" lat="49.7359282" lon="17.3043264"/>
+ <node id="32330190" visible="true" version="3" changeset="69021237" timestamp="2019-04-08T20:03:57Z" user="Minimalis" uid="665336" lat="49.7370525" lon="17.3059644"/>
+ <node id="32330194" visible="true" version="3" changeset="3463042" timestamp="2009-12-27T14:05:56Z" user="aquark" uid="211836" lat="49.7375617" lon="17.3067299"/>
+ <node id="32330198" visible="true" version="3" changeset="69021237" timestamp="2019-04-08T20:03:57Z" user="Minimalis" uid="665336" lat="49.7377082" lon="17.3069556"/>
+ <node id="32330199" visible="true" version="3" changeset="69021237" timestamp="2019-04-08T20:03:57Z" user="Minimalis" uid="665336" lat="49.7379199" lon="17.3072578"/>
+ <node id="599996159" visible="true" version="1" changeset="3463042" timestamp="2009-12-27T14:05:54Z" user="aquark" uid="211836" lat="49.7361817" lon="17.3046580"/>
+ <node id="599996161" visible="true" version="1" changeset="3463042" timestamp="2009-12-27T14:05:54Z" user="aquark" uid="211836" lat="49.7364936" lon="17.3051504"/>
+ <node id="599996162" visible="true" version="2" changeset="69021237" timestamp="2019-04-08T20:03:58Z" user="Minimalis" uid="665336" lat="49.7378317" lon="17.3071416"/>
+ <node id="2420955290" visible="true" version="2" changeset="69021237" timestamp="2019-04-08T20:03:59Z" user="Minimalis" uid="665336" lat="49.7368047" lon="17.3056084"/>
+ <node id="13279375147" visible="true" version="1" changeset="174182321" timestamp="2025-11-04T09:17:50Z" user="puczmeloun" uid="588194" lat="49.7369117" lon="17.3057621"/>
+ <node id="14203775691" visible="true" version="1" changeset="189353921" timestamp="2026-09-21T15:10:51Z" user="Daniel Kastner" uid="24404497" lat="49.7365120" lon="17.3051774"/>
+ <way id="233756382" visible="true" version="5" changeset="189353921" timestamp="2026-09-21T15:10:51Z" user="Daniel Kastner" uid="24404497">
+  <nd ref="32330183"/>
+  <nd ref="599996159"/>
+  <nd ref="599996161"/>
+  <nd ref="14203775691"/>
+  <nd ref="2420955290"/>
+  <nd ref="13279375147"/>
+  <nd ref="32330190"/>
+  <nd ref="32330194"/>
+  <nd ref="32330198"/>
+  <nd ref="599996162"/>
+  <nd ref="32330199"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Na Valech"/>
+  <tag k="official_name" v="Na valech"/>
+  <tag k="ref:ruian:street" v="333832"/>
+ </way>
+</osm>

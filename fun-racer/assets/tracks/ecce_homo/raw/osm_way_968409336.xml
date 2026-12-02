@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2271574 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="8959340209" visible="true" version="1" changeset="108806365" timestamp="2021-07-29T08:29:13Z" user="LeoBardonaro" uid="573826" lat="49.7535463" lon="17.3109822"/>
+ <node id="8959340242" visible="true" version="1" changeset="108806365" timestamp="2021-07-29T08:29:13Z" user="LeoBardonaro" uid="573826" lat="49.7535999" lon="17.3110665"/>
+ <way id="968409336" visible="true" version="2" changeset="125738957" timestamp="2022-09-03T13:47:47Z" user="CRCulver" uid="340741">
+  <nd ref="8959340242"/>
+  <nd ref="8959340209"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="layer" v="1"/>
+  <tag k="maxweight" v="15"/>
+  <tag k="name" v="Dolní Žleb"/>
+  <tag k="ref" v="44429"/>
+  <tag k="source" v="cuzk:ruian"/>
+  <tag k="source:maxweight" v="sign"/>
+  <tag k="source:ref" v="rsd_cr"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

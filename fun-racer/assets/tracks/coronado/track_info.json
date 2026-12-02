@@ -1,0 +1,15 @@
+{
+  "id": "coronado",
+  "name": "Coronado, San Diego",
+  "grand_prix": "Street race · San Diego",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Coronado",
+  "length_m": 5472,
+  "turns": 16,
+  "scene": "res://scenes/tracks/coronado.tscn",
+  "track_json": "res://assets/tracks/coronado/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

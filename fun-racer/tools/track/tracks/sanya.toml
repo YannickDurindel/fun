@@ -1,0 +1,27 @@
+# Minimal build (shape and elevation only) for event fe_sanya, from a traced outline.
+
+id = "sanya"
+series = "circuit"
+name = "Sanya"
+grand_prix = "City race · Sanya"
+country = "China"
+country_code = "CN"
+city = "Sanya"
+length_m = 2520
+turns = 12
+
+[osm]
+trace = "traces/sanya.json"
+length_tolerance = 0.1
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 250.0
+
+[layout]
+finish = [18.3530362, 109.7390741]
+plan_sigma_m = 3.0
+
+[road]
+base_width = 9.0
+grid_width = 9.0

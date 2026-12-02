@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2311842 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="55709948" visible="true" version="8" changeset="115184030" timestamp="2021-12-20T22:40:53Z" user="sdoorex" uid="51136" lat="38.8398224" lon="-105.0448509"/>
+ <node id="452805016" visible="true" version="5" changeset="162574145" timestamp="2025-02-16T14:59:58Z" user="PeetTheEngineer" uid="68661" lat="38.8398523" lon="-105.0442575"/>
+ <node id="452805018" visible="true" version="5" changeset="162574145" timestamp="2025-02-16T14:59:58Z" user="PeetTheEngineer" uid="68661" lat="38.8399513" lon="-105.0439343"/>
+ <node id="9354171268" visible="true" version="1" changeset="115184030" timestamp="2021-12-20T22:40:53Z" user="sdoorex" uid="51136" lat="38.8398300" lon="-105.0445545"/>
+ <way id="1013894019" visible="true" version="10" changeset="184108877" timestamp="2026-06-14T19:55:34Z" user="StackKorora" uid="3009398">
+  <nd ref="55709948"/>
+  <nd ref="9354171268"/>
+  <nd ref="452805016"/>
+  <nd ref="452805018"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lane_markings" v="yes"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="no"/>
+  <tag k="maxspeed" v="10 mph"/>
+  <tag k="maxspeed:type" v="sign"/>
+  <tag k="name" v="Pikes Peak Highway"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="toll" v="yes"/>
+ </way>
+</osm>

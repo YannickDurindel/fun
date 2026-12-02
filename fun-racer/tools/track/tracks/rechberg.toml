@@ -1,0 +1,28 @@
+# Point-to-point hill climb for event hc_rechberg (lib/route.py). The roads and both ends were
+# found as the shortest road path between estimated places: unverified.
+
+id = "rechberg"
+series = "circuit"
+name = "Rechberg"
+grand_prix = "Hill climb · Rechberg"
+country = "Austria"
+country_code = "AT"
+city = "Frohnleiten"
+length_m = 5050
+
+[osm]
+open = true
+ways = [29785047, 169462676, 400631042, 52723537, 805517799, 805517798, 52723543, 158346575, 264293827, 264293824, 169462668, 264293828, 252269805, 5086866, 252269804, 252269806, 252269803, 52723409]
+from = 5029196962
+to = 5029197042
+
+[elevation]
+dataset = "terrarium"
+smooth_sigma_m = 30.0
+
+[layout]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 9.0
+grid_width = 9.0

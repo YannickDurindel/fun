@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2308690 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="178158596" visible="true" version="4" changeset="18595076" timestamp="2013-10-29T02:54:12Z" user="richlv" uid="47892" lat="38.8758367" lon="-105.0732742"/>
+ <node id="452805347" visible="true" version="2" changeset="18595076" timestamp="2013-10-29T02:54:12Z" user="richlv" uid="47892" lat="38.8750365" lon="-105.0733460"/>
+ <node id="2512381238" visible="true" version="1" changeset="18595076" timestamp="2013-10-29T02:53:52Z" user="richlv" uid="47892" lat="38.8752729" lon="-105.0733988"/>
+ <node id="2512381243" visible="true" version="1" changeset="18595076" timestamp="2013-10-29T02:53:53Z" user="richlv" uid="47892" lat="38.8755109" lon="-105.0733829"/>
+ <way id="243875440" visible="true" version="11" changeset="184109270" timestamp="2026-06-14T19:55:50Z" user="StackKorora" uid="3009398">
+  <nd ref="178158596"/>
+  <nd ref="2512381243"/>
+  <nd ref="2512381238"/>
+  <nd ref="452805347"/>
+  <tag k="foot" v="yes"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lane_markings" v="yes"/>
+  <tag k="lanes" v="1"/>
+  <tag k="lit" v="no"/>
+  <tag k="maxspeed" v="15 mph"/>
+  <tag k="maxspeed:type" v="sign"/>
+  <tag k="name" v="Pikes Peak Highway"/>
+  <tag k="name_1" v="Forest Service Road 334"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="toll" v="yes"/>
+ </way>
+</osm>

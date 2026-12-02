@@ -1,0 +1,26 @@
+# Minimal build (shape and elevation only) for event stk_san_diego, from a traced outline.
+
+id = "coronado"
+series = "circuit"
+name = "Coronado, San Diego"
+grand_prix = "Street race · San Diego"
+country = "United States"
+country_code = "US"
+city = "Coronado"
+length_m = 5472
+turns = 16
+
+[osm]
+trace = "traces/coronado.json"
+length_tolerance = 0.07
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+finish = [32.703793315952154, -117.19718532786774]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 11.0
+grid_width = 11.0

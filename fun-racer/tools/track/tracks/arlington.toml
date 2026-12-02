@@ -1,0 +1,26 @@
+# Minimal build (shape and elevation only) for event aow_arlington, from a traced outline.
+
+id = "arlington"
+series = "circuit"
+name = "Arlington streets"
+grand_prix = "Street race · Arlington"
+country = "United States"
+country_code = "US"
+city = "Arlington"
+length_m = 4394
+turns = 14
+
+[osm]
+trace = "traces/arlington.json"
+length_tolerance = 0.07
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+finish = [32.74789202702703, -97.08861671794872]
+plan_sigma_m = 4.0
+
+[road]
+base_width = 11.0
+grid_width = 11.0

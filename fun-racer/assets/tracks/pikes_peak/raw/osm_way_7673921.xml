@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2302117 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="8486879762" visible="true" version="3" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8406262" lon="-105.0448662"/>
+ <node id="8486879763" visible="true" version="3" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8405880" lon="-105.0449611"/>
+ <node id="8486879764" visible="true" version="3" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8405372" lon="-105.0450241"/>
+ <node id="9354171282" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8406279" lon="-105.0447711"/>
+ <node id="9354171283" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8405892" lon="-105.0446798"/>
+ <node id="9354171284" visible="true" version="1" changeset="115184030" timestamp="2021-12-20T22:40:53Z" user="sdoorex" uid="51136" lat="38.8404389" lon="-105.0443314"/>
+ <node id="9354171285" visible="true" version="1" changeset="115184030" timestamp="2021-12-20T22:40:53Z" user="sdoorex" uid="51136" lat="38.8404431" lon="-105.0442270"/>
+ <node id="9354171287" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8404849" lon="-105.0450672"/>
+ <node id="9354171288" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8403977" lon="-105.0450706"/>
+ <node id="9354171289" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8402679" lon="-105.0450015"/>
+ <node id="9354171290" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8401555" lon="-105.0448882"/>
+ <node id="9354171291" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8400361" lon="-105.0447670"/>
+ <node id="9354171292" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8399861" lon="-105.0444650"/>
+ <node id="9354171293" visible="true" version="1" changeset="115184030" timestamp="2021-12-20T22:40:53Z" user="sdoorex" uid="51136" lat="38.8399864" lon="-105.0442838"/>
+ <node id="9354171294" visible="true" version="1" changeset="115184030" timestamp="2021-12-20T22:40:53Z" user="sdoorex" uid="51136" lat="38.8400057" lon="-105.0441370"/>
+ <node id="9354171295" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8400215" lon="-105.0440383"/>
+ <node id="9354171297" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8399878" lon="-105.0445713"/>
+ <node id="9354171298" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8399923" lon="-105.0446661"/>
+ <node id="9354171312" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8404999" lon="-105.0445970"/>
+ <node id="9354171313" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8404333" lon="-105.0443887"/>
+ <node id="9354171370" visible="true" version="2" changeset="174534138" timestamp="2025-11-11T22:59:27Z" user="SuperBurrito" uid="23494832" lat="38.8404367" lon="-105.0444830"/>
+ <way id="7673921" visible="true" version="11" changeset="184109233" timestamp="2026-06-14T19:55:20Z" user="StackKorora" uid="3009398">
+  <nd ref="9354171285"/>
+  <nd ref="9354171284"/>
+  <nd ref="9354171313"/>
+  <nd ref="9354171370"/>
+  <nd ref="9354171312"/>
+  <nd ref="9354171283"/>
+  <nd ref="9354171282"/>
+  <nd ref="8486879762"/>
+  <nd ref="8486879763"/>
+  <nd ref="8486879764"/>
+  <nd ref="9354171287"/>
+  <nd ref="9354171288"/>
+  <nd ref="9354171289"/>
+  <nd ref="9354171290"/>
+  <nd ref="9354171291"/>
+  <nd ref="9354171298"/>
+  <nd ref="9354171297"/>
+  <nd ref="9354171292"/>
+  <nd ref="9354171293"/>
+  <nd ref="9354171294"/>
+  <nd ref="9354171295"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="noname" v="yes"/>
+  <tag k="surface" v="gravel"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="El Paso, CO"/>
+ </way>
+</osm>

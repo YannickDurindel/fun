@@ -1,0 +1,15 @@
+{
+  "id": "pikes_peak",
+  "name": "Pikes Peak",
+  "grand_prix": "Race to the summit · Pikes Peak",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Cascade",
+  "length_m": 19616,
+  "turns": 130,
+  "scene": "res://scenes/tracks/pikes_peak.tscn",
+  "track_json": "res://assets/tracks/pikes_peak/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

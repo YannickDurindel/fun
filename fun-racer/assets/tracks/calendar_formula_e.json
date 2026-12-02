@@ -58,6 +58,7 @@
   },
   {
    "id": "fe_berlin",
+   "track": "tempelhof",
    "name": "Tempelhof Airport, Berlin",
    "grand_prix": "Double-header · Berlin",
    "country": "Germany",
@@ -79,13 +80,14 @@
   },
   {
    "id": "fe_sanya",
+   "track": "sanya",
    "name": "Sanya",
    "grand_prix": "City race · Sanya",
    "country": "China",
    "country_code": "CN",
    "city": "Sanya",
-   "length_m": 0,
-   "turns": 0
+   "length_m": 2343,
+   "turns": 15
   },
   {
    "id": "fe_shanghai",
@@ -100,6 +102,7 @@
   },
   {
    "id": "fe_tokyo",
+   "track": "tokyo",
    "name": "Tokyo Bay",
    "grand_prix": "Double-header · Tokyo",
    "country": "Japan",
@@ -110,6 +113,7 @@
   },
   {
    "id": "fe_london",
+   "track": "excel",
    "name": "Docklands, London",
    "grand_prix": "Indoor double-header · London",
    "country": "United Kingdom",
