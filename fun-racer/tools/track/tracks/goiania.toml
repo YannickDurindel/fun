@@ -1,0 +1,16 @@
+# Minimal build (shape and elevation only) for event(s) mgp_goiania.
+
+id = "goiania"
+series = "circuit"
+name = "Goiânia"
+grand_prix = "Motorcycle GP · Brazil"
+country = "Brazil"
+country_code = "BR"
+city = "Goiânia"
+length_m = 3835
+
+[osm]
+bbox = [-49.2080, -16.7300, -49.1780, -16.7100]
+
+[elevation]
+dataset = "terrarium"

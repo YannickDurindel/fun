@@ -1,0 +1,15 @@
+{
+  "id": "mandalika",
+  "name": "Mandalika, Lombok",
+  "grand_prix": "Motorcycle GP · Indonesia",
+  "country": "Indonesia",
+  "country_code": "ID",
+  "city": "Kuta",
+  "length_m": 4310,
+  "turns": 17,
+  "scene": "res://scenes/tracks/mandalika.tscn",
+  "track_json": "res://assets/tracks/mandalika/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

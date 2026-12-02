@@ -36,6 +36,7 @@
   },
   {
    "id": "tc_thruxton",
+   "track": "thruxton",
    "name": "Thruxton",
    "grand_prix": "Round · Thruxton",
    "country": "United Kingdom",
@@ -57,6 +58,7 @@
   },
   {
    "id": "tc_croft",
+   "track": "croft",
    "name": "Croft",
    "grand_prix": "Round · Croft",
    "country": "United Kingdom",
@@ -67,6 +69,7 @@
   },
   {
    "id": "tc_knockhill",
+   "track": "knockhill",
    "name": "Knockhill",
    "grand_prix": "Round · Knockhill",
    "country": "United Kingdom",

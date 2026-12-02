@@ -1,0 +1,20 @@
+# Minimal build (shape and elevation only) for event(s) stk_sonoma.
+
+id = "sonoma"
+series = "circuit"
+name = "Sonoma"
+grand_prix = "Road course · Sonoma"
+country = "United States"
+country_code = "US"
+city = "Sonoma"
+length_m = 3203
+turns = 12
+
+[osm]
+bbox = [-122.4750, 38.1510, -122.4390, 38.1750]
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+plan_sigma_m = 9.0

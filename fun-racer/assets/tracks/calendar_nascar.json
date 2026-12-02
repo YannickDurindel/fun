@@ -124,6 +124,7 @@
   },
   {
    "id": "stk_watkins_glen",
+   "track": "watkins_glen",
    "name": "Watkins Glen",
    "grand_prix": "Road course · Watkins Glen",
    "country": "United States",
@@ -188,6 +189,7 @@
   },
   {
    "id": "stk_sonoma",
+   "track": "sonoma",
    "name": "Sonoma",
    "grand_prix": "Road course · Sonoma",
    "country": "United States",
@@ -319,6 +321,7 @@
   },
   {
    "id": "stk_charlotte_roval",
+   "track": "charlotte_roval",
    "name": "Charlotte infield road course",
    "grand_prix": "Roval · Concord",
    "country": "United States",

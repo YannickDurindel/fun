@@ -1,0 +1,21 @@
+# Minimal build (shape and elevation only) for event(s) atc_taupo.
+
+id = "taupo"
+series = "circuit"
+name = "Taupō"
+grand_prix = "Round · Taupō"
+country = "New Zealand"
+country_code = "NZ"
+city = "Taupō"
+length_m = 3300
+
+[osm]
+length_tolerance = 0.036
+bbox = [176.1300, -38.6730, 176.1600, -38.6530]
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+# Direction from memory, unverified.
+direction = "clockwise"

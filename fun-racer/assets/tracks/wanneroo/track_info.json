@@ -1,0 +1,15 @@
+{
+  "id": "wanneroo",
+  "name": "Wanneroo, Perth",
+  "grand_prix": "Night race · Perth",
+  "country": "Australia",
+  "country_code": "AU",
+  "city": "Perth",
+  "length_m": 2411,
+  "turns": 7,
+  "scene": "res://scenes/tracks/wanneroo.tscn",
+  "track_json": "res://assets/tracks/wanneroo/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

@@ -1,0 +1,19 @@
+# Minimal build (shape and elevation only) for event(s) mgp_balaton.
+
+id = "balaton_park"
+series = "circuit"
+name = "Lake Balaton"
+grand_prix = "Motorcycle GP · Hungary"
+country = "Hungary"
+country_code = "HU"
+city = "Balatonfőkajár"
+length_m = 4075
+turns = 17
+
+[osm]
+# Picked by hand from the map ways, unverified.
+ways = [338856660]
+bbox = [18.1878, 46.9987, 18.2118, 47.0147]
+
+[elevation]
+dataset = "terrarium"

@@ -1,0 +1,479 @@
+{
+ "id": "road_america",
+ "recipe": "tools/track/tracks/road_america.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   122090286,
+   122090295,
+   122090296,
+   122090243,
+   122090251,
+   122090282,
+   122090297,
+   122090270,
+   122090263,
+   122090289,
+   122090268,
+   122090299,
+   122090258,
+   122090260,
+   122090240,
+   122090275,
+   122090272,
+   122090284,
+   122090298,
+   110527567,
+   122090265,
+   122090279,
+   122090248,
+   122090267,
+   122090239,
+   122090291,
+   122090276
+  ],
+  "raw_length_m": 6500.7,
+  "length_m": 6498.9,
+  "official_length_m": 6515.0,
+  "length_error": -0.00247,
+  "candidates": [
+   {
+    "length_m": 6500.7,
+    "ways": [
+     122090286,
+     122090295,
+     122090296,
+     122090243,
+     122090251,
+     122090282,
+     122090297,
+     122090270,
+     122090263,
+     122090289,
+     122090268,
+     122090299,
+     122090258,
+     122090260,
+     122090240,
+     122090275,
+     122090272,
+     122090284,
+     122090298,
+     110527567,
+     122090265,
+     122090279,
+     122090248,
+     122090267,
+     122090239,
+     122090291,
+     122090276
+    ]
+   },
+   {
+    "length_m": 6445.1,
+    "ways": [
+     122090286,
+     122090295,
+     122090252,
+     122090243,
+     122090251,
+     122090282,
+     122090297,
+     122090270,
+     122090263,
+     122090289,
+     122090268,
+     122090299,
+     122090258,
+     122090260,
+     122090240,
+     122090275,
+     122090272,
+     122090284,
+     122090298,
+     110527567,
+     122090265,
+     122090279,
+     122090248,
+     122090267,
+     122090239,
+     122090291,
+     122090276
+    ]
+   },
+   {
+    "length_m": 6503.3,
+    "ways": [
+     122090286,
+     122090295,
+     122090296,
+     122090243,
+     122090251,
+     122090282,
+     122090297,
+     122090270,
+     122090263,
+     122090289,
+     110527554,
+     122090289,
+     122090268,
+     122090299,
+     122090258,
+     122090260,
+     122090240,
+     122090275,
+     122090272,
+     122090284,
+     122090298,
+     110527567,
+     122090265,
+     122090279,
+     122090248,
+     122090267,
+     122090239,
+     122090291,
+     122090276
+    ]
+   },
+   {
+    "length_m": 6447.8,
+    "ways": [
+     122090286,
+     122090295,
+     122090252,
+     122090243,
+     122090251,
+     122090282,
+     122090297,
+     122090270,
+     122090263,
+     122090289,
+     110527554,
+     122090289,
+     122090268,
+     122090299,
+     122090258,
+     122090260,
+     122090240,
+     122090275,
+     122090272,
+     122090284,
+     122090298,
+     110527567,
+     122090265,
+     122090279,
+     122090248,
+     122090267,
+     122090239,
+     122090291,
+     122090276
+    ]
+   },
+   {
+    "length_m": 1424.2,
+    "ways": [
+     122200533,
+     122200529,
+     122200532,
+     122200538,
+     122200529,
+     122200532,
+     122200529,
+     1200638952,
+     122200529,
+     122200536
+    ]
+   },
+   {
+    "length_m": 1421.0,
+    "ways": [
+     122200533,
+     122200529,
+     122200532,
+     1200638951,
+     122200529,
+     122200532,
+     122200538,
+     122200529,
+     122200532,
+     122200529,
+     122200532,
+     122200535,
+     122200529,
+     1200638952,
+     122200529,
+     122200536
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 54.66,
+  "max_grade": 0.119,
+  "min_grade": -0.0558,
+  "origin_m": 321.34
+ },
+ "turns": {
+  "official": 14,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "right",
+    "s_apex": 677.8,
+    "min_radius": 65.9
+   },
+   {
+    "id": "T2",
+    "name": "Road America",
+    "direction": "right",
+    "s_apex": 1122.9,
+    "min_radius": 47.3
+   },
+   {
+    "id": "T3",
+    "name": "Road America",
+    "direction": "left",
+    "s_apex": 2324.1,
+    "min_radius": 22.7
+   },
+   {
+    "id": "T4",
+    "name": "Turn 4",
+    "direction": "left",
+    "s_apex": 2612.8,
+    "min_radius": 34.4
+   },
+   {
+    "id": "T5",
+    "name": "Turn 5",
+    "direction": "right",
+    "s_apex": 2859.5,
+    "min_radius": 65.6
+   },
+   {
+    "id": "T6",
+    "name": "Turn 6",
+    "direction": "left",
+    "s_apex": 3274.5,
+    "min_radius": 30.5
+   },
+   {
+    "id": "T7",
+    "name": "Carousel",
+    "direction": "right",
+    "s_apex": 3803.9,
+    "min_radius": 87.9
+   },
+   {
+    "id": "T8",
+    "name": "Turn 8",
+    "direction": "left",
+    "s_apex": 4108.7,
+    "min_radius": 28.5
+   },
+   {
+    "id": "T9",
+    "name": "bend",
+    "direction": "right",
+    "s_apex": 4182.9,
+    "min_radius": 23.9
+   },
+   {
+    "id": "T10",
+    "name": "Kettle Bottoms",
+    "direction": "left",
+    "s_apex": 4716.3,
+    "min_radius": 183.0
+   },
+   {
+    "id": "T11",
+    "name": "Canada Corner",
+    "direction": "right",
+    "s_apex": 5185.5,
+    "min_radius": 40.3
+   },
+   {
+    "id": "T12",
+    "name": "Thunder Valley",
+    "direction": "right",
+    "s_apex": 5368.0,
+    "min_radius": 162.7
+   },
+   {
+    "id": "T13",
+    "name": "Turn 13",
+    "direction": "left",
+    "s_apex": 5520.4,
+    "min_radius": 79.3
+   },
+   {
+    "id": "T14",
+    "name": "Turn 14",
+    "direction": "right",
+    "s_apex": 5829.2,
+    "min_radius": 47.0
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 677.8,
+    "direction": "right",
+    "angle_deg": 79.2,
+    "kind": "corner",
+    "min_radius": 65.9,
+    "used": true
+   },
+   {
+    "s_apex": 960.5,
+    "direction": "right",
+    "angle_deg": 5.1,
+    "kind": "kink",
+    "min_radius": 260.5,
+    "used": false
+   },
+   {
+    "s_apex": 1122.9,
+    "direction": "right",
+    "angle_deg": 93.8,
+    "kind": "corner",
+    "min_radius": 47.3,
+    "used": true
+   },
+   {
+    "s_apex": 2324.1,
+    "direction": "left",
+    "angle_deg": 99.3,
+    "kind": "corner",
+    "min_radius": 22.7,
+    "used": true
+   },
+   {
+    "s_apex": 2612.8,
+    "direction": "left",
+    "angle_deg": 90.1,
+    "kind": "corner",
+    "min_radius": 34.4,
+    "used": true
+   },
+   {
+    "s_apex": 2859.5,
+    "direction": "right",
+    "angle_deg": 53.5,
+    "kind": "corner",
+    "min_radius": 65.6,
+    "used": true
+   },
+   {
+    "s_apex": 3274.5,
+    "direction": "left",
+    "angle_deg": 85.7,
+    "kind": "corner",
+    "min_radius": 30.5,
+    "used": true
+   },
+   {
+    "s_apex": 3803.9,
+    "direction": "right",
+    "angle_deg": 202.9,
+    "kind": "corner",
+    "min_radius": 87.9,
+    "used": true
+   },
+   {
+    "s_apex": 4108.7,
+    "direction": "left",
+    "angle_deg": 71.0,
+    "kind": "corner",
+    "min_radius": 28.5,
+    "used": true
+   },
+   {
+    "s_apex": 4182.9,
+    "direction": "right",
+    "angle_deg": 102.2,
+    "kind": "corner",
+    "min_radius": 23.9,
+    "used": true
+   },
+   {
+    "s_apex": 4353.4,
+    "direction": "right",
+    "angle_deg": 13.2,
+    "kind": "kink",
+    "min_radius": 294.9,
+    "used": false
+   },
+   {
+    "s_apex": 4592.0,
+    "direction": "right",
+    "angle_deg": 6.8,
+    "kind": "kink",
+    "min_radius": 261.9,
+    "used": false
+   },
+   {
+    "s_apex": 4716.3,
+    "direction": "left",
+    "angle_deg": 17.7,
+    "kind": "corner",
+    "min_radius": 183.0,
+    "used": true
+   },
+   {
+    "s_apex": 4944.9,
+    "direction": "left",
+    "angle_deg": 7.0,
+    "kind": "kink",
+    "min_radius": 293.6,
+    "used": false
+   },
+   {
+    "s_apex": 5185.5,
+    "direction": "right",
+    "angle_deg": 89.5,
+    "kind": "corner",
+    "min_radius": 40.3,
+    "used": true
+   },
+   {
+    "s_apex": 5368.0,
+    "direction": "right",
+    "angle_deg": 27.3,
+    "kind": "corner",
+    "min_radius": 162.7,
+    "used": true
+   },
+   {
+    "s_apex": 5520.4,
+    "direction": "left",
+    "angle_deg": 57.6,
+    "kind": "corner",
+    "min_radius": 79.3,
+    "used": true
+   },
+   {
+    "s_apex": 5700.9,
+    "direction": "right",
+    "angle_deg": 8.0,
+    "kind": "kink",
+    "min_radius": 265.8,
+    "used": false
+   },
+   {
+    "s_apex": 5829.2,
+    "direction": "right",
+    "angle_deg": 94.5,
+    "kind": "corner",
+    "min_radius": 47.0,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (43.798035, -87.989632). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

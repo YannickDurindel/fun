@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) tc_thruxton.
+
+id = "thruxton"
+series = "circuit"
+name = "Thruxton"
+grand_prix = "Round · Thruxton"
+country = "United Kingdom"
+country_code = "GB"
+city = "Andover"
+length_m = 3792
+turns = 11
+
+[osm]
+bbox = [-1.6200, 51.1980, -1.5840, 51.2220]
+
+[elevation]
+dataset = "terrarium"

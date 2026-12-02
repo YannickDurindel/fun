@@ -1,0 +1,15 @@
+{
+  "id": "croft",
+  "name": "Croft",
+  "grand_prix": "Round · Croft",
+  "country": "United Kingdom",
+  "country_code": "GB",
+  "city": "Dalton-on-Tees",
+  "length_m": 3423,
+  "turns": 10,
+  "scene": "res://scenes/tracks/croft.tscn",
+  "track_json": "res://assets/tracks/croft/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

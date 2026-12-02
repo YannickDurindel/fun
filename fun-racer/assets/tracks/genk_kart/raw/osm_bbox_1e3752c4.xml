@@ -1,0 +1,656 @@
+<?xml version='1.0' encoding='utf-8'?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2217186 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/"><node id="817367352" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9868052" lon="5.5648570" />
+ <node id="817367355" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:24Z" user="Friendly Dijkstra" uid="93240" lat="50.9874308" lon="5.5621801" />
+ <node id="817367361" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:24Z" user="Friendly Dijkstra" uid="93240" lat="50.9873946" lon="5.5662363" />
+ <node id="817367362" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:24Z" user="Friendly Dijkstra" uid="93240" lat="50.9877237" lon="5.5632848" />
+ <node id="817367363" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:24Z" user="Friendly Dijkstra" uid="93240" lat="50.9876351" lon="5.5642561" />
+ <node id="817367364" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:24Z" user="Friendly Dijkstra" uid="93240" lat="50.9872888" lon="5.5631626" />
+ <node id="817367365" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:24Z" user="Friendly Dijkstra" uid="93240" lat="50.9885524" lon="5.5634159" />
+ <node id="817367367" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9875256" lon="5.5653450" />
+ <node id="817367368" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:24Z" user="Friendly Dijkstra" uid="93240" lat="50.9867621" lon="5.5636979" />
+ <node id="817367370" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:24Z" user="Friendly Dijkstra" uid="93240" lat="50.9875278" lon="5.5651375" />
+ <node id="817367372" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:24Z" user="Friendly Dijkstra" uid="93240" lat="50.9877423" lon="5.5635922" />
+ <node id="817367381" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:24Z" user="Friendly Dijkstra" uid="93240" lat="50.9874190" lon="5.5627113" />
+ <node id="817367382" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:25Z" user="Friendly Dijkstra" uid="93240" lat="50.9872763" lon="5.5662070" />
+ <node id="817367384" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:25Z" user="Friendly Dijkstra" uid="93240" lat="50.9880700" lon="5.5625562" />
+ <node id="817367386" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:25Z" user="Friendly Dijkstra" uid="93240" lat="50.9863663" lon="5.5643737" />
+ <node id="817367387" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:25Z" user="Friendly Dijkstra" uid="93240" lat="50.9875048" lon="5.5628899" />
+ <node id="817367389" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:25Z" user="Friendly Dijkstra" uid="93240" lat="50.9870913" lon="5.5639623" />
+ <node id="817367391" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:25Z" user="Friendly Dijkstra" uid="93240" lat="50.9874989" lon="5.5634916" />
+ <node id="817367392" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:25Z" user="Friendly Dijkstra" uid="93240" lat="50.9871431" lon="5.5653021" />
+ <node id="817367393" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9877386" lon="5.5650246" />
+ <node id="817367396" visible="true" version="2" changeset="27287196" timestamp="2014-12-06T10:53:24Z" user="StijnRR" uid="911613" lat="50.9888885" lon="5.5626864" />
+ <node id="817367398" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9869961" lon="5.5634299" />
+ <node id="817367399" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:25Z" user="Friendly Dijkstra" uid="93240" lat="50.9878866" lon="5.5639212" />
+ <node id="817367401" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:25Z" user="Friendly Dijkstra" uid="93240" lat="50.9879605" lon="5.5625232" />
+ <node id="817367403" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:25Z" user="Friendly Dijkstra" uid="93240" lat="50.9889777" lon="5.5631632" />
+ <node id="817367405" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:25Z" user="Friendly Dijkstra" uid="93240" lat="50.9865328" lon="5.5642444" />
+ <node id="817367406" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:26Z" user="Friendly Dijkstra" uid="93240" lat="50.9875640" lon="5.5621472" />
+ <node id="817367408" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9867860" lon="5.5647892" />
+ <node id="817367411" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:26Z" user="Friendly Dijkstra" uid="93240" lat="50.9875935" lon="5.5633741" />
+ <node id="817367419" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:26Z" user="Friendly Dijkstra" uid="93240" lat="50.9874612" lon="5.5659660" />
+ <node id="817367421" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:26Z" user="Friendly Dijkstra" uid="93240" lat="50.9876795" lon="5.5642444" />
+ <node id="817367422" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:26Z" user="Friendly Dijkstra" uid="93240" lat="50.9873746" lon="5.5633788" />
+ <node id="817367425" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:26Z" user="Friendly Dijkstra" uid="93240" lat="50.9881233" lon="5.5642091" />
+ <node id="817367427" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9875856" lon="5.5653738" />
+ <node id="817367429" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:26Z" user="Friendly Dijkstra" uid="93240" lat="50.9867066" lon="5.5637156" />
+ <node id="817367433" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9868842" lon="5.5649351" />
+ <node id="817367434" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:26Z" user="Friendly Dijkstra" uid="93240" lat="50.9874249" lon="5.5626549" />
+ <node id="817367444" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:27Z" user="Friendly Dijkstra" uid="93240" lat="50.9873207" lon="5.5662422" />
+ <node id="817367445" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:27Z" user="Friendly Dijkstra" uid="93240" lat="50.9878125" lon="5.5632002" />
+ <node id="817367447" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:27Z" user="Friendly Dijkstra" uid="93240" lat="50.9875574" lon="5.5643031" />
+ <node id="817367448" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:27Z" user="Friendly Dijkstra" uid="93240" lat="50.9874633" lon="5.5629416" />
+ <node id="817367449" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:27Z" user="Friendly Dijkstra" uid="93240" lat="50.9886079" lon="5.5631045" />
+ <node id="817367450" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:27Z" user="Friendly Dijkstra" uid="93240" lat="50.9870248" lon="5.5638507" />
+ <node id="817367451" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9876755" lon="5.5650609" />
+ <node id="817367452" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:27Z" user="Friendly Dijkstra" uid="93240" lat="50.9886300" lon="5.5629164" />
+ <node id="817367453" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:27Z" user="Friendly Dijkstra" uid="93240" lat="50.9873835" lon="5.5628147" />
+ <node id="817367467" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:27Z" user="Friendly Dijkstra" uid="93240" lat="50.9878052" lon="5.5635922" />
+ <node id="817367469" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:28Z" user="Friendly Dijkstra" uid="93240" lat="50.9879930" lon="5.5625044" />
+ <node id="817367470" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:28Z" user="Friendly Dijkstra" uid="93240" lat="50.9864329" lon="5.5643090" />
+ <node id="817367477" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:28Z" user="Friendly Dijkstra" uid="93240" lat="50.9875699" lon="5.5627301" />
+ <node id="817367478" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:28Z" user="Friendly Dijkstra" uid="93240" lat="50.9870950" lon="5.5640916" />
+ <node id="817367479" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:28Z" user="Friendly Dijkstra" uid="93240" lat="50.9871838" lon="5.5654490" />
+ <node id="817367481" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9873329" lon="5.5636847" />
+ <node id="817367483" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:28Z" user="Friendly Dijkstra" uid="93240" lat="50.9873864" lon="5.5636326" />
+ <node id="817367485" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9872843" lon="5.5636917" />
+ <node id="817367487" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:28Z" user="Friendly Dijkstra" uid="93240" lat="50.9880715" lon="5.5641798" />
+ <node id="817367488" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:28Z" user="Friendly Dijkstra" uid="93240" lat="50.9877089" lon="5.5630074" />
+ <node id="817367491" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:28Z" user="Friendly Dijkstra" uid="93240" lat="50.9865772" lon="5.5641269" />
+ <node id="817367501" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9868316" lon="5.5649086" />
+ <node id="817367503" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:29Z" user="Friendly Dijkstra" uid="93240" lat="50.9875166" lon="5.5621237" />
+ <node id="817367505" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:29Z" user="Friendly Dijkstra" uid="93240" lat="50.9874723" lon="5.5660894" />
+ <node id="817367506" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:29Z" user="Friendly Dijkstra" uid="93240" lat="50.9877711" lon="5.5632378" />
+ <node id="817367508" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:29Z" user="Friendly Dijkstra" uid="93240" lat="50.9875944" lon="5.5642738" />
+ <node id="817367511" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:29Z" user="Friendly Dijkstra" uid="93240" lat="50.9873095" lon="5.5633506" />
+ <node id="817367512" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:29Z" user="Friendly Dijkstra" uid="93240" lat="50.9882195" lon="5.5641504" />
+ <node id="817367514" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9874992" lon="5.5652671" />
+ <node id="817367516" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:29Z" user="Friendly Dijkstra" uid="93240" lat="50.9868287" lon="5.5637097" />
+ <node id="817367518" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9889263" lon="5.5628238" />
+ <node id="817367519" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9869944" lon="5.5648787" />
+ <node id="817367521" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:29Z" user="Friendly Dijkstra" uid="93240" lat="50.9874042" lon="5.5627677" />
+ <node id="817367522" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9863617" lon="5.5645618" />
+ <node id="817367524" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:29Z" user="Friendly Dijkstra" uid="93240" lat="50.9880759" lon="5.5627207" />
+ <node id="817367526" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:29Z" user="Friendly Dijkstra" uid="93240" lat="50.9875403" lon="5.5628147" />
+ <node id="817367534" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:29Z" user="Friendly Dijkstra" uid="93240" lat="50.9870987" lon="5.5640270" />
+ <node id="817367536" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:30Z" user="Friendly Dijkstra" uid="93240" lat="50.9871542" lon="5.5650670" />
+ <node id="817367537" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:30Z" user="Friendly Dijkstra" uid="93240" lat="50.9877830" lon="5.5649671" />
+ <node id="817367539" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:30Z" user="Friendly Dijkstra" uid="93240" lat="50.9886966" lon="5.5626990" />
+ <node id="817367540" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:30Z" user="Friendly Dijkstra" uid="93240" lat="50.9870136" lon="5.5632425" />
+ <node id="817367541" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:30Z" user="Friendly Dijkstra" uid="93240" lat="50.9878607" lon="5.5637038" />
+ <node id="817367542" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:30Z" user="Friendly Dijkstra" uid="93240" lat="50.9877267" lon="5.5629745" />
+ <node id="817367543" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9889811" lon="5.5632751" />
+ <node id="817367544" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:30Z" user="Friendly Dijkstra" uid="93240" lat="50.9865698" lon="5.5641856" />
+ <node id="817367554" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:30Z" user="Friendly Dijkstra" uid="93240" lat="50.9876172" lon="5.5623352" />
+ <node id="817367558" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:30Z" user="Friendly Dijkstra" uid="93240" lat="50.9876557" lon="5.5633318" />
+ <node id="817367559" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:30Z" user="Friendly Dijkstra" uid="93240" lat="50.9874723" lon="5.5660248" />
+ <node id="817367561" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:30Z" user="Friendly Dijkstra" uid="93240" lat="50.9879569" lon="5.5646263" />
+ <node id="817367563" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:30Z" user="Friendly Dijkstra" uid="93240" lat="50.9873450" lon="5.5633741" />
+ <node id="817367565" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:30Z" user="Friendly Dijkstra" uid="93240" lat="50.9881751" lon="5.5641974" />
+ <node id="817367566" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9879175" lon="5.5653082" />
+ <node id="817367569" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:31Z" user="Friendly Dijkstra" uid="93240" lat="50.9865846" lon="5.5638448" />
+ <node id="817367570" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9869429" lon="5.5649270" />
+ <node id="817367572" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:31Z" user="Friendly Dijkstra" uid="93240" lat="50.9874486" lon="5.5621378" />
+ <node id="817367574" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:31Z" user="Friendly Dijkstra" uid="93240" lat="50.9874316" lon="5.5662070" />
+ <node id="817367575" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:31Z" user="Friendly Dijkstra" uid="93240" lat="50.9878451" lon="5.5631437" />
+ <node id="817367576" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:31Z" user="Friendly Dijkstra" uid="93240" lat="50.9871727" lon="5.5649906" />
+ <node id="817367577" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:31Z" user="Friendly Dijkstra" uid="93240" lat="50.9872740" lon="5.5632378" />
+ <node id="817367579" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:31Z" user="Friendly Dijkstra" uid="93240" lat="50.9885191" lon="5.5635569" />
+ <node id="817367588" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:31Z" user="Friendly Dijkstra" uid="93240" lat="50.9870654" lon="5.5639095" />
+ <node id="817367590" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9875024" lon="5.5651771" />
+ <node id="817367592" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:31Z" user="Friendly Dijkstra" uid="93240" lat="50.9886559" lon="5.5627989" />
+ <node id="817367595" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:31Z" user="Friendly Dijkstra" uid="93240" lat="50.9876868" lon="5.5636215" />
+ <node id="817367597" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:31Z" user="Friendly Dijkstra" uid="93240" lat="50.9873539" lon="5.5628523" />
+ <node id="817367598" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:31Z" user="Friendly Dijkstra" uid="93240" lat="50.9878496" lon="5.5636333" />
+ <node id="817367601" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:32Z" user="Friendly Dijkstra" uid="93240" lat="50.9880847" lon="5.5625891" />
+ <node id="817367604" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:32Z" user="Friendly Dijkstra" uid="93240" lat="50.9863589" lon="5.5644559" />
+ <node id="817367615" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:32Z" user="Friendly Dijkstra" uid="93240" lat="50.9875906" lon="5.5626361" />
+ <node id="817367616" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:32Z" user="Friendly Dijkstra" uid="93240" lat="50.9870691" lon="5.5641504" />
+ <node id="817367617" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:32Z" user="Friendly Dijkstra" uid="93240" lat="50.9874456" lon="5.5635527" />
+ <node id="817367618" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:32Z" user="Friendly Dijkstra" uid="93240" lat="50.9871394" lon="5.5652198" />
+ <node id="817367620" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:32Z" user="Friendly Dijkstra" uid="93240" lat="50.9879384" lon="5.5646910" />
+ <node id="817367621" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:32Z" user="Friendly Dijkstra" uid="93240" lat="50.9873657" lon="5.5636561" />
+ <node id="817367624" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:32Z" user="Friendly Dijkstra" uid="93240" lat="50.9888150" lon="5.5626226" />
+ <node id="817367625" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:32Z" user="Friendly Dijkstra" uid="93240" lat="50.9869958" lon="5.5633506" />
+ <node id="817367644" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:32Z" user="Friendly Dijkstra" uid="93240" lat="50.9878644" lon="5.5638389" />
+ <node id="817367647" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:32Z" user="Friendly Dijkstra" uid="93240" lat="50.9874101" lon="5.5633647" />
+ <node id="817367649" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9889479" lon="5.5634212" />
+ <node id="817367652" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:33Z" user="Friendly Dijkstra" uid="93240" lat="50.9865698" lon="5.5639330" />
+ <node id="817367653" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:33Z" user="Friendly Dijkstra" uid="93240" lat="50.9875965" lon="5.5621989" />
+ <node id="817367655" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9867818" lon="5.5647231" />
+ <node id="817367657" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:33Z" user="Friendly Dijkstra" uid="93240" lat="50.9874811" lon="5.5621190" />
+ <node id="817367658" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:33Z" user="Friendly Dijkstra" uid="93240" lat="50.9874575" lon="5.5661541" />
+ <node id="817367659" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:33Z" user="Friendly Dijkstra" uid="93240" lat="50.9877164" lon="5.5642620" />
+ <node id="817367664" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:33Z" user="Friendly Dijkstra" uid="93240" lat="50.9872858" lon="5.5633036" />
+ <node id="817367667" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:33Z" user="Friendly Dijkstra" uid="93240" lat="50.9884784" lon="5.5636627" />
+ <node id="817367668" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9877813" lon="5.5653853" />
+ <node id="817367671" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:33Z" user="Friendly Dijkstra" uid="93240" lat="50.9866512" lon="5.5637449" />
+ <node id="817367675" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:33Z" user="Friendly Dijkstra" uid="93240" lat="50.9874278" lon="5.5622365" />
+ <node id="817367679" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:33Z" user="Friendly Dijkstra" uid="93240" lat="50.9873540" lon="5.5662540" />
+ <node id="817367680" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:33Z" user="Friendly Dijkstra" uid="93240" lat="50.9880907" lon="5.5626549" />
+ <node id="817367684" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:34Z" user="Friendly Dijkstra" uid="93240" lat="50.9873213" lon="5.5631155" />
+ <node id="817367685" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:34Z" user="Friendly Dijkstra" uid="93240" lat="50.9885857" lon="5.5632631" />
+ <node id="817367686" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:34Z" user="Friendly Dijkstra" uid="93240" lat="50.9871431" lon="5.5651434" />
+ <node id="817367688" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9875572" lon="5.5650985" />
+ <node id="817367690" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:34Z" user="Friendly Dijkstra" uid="93240" lat="50.9887521" lon="5.5626461" />
+ <node id="817367691" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:34Z" user="Friendly Dijkstra" uid="93240" lat="50.9869958" lon="5.5632942" />
+ <node id="817367693" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:34Z" user="Friendly Dijkstra" uid="93240" lat="50.9878607" lon="5.5637743" />
+ <node id="817367695" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:34Z" user="Friendly Dijkstra" uid="93240" lat="50.9880285" lon="5.5625185" />
+ <node id="817367697" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:34Z" user="Friendly Dijkstra" uid="93240" lat="50.9863885" lon="5.5643325" />
+ <node id="817367705" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:34Z" user="Friendly Dijkstra" uid="93240" lat="50.9876172" lon="5.5622506" />
+ <node id="817367707" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:34Z" user="Friendly Dijkstra" uid="93240" lat="50.9867917" lon="5.5646498" />
+ <node id="817367709" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:35Z" user="Friendly Dijkstra" uid="93240" lat="50.9875462" lon="5.5634352" />
+ <node id="817367711" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:35Z" user="Friendly Dijkstra" uid="93240" lat="50.9871616" lon="5.5653784" />
+ <node id="817367712" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:35Z" user="Friendly Dijkstra" uid="93240" lat="50.9879495" lon="5.5645734" />
+ <node id="817367713" visible="true" version="2" changeset="26813237" timestamp="2014-11-16T01:45:54Z" user="CyFo" uid="22138" lat="50.9870354" lon="5.5634858" />
+ <node id="817367715" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:35Z" user="Friendly Dijkstra" uid="93240" lat="50.9879347" lon="5.5640035" />
+ <node id="817367722" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:35Z" user="Friendly Dijkstra" uid="93240" lat="50.9878644" lon="5.5653432" />
+ <node id="817367725" visible="true" version="1" changeset="5217971" timestamp="2010-07-14T15:50:35Z" user="Friendly Dijkstra" uid="93240" lat="50.9866068" lon="5.5637919" />
+ <node id="3189483497" visible="true" version="1" changeset="26813237" timestamp="2014-11-16T01:45:53Z" user="CyFo" uid="22138" lat="50.9889751" lon="5.5633452" />
+ <node id="8746995797" visible="true" version="2" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9878026" lon="5.5601442" />
+ <node id="8746995798" visible="true" version="2" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9878380" lon="5.5603936" />
+ <node id="8746995799" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9876810" lon="5.5607852" />
+ <node id="8746995800" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9874514" lon="5.5612895" />
+ <node id="8746995801" visible="true" version="2" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9873753" lon="5.5613726" />
+ <node id="8746995802" visible="true" version="2" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9872663" lon="5.5613536" />
+ <node id="8746995803" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869178" lon="5.5609381" />
+ <node id="8746995804" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867929" lon="5.5607745" />
+ <node id="8746995805" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866004" lon="5.5607745" />
+ <node id="8746995806" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9865109" lon="5.5608174" />
+ <node id="8746995807" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9864755" lon="5.5608925" />
+ <node id="8746995808" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9864822" lon="5.5610856" />
+ <node id="8746995809" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9868993" lon="5.5619466" />
+ <node id="8746995810" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869297" lon="5.5620486" />
+ <node id="8746995811" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869449" lon="5.5621558" />
+ <node id="8746995812" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9868858" lon="5.5622524" />
+ <node id="8746995813" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867845" lon="5.5622014" />
+ <node id="8746995814" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9862813" lon="5.5615577" />
+ <node id="8746995815" visible="true" version="2" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9861909" lon="5.5614149" />
+ <node id="8746995816" visible="true" version="2" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9860672" lon="5.5613143" />
+ <node id="8746995817" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9856988" lon="5.5623436" />
+ <node id="8746995818" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9856954" lon="5.5624133" />
+ <node id="8746995819" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9857511" lon="5.5624214" />
+ <node id="8746995820" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9858136" lon="5.5623409" />
+ <node id="8746995821" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9860196" lon="5.5619922" />
+ <node id="8746995822" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9861006" lon="5.5619547" />
+ <node id="8746995823" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9862002" lon="5.5620137" />
+ <node id="8746995824" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9863894" lon="5.5624321" />
+ <node id="8746995825" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9863961" lon="5.5625635" />
+ <node id="8746995826" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9863623" lon="5.5627486" />
+ <node id="8746995827" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9862661" lon="5.5629230" />
+ <node id="8746995828" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9860972" lon="5.5629820" />
+ <node id="8746995829" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9857984" lon="5.5628881" />
+ <node id="8746995830" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9854168" lon="5.5625930" />
+ <node id="8746995831" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9850217" lon="5.5619681" />
+ <node id="8746995832" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9849930" lon="5.5618501" />
+ <node id="8746995833" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9849997" lon="5.5617267" />
+ <node id="8746995834" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9850487" lon="5.5615711" />
+ <node id="8746995835" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9858997" lon="5.5603775" />
+ <node id="8746995836" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9861952" lon="5.5599725" />
+ <node id="8746995837" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9862779" lon="5.5599672" />
+ <node id="8746995838" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9864907" lon="5.5603534" />
+ <node id="8746995839" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9865717" lon="5.5604419" />
+ <node id="8746995840" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866308" lon="5.5604714" />
+ <node id="8746995841" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867355" lon="5.5604097" />
+ <node id="8746995842" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9870495" lon="5.5599752" />
+ <node id="8746995843" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9870833" lon="5.5599430" />
+ <node id="8746995844" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9871694" lon="5.5598894" />
+ <node id="8746995845" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9872657" lon="5.5599430" />
+ <node id="8746995846" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9874142" lon="5.5601630" />
+ <node id="8746995847" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9874328" lon="5.5602676" />
+ <node id="8746995848" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9874041" lon="5.5603802" />
+ <node id="8746995849" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9871137" lon="5.5604365" />
+ <node id="8746995850" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9870867" lon="5.5604526" />
+ <node id="8746995851" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9870715" lon="5.5604956" />
+ <node id="8746995852" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9870901" lon="5.5605867" />
+ <node id="8746995853" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9871255" lon="5.5606163" />
+ <node id="8746995854" visible="true" version="2" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9874835" lon="5.5605278" />
+ <node id="8746995855" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9868102" lon="5.5628268" />
+ <node id="8746995856" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9868275" lon="5.5628276" />
+ <node id="8746995857" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9868402" lon="5.5628502" />
+ <node id="8746995858" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9868463" lon="5.5628801" />
+ <node id="8746995859" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9868453" lon="5.5629067" />
+ <node id="8746995860" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9868392" lon="5.5629301" />
+ <node id="8746995861" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9868209" lon="5.5629495" />
+ <node id="8746995862" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867965" lon="5.5629511" />
+ <node id="8746995863" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867680" lon="5.5629592" />
+ <node id="8746995864" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9871471" lon="5.5626637" />
+ <node id="8746995865" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9871578" lon="5.5626435" />
+ <node id="8746995866" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9871669" lon="5.5625999" />
+ <node id="8746995867" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9871654" lon="5.5625337" />
+ <node id="8746995868" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9871588" lon="5.5624998" />
+ <node id="8746995869" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9871456" lon="5.5624603" />
+ <node id="8746995870" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9871237" lon="5.5624409" />
+ <node id="8746995871" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9871049" lon="5.5624352" />
+ <node id="8746995872" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9870811" lon="5.5624377" />
+ <node id="8746995873" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9870617" lon="5.5624522" />
+ <node id="8746995874" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9870546" lon="5.5624796" />
+ <node id="8746995875" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9870526" lon="5.5625103" />
+ <node id="8746995876" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9870587" lon="5.5625483" />
+ <node id="8746995877" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9870689" lon="5.5625854" />
+ <node id="8746995878" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9870678" lon="5.5626330" />
+ <node id="8746995879" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869311" lon="5.5628106" />
+ <node id="8746995880" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869134" lon="5.5628058" />
+ <node id="8746995881" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869017" lon="5.5627888" />
+ <node id="8746995882" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9868971" lon="5.5627509" />
+ <node id="8746995883" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869103" lon="5.5627089" />
+ <node id="8746995884" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869367" lon="5.5626686" />
+ <node id="8746995885" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869693" lon="5.5626468" />
+ <node id="8746995886" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869870" lon="5.5626306" />
+ <node id="8746995887" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869926" lon="5.5626056" />
+ <node id="8746995888" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869901" lon="5.5625781" />
+ <node id="8746995889" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869769" lon="5.5625499" />
+ <node id="8746995890" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869601" lon="5.5625418" />
+ <node id="8746995891" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869393" lon="5.5625418" />
+ <node id="8746995892" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9869235" lon="5.5625547" />
+ <node id="8746995893" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9868275" lon="5.5627017" />
+ <node id="8746995894" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9868016" lon="5.5627234" />
+ <node id="8746995895" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867299" lon="5.5627574" />
+ <node id="8746995896" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867182" lon="5.5627727" />
+ <node id="8746995897" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867182" lon="5.5628026" />
+ <node id="8746995898" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867187" lon="5.5628332" />
+ <node id="8746995899" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867411" lon="5.5628583" />
+ <node id="8746995900" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867482" lon="5.5628817" />
+ <node id="8746995901" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867528" lon="5.5629293" />
+ <node id="8746995902" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867543" lon="5.5629608" />
+ <node id="8746995903" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867462" lon="5.5630125" />
+ <node id="8746995904" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867365" lon="5.5630456" />
+ <node id="8746995905" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867218" lon="5.5630795" />
+ <node id="8746995906" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866974" lon="5.5630843" />
+ <node id="8746995907" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866755" lon="5.5630803" />
+ <node id="8746995908" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866527" lon="5.5630569" />
+ <node id="8746995909" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866486" lon="5.5630351" />
+ <node id="8746995910" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866496" lon="5.5630036" />
+ <node id="8746995911" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866643" lon="5.5629584" />
+ <node id="8746995912" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866689" lon="5.5629358" />
+ <node id="8746995913" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866664" lon="5.5629107" />
+ <node id="8746995914" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866577" lon="5.5628922" />
+ <node id="8746995915" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866420" lon="5.5628873" />
+ <node id="8746995916" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866288" lon="5.5628881" />
+ <node id="8746995917" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866151" lon="5.5629010" />
+ <node id="8746995918" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866024" lon="5.5629374" />
+ <node id="8746995919" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9865937" lon="5.5629777" />
+ <node id="8746995920" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9865927" lon="5.5630375" />
+ <node id="8746995921" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866039" lon="5.5630988" />
+ <node id="8746995922" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866262" lon="5.5631392" />
+ <node id="8746995923" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866496" lon="5.5631586" />
+ <node id="8746995924" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9866893" lon="5.5631699" />
+ <node id="8746995925" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867208" lon="5.5631602" />
+ <node id="8746995926" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684" lat="50.9867645" lon="5.5631360" />
+ <node id="13437483068" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9878512" lon="5.5601820" />
+ <node id="13437483069" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9859143" lon="5.5613671" />
+ <node id="13437483070" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9857376" lon="5.5615915" />
+ <node id="13437483071" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9852705" lon="5.5617631" />
+ <node id="13437483072" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9852692" lon="5.5619962" />
+ <node id="13437483073" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9853351" lon="5.5621236" />
+ <node id="13437483074" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9854442" lon="5.5621992" />
+ <node id="13437483075" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9855859" lon="5.5621117" />
+ <node id="13437483076" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9858648" lon="5.5620317" />
+ <node id="13437483077" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9856722" lon="5.5619781" />
+ <node id="13437483078" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9859554" lon="5.5615098" />
+ <node id="13437483079" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9860243" lon="5.5615200" />
+ <node id="13437483080" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9860552" lon="5.5616028" />
+ <node id="13437483081" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9860213" lon="5.5617401" />
+ <node id="13437483082" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9856739" lon="5.5616285" />
+ <node id="13437483083" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9856248" lon="5.5615718" />
+ <node id="13437483084" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9856623" lon="5.5614307" />
+ <node id="13437483085" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9853035" lon="5.5616067" />
+ <node id="13437483086" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9854317" lon="5.5614185" />
+ <node id="13437483087" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9856187" lon="5.5612603" />
+ <node id="13437483088" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9860541" lon="5.5607206" />
+ <node id="13437483089" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9860443" lon="5.5605191" />
+ <node id="13437483090" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9861759" lon="5.5603838" />
+ <node id="13437483091" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9862430" lon="5.5604022" />
+ <node id="13437483092" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9862683" lon="5.5604907" />
+ <node id="13437483093" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9862744" lon="5.5606053" />
+ <node id="13437483094" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9861757" lon="5.5610748" />
+ <node id="13437483095" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9861234" lon="5.5611050" />
+ <node id="13437483096" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9860837" lon="5.5610640" />
+ <node id="13437483097" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9860878" lon="5.5609820" />
+ <node id="13437483098" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9861579" lon="5.5607541" />
+ <node id="13437483099" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9861520" lon="5.5606575" />
+ <node id="13437483100" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9861064" lon="5.5606354" />
+ <node id="13437483119" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9871362" lon="5.5612213" />
+ <node id="13437483133" visible="true" version="1" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999" lat="50.9865891" lon="5.5638341" />
+ <way id="67660672" visible="true" version="6" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999">
+  <nd ref="817367518" />
+  <nd ref="817367403" />
+  <nd ref="817367543" />
+  <nd ref="3189483497" />
+  <nd ref="817367649" />
+  <nd ref="817367566" />
+  <nd ref="817367722" />
+  <nd ref="817367668" />
+  <nd ref="817367427" />
+  <nd ref="817367367" />
+  <nd ref="817367514" />
+  <nd ref="817367590" />
+  <nd ref="817367370" />
+  <nd ref="817367688" />
+  <nd ref="817367451" />
+  <nd ref="817367393" />
+  <nd ref="817367537" />
+  <nd ref="817367620" />
+  <nd ref="817367561" />
+  <nd ref="817367712" />
+  <nd ref="817367659" />
+  <nd ref="817367421" />
+  <nd ref="817367363" />
+  <nd ref="817367508" />
+  <nd ref="817367447" />
+  <nd ref="817367576" />
+  <nd ref="817367536" />
+  <nd ref="817367686" />
+  <nd ref="817367618" />
+  <nd ref="817367392" />
+  <nd ref="817367711" />
+  <nd ref="817367479" />
+  <nd ref="817367419" />
+  <nd ref="817367559" />
+  <nd ref="817367505" />
+  <nd ref="817367658" />
+  <nd ref="817367574" />
+  <nd ref="817367361" />
+  <nd ref="817367679" />
+  <nd ref="817367444" />
+  <nd ref="817367382" />
+  <nd ref="817367522" />
+  <nd ref="817367604" />
+  <nd ref="817367386" />
+  <nd ref="817367697" />
+  <nd ref="817367470" />
+  <nd ref="817367405" />
+  <nd ref="817367544" />
+  <nd ref="817367491" />
+  <nd ref="817367652" />
+  <nd ref="817367569" />
+  <nd ref="13437483133" />
+  <nd ref="817367725" />
+  <nd ref="817367671" />
+  <nd ref="817367429" />
+  <nd ref="817367368" />
+  <nd ref="817367516" />
+  <nd ref="817367450" />
+  <nd ref="817367588" />
+  <nd ref="817367389" />
+  <nd ref="817367534" />
+  <nd ref="817367478" />
+  <nd ref="817367616" />
+  <nd ref="817367707" />
+  <nd ref="817367655" />
+  <nd ref="817367408" />
+  <nd ref="817367352" />
+  <nd ref="817367501" />
+  <nd ref="817367433" />
+  <nd ref="817367570" />
+  <nd ref="817367519" />
+  <nd ref="817367595" />
+  <nd ref="817367372" />
+  <nd ref="817367467" />
+  <nd ref="817367598" />
+  <nd ref="817367541" />
+  <nd ref="817367693" />
+  <nd ref="817367644" />
+  <nd ref="817367399" />
+  <nd ref="817367715" />
+  <nd ref="817367487" />
+  <nd ref="817367425" />
+  <nd ref="817367565" />
+  <nd ref="817367512" />
+  <nd ref="817367667" />
+  <nd ref="817367579" />
+  <nd ref="817367365" />
+  <nd ref="817367685" />
+  <nd ref="817367449" />
+  <nd ref="817367452" />
+  <nd ref="817367592" />
+  <nd ref="817367539" />
+  <nd ref="817367690" />
+  <nd ref="817367624" />
+  <nd ref="817367396" />
+  <nd ref="817367518" />
+  <tag k="highway" v="raceway" />
+  <tag k="lit" v="yes" />
+  <tag k="name" v="Pro Circuit karting" />
+  <tag k="sport" v="karting" />
+ </way>
+ <way id="67660674" visible="true" version="3" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684">
+  <nd ref="817367483" />
+  <nd ref="817367617" />
+  <nd ref="817367391" />
+  <nd ref="817367709" />
+  <nd ref="817367411" />
+  <nd ref="817367558" />
+  <nd ref="817367362" />
+  <nd ref="817367506" />
+  <nd ref="817367445" />
+  <nd ref="817367575" />
+  <nd ref="817367524" />
+  <nd ref="817367680" />
+  <nd ref="817367601" />
+  <nd ref="817367384" />
+  <nd ref="817367695" />
+  <nd ref="817367469" />
+  <nd ref="817367401" />
+  <nd ref="817367542" />
+  <nd ref="817367488" />
+  <nd ref="817367647" />
+  <nd ref="817367422" />
+  <nd ref="817367563" />
+  <nd ref="817367511" />
+  <nd ref="817367664" />
+  <nd ref="817367577" />
+  <nd ref="817367364" />
+  <nd ref="817367684" />
+  <nd ref="817367448" />
+  <nd ref="817367387" />
+  <nd ref="817367526" />
+  <nd ref="817367477" />
+  <nd ref="817367615" />
+  <nd ref="817367554" />
+  <nd ref="817367705" />
+  <nd ref="817367653" />
+  <nd ref="817367406" />
+  <nd ref="817367503" />
+  <nd ref="817367657" />
+  <nd ref="817367572" />
+  <nd ref="817367355" />
+  <nd ref="817367675" />
+  <nd ref="817367434" />
+  <nd ref="817367381" />
+  <nd ref="817367521" />
+  <nd ref="817367453" />
+  <nd ref="817367597" />
+  <nd ref="817367540" />
+  <nd ref="817367691" />
+  <nd ref="817367625" />
+  <nd ref="817367398" />
+  <nd ref="817367713" />
+  <nd ref="817367485" />
+  <nd ref="817367481" />
+  <nd ref="817367621" />
+  <nd ref="817367483" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Fun Circuit karting" />
+  <tag k="sport" v="karting" />
+ </way>
+ <way id="944809862" visible="true" version="2" changeset="176938401" timestamp="2026-01-07T10:34:19Z" user="BREKO" uid="11320999">
+  <nd ref="8746995854" />
+  <nd ref="8746995853" />
+  <nd ref="8746995852" />
+  <nd ref="8746995851" />
+  <nd ref="8746995850" />
+  <nd ref="8746995849" />
+  <nd ref="8746995848" />
+  <nd ref="8746995847" />
+  <nd ref="8746995846" />
+  <nd ref="8746995845" />
+  <nd ref="8746995844" />
+  <nd ref="8746995843" />
+  <nd ref="8746995842" />
+  <nd ref="8746995841" />
+  <nd ref="8746995840" />
+  <nd ref="8746995839" />
+  <nd ref="8746995838" />
+  <nd ref="8746995837" />
+  <nd ref="8746995836" />
+  <nd ref="8746995835" />
+  <nd ref="8746995834" />
+  <nd ref="8746995833" />
+  <nd ref="8746995832" />
+  <nd ref="8746995831" />
+  <nd ref="8746995830" />
+  <nd ref="8746995829" />
+  <nd ref="8746995828" />
+  <nd ref="8746995827" />
+  <nd ref="8746995826" />
+  <nd ref="8746995825" />
+  <nd ref="8746995824" />
+  <nd ref="8746995823" />
+  <nd ref="8746995822" />
+  <nd ref="8746995821" />
+  <nd ref="8746995820" />
+  <nd ref="8746995819" />
+  <nd ref="8746995818" />
+  <nd ref="8746995817" />
+  <nd ref="13437483076" />
+  <nd ref="13437483081" />
+  <nd ref="13437483080" />
+  <nd ref="13437483079" />
+  <nd ref="13437483078" />
+  <nd ref="13437483077" />
+  <nd ref="13437483075" />
+  <nd ref="13437483074" />
+  <nd ref="13437483073" />
+  <nd ref="13437483072" />
+  <nd ref="13437483071" />
+  <nd ref="13437483085" />
+  <nd ref="13437483086" />
+  <nd ref="13437483087" />
+  <nd ref="13437483089" />
+  <nd ref="13437483090" />
+  <nd ref="13437483091" />
+  <nd ref="13437483092" />
+  <nd ref="13437483093" />
+  <nd ref="13437483094" />
+  <nd ref="13437483095" />
+  <nd ref="13437483096" />
+  <nd ref="13437483097" />
+  <nd ref="13437483098" />
+  <nd ref="13437483099" />
+  <nd ref="13437483100" />
+  <nd ref="13437483088" />
+  <nd ref="13437483084" />
+  <nd ref="13437483083" />
+  <nd ref="13437483082" />
+  <nd ref="13437483070" />
+  <nd ref="13437483069" />
+  <nd ref="8746995816" />
+  <nd ref="8746995815" />
+  <nd ref="8746995814" />
+  <nd ref="8746995813" />
+  <nd ref="8746995812" />
+  <nd ref="8746995811" />
+  <nd ref="8746995810" />
+  <nd ref="8746995809" />
+  <nd ref="8746995808" />
+  <nd ref="8746995807" />
+  <nd ref="8746995806" />
+  <nd ref="8746995805" />
+  <nd ref="8746995804" />
+  <nd ref="8746995803" />
+  <nd ref="13437483119" />
+  <nd ref="8746995802" />
+  <nd ref="8746995801" />
+  <nd ref="8746995800" />
+  <nd ref="8746995799" />
+  <nd ref="8746995798" />
+  <nd ref="13437483068" />
+  <nd ref="8746995797" />
+  <nd ref="8746995854" />
+  <tag k="highway" v="raceway" />
+  <tag k="sport" v="motocross" />
+ </way>
+ <way id="944809863" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684">
+  <nd ref="8746995902" />
+  <nd ref="8746995863" />
+  <nd ref="8746995862" />
+  <nd ref="8746995861" />
+  <nd ref="8746995860" />
+  <nd ref="8746995859" />
+  <nd ref="8746995858" />
+  <nd ref="8746995857" />
+  <nd ref="8746995856" />
+  <nd ref="8746995855" />
+  <nd ref="8746995899" />
+  <tag k="highway" v="raceway" />
+ </way>
+ <way id="944809864" visible="true" version="1" changeset="104979974" timestamp="2021-05-19T18:44:20Z" user="Eebie" uid="715684">
+  <nd ref="8746995926" />
+  <nd ref="8746995925" />
+  <nd ref="8746995924" />
+  <nd ref="8746995923" />
+  <nd ref="8746995922" />
+  <nd ref="8746995921" />
+  <nd ref="8746995920" />
+  <nd ref="8746995919" />
+  <nd ref="8746995918" />
+  <nd ref="8746995917" />
+  <nd ref="8746995916" />
+  <nd ref="8746995915" />
+  <nd ref="8746995914" />
+  <nd ref="8746995913" />
+  <nd ref="8746995912" />
+  <nd ref="8746995911" />
+  <nd ref="8746995910" />
+  <nd ref="8746995909" />
+  <nd ref="8746995908" />
+  <nd ref="8746995907" />
+  <nd ref="8746995906" />
+  <nd ref="8746995905" />
+  <nd ref="8746995904" />
+  <nd ref="8746995903" />
+  <nd ref="8746995902" />
+  <nd ref="8746995901" />
+  <nd ref="8746995900" />
+  <nd ref="8746995899" />
+  <nd ref="8746995898" />
+  <nd ref="8746995897" />
+  <nd ref="8746995896" />
+  <nd ref="8746995895" />
+  <nd ref="8746995894" />
+  <nd ref="8746995893" />
+  <nd ref="8746995892" />
+  <nd ref="8746995891" />
+  <nd ref="8746995890" />
+  <nd ref="8746995889" />
+  <nd ref="8746995888" />
+  <nd ref="8746995887" />
+  <nd ref="8746995886" />
+  <nd ref="8746995885" />
+  <nd ref="8746995884" />
+  <nd ref="8746995883" />
+  <nd ref="8746995882" />
+  <nd ref="8746995881" />
+  <nd ref="8746995880" />
+  <nd ref="8746995879" />
+  <nd ref="8746995878" />
+  <nd ref="8746995877" />
+  <nd ref="8746995876" />
+  <nd ref="8746995875" />
+  <nd ref="8746995874" />
+  <nd ref="8746995873" />
+  <nd ref="8746995872" />
+  <nd ref="8746995871" />
+  <nd ref="8746995870" />
+  <nd ref="8746995869" />
+  <nd ref="8746995868" />
+  <nd ref="8746995867" />
+  <nd ref="8746995866" />
+  <nd ref="8746995865" />
+  <nd ref="8746995864" />
+  <nd ref="8746995926" />
+  <tag k="highway" v="raceway" />
+  <tag k="sport" v="modelrace" />
+ </way>
+ </osm>

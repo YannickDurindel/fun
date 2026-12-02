@@ -1,0 +1,21 @@
+# Minimal build (shape and elevation only) for event(s) mgp_motegi, jsf_motegi, jgt_motegi.
+
+id = "motegi"
+series = "circuit"
+name = "Motegi"
+grand_prix = "Motorcycle GP · Japan"
+country = "Japan"
+country_code = "JP"
+city = "Motegi"
+length_m = 4801
+turns = 14
+
+[osm]
+bbox = [140.2090, 36.5200, 140.2450, 36.5440]
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+# OSM has no oneway tags here; direction from memory, unverified.
+direction = "clockwise"

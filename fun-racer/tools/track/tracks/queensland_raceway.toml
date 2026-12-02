@@ -1,0 +1,21 @@
+# Minimal build (shape and elevation only) for event(s) atc_ipswich.
+
+id = "queensland_raceway"
+series = "circuit"
+name = "Ipswich"
+grand_prix = "Round · Ipswich"
+country = "Australia"
+country_code = "AU"
+city = "Ipswich"
+length_m = 3120
+turns = 6
+
+[osm]
+bbox = [152.6395, -27.6990, 152.6665, -27.6810]
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+# OSM has no oneway tags here; direction from memory, unverified.
+direction = "clockwise"

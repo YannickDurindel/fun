@@ -1,0 +1,433 @@
+{
+ "id": "mugello",
+ "recipe": "tools/track/tracks/mugello.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   881284128,
+   881284130,
+   1373584890,
+   881284133,
+   881284134,
+   881284135,
+   881284136,
+   612265027,
+   881284137,
+   612265024,
+   881284138,
+   612265023,
+   881284139,
+   881284140,
+   612265020,
+   612265021,
+   612265019,
+   881284142,
+   881284143,
+   881284144,
+   612265017,
+   881284145,
+   612265016,
+   881284146,
+   881284147,
+   612265004,
+   612265001,
+   612265013,
+   612265012,
+   881284149,
+   612265010,
+   612265008,
+   612265009,
+   612265011,
+   612265034,
+   612265032,
+   612265031,
+   881284124,
+   881284125,
+   881284126,
+   881284127,
+   612265029
+  ],
+  "raw_length_m": 5250.7,
+  "length_m": 5247.5,
+  "official_length_m": 5245.0,
+  "length_error": 0.00048,
+  "candidates": [
+   {
+    "length_m": 5250.6,
+    "ways": [
+     881284128,
+     881284130,
+     1373584890,
+     881284133,
+     881284134,
+     881284135,
+     881284136,
+     612265027,
+     881284137,
+     612265024,
+     881284138,
+     612265023,
+     881284139,
+     881284140,
+     612265020,
+     612265021,
+     612265019,
+     881284142,
+     881284143,
+     881284144,
+     612265017,
+     881284145,
+     612265016,
+     881284146,
+     881284147,
+     612265004,
+     612265001,
+     612265013,
+     612265012,
+     881284149,
+     612265010,
+     612265008,
+     612265009,
+     612265011,
+     612265034,
+     612265032,
+     612265031,
+     881284124,
+     881284125,
+     881284126,
+     881284127,
+     612265029
+    ]
+   },
+   {
+    "length_m": 5256.2,
+    "ways": [
+     197788411,
+     881284136,
+     612265027,
+     881284137,
+     612265024,
+     881284138,
+     612265023,
+     881284139,
+     881284140,
+     612265020,
+     612265021,
+     612265019,
+     881284142,
+     881284143,
+     881284144,
+     612265017,
+     881284145,
+     612265016,
+     881284146,
+     881284147,
+     612265004,
+     612265001,
+     612265013,
+     612265012,
+     881284149,
+     612265010,
+     612265008,
+     612265009,
+     612265011,
+     612265034,
+     612265032,
+     612265031,
+     881284124,
+     881284125,
+     881284126,
+     881284127,
+     612265029,
+     881284128
+    ]
+   },
+   {
+    "length_m": 927.9,
+    "ways": [
+     355791355
+    ]
+   },
+   {
+    "length_m": 2566.8,
+    "ways": [
+     881284136,
+     612265027,
+     881284137,
+     612265024,
+     881284138,
+     612265023,
+     881284139,
+     881284140,
+     612265020,
+     612265021,
+     612265019,
+     881284142,
+     881284143,
+     881284144,
+     612265017,
+     881284145,
+     612265016,
+     612264998,
+     197788411
+    ]
+   },
+   {
+    "length_m": 625.4,
+    "ways": [
+     339812262
+    ]
+   },
+   {
+    "length_m": 581.9,
+    "ways": [
+     339812263
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 44.29,
+  "max_grade": 0.1857,
+  "min_grade": -0.1226,
+  "origin_m": 256.27
+ },
+ "turns": {
+  "official": 15,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Curva San Donato",
+    "direction": "right",
+    "s_apex": 929.5,
+    "min_radius": 45.5
+   },
+   {
+    "id": "T2",
+    "name": "Curva Luco",
+    "direction": "left",
+    "s_apex": 1163.3,
+    "min_radius": 43.9
+   },
+   {
+    "id": "T3",
+    "name": "Curva Poggio Secco",
+    "direction": "right",
+    "s_apex": 1283.3,
+    "min_radius": 54.0
+   },
+   {
+    "id": "T4",
+    "name": "Curva Materassi",
+    "direction": "left",
+    "s_apex": 1707.0,
+    "min_radius": 43.7
+   },
+   {
+    "id": "T5",
+    "name": "Curva Borgo San Lorenzo",
+    "direction": "right",
+    "s_apex": 1829.0,
+    "min_radius": 51.3
+   },
+   {
+    "id": "T6",
+    "name": "Curva Casanova",
+    "direction": "right",
+    "s_apex": 2158.8,
+    "min_radius": 56.5
+   },
+   {
+    "id": "T7",
+    "name": "Curva Savelli",
+    "direction": "left",
+    "s_apex": 2336.7,
+    "min_radius": 72.0
+   },
+   {
+    "id": "T8",
+    "name": "Curva dell'Arrabbiata 1",
+    "direction": "right",
+    "s_apex": 2650.5,
+    "min_radius": 81.5
+   },
+   {
+    "id": "T9",
+    "name": "Curva dell'Arrabbiata 2",
+    "direction": "right",
+    "s_apex": 2872.4,
+    "min_radius": 77.6
+   },
+   {
+    "id": "T10",
+    "name": "Curva Scarperia",
+    "direction": "right",
+    "s_apex": 3240.1,
+    "min_radius": 42.5
+   },
+   {
+    "id": "T11",
+    "name": "Curva Palagio",
+    "direction": "left",
+    "s_apex": 3364.1,
+    "min_radius": 56.2
+   },
+   {
+    "id": "T12",
+    "name": "Curva Correntaio",
+    "direction": "right",
+    "s_apex": 3835.8,
+    "min_radius": 46.5
+   },
+   {
+    "id": "T13",
+    "name": "Curva Biondetti",
+    "direction": "left",
+    "s_apex": 4097.7,
+    "min_radius": 50.5
+   },
+   {
+    "id": "T14",
+    "name": "Curva Biondetti",
+    "direction": "right",
+    "s_apex": 4199.6,
+    "min_radius": 59.8
+   },
+   {
+    "id": "T15",
+    "name": "Curva Bucine",
+    "direction": "left",
+    "s_apex": 4709.3,
+    "min_radius": 60.3
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 929.5,
+    "direction": "right",
+    "angle_deg": 170.8,
+    "kind": "corner",
+    "min_radius": 45.5,
+    "used": true
+   },
+   {
+    "s_apex": 1163.3,
+    "direction": "left",
+    "angle_deg": 70.9,
+    "kind": "corner",
+    "min_radius": 43.9,
+    "used": true
+   },
+   {
+    "s_apex": 1283.3,
+    "direction": "right",
+    "angle_deg": 93.0,
+    "kind": "corner",
+    "min_radius": 54.0,
+    "used": true
+   },
+   {
+    "s_apex": 1707.0,
+    "direction": "left",
+    "angle_deg": 59.5,
+    "kind": "corner",
+    "min_radius": 43.7,
+    "used": true
+   },
+   {
+    "s_apex": 1829.0,
+    "direction": "right",
+    "angle_deg": 65.3,
+    "kind": "corner",
+    "min_radius": 51.3,
+    "used": true
+   },
+   {
+    "s_apex": 2158.8,
+    "direction": "right",
+    "angle_deg": 53.2,
+    "kind": "corner",
+    "min_radius": 56.5,
+    "used": true
+   },
+   {
+    "s_apex": 2336.7,
+    "direction": "left",
+    "angle_deg": 73.0,
+    "kind": "corner",
+    "min_radius": 72.0,
+    "used": true
+   },
+   {
+    "s_apex": 2650.5,
+    "direction": "right",
+    "angle_deg": 93.7,
+    "kind": "corner",
+    "min_radius": 81.5,
+    "used": true
+   },
+   {
+    "s_apex": 2872.4,
+    "direction": "right",
+    "angle_deg": 72.3,
+    "kind": "corner",
+    "min_radius": 77.6,
+    "used": true
+   },
+   {
+    "s_apex": 3240.1,
+    "direction": "right",
+    "angle_deg": 77.9,
+    "kind": "corner",
+    "min_radius": 42.5,
+    "used": true
+   },
+   {
+    "s_apex": 3364.1,
+    "direction": "left",
+    "angle_deg": 72.9,
+    "kind": "corner",
+    "min_radius": 56.2,
+    "used": true
+   },
+   {
+    "s_apex": 3835.8,
+    "direction": "right",
+    "angle_deg": 201.5,
+    "kind": "corner",
+    "min_radius": 46.5,
+    "used": true
+   },
+   {
+    "s_apex": 4097.7,
+    "direction": "left",
+    "angle_deg": 36.8,
+    "kind": "corner",
+    "min_radius": 50.5,
+    "used": true
+   },
+   {
+    "s_apex": 4199.6,
+    "direction": "right",
+    "angle_deg": 37.6,
+    "kind": "corner",
+    "min_radius": 59.8,
+    "used": true
+   },
+   {
+    "s_apex": 4709.3,
+    "direction": "left",
+    "angle_deg": 190.0,
+    "kind": "corner",
+    "min_radius": 60.3,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (43.995948, 11.370459). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2118331 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="10920048" visible="true" version="6" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7069361" lon="-6.0378941"/>
+ <node id="332679421" visible="true" version="4" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7064733" lon="-6.0377360"/>
+ <node id="2058791867" visible="true" version="3" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7067996" lon="-6.0379499"/>
+ <node id="2058791884" visible="true" version="3" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7066059" lon="-6.0379010"/>
+ <node id="2388182751" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7065446" lon="-6.0378419"/>
+ <node id="2388182780" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7066512" lon="-6.0379268"/>
+ <node id="2388182814" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7068686" lon="-6.0379324"/>
+ <node id="10302463524" visible="true" version="1" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7067116" lon="-6.0379468"/>
+ <way id="773658476" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257">
+  <nd ref="332679421"/>
+  <nd ref="2388182751"/>
+  <nd ref="2058791884"/>
+  <nd ref="2388182780"/>
+  <nd ref="10302463524"/>
+  <nd ref="2058791867"/>
+  <nd ref="2388182814"/>
+  <nd ref="10920048"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Curva Peluqui"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

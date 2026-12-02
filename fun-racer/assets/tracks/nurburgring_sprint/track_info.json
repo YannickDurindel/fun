@@ -1,0 +1,15 @@
+{
+  "id": "nurburgring_sprint",
+  "name": "Nürburgring",
+  "grand_prix": "Round · Nürburg",
+  "country": "Germany",
+  "country_code": "DE",
+  "city": "Nürburg",
+  "length_m": 3629,
+  "turns": 13,
+  "scene": "res://scenes/tracks/nurburgring_sprint.tscn",
+  "track_json": "res://assets/tracks/nurburgring_sprint/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

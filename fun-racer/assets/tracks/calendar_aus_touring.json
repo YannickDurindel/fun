@@ -3,6 +3,7 @@
  "tracks": [
   {
    "id": "atc_sydney",
+   "track": "eastern_creek",
    "name": "Eastern Creek, Sydney",
    "grand_prix": "Season opener · Sydney",
    "country": "Australia",
@@ -24,6 +25,7 @@
   },
   {
    "id": "atc_taupo",
+   "track": "taupo",
    "name": "Taupō",
    "grand_prix": "Round · Taupō",
    "country": "New Zealand",
@@ -34,6 +36,7 @@
   },
   {
    "id": "atc_christchurch",
+   "track": "ruapuna",
    "name": "Ruapuna, Christchurch",
    "grand_prix": "Round · Christchurch",
    "country": "New Zealand",
@@ -44,6 +47,7 @@
   },
   {
    "id": "atc_symmons_plains",
+   "track": "symmons_plains",
    "name": "Symmons Plains",
    "grand_prix": "Round · Launceston",
    "country": "Australia",
@@ -54,6 +58,7 @@
   },
   {
    "id": "atc_wanneroo",
+   "track": "wanneroo",
    "name": "Wanneroo, Perth",
    "grand_prix": "Night race · Perth",
    "country": "Australia",
@@ -64,6 +69,7 @@
   },
   {
    "id": "atc_darwin",
+   "track": "hidden_valley",
    "name": "Hidden Valley, Darwin",
    "grand_prix": "Round · Darwin",
    "country": "Australia",
@@ -84,6 +90,7 @@
   },
   {
    "id": "atc_ipswich",
+   "track": "queensland_raceway",
    "name": "Ipswich",
    "grand_prix": "Round · Ipswich",
    "country": "Australia",
@@ -94,6 +101,7 @@
   },
   {
    "id": "atc_the_bend",
+   "track": "the_bend",
    "name": "Tailem Bend",
    "grand_prix": "Round · Tailem Bend",
    "country": "Australia",
@@ -104,6 +112,7 @@
   },
   {
    "id": "atc_sandown",
+   "track": "sandown",
    "name": "Sandown, Melbourne",
    "grand_prix": "500 km · Sandown",
    "country": "Australia",

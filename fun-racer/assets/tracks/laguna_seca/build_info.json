@@ -1,0 +1,310 @@
+{
+ "id": "laguna_seca",
+ "recipe": "tools/track/tracks/laguna_seca.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   1315957502,
+   1315957506,
+   1315957503,
+   1315957504,
+   1315957505,
+   10464852,
+   1315957508,
+   1315957507
+  ],
+  "raw_length_m": 3604.8,
+  "length_m": 3601.6,
+  "official_length_m": 3602.0,
+  "length_error": -0.00012,
+  "candidates": [
+   {
+    "length_m": 3604.9,
+    "ways": [
+     1315957502,
+     1315957506,
+     1315957503,
+     1315957504,
+     1315957505,
+     10464852,
+     1315957508,
+     1315957507
+    ]
+   },
+   {
+    "length_m": 3502.4,
+    "ways": [
+     1315957502,
+     1315957506,
+     1315957503,
+     1315957504,
+     1315957505,
+     10464852,
+     109859349,
+     1315957507
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 54.07,
+  "max_grade": 0.12,
+  "min_grade": -0.1311,
+  "origin_m": 232.61
+ },
+ "turns": {
+  "official": 11,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "WeatherTech Raceway Laguna Seca",
+    "direction": "left",
+    "s_apex": 346.0,
+    "min_radius": 126.2
+   },
+   {
+    "id": "T2",
+    "name": "Andretti Hairpin",
+    "direction": "left",
+    "s_apex": 656.0,
+    "min_radius": 32.4
+   },
+   {
+    "id": "T3",
+    "name": "WeatherTech Raceway Laguna Seca",
+    "direction": "right",
+    "s_apex": 802.0,
+    "min_radius": 201.2
+   },
+   {
+    "id": "T4",
+    "name": "WeatherTech Raceway Laguna Seca",
+    "direction": "right",
+    "s_apex": 888.0,
+    "min_radius": 41.5
+   },
+   {
+    "id": "T5",
+    "name": "WeatherTech Raceway Laguna Seca",
+    "direction": "right",
+    "s_apex": 1178.0,
+    "min_radius": 55.4
+   },
+   {
+    "id": "T6",
+    "name": "WeatherTech Raceway Laguna Seca",
+    "direction": "right",
+    "s_apex": 1348.0,
+    "min_radius": 236.8
+   },
+   {
+    "id": "T7",
+    "name": "WeatherTech Raceway Laguna Seca",
+    "direction": "left",
+    "s_apex": 1664.0,
+    "min_radius": 46.2
+   },
+   {
+    "id": "T8",
+    "name": "WeatherTech Raceway Laguna Seca",
+    "direction": "left",
+    "s_apex": 2062.0,
+    "min_radius": 28.1
+   },
+   {
+    "id": "T9",
+    "name": "WeatherTech Raceway Laguna Seca",
+    "direction": "left",
+    "s_apex": 2154.0,
+    "min_radius": 164.1
+   },
+   {
+    "id": "T10",
+    "name": "Rahal Straight",
+    "direction": "right",
+    "s_apex": 2482.0,
+    "min_radius": 108.8
+   },
+   {
+    "id": "T11",
+    "name": "The Corkscrew",
+    "direction": "left",
+    "s_apex": 2580.0,
+    "min_radius": 17.6
+   },
+   {
+    "id": "T12",
+    "name": "The Corkscrew",
+    "direction": "right",
+    "s_apex": 2622.0,
+    "min_radius": 24.9
+   },
+   {
+    "id": "T13",
+    "name": "Rainey Curve",
+    "direction": "left",
+    "s_apex": 2880.0,
+    "min_radius": 47.9
+   },
+   {
+    "id": "T14",
+    "name": "WeatherTech Raceway Laguna Seca",
+    "direction": "right",
+    "s_apex": 3116.0,
+    "min_radius": 43.8
+   },
+   {
+    "id": "T15",
+    "name": "WeatherTech Raceway Laguna Seca",
+    "direction": "left",
+    "s_apex": 3400.0,
+    "min_radius": 15.4
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 146.0,
+    "direction": "left",
+    "angle_deg": 10.0,
+    "kind": "kink",
+    "min_radius": 196.7,
+    "used": false
+   },
+   {
+    "s_apex": 346.0,
+    "direction": "left",
+    "angle_deg": 21.5,
+    "kind": "corner",
+    "min_radius": 126.2,
+    "used": true
+   },
+   {
+    "s_apex": 656.0,
+    "direction": "left",
+    "angle_deg": 195.8,
+    "kind": "corner",
+    "min_radius": 32.4,
+    "used": true
+   },
+   {
+    "s_apex": 802.0,
+    "direction": "right",
+    "angle_deg": 27.9,
+    "kind": "corner",
+    "min_radius": 201.2,
+    "used": true
+   },
+   {
+    "s_apex": 888.0,
+    "direction": "right",
+    "angle_deg": 92.4,
+    "kind": "corner",
+    "min_radius": 41.5,
+    "used": true
+   },
+   {
+    "s_apex": 1178.0,
+    "direction": "right",
+    "angle_deg": 71.2,
+    "kind": "corner",
+    "min_radius": 55.4,
+    "used": true
+   },
+   {
+    "s_apex": 1348.0,
+    "direction": "right",
+    "angle_deg": 18.5,
+    "kind": "corner",
+    "min_radius": 236.8,
+    "used": true
+   },
+   {
+    "s_apex": 1664.0,
+    "direction": "left",
+    "angle_deg": 112.0,
+    "kind": "corner",
+    "min_radius": 46.2,
+    "used": true
+   },
+   {
+    "s_apex": 2062.0,
+    "direction": "left",
+    "angle_deg": 51.8,
+    "kind": "corner",
+    "min_radius": 28.1,
+    "used": true
+   },
+   {
+    "s_apex": 2154.0,
+    "direction": "left",
+    "angle_deg": 24.4,
+    "kind": "corner",
+    "min_radius": 164.1,
+    "used": true
+   },
+   {
+    "s_apex": 2406.0,
+    "direction": "left",
+    "angle_deg": 5.2,
+    "kind": "kink",
+    "min_radius": 432.2,
+    "used": false
+   },
+   {
+    "s_apex": 2482.0,
+    "direction": "right",
+    "angle_deg": 21.9,
+    "kind": "corner",
+    "min_radius": 108.8,
+    "used": true
+   },
+   {
+    "s_apex": 2580.0,
+    "direction": "left",
+    "angle_deg": 100.1,
+    "kind": "corner",
+    "min_radius": 17.6,
+    "used": true
+   },
+   {
+    "s_apex": 2622.0,
+    "direction": "right",
+    "angle_deg": 89.2,
+    "kind": "corner",
+    "min_radius": 24.9,
+    "used": true
+   },
+   {
+    "s_apex": 2880.0,
+    "direction": "left",
+    "angle_deg": 112.8,
+    "kind": "corner",
+    "min_radius": 47.9,
+    "used": true
+   },
+   {
+    "s_apex": 3116.0,
+    "direction": "right",
+    "angle_deg": 79.0,
+    "kind": "corner",
+    "min_radius": 43.8,
+    "used": true
+   },
+   {
+    "s_apex": 3400.0,
+    "direction": "left",
+    "angle_deg": 118.9,
+    "kind": "corner",
+    "min_radius": 15.4,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (36.587254, -121.755904). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "turn detection found 15 turns (15 corners, 2 kinks) but the official count is 11: check the plot and, if needed, pin the turns with [[turn]] entries (id, name, direction, s) in the recipe"
+ ]
+}

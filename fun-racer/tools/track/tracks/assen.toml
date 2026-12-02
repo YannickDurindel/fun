@@ -1,0 +1,19 @@
+# Minimal build (shape and elevation only) for event(s) mgp_assen.
+
+id = "assen"
+series = "circuit"
+name = "Assen"
+grand_prix = "Motorcycle GP · Netherlands"
+country = "Netherlands"
+country_code = "NL"
+city = "Assen"
+length_m = 4542
+turns = 18
+
+[osm]
+# Picked by hand from the map ways, unverified.
+ways = [359172905]
+bbox = [6.5060, 52.9470, 6.5420, 52.9710]
+
+[elevation]
+dataset = "terrarium"

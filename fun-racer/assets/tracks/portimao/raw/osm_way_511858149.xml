@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2118313 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="449345126" visible="true" version="5" changeset="50735429" timestamp="2017-08-01T00:02:15Z" user="ViriatoLusitano" uid="1963239" lat="37.2364723" lon="-8.6303738"/>
+ <node id="469811444" visible="true" version="3" changeset="50735429" timestamp="2017-08-01T00:02:15Z" user="ViriatoLusitano" uid="1963239" lat="37.2362164" lon="-8.6290606"/>
+ <way id="511858149" visible="true" version="2" changeset="80081472" timestamp="2020-01-25T18:50:15Z" user="luisforte" uid="3305165">
+  <nd ref="449345126"/>
+  <nd ref="469811444"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="lanes" v="1"/>
+  <tag k="maxspeed" v="none"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="smoothness" v="excellent"/>
+  <tag k="source" v="https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_de_Algarve.svg"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="width" v="14"/>
+ </way>
+</osm>

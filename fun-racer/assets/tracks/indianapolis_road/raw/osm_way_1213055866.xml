@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2240019 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="654491805" visible="true" version="3" changeset="136665264" timestamp="2023-05-28T17:18:04Z" user="nickvet419" uid="18480" lat="39.7991268" lon="-86.2385939"/>
+ <node id="654491807" visible="true" version="2" changeset="8795146" timestamp="2011-07-22T09:02:39Z" user="Neverwhere" uid="221878" lat="39.7991542" lon="-86.2380004"/>
+ <node id="654491808" visible="true" version="2" changeset="8795146" timestamp="2011-07-22T09:02:39Z" user="Neverwhere" uid="221878" lat="39.7992047" lon="-86.2378766"/>
+ <node id="654491809" visible="true" version="2" changeset="8795146" timestamp="2011-07-22T09:02:39Z" user="Neverwhere" uid="221878" lat="39.7992705" lon="-86.2377818"/>
+ <node id="654491810" visible="true" version="2" changeset="8795146" timestamp="2011-07-22T09:02:39Z" user="Neverwhere" uid="221878" lat="39.7993495" lon="-86.2377087"/>
+ <node id="654491811" visible="true" version="3" changeset="8795146" timestamp="2011-07-22T09:02:39Z" user="Neverwhere" uid="221878" lat="39.7994093" lon="-86.2376765"/>
+ <node id="654491918" visible="true" version="3" changeset="59027962" timestamp="2018-05-16T19:00:54Z" user="SSR_317" uid="7960635" lat="39.7991270" lon="-86.2382423"/>
+ <node id="654509214" visible="true" version="2" changeset="8795146" timestamp="2011-07-22T09:02:40Z" user="Neverwhere" uid="221878" lat="39.7991427" lon="-86.2380510"/>
+ <node id="1324130555" visible="true" version="4" changeset="136665264" timestamp="2023-05-28T17:18:04Z" user="nickvet419" uid="18480" lat="39.7990943" lon="-86.2388528"/>
+ <node id="1369753318" visible="true" version="1" changeset="8795146" timestamp="2011-07-22T09:02:37Z" user="Neverwhere" uid="221878" lat="39.7991332" lon="-86.2381199"/>
+ <node id="1369753320" visible="true" version="1" changeset="8795146" timestamp="2011-07-22T09:02:38Z" user="Neverwhere" uid="221878" lat="39.7993063" lon="-86.2377399"/>
+ <node id="1369753324" visible="true" version="1" changeset="8795146" timestamp="2011-07-22T09:02:38Z" user="Neverwhere" uid="221878" lat="39.7991253" lon="-86.2383973"/>
+ <node id="1369753337" visible="true" version="1" changeset="8795146" timestamp="2011-07-22T09:02:38Z" user="Neverwhere" uid="221878" lat="39.7993784" lon="-86.2376903"/>
+ <node id="1369753343" visible="true" version="1" changeset="8795146" timestamp="2011-07-22T09:02:38Z" user="Neverwhere" uid="221878" lat="39.7991759" lon="-86.2379371"/>
+ <node id="1369753345" visible="true" version="1" changeset="8795146" timestamp="2011-07-22T09:02:39Z" user="Neverwhere" uid="221878" lat="39.7992389" lon="-86.2378231"/>
+ <node id="1369753350" visible="true" version="1" changeset="8795146" timestamp="2011-07-22T09:02:39Z" user="Neverwhere" uid="221878" lat="39.7994342" lon="-86.2376686"/>
+ <node id="1369769255" visible="true" version="1" changeset="8795146" timestamp="2011-07-22T09:19:45Z" user="Neverwhere" uid="221878" lat="39.7991294" lon="-86.2381615"/>
+ <node id="1369769259" visible="true" version="3" changeset="136665264" timestamp="2023-05-28T17:18:04Z" user="nickvet419" uid="18480" lat="39.7990540" lon="-86.2388966"/>
+ <node id="1369769268" visible="true" version="3" changeset="136665264" timestamp="2023-05-28T17:18:04Z" user="nickvet419" uid="18480" lat="39.7991171" lon="-86.2387818"/>
+ <node id="9166624168" visible="true" version="1" changeset="112403371" timestamp="2021-10-12T07:10:04Z" user="trackmap" uid="13790961" lat="39.7933159" lon="-86.2388495"/>
+ <node id="9166624169" visible="true" version="1" changeset="112403371" timestamp="2021-10-12T07:10:04Z" user="trackmap" uid="13790961" lat="39.7937007" lon="-86.2388555"/>
+ <node id="9166624170" visible="true" version="1" changeset="112403371" timestamp="2021-10-12T07:10:04Z" user="trackmap" uid="13790961" lat="39.7954718" lon="-86.2388767"/>
+ <node id="9166624171" visible="true" version="1" changeset="112403371" timestamp="2021-10-12T07:10:04Z" user="trackmap" uid="13790961" lat="39.7973473" lon="-86.2389042"/>
+ <node id="9166624173" visible="true" version="2" changeset="136665264" timestamp="2023-05-28T17:18:04Z" user="nickvet419" uid="18480" lat="39.7989675" lon="-86.2389277"/>
+ <node id="9166624174" visible="true" version="2" changeset="136665264" timestamp="2023-05-28T17:18:04Z" user="nickvet419" uid="18480" lat="39.7931571" lon="-86.2388466"/>
+ <way id="1213055866" visible="true" version="1" changeset="142148900" timestamp="2023-10-04T14:49:58Z" user="trackmap" uid="13790961">
+  <nd ref="9166624174"/>
+  <nd ref="9166624168"/>
+  <nd ref="9166624169"/>
+  <nd ref="9166624170"/>
+  <nd ref="9166624171"/>
+  <nd ref="9166624173"/>
+  <nd ref="1369769259"/>
+  <nd ref="1324130555"/>
+  <nd ref="1369769268"/>
+  <nd ref="654491805"/>
+  <nd ref="1369753324"/>
+  <nd ref="654491918"/>
+  <nd ref="1369769255"/>
+  <nd ref="1369753318"/>
+  <nd ref="654509214"/>
+  <nd ref="654491807"/>
+  <nd ref="1369753343"/>
+  <nd ref="654491808"/>
+  <nd ref="1369753345"/>
+  <nd ref="654491809"/>
+  <nd ref="1369753320"/>
+  <nd ref="654491810"/>
+  <nd ref="1369753337"/>
+  <nd ref="654491811"/>
+  <nd ref="1369753350"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="IMS Road Course"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

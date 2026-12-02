@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2239980 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="387002249" visible="true" version="1" changeset="1009538" timestamp="2009-04-28T22:26:17Z" user="gerkin" uid="54757" lat="-43.5282028" lon="172.4757769"/>
+ <node id="387002290" visible="true" version="2" changeset="65050580" timestamp="2018-11-30T16:39:12Z" user="P Anusha" uid="8782081" lat="-43.5288037" lon="172.4771005"/>
+ <way id="834156809" visible="true" version="4" changeset="105901443" timestamp="2021-06-06T01:34:22Z" user="❤️‍🔥" uid="10140394">
+  <nd ref="387002290"/>
+  <nd ref="387002249"/>
+  <tag k="area" v="no"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Raceway Ruapuna Park"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="car_racing"/>
+ </way>
+</osm>

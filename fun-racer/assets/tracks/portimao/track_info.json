@@ -1,0 +1,15 @@
+{
+  "id": "portimao",
+  "name": "Portimão",
+  "grand_prix": "Motorcycle GP · Portugal",
+  "country": "Portugal",
+  "country_code": "PT",
+  "city": "Portimão",
+  "length_m": 4592,
+  "turns": 15,
+  "scene": "res://scenes/tracks/portimao.tscn",
+  "track_json": "res://assets/tracks/portimao/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

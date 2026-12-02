@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) jsf_okayama, jgt_okayama.
+
+id = "okayama"
+series = "circuit"
+name = "Okayama"
+grand_prix = "Round · Mimasaka"
+country = "Japan"
+country_code = "JP"
+city = "Mimasaka"
+length_m = 3703
+turns = 13
+
+[osm]
+bbox = [134.2075, 34.9060, 134.2345, 34.9240]
+
+[elevation]
+dataset = "terrarium"

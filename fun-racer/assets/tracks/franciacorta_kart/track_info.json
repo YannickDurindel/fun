@@ -1,0 +1,15 @@
+{
+  "id": "franciacorta_kart",
+  "name": "Franciacorta",
+  "grand_prix": "Kart championship · Franciacorta",
+  "country": "Italy",
+  "country_code": "IT",
+  "city": "Castrezzato",
+  "length_m": 1300,
+  "turns": 11,
+  "scene": "res://scenes/tracks/franciacorta_kart.tscn",
+  "track_json": "res://assets/tracks/franciacorta_kart/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

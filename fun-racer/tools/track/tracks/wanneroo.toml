@@ -1,0 +1,19 @@
+# Minimal build (shape and elevation only) for event(s) atc_wanneroo.
+
+id = "wanneroo"
+series = "circuit"
+name = "Wanneroo, Perth"
+grand_prix = "Night race · Perth"
+country = "Australia"
+country_code = "AU"
+city = "Perth"
+length_m = 2411
+turns = 7
+
+[osm]
+# Dropped to pick one of several layouts, unverified.
+exclude_ways = [44191932]
+bbox = [115.7770, -31.6730, 115.8010, -31.6570]
+
+[elevation]
+dataset = "terrarium"

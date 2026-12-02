@@ -1,0 +1,15 @@
+{
+  "id": "laguna_seca",
+  "name": "Laguna Seca, Monterey",
+  "grand_prix": "Season finale · Monterey",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Monterey",
+  "length_m": 3602,
+  "turns": 11,
+  "scene": "res://scenes/tracks/laguna_seca.tscn",
+  "track_json": "res://assets/tracks/laguna_seca/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

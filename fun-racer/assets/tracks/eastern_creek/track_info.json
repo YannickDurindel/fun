@@ -1,0 +1,15 @@
+{
+  "id": "eastern_creek",
+  "name": "Eastern Creek, Sydney",
+  "grand_prix": "Season opener · Sydney",
+  "country": "Australia",
+  "country_code": "AU",
+  "city": "Eastern Creek",
+  "length_m": 3930,
+  "turns": 10,
+  "scene": "res://scenes/tracks/eastern_creek.tscn",
+  "track_json": "res://assets/tracks/eastern_creek/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

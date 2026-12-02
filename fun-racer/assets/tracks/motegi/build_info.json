@@ -1,0 +1,309 @@
+{
+ "id": "motegi",
+ "recipe": "tools/track/tracks/motegi.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   28213529,
+   28213530
+  ],
+  "raw_length_m": 4817.2,
+  "length_m": 4814.2,
+  "official_length_m": 4801.0,
+  "length_error": 0.00276,
+  "candidates": [
+   {
+    "length_m": 4817.2,
+    "ways": [
+     28213529,
+     28213530
+    ]
+   },
+   {
+    "length_m": 4736.7,
+    "ways": [
+     28213529,
+     28213373,
+     28213529,
+     28213530
+    ]
+   },
+   {
+    "length_m": 4830.7,
+    "ways": [
+     28213529,
+     28213530,
+     28213529,
+     229813464,
+     229813461
+    ]
+   },
+   {
+    "length_m": 4750.1,
+    "ways": [
+     28213529,
+     28213530,
+     28213529,
+     28213373,
+     28213529,
+     229813464,
+     229813461
+    ]
+   },
+   {
+    "length_m": 4927.4,
+    "ways": [
+     28213529,
+     28213373,
+     28213529,
+     28213530,
+     28213529,
+     229813462,
+     229813464,
+     229813461
+    ]
+   },
+   {
+    "length_m": 4883.8,
+    "ways": [
+     28213529,
+     229813462,
+     229813464,
+     28213529,
+     28213373,
+     28213529,
+     28213530
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 29.9,
+  "max_grade": 0.0769,
+  "min_grade": -0.0752,
+  "origin_m": 172.1
+ },
+ "turns": {
+  "official": 14,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Twin Ring Motegi",
+    "direction": "right",
+    "s_apex": 406.9,
+    "min_radius": 25.2
+   },
+   {
+    "id": "T2",
+    "name": "Twin Ring Motegi",
+    "direction": "left",
+    "s_apex": 608.4,
+    "min_radius": 32.1
+   },
+   {
+    "id": "T3",
+    "name": "Twin Ring Motegi",
+    "direction": "left",
+    "s_apex": 730.0,
+    "min_radius": 24.8
+   },
+   {
+    "id": "T4",
+    "name": "Twin Ring Motegi",
+    "direction": "right",
+    "s_apex": 791.9,
+    "min_radius": 28.3
+   },
+   {
+    "id": "T5",
+    "name": "Twin Ring Motegi",
+    "direction": "right",
+    "s_apex": 1450.1,
+    "min_radius": 37.4
+   },
+   {
+    "id": "T6",
+    "name": "Twin Ring Motegi",
+    "direction": "right",
+    "s_apex": 1507.9,
+    "min_radius": 42.1
+   },
+   {
+    "id": "T7",
+    "name": "Twin Ring Motegi",
+    "direction": "left",
+    "s_apex": 2108.3,
+    "min_radius": 27.7
+   },
+   {
+    "id": "T8",
+    "name": "Twin Ring Motegi",
+    "direction": "left",
+    "s_apex": 2226.0,
+    "min_radius": 55.2
+   },
+   {
+    "id": "T9",
+    "name": "Twin Ring Motegi",
+    "direction": "right",
+    "s_apex": 2836.3,
+    "min_radius": 27.9
+   },
+   {
+    "id": "T10",
+    "name": "Twin Ring Motegi",
+    "direction": "right",
+    "s_apex": 3175.4,
+    "min_radius": 101.4
+   },
+   {
+    "id": "T11",
+    "name": "Twin Ring Motegi",
+    "direction": "left",
+    "s_apex": 3474.6,
+    "min_radius": 54.5
+   },
+   {
+    "id": "T12",
+    "name": "Twin Ring Motegi",
+    "direction": "right",
+    "s_apex": 3632.2,
+    "min_radius": 48.8
+   },
+   {
+    "id": "T13",
+    "name": "Twin Ring Motegi",
+    "direction": "left",
+    "s_apex": 3903.4,
+    "min_radius": 26.1
+   },
+   {
+    "id": "T14",
+    "name": "Twin Ring Motegi",
+    "direction": "right",
+    "s_apex": 4364.2,
+    "min_radius": 27.7
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 406.9,
+    "direction": "right",
+    "angle_deg": 101.7,
+    "kind": "corner",
+    "min_radius": 25.2,
+    "used": true
+   },
+   {
+    "s_apex": 608.4,
+    "direction": "left",
+    "angle_deg": 44.9,
+    "kind": "corner",
+    "min_radius": 32.1,
+    "used": true
+   },
+   {
+    "s_apex": 730.0,
+    "direction": "left",
+    "angle_deg": 63.7,
+    "kind": "corner",
+    "min_radius": 24.8,
+    "used": true
+   },
+   {
+    "s_apex": 791.9,
+    "direction": "right",
+    "angle_deg": 108.7,
+    "kind": "corner",
+    "min_radius": 28.3,
+    "used": true
+   },
+   {
+    "s_apex": 1450.1,
+    "direction": "right",
+    "angle_deg": 86.6,
+    "kind": "corner",
+    "min_radius": 37.4,
+    "used": true
+   },
+   {
+    "s_apex": 1507.9,
+    "direction": "right",
+    "angle_deg": 84.8,
+    "kind": "corner",
+    "min_radius": 42.1,
+    "used": true
+   },
+   {
+    "s_apex": 2108.3,
+    "direction": "left",
+    "angle_deg": 101.2,
+    "kind": "corner",
+    "min_radius": 27.7,
+    "used": true
+   },
+   {
+    "s_apex": 2226.0,
+    "direction": "left",
+    "angle_deg": 84.9,
+    "kind": "corner",
+    "min_radius": 55.2,
+    "used": true
+   },
+   {
+    "s_apex": 2836.3,
+    "direction": "right",
+    "angle_deg": 125.4,
+    "kind": "corner",
+    "min_radius": 27.9,
+    "used": true
+   },
+   {
+    "s_apex": 3175.4,
+    "direction": "right",
+    "angle_deg": 61.8,
+    "kind": "corner",
+    "min_radius": 101.4,
+    "used": true
+   },
+   {
+    "s_apex": 3474.6,
+    "direction": "left",
+    "angle_deg": 83.9,
+    "kind": "corner",
+    "min_radius": 54.5,
+    "used": true
+   },
+   {
+    "s_apex": 3632.2,
+    "direction": "right",
+    "angle_deg": 116.1,
+    "kind": "corner",
+    "min_radius": 48.8,
+    "used": true
+   },
+   {
+    "s_apex": 3903.4,
+    "direction": "left",
+    "angle_deg": 131.4,
+    "kind": "corner",
+    "min_radius": 26.1,
+    "used": true
+   },
+   {
+    "s_apex": 4364.2,
+    "direction": "right",
+    "angle_deg": 176.4,
+    "kind": "corner",
+    "min_radius": 27.7,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (36.530834, 140.235273). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "knockhill",
+  "name": "Knockhill",
+  "grand_prix": "Round · Knockhill",
+  "country": "United Kingdom",
+  "country_code": "GB",
+  "city": "Dunfermline",
+  "length_m": 2045,
+  "turns": 9,
+  "scene": "res://scenes/tracks/knockhill.tscn",
+  "track_json": "res://assets/tracks/knockhill/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

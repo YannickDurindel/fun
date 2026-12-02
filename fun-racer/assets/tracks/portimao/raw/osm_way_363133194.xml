@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2199553 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="449345132" visible="true" version="5" changeset="50735429" timestamp="2017-08-01T00:09:37Z" user="ViriatoLusitano" uid="1963239" lat="37.2325374" lon="-8.6279120"/>
+ <node id="469811413" visible="true" version="4" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2328481" lon="-8.6280789"/>
+ <node id="1699903153" visible="true" version="3" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2320216" lon="-8.6278334"/>
+ <node id="1872423168" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2326157" lon="-8.6279488"/>
+ <node id="1872423250" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2321744" lon="-8.6278302"/>
+ <node id="1872423318" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2323091" lon="-8.6278441"/>
+ <node id="1872423335" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2324248" lon="-8.6278716"/>
+ <way id="363133194" visible="true" version="6" changeset="80081472" timestamp="2020-01-25T18:50:15Z" user="luisforte" uid="3305165">
+  <nd ref="1699903153"/>
+  <nd ref="1872423250"/>
+  <nd ref="1872423318"/>
+  <nd ref="1872423335"/>
+  <nd ref="449345132"/>
+  <nd ref="1872423168"/>
+  <nd ref="469811413"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="lanes" v="1"/>
+  <tag k="maxspeed" v="none"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="7"/>
+  <tag k="smoothness" v="excellent"/>
+  <tag k="source" v="https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_de_Algarve.svg"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="width" v="14"/>
+ </way>
+</osm>

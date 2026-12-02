@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2173935 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="29838288" visible="true" version="3" changeset="32468091" timestamp="2015-07-07T10:08:43Z" user="Hendrikklaas" uid="657581" lat="52.9583302" lon="6.5239063"/>
+ <node id="1598224265" visible="true" version="1" changeset="10441811" timestamp="2012-01-19T22:08:35Z" user="ToffeHoff" uid="7203" lat="52.9575761" lon="6.5220150"/>
+ <node id="3638980535" visible="true" version="1" changeset="32468091" timestamp="2015-07-07T10:08:40Z" user="Hendrikklaas" uid="657581" lat="52.9581776" lon="6.5236043"/>
+ <way id="146537706" visible="true" version="5" changeset="79713258" timestamp="2020-01-17T19:46:16Z" user="frabex" uid="10275410">
+  <nd ref="29838288"/>
+  <nd ref="3638980535"/>
+  <nd ref="1598224265"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="TT Circuit"/>
+  <tag k="note" v="racetrack"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+ </way>
+</osm>

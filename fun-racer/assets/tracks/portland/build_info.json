@@ -1,0 +1,289 @@
+{
+ "id": "portland",
+ "recipe": "tools/track/tracks/portland.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   5529392,
+   1315957510,
+   1315957509
+  ],
+  "raw_length_m": 3162.6,
+  "length_m": 3161.9,
+  "official_length_m": 3161.0,
+  "length_error": 0.00029,
+  "candidates": [
+   {
+    "length_m": 3162.6,
+    "ways": [
+     5529392,
+     1315957510,
+     1315957509
+    ]
+   },
+   {
+    "length_m": 3089.1,
+    "ways": [
+     5529392,
+     1184207349,
+     1315957509
+    ]
+   },
+   {
+    "length_m": 3222.4,
+    "ways": [
+     5529392,
+     1184207349,
+     1315957509,
+     5529392,
+     5510199
+    ]
+   },
+   {
+    "length_m": 3295.9,
+    "ways": [
+     5529392,
+     1315957510,
+     1315957509,
+     5529392,
+     5510199
+    ]
+   },
+   {
+    "length_m": 3163.0,
+    "ways": [
+     5529392,
+     1315957510,
+     1315957509,
+     5529392,
+     118127468
+    ]
+   },
+   {
+    "length_m": 3089.5,
+    "ways": [
+     5529392,
+     1184207349,
+     1315957509,
+     5529392,
+     118127468
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 2.55,
+  "max_grade": 0.0093,
+  "min_grade": -0.009,
+  "origin_m": 4.52
+ },
+ "turns": {
+  "official": 12,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Shelton Chicane",
+    "direction": "right",
+    "s_apex": 375.9,
+    "min_radius": 22.2
+   },
+   {
+    "id": "T2",
+    "name": "Shelton Chicane",
+    "direction": "left",
+    "s_apex": 429.9,
+    "min_radius": 13.5
+   },
+   {
+    "id": "T3",
+    "name": "Shelton Chicane",
+    "direction": "right",
+    "s_apex": 565.8,
+    "min_radius": 38.2
+   },
+   {
+    "id": "T4",
+    "name": "Portland International Raceway",
+    "direction": "right",
+    "s_apex": 831.7,
+    "min_radius": 61.2
+   },
+   {
+    "id": "T5",
+    "name": "Portland International Raceway",
+    "direction": "right",
+    "s_apex": 1023.7,
+    "min_radius": 50.3
+   },
+   {
+    "id": "T6",
+    "name": "Portland International Raceway",
+    "direction": "left",
+    "s_apex": 1209.6,
+    "min_radius": 49.8
+   },
+   {
+    "id": "T7",
+    "name": "Portland International Raceway",
+    "direction": "right",
+    "s_apex": 1457.5,
+    "min_radius": 25.1
+   },
+   {
+    "id": "T8",
+    "name": "Portland International Raceway",
+    "direction": "left",
+    "s_apex": 1599.5,
+    "min_radius": 131.4
+   },
+   {
+    "id": "T9",
+    "name": "Portland International Raceway",
+    "direction": "right",
+    "s_apex": 1805.4,
+    "min_radius": 242.7
+   },
+   {
+    "id": "T10",
+    "name": "Portland International Raceway",
+    "direction": "left",
+    "s_apex": 2431.2,
+    "min_radius": 88.7
+   },
+   {
+    "id": "T11",
+    "name": "Portland International Raceway",
+    "direction": "right",
+    "s_apex": 2519.2,
+    "min_radius": 65.5
+   },
+   {
+    "id": "T12",
+    "name": "Portland International Raceway",
+    "direction": "right",
+    "s_apex": 2663.2,
+    "min_radius": 42.6
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 375.9,
+    "direction": "right",
+    "angle_deg": 92.8,
+    "kind": "corner",
+    "min_radius": 22.2,
+    "used": true
+   },
+   {
+    "s_apex": 429.9,
+    "direction": "left",
+    "angle_deg": 124.8,
+    "kind": "corner",
+    "min_radius": 13.5,
+    "used": true
+   },
+   {
+    "s_apex": 565.8,
+    "direction": "right",
+    "angle_deg": 32.6,
+    "kind": "corner",
+    "min_radius": 38.2,
+    "used": true
+   },
+   {
+    "s_apex": 831.7,
+    "direction": "right",
+    "angle_deg": 116.5,
+    "kind": "corner",
+    "min_radius": 61.2,
+    "used": true
+   },
+   {
+    "s_apex": 1023.7,
+    "direction": "right",
+    "angle_deg": 95.2,
+    "kind": "corner",
+    "min_radius": 50.3,
+    "used": true
+   },
+   {
+    "s_apex": 1209.6,
+    "direction": "left",
+    "angle_deg": 145.2,
+    "kind": "corner",
+    "min_radius": 49.8,
+    "used": true
+   },
+   {
+    "s_apex": 1457.5,
+    "direction": "right",
+    "angle_deg": 117.4,
+    "kind": "corner",
+    "min_radius": 25.1,
+    "used": true
+   },
+   {
+    "s_apex": 1599.5,
+    "direction": "left",
+    "angle_deg": 20.7,
+    "kind": "corner",
+    "min_radius": 131.4,
+    "used": true
+   },
+   {
+    "s_apex": 1709.5,
+    "direction": "right",
+    "angle_deg": 9.3,
+    "kind": "kink",
+    "min_radius": 206.8,
+    "used": false
+   },
+   {
+    "s_apex": 1805.4,
+    "direction": "right",
+    "angle_deg": 27.7,
+    "kind": "corner",
+    "min_radius": 242.7,
+    "used": true
+   },
+   {
+    "s_apex": 2431.2,
+    "direction": "left",
+    "angle_deg": 31.6,
+    "kind": "corner",
+    "min_radius": 88.7,
+    "used": true
+   },
+   {
+    "s_apex": 2519.2,
+    "direction": "right",
+    "angle_deg": 46.0,
+    "kind": "corner",
+    "min_radius": 65.5,
+    "used": true
+   },
+   {
+    "s_apex": 2663.2,
+    "direction": "right",
+    "angle_deg": 126.6,
+    "kind": "corner",
+    "min_radius": 42.6,
+    "used": true
+   },
+   {
+    "s_apex": 2845.1,
+    "direction": "right",
+    "angle_deg": 12.6,
+    "kind": "kink",
+    "min_radius": 127.7,
+    "used": false
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (45.594862, -122.693918). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

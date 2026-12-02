@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2217186 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1310156124" visible="true" version="2" changeset="58984266" timestamp="2018-05-15T13:10:17Z" user="Yoshinion" uid="3151684" lat="35.3492192" lon="-80.6819110"/>
+ <node id="1310156315" visible="true" version="1" changeset="8328630" timestamp="2011-06-03T11:35:17Z" user="Neverwhere" uid="221878" lat="35.3493309" lon="-80.6818667"/>
+ <node id="4045926924" visible="true" version="1" changeset="37668255" timestamp="2016-03-07T15:33:58Z" user="Yoshinion" uid="3151684" lat="35.3500462" lon="-80.6816172"/>
+ <node id="4045926936" visible="true" version="1" changeset="37668255" timestamp="2016-03-07T15:33:58Z" user="Yoshinion" uid="3151684" lat="35.3490098" lon="-80.6819750"/>
+ <node id="4045926952" visible="true" version="1" changeset="37668255" timestamp="2016-03-07T15:33:59Z" user="Yoshinion" uid="3151684" lat="35.3494511" lon="-80.6818248"/>
+ <way id="402168718" visible="true" version="5" changeset="119760761" timestamp="2022-04-15T18:01:23Z" user="SRASC" uid="453655">
+  <nd ref="4045926924"/>
+  <nd ref="4045926952"/>
+  <nd ref="1310156315"/>
+  <nd ref="1310156124"/>
+  <nd ref="4045926936"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Charlotte Motor Speedway Roval"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+ </way>
+</osm>

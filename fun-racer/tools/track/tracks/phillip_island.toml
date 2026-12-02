@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) mgp_phillip_island.
+
+id = "phillip_island"
+series = "circuit"
+name = "Phillip Island"
+grand_prix = "Motorcycle GP · Australia"
+country = "Australia"
+country_code = "AU"
+city = "Phillip Island"
+length_m = 4448
+turns = 12
+
+[osm]
+bbox = [145.2175, -38.5130, 145.2505, -38.4910]
+
+[elevation]
+dataset = "terrarium"

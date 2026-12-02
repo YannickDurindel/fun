@@ -1,0 +1,19 @@
+# Minimal build (shape and elevation only) for event(s) aow_mid_ohio.
+
+id = "mid_ohio"
+series = "circuit"
+name = "Mid-Ohio, Lexington"
+grand_prix = "Road course · Lexington"
+country = "United States"
+country_code = "US"
+city = "Lexington"
+length_m = 3634
+turns = 13
+
+[osm]
+# Dropped to pick one of several layouts, unverified.
+exclude_ways = [1315957512]
+bbox = [-82.6535, 40.6770, -82.6205, 40.6990]
+
+[elevation]
+dataset = "terrarium"

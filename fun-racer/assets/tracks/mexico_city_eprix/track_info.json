@@ -1,0 +1,15 @@
+{
+  "id": "mexico_city_eprix",
+  "name": "Mexico City",
+  "grand_prix": "City race · Mexico City",
+  "country": "Mexico",
+  "country_code": "MX",
+  "city": "Mexico City",
+  "length_m": 2628,
+  "turns": 16,
+  "scene": "res://scenes/tracks/mexico_city_eprix.tscn",
+  "track_json": "res://assets/tracks/mexico_city_eprix/track.json",
+  "osm_relation": 10715575,
+  "available": true,
+  "series": "circuit"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "sonoma",
+  "name": "Sonoma",
+  "grand_prix": "Road course · Sonoma",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Sonoma",
+  "length_m": 3203,
+  "turns": 12,
+  "scene": "res://scenes/tracks/sonoma.tscn",
+  "track_json": "res://assets/tracks/sonoma/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

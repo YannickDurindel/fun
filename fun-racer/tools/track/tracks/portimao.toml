@@ -1,0 +1,19 @@
+# Minimal build (shape and elevation only) for event(s) mgp_portimao.
+
+id = "portimao"
+series = "circuit"
+name = "Portimão"
+grand_prix = "Motorcycle GP · Portugal"
+country = "Portugal"
+country_code = "PT"
+city = "Portimão"
+length_m = 4592
+turns = 15
+
+[osm]
+# Several layouts fit; the closest to the official length, unverified.
+ways = [363133197, 511859285, 511859282, 363133196, 511859283, 363133198, 39218673, 363133199, 511858148, 363133200, 157736307, 511858151, 511858149, 511858150, 511858549, 363133201, 511858548, 511858547, 363133187, 511858546, 511859284, 363133194, 511858536, 363133190, 511858533, 511858543, 511858539, 511859291, 511859290, 511859289, 363133193, 511859287, 511859288, 511859286]
+bbox = [-8.6445, 37.2180, -8.6115, 37.2400]
+
+[elevation]
+dataset = "terrarium"

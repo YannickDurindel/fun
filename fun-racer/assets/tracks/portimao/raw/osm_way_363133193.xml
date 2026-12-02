@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2196637 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="449345137" visible="true" version="6" changeset="50735429" timestamp="2017-08-01T00:23:06Z" user="ViriatoLusitano" uid="1963239" lat="37.2304458" lon="-8.6243944"/>
+ <node id="449345138" visible="true" version="6" changeset="50735429" timestamp="2017-08-01T00:23:06Z" user="ViriatoLusitano" uid="1963239" lat="37.2300852" lon="-8.6246023"/>
+ <node id="469811453" visible="true" version="4" changeset="50735429" timestamp="2017-08-01T00:23:06Z" user="ViriatoLusitano" uid="1963239" lat="37.2302404" lon="-8.6243947"/>
+ <node id="1699902760" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:07Z" user="ViriatoLusitano" uid="1963239" lat="37.2311256" lon="-8.6250096"/>
+ <node id="1699902940" visible="true" version="3" changeset="50735429" timestamp="2017-08-01T00:23:07Z" user="ViriatoLusitano" uid="1963239" lat="37.2308606" lon="-8.6246175"/>
+ <node id="1872423171" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:07Z" user="ViriatoLusitano" uid="1963239" lat="37.2301172" lon="-8.6245300"/>
+ <node id="1872423215" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:07Z" user="ViriatoLusitano" uid="1963239" lat="37.2303770" lon="-8.6243762"/>
+ <node id="1872423251" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:07Z" user="ViriatoLusitano" uid="1963239" lat="37.2307479" lon="-8.6245304"/>
+ <node id="1872423279" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:07Z" user="ViriatoLusitano" uid="1963239" lat="37.2309459" lon="-8.6247047"/>
+ <node id="1872423311" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:08Z" user="ViriatoLusitano" uid="1963239" lat="37.2308011" lon="-8.6245669"/>
+ <node id="1872423330" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:08Z" user="ViriatoLusitano" uid="1963239" lat="37.2302988" lon="-8.6243778"/>
+ <node id="1872423337" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:08Z" user="ViriatoLusitano" uid="1963239" lat="37.2301561" lon="-8.6244702"/>
+ <node id="1872423353" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:08Z" user="ViriatoLusitano" uid="1963239" lat="37.2310600" lon="-8.6248761"/>
+ <node id="5006090686" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:23:03Z" user="ViriatoLusitano" uid="1963239" lat="37.2301922" lon="-8.6244231"/>
+ <node id="5006090687" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:23:03Z" user="ViriatoLusitano" uid="1963239" lat="37.2306930" lon="-8.6244962"/>
+ <node id="5006090688" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:23:03Z" user="ViriatoLusitano" uid="1963239" lat="37.2310086" lon="-8.6247899"/>
+ <way id="363133193" visible="true" version="5" changeset="80081472" timestamp="2020-01-25T18:50:15Z" user="luisforte" uid="3305165">
+  <nd ref="1699902760"/>
+  <nd ref="1872423353"/>
+  <nd ref="5006090688"/>
+  <nd ref="1872423279"/>
+  <nd ref="1699902940"/>
+  <nd ref="1872423311"/>
+  <nd ref="1872423251"/>
+  <nd ref="5006090687"/>
+  <nd ref="449345137"/>
+  <nd ref="1872423215"/>
+  <nd ref="1872423330"/>
+  <nd ref="469811453"/>
+  <nd ref="5006090686"/>
+  <nd ref="1872423337"/>
+  <nd ref="1872423171"/>
+  <nd ref="449345138"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="lanes" v="1"/>
+  <tag k="maxspeed" v="none"/>
+  <tag k="name" v="Curva Portimão"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="11"/>
+  <tag k="smoothness" v="excellent"/>
+  <tag k="source" v="https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_de_Algarve.svg"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="width" v="14"/>
+ </way>
+</osm>

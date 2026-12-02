@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2239981 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="449345129" visible="true" version="7" changeset="50735429" timestamp="2017-08-01T00:09:37Z" user="ViriatoLusitano" uid="1963239" lat="37.2304062" lon="-8.6284515"/>
+ <node id="449345130" visible="true" version="7" changeset="50735429" timestamp="2017-08-01T00:09:37Z" user="ViriatoLusitano" uid="1963239" lat="37.2303042" lon="-8.6281607"/>
+ <node id="449345131" visible="true" version="7" changeset="50735429" timestamp="2017-08-01T00:09:37Z" user="ViriatoLusitano" uid="1963239" lat="37.2304908" lon="-8.6280305"/>
+ <node id="469811449" visible="true" version="4" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2302907" lon="-8.6282933"/>
+ <node id="469811450" visible="true" version="4" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2303679" lon="-8.6280734"/>
+ <node id="1872423213" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2302888" lon="-8.6282271"/>
+ <node id="1872423268" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2303290" lon="-8.6281127"/>
+ <node id="1872423277" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2303133" lon="-8.6283609"/>
+ <node id="1872423345" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2304107" lon="-8.6280487"/>
+ <node id="1872423360" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2303512" lon="-8.6284120"/>
+ <way id="363133187" visible="true" version="6" changeset="80081472" timestamp="2020-01-25T18:50:15Z" user="luisforte" uid="3305165">
+  <nd ref="449345129"/>
+  <nd ref="1872423360"/>
+  <nd ref="1872423277"/>
+  <nd ref="469811449"/>
+  <nd ref="1872423213"/>
+  <nd ref="449345130"/>
+  <nd ref="1872423268"/>
+  <nd ref="469811450"/>
+  <nd ref="1872423345"/>
+  <nd ref="449345131"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="lanes" v="1"/>
+  <tag k="maxspeed" v="none"/>
+  <tag k="name" v="Curva da Torre Vip"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="6"/>
+  <tag k="smoothness" v="excellent"/>
+  <tag k="source" v="https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_de_Algarve.svg"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="width" v="14"/>
+ </way>
+</osm>

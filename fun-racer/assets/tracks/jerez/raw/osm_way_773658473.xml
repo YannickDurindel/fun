@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2118313 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2058774476" visible="true" version="3" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7078180" lon="-6.0356514"/>
+ <node id="2058791883" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7063054" lon="-6.0363237"/>
+ <node id="10302463518" visible="true" version="1" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7077182" lon="-6.0357034"/>
+ <way id="773658473" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257">
+  <nd ref="2058774476"/>
+  <nd ref="10302463518"/>
+  <nd ref="2058791883"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Circuito de Jerez"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

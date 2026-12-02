@@ -1,0 +1,16 @@
+# Minimal build (shape and elevation only) for event(s) jsf_sugo, jgt_sugo.
+
+id = "sugo"
+series = "circuit"
+name = "Sugo"
+grand_prix = "Round · Sugo"
+country = "Japan"
+country_code = "JP"
+city = "Murata"
+length_m = 3586
+
+[osm]
+bbox = [140.7625, 38.1320, 140.7895, 38.1500]
+
+[elevation]
+dataset = "terrarium"

@@ -1,0 +1,15 @@
+{
+  "id": "phillip_island",
+  "name": "Phillip Island",
+  "grand_prix": "Motorcycle GP · Australia",
+  "country": "Australia",
+  "country_code": "AU",
+  "city": "Phillip Island",
+  "length_m": 4448,
+  "turns": 12,
+  "scene": "res://scenes/tracks/phillip_island.tscn",
+  "track_json": "res://assets/tracks/phillip_island/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

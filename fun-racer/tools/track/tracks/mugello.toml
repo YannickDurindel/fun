@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) mgp_mugello.
+
+id = "mugello"
+series = "circuit"
+name = "Mugello"
+grand_prix = "Motorcycle GP · Italy"
+country = "Italy"
+country_code = "IT"
+city = "Scarperia"
+length_m = 5245
+turns = 15
+
+[osm]
+bbox = [11.3540, 43.9850, 11.3900, 44.0090]
+
+[elevation]
+dataset = "terrarium"

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2211872 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1310156332" visible="true" version="2" changeset="172304279" timestamp="2025-09-22T16:22:36Z" user="jhaluska80" uid="20446106" lat="35.3485314" lon="-80.6832708"/>
+ <node id="5598633093" visible="true" version="2" changeset="172304279" timestamp="2025-09-22T16:22:36Z" user="jhaluska80" uid="20446106" lat="35.3483341" lon="-80.6843695"/>
+ <way id="1432059704" visible="true" version="1" changeset="172304279" timestamp="2025-09-22T16:22:36Z" user="jhaluska80" uid="20446106">
+  <nd ref="1310156332"/>
+  <nd ref="5598633093"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Charlotte Motor Speedway Roval"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="paved"/>
+  <tag k="width" v="12.8"/>
+ </way>
+</osm>

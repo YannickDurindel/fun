@@ -1,0 +1,21 @@
+# Minimal build (shape and elevation only) for event(s) dtc_oschersleben.
+
+id = "oschersleben"
+series = "circuit"
+name = "Oschersleben"
+grand_prix = "Round · Oschersleben"
+country = "Germany"
+country_code = "DE"
+city = "Oschersleben"
+length_m = 3696
+turns = 14
+
+[osm]
+bbox = [11.2640, 52.0170, 11.2940, 52.0370]
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+# OSM has no oneway tags here; direction from memory, unverified.
+direction = "clockwise"

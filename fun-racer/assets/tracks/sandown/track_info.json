@@ -1,0 +1,15 @@
+{
+  "id": "sandown",
+  "name": "Sandown, Melbourne",
+  "grand_prix": "500 km · Sandown",
+  "country": "Australia",
+  "country_code": "AU",
+  "city": "Springvale",
+  "length_m": 3104,
+  "turns": 6,
+  "scene": "res://scenes/tracks/sandown.tscn",
+  "track_json": "res://assets/tracks/sandown/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

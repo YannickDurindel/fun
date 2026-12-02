@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2240016 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="10920047" visible="true" version="4" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7091210" lon="-6.0364395"/>
+ <node id="10920082" visible="true" version="5" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7087754" lon="-6.0367684"/>
+ <node id="10920083" visible="true" version="5" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7092679" lon="-6.0353716"/>
+ <node id="944276785" visible="true" version="4" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7089572" lon="-6.0366389"/>
+ <node id="944276799" visible="true" version="3" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7092364" lon="-6.0361819"/>
+ <node id="2058791880" visible="true" version="3" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7092960" lon="-6.0358126"/>
+ <node id="2388183002" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7090550" lon="-6.0365335"/>
+ <node id="2388183022" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7091846" lon="-6.0363204"/>
+ <node id="2388183029" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7092814" lon="-6.0359886"/>
+ <node id="10302463532" visible="true" version="1" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7092852" lon="-6.0355911"/>
+ <way id="2497152" visible="true" version="8" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257">
+  <nd ref="10920082"/>
+  <nd ref="944276785"/>
+  <nd ref="2388183002"/>
+  <nd ref="10920047"/>
+  <nd ref="2388183022"/>
+  <nd ref="944276799"/>
+  <nd ref="2388183029"/>
+  <nd ref="2058791880"/>
+  <nd ref="10302463532"/>
+  <nd ref="10920083"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Curva Alex Criville"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

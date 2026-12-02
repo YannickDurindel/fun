@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) mgp_mandalika.
+
+id = "mandalika"
+series = "circuit"
+name = "Mandalika, Lombok"
+grand_prix = "Motorcycle GP · Indonesia"
+country = "Indonesia"
+country_code = "ID"
+city = "Kuta"
+length_m = 4310
+turns = 17
+
+[osm]
+bbox = [116.2870, -8.9080, 116.3230, -8.8840]
+
+[elevation]
+dataset = "terrarium"

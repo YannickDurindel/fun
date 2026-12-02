@@ -1,8 +1,9 @@
 {
- "note": "International karting events, current season in calendar order. Every event is coming soon: entries carry no \"track\", since a built circuit would make them playable with the wrong car.",
+ "note": "International karting events, current season in calendar order. \"track\": the built circuit the event is raced on with the kart (CarKit \"karting\"); events without one are coming soon.",
  "tracks": [
   {
    "id": "kart_valencia",
+   "track": "chiva_kart",
    "name": "Chiva, Valencia",
    "grand_prix": "Kart championship · Valencia",
    "country": "Spain",
@@ -13,6 +14,7 @@
   },
   {
    "id": "kart_franciacorta",
+   "track": "franciacorta_kart",
    "name": "Franciacorta",
    "grand_prix": "Kart championship · Franciacorta",
    "country": "Italy",
@@ -23,6 +25,7 @@
   },
   {
    "id": "kart_kristianstad",
+   "track": "kristianstad_kart",
    "name": "Kristianstad",
    "grand_prix": "Kart championship · Kristianstad",
    "country": "Sweden",
@@ -33,6 +36,7 @@
   },
   {
    "id": "kart_genk",
+   "track": "genk_kart",
    "name": "Genk",
    "grand_prix": "Kart championship · Genk",
    "country": "Belgium",
@@ -43,6 +47,7 @@
   },
   {
    "id": "kart_le_mans",
+   "track": "le_mans_kart",
    "name": "Le Mans",
    "grand_prix": "Kart championship · Le Mans",
    "country": "France",
@@ -53,6 +58,7 @@
   },
   {
    "id": "kart_lonato",
+   "track": "lonato_kart",
    "name": "Lonato del Garda",
    "grand_prix": "World kart final · Lonato",
    "country": "Italy",

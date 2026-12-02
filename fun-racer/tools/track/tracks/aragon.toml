@@ -1,0 +1,19 @@
+# Minimal build (shape and elevation only) for event(s) mgp_aragon.
+
+id = "aragon"
+series = "circuit"
+name = "Alcañiz"
+grand_prix = "Motorcycle GP · Aragón"
+country = "Spain"
+country_code = "ES"
+city = "Alcañiz"
+length_m = 5077
+turns = 17
+
+[osm]
+# Dropped to pick one of several layouts, unverified.
+exclude_ways = [230256661]
+bbox = [-0.2230, 41.0660, -0.1870, 41.0900]
+
+[elevation]
+dataset = "terrarium"

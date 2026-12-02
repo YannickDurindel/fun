@@ -1,0 +1,361 @@
+{
+ "id": "portimao",
+ "recipe": "tools/track/tracks/portimao.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   363133197,
+   511859285,
+   511859282,
+   363133196,
+   511859283,
+   363133198,
+   39218673,
+   363133199,
+   511858148,
+   363133200,
+   157736307,
+   511858151,
+   511858149,
+   511858150,
+   511858549,
+   363133201,
+   511858548,
+   511858547,
+   363133187,
+   511858546,
+   511859284,
+   363133194,
+   511858536,
+   363133190,
+   511858533,
+   511858543,
+   511858539,
+   511859291,
+   511859290,
+   511859289,
+   363133193,
+   511859287,
+   511859288,
+   511859286
+  ],
+  "raw_length_m": 4632.2,
+  "length_m": 4629.0,
+  "official_length_m": 4592.0,
+  "length_error": 0.00806,
+  "candidates": [],
+  "width_tags": [
+   {
+    "s": [
+     652.6,
+     4211.2
+    ],
+    "width": 14.0,
+    "ways": [
+     511858148,
+     363133200,
+     157736307,
+     511858151,
+     511858149,
+     511858150,
+     511858549,
+     363133201,
+     511858548,
+     511858547,
+     363133187,
+     511858546,
+     511859284,
+     363133194,
+     511858536,
+     363133190,
+     511858533,
+     511858543,
+     511858539,
+     511859291,
+     511859290,
+     511859289,
+     363133193,
+     511859287,
+     511859288,
+     363133197,
+     511859285,
+     511859282,
+     363133196,
+     511859283,
+     363133198,
+     39218673
+    ]
+   },
+   {
+    "s": [
+     4211.2,
+     652.6
+    ],
+    "width": 18.0,
+    "ways": [
+     363133199
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "finish: node tagged raceway=finish, start: node tagged raceway=start",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 30.33,
+  "max_grade": 0.084,
+  "min_grade": -0.0978,
+  "origin_m": 101.88
+ },
+ "turns": {
+  "official": 15,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "right",
+    "s_apex": 668.5,
+    "min_radius": 21.9
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2",
+    "direction": "right",
+    "s_apex": 831.1,
+    "min_radius": 39.9
+   },
+   {
+    "id": "T3",
+    "name": "Curva Lagos",
+    "direction": "right",
+    "s_apex": 991.8,
+    "min_radius": 18.3
+   },
+   {
+    "id": "T4",
+    "name": "Turn 4",
+    "direction": "left",
+    "s_apex": 1146.5,
+    "min_radius": 53.0
+   },
+   {
+    "id": "T5",
+    "name": "Curva da Torre Vip",
+    "direction": "left",
+    "s_apex": 1709.9,
+    "min_radius": 17.8
+   },
+   {
+    "id": "T6",
+    "name": "Turn 6",
+    "direction": "left",
+    "s_apex": 1947.9,
+    "min_radius": 133.8
+   },
+   {
+    "id": "T7",
+    "name": "Turn 7",
+    "direction": "right",
+    "s_apex": 2187.9,
+    "min_radius": 55.3
+   },
+   {
+    "id": "T8",
+    "name": "Curva Samsung",
+    "direction": "right",
+    "s_apex": 2330.7,
+    "min_radius": 29.1
+   },
+   {
+    "id": "T9",
+    "name": "Curva Craig Jones",
+    "direction": "left",
+    "s_apex": 2679.8,
+    "min_radius": 94.4
+   },
+   {
+    "id": "T10",
+    "name": "Curva Portimão",
+    "direction": "right",
+    "s_apex": 2917.9,
+    "min_radius": 85.6
+   },
+   {
+    "id": "T11",
+    "name": "Curva Portimão",
+    "direction": "right",
+    "s_apex": 3009.1,
+    "min_radius": 26.3
+   },
+   {
+    "id": "T12",
+    "name": "Turn 12",
+    "direction": "left",
+    "s_apex": 3231.3,
+    "min_radius": 86.1
+   },
+   {
+    "id": "T13",
+    "name": "Turn 13",
+    "direction": "left",
+    "s_apex": 3449.5,
+    "min_radius": 27.1
+   },
+   {
+    "id": "T14",
+    "name": "Curva Sagres",
+    "direction": "right",
+    "s_apex": 3645.8,
+    "min_radius": 38.5
+   },
+   {
+    "id": "T15",
+    "name": "Turn 15",
+    "direction": "right",
+    "s_apex": 3977.1,
+    "min_radius": 29.7
+   },
+   {
+    "id": "T16",
+    "name": "Turn 16",
+    "direction": "right",
+    "s_apex": 4193.3,
+    "min_radius": 29.7
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 668.5,
+    "direction": "right",
+    "angle_deg": 69.1,
+    "kind": "corner",
+    "min_radius": 21.9,
+    "used": true
+   },
+   {
+    "s_apex": 831.1,
+    "direction": "right",
+    "angle_deg": 48.2,
+    "kind": "corner",
+    "min_radius": 39.9,
+    "used": true
+   },
+   {
+    "s_apex": 991.8,
+    "direction": "right",
+    "angle_deg": 134.4,
+    "kind": "corner",
+    "min_radius": 18.3,
+    "used": true
+   },
+   {
+    "s_apex": 1146.5,
+    "direction": "left",
+    "angle_deg": 74.5,
+    "kind": "corner",
+    "min_radius": 53.0,
+    "used": true
+   },
+   {
+    "s_apex": 1709.9,
+    "direction": "left",
+    "angle_deg": 158.7,
+    "kind": "corner",
+    "min_radius": 17.8,
+    "used": true
+   },
+   {
+    "s_apex": 1947.9,
+    "direction": "left",
+    "angle_deg": 32.4,
+    "kind": "corner",
+    "min_radius": 133.8,
+    "used": true
+   },
+   {
+    "s_apex": 2187.9,
+    "direction": "right",
+    "angle_deg": 66.8,
+    "kind": "corner",
+    "min_radius": 55.3,
+    "used": true
+   },
+   {
+    "s_apex": 2330.7,
+    "direction": "right",
+    "angle_deg": 129.1,
+    "kind": "corner",
+    "min_radius": 29.1,
+    "used": true
+   },
+   {
+    "s_apex": 2679.8,
+    "direction": "left",
+    "angle_deg": 54.2,
+    "kind": "corner",
+    "min_radius": 94.4,
+    "used": true
+   },
+   {
+    "s_apex": 2917.9,
+    "direction": "right",
+    "angle_deg": 44.3,
+    "kind": "corner",
+    "min_radius": 85.6,
+    "used": true
+   },
+   {
+    "s_apex": 3009.1,
+    "direction": "right",
+    "angle_deg": 90.8,
+    "kind": "corner",
+    "min_radius": 26.3,
+    "used": true
+   },
+   {
+    "s_apex": 3231.3,
+    "direction": "left",
+    "angle_deg": 64.4,
+    "kind": "corner",
+    "min_radius": 86.1,
+    "used": true
+   },
+   {
+    "s_apex": 3449.5,
+    "direction": "left",
+    "angle_deg": 147.6,
+    "kind": "corner",
+    "min_radius": 27.1,
+    "used": true
+   },
+   {
+    "s_apex": 3645.8,
+    "direction": "right",
+    "angle_deg": 180.0,
+    "kind": "corner",
+    "min_radius": 38.5,
+    "used": true
+   },
+   {
+    "s_apex": 3977.1,
+    "direction": "right",
+    "angle_deg": 46.6,
+    "kind": "corner",
+    "min_radius": 29.7,
+    "used": true
+   },
+   {
+    "s_apex": 4193.3,
+    "direction": "right",
+    "angle_deg": 73.7,
+    "kind": "corner",
+    "min_radius": 29.7,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "turn detection found 16 turns (16 corners, 0 kinks) but the official count is 15: check the plot and, if needed, pin the turns with [[turn]] entries (id, name, direction, s) in the recipe",
+  "OSM tags the road as 18 m wide from s = 4211 to 653 m, the recipe builds it 13.0 to 15.0 m: check the real width (the tag is a hint, it is not applied)"
+ ]
+}

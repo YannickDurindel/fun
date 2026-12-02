@@ -25,6 +25,7 @@
   },
   {
    "id": "dtc_lausitzring",
+   "track": "lausitzring",
    "name": "Lausitzring",
    "grand_prix": "Round · Klettwitz",
    "country": "Germany",
@@ -46,6 +47,7 @@
   },
   {
    "id": "dtc_oschersleben",
+   "track": "oschersleben",
    "name": "Oschersleben",
    "grand_prix": "Round · Oschersleben",
    "country": "Germany",
@@ -56,6 +58,7 @@
   },
   {
    "id": "dtc_nurburgring",
+   "track": "nurburgring_sprint",
    "name": "Nürburgring",
    "grand_prix": "Round · Nürburg",
    "country": "Germany",

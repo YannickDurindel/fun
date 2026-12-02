@@ -1,0 +1,15 @@
+{
+  "id": "aragon",
+  "name": "Alcañiz",
+  "grand_prix": "Motorcycle GP · Aragón",
+  "country": "Spain",
+  "country_code": "ES",
+  "city": "Alcañiz",
+  "length_m": 5077,
+  "turns": 17,
+  "scene": "res://scenes/tracks/aragon.tscn",
+  "track_json": "res://assets/tracks/aragon/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

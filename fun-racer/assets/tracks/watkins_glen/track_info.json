@@ -1,0 +1,15 @@
+{
+  "id": "watkins_glen",
+  "name": "Watkins Glen",
+  "grand_prix": "Road course · Watkins Glen",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Watkins Glen",
+  "length_m": 3943,
+  "turns": 7,
+  "scene": "res://scenes/tracks/watkins_glen.tscn",
+  "track_json": "res://assets/tracks/watkins_glen/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

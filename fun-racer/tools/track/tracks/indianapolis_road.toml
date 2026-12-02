@@ -1,0 +1,19 @@
+# Minimal build (shape and elevation only) for event(s) aow_indy_road.
+
+id = "indianapolis_road"
+series = "circuit"
+name = "Indianapolis road course"
+grand_prix = "Road course · Indianapolis"
+country = "United States"
+country_code = "US"
+city = "Speedway"
+length_m = 3925
+turns = 14
+
+[osm]
+# Several layouts fit; the closest to the official length, unverified.
+ways = [297115178, 588780307, 992135043, 588780271, 1213055866, 1213055864]
+bbox = [-86.2530, 39.7830, -86.2170, 39.8070]
+
+[elevation]
+dataset = "terrarium"

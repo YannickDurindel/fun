@@ -1,0 +1,288 @@
+{
+ "id": "indianapolis_road",
+ "recipe": "tools/track/tracks/indianapolis_road.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   297115178,
+   588780307,
+   992135043,
+   588780271,
+   1213055866,
+   1213055864
+  ],
+  "raw_length_m": 3915.4,
+  "length_m": 3912.0,
+  "official_length_m": 3925.0,
+  "length_error": -0.0033,
+  "candidates": []
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 3.31,
+  "max_grade": 0.0087,
+  "min_grade": -0.0059,
+  "origin_m": 223.01
+ },
+ "turns": {
+  "official": 14,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "IMS Road Course",
+    "direction": "right",
+    "s_apex": 477.6,
+    "min_radius": 17.6
+   },
+   {
+    "id": "T2",
+    "name": "IMS Road Course",
+    "direction": "left",
+    "s_apex": 587.9,
+    "min_radius": 38.9
+   },
+   {
+    "id": "T3",
+    "name": "IMS Road Course",
+    "direction": "right",
+    "s_apex": 674.2,
+    "min_radius": 100.2
+   },
+   {
+    "id": "T4",
+    "name": "IMS Road Course",
+    "direction": "right",
+    "s_apex": 872.9,
+    "min_radius": 35.5
+   },
+   {
+    "id": "T5",
+    "name": "IMS Road Course - Corner 5",
+    "direction": "left",
+    "s_apex": 1093.6,
+    "min_radius": 32.3
+   },
+   {
+    "id": "T6",
+    "name": "IMS Road Course - Corner 6",
+    "direction": "right",
+    "s_apex": 1125.7,
+    "min_radius": 22.7
+   },
+   {
+    "id": "T7",
+    "name": "IMS Road Course",
+    "direction": "left",
+    "s_apex": 1918.4,
+    "min_radius": 18.2
+   },
+   {
+    "id": "T8",
+    "name": "IMS Road Course",
+    "direction": "right",
+    "s_apex": 2080.9,
+    "min_radius": 45.2
+   },
+   {
+    "id": "T9",
+    "name": "IMS Road Course",
+    "direction": "left",
+    "s_apex": 2129.1,
+    "min_radius": 39.5
+   },
+   {
+    "id": "T10",
+    "name": "IMS Road Course",
+    "direction": "right",
+    "s_apex": 2261.5,
+    "min_radius": 28.7
+   },
+   {
+    "id": "T11",
+    "name": "IMS Road Course",
+    "direction": "right",
+    "s_apex": 2558.5,
+    "min_radius": 118.1
+   },
+   {
+    "id": "T12",
+    "name": "IMS Road Course",
+    "direction": "right",
+    "s_apex": 2610.6,
+    "min_radius": 118.0
+   },
+   {
+    "id": "T13",
+    "name": "IMS Road Course",
+    "direction": "right",
+    "s_apex": 2917.7,
+    "min_radius": 16.9
+   },
+   {
+    "id": "T14",
+    "name": "IMS Road Course",
+    "direction": "left",
+    "s_apex": 3084.2,
+    "min_radius": 21.1
+   },
+   {
+    "id": "T15",
+    "name": "IMS Road Course",
+    "direction": "right",
+    "s_apex": 3264.8,
+    "min_radius": 97.7
+   },
+   {
+    "id": "T16",
+    "name": "IMS Road Course",
+    "direction": "right",
+    "s_apex": 3431.4,
+    "min_radius": 128.4
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 477.6,
+    "direction": "right",
+    "angle_deg": 89.7,
+    "kind": "corner",
+    "min_radius": 17.6,
+    "used": true
+   },
+   {
+    "s_apex": 587.9,
+    "direction": "left",
+    "angle_deg": 95.0,
+    "kind": "corner",
+    "min_radius": 38.9,
+    "used": true
+   },
+   {
+    "s_apex": 674.2,
+    "direction": "right",
+    "angle_deg": 69.1,
+    "kind": "corner",
+    "min_radius": 100.2,
+    "used": true
+   },
+   {
+    "s_apex": 872.9,
+    "direction": "right",
+    "angle_deg": 113.6,
+    "kind": "corner",
+    "min_radius": 35.5,
+    "used": true
+   },
+   {
+    "s_apex": 1093.6,
+    "direction": "left",
+    "angle_deg": 55.4,
+    "kind": "corner",
+    "min_radius": 32.3,
+    "used": true
+   },
+   {
+    "s_apex": 1125.7,
+    "direction": "right",
+    "angle_deg": 56.1,
+    "kind": "corner",
+    "min_radius": 22.7,
+    "used": true
+   },
+   {
+    "s_apex": 1918.4,
+    "direction": "left",
+    "angle_deg": 93.2,
+    "kind": "corner",
+    "min_radius": 18.2,
+    "used": true
+   },
+   {
+    "s_apex": 2080.9,
+    "direction": "right",
+    "angle_deg": 74.3,
+    "kind": "corner",
+    "min_radius": 45.2,
+    "used": true
+   },
+   {
+    "s_apex": 2129.1,
+    "direction": "left",
+    "angle_deg": 75.8,
+    "kind": "corner",
+    "min_radius": 39.5,
+    "used": true
+   },
+   {
+    "s_apex": 2261.5,
+    "direction": "right",
+    "angle_deg": 101.8,
+    "kind": "corner",
+    "min_radius": 28.7,
+    "used": true
+   },
+   {
+    "s_apex": 2558.5,
+    "direction": "right",
+    "angle_deg": 32.1,
+    "kind": "corner",
+    "min_radius": 118.1,
+    "used": true
+   },
+   {
+    "s_apex": 2610.6,
+    "direction": "right",
+    "angle_deg": 43.4,
+    "kind": "corner",
+    "min_radius": 118.0,
+    "used": true
+   },
+   {
+    "s_apex": 2917.7,
+    "direction": "right",
+    "angle_deg": 94.0,
+    "kind": "corner",
+    "min_radius": 16.9,
+    "used": true
+   },
+   {
+    "s_apex": 3084.2,
+    "direction": "left",
+    "angle_deg": 115.0,
+    "kind": "corner",
+    "min_radius": 21.1,
+    "used": true
+   },
+   {
+    "s_apex": 3264.8,
+    "direction": "right",
+    "angle_deg": 84.5,
+    "kind": "corner",
+    "min_radius": 97.7,
+    "used": true
+   },
+   {
+    "s_apex": 3431.4,
+    "direction": "right",
+    "angle_deg": 18.3,
+    "kind": "corner",
+    "min_radius": 128.4,
+    "used": true
+   },
+   {
+    "s_apex": 3495.6,
+    "direction": "right",
+    "angle_deg": 5.6,
+    "kind": "kink",
+    "min_radius": 322.6,
+    "used": false
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (39.794823, -86.238869). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "turn detection found 16 turns (16 corners, 1 kinks) but the official count is 14: check the plot and, if needed, pin the turns with [[turn]] entries (id, name, direction, s) in the recipe"
+ ]
+}

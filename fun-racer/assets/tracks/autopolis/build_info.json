@@ -1,0 +1,312 @@
+{
+ "id": "autopolis",
+ "recipe": "tools/track/tracks/autopolis.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   115069063
+  ],
+  "raw_length_m": 4637.9,
+  "length_m": 4638.3,
+  "official_length_m": 4674.0,
+  "length_error": -0.00764,
+  "candidates": []
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 52.54,
+  "max_grade": 0.0861,
+  "min_grade": -0.123,
+  "origin_m": 820.44
+ },
+ "turns": {
+  "official": 18,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "オートポリス",
+    "direction": "right",
+    "s_apex": 489.8,
+    "min_radius": 37.5
+   },
+   {
+    "id": "T2",
+    "name": "オートポリス",
+    "direction": "right",
+    "s_apex": 719.5,
+    "min_radius": 113.1
+   },
+   {
+    "id": "T3",
+    "name": "オートポリス",
+    "direction": "right",
+    "s_apex": 1058.2,
+    "min_radius": 50.4
+   },
+   {
+    "id": "T4",
+    "name": "オートポリス",
+    "direction": "left",
+    "s_apex": 1217.4,
+    "min_radius": 46.8
+   },
+   {
+    "id": "T5",
+    "name": "オートポリス",
+    "direction": "left",
+    "s_apex": 1285.9,
+    "min_radius": 59.0
+   },
+   {
+    "id": "T6",
+    "name": "オートポリス",
+    "direction": "right",
+    "s_apex": 1418.9,
+    "min_radius": 25.4
+   },
+   {
+    "id": "T7",
+    "name": "オートポリス",
+    "direction": "left",
+    "s_apex": 1812.0,
+    "min_radius": 78.6
+   },
+   {
+    "id": "T8",
+    "name": "オートポリス",
+    "direction": "right",
+    "s_apex": 2098.2,
+    "min_radius": 161.1
+   },
+   {
+    "id": "T9",
+    "name": "オートポリス",
+    "direction": "left",
+    "s_apex": 2386.4,
+    "min_radius": 20.3
+   },
+   {
+    "id": "T10",
+    "name": "オートポリス",
+    "direction": "right",
+    "s_apex": 2920.5,
+    "min_radius": 54.1
+   },
+   {
+    "id": "T11",
+    "name": "オートポリス",
+    "direction": "right",
+    "s_apex": 3067.6,
+    "min_radius": 61.0
+   },
+   {
+    "id": "T12",
+    "name": "オートポリス",
+    "direction": "left",
+    "s_apex": 3361.9,
+    "min_radius": 55.9
+   },
+   {
+    "id": "T13",
+    "name": "オートポリス",
+    "direction": "right",
+    "s_apex": 3539.3,
+    "min_radius": 45.0
+   },
+   {
+    "id": "T14",
+    "name": "オートポリス",
+    "direction": "left",
+    "s_apex": 3619.9,
+    "min_radius": 41.9
+   },
+   {
+    "id": "T15",
+    "name": "オートポリス",
+    "direction": "left",
+    "s_apex": 3738.8,
+    "min_radius": 45.4
+   },
+   {
+    "id": "T16",
+    "name": "オートポリス",
+    "direction": "right",
+    "s_apex": 4039.1,
+    "min_radius": 50.4
+   },
+   {
+    "id": "T17",
+    "name": "オートポリス",
+    "direction": "right",
+    "s_apex": 4105.6,
+    "min_radius": 47.2
+   },
+   {
+    "id": "T18",
+    "name": "オートポリス",
+    "direction": "left",
+    "s_apex": 4204.4,
+    "min_radius": 60.8
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 489.8,
+    "direction": "right",
+    "angle_deg": 93.8,
+    "kind": "corner",
+    "min_radius": 37.5,
+    "used": true
+   },
+   {
+    "s_apex": 657.1,
+    "direction": "right",
+    "angle_deg": 14.0,
+    "kind": "kink",
+    "min_radius": 231.0,
+    "used": false
+   },
+   {
+    "s_apex": 719.5,
+    "direction": "right",
+    "angle_deg": 15.4,
+    "kind": "corner",
+    "min_radius": 113.1,
+    "used": true
+   },
+   {
+    "s_apex": 1058.2,
+    "direction": "right",
+    "angle_deg": 82.1,
+    "kind": "corner",
+    "min_radius": 50.4,
+    "used": true
+   },
+   {
+    "s_apex": 1217.4,
+    "direction": "left",
+    "angle_deg": 55.3,
+    "kind": "corner",
+    "min_radius": 46.8,
+    "used": true
+   },
+   {
+    "s_apex": 1285.9,
+    "direction": "left",
+    "angle_deg": 68.5,
+    "kind": "corner",
+    "min_radius": 59.0,
+    "used": true
+   },
+   {
+    "s_apex": 1418.9,
+    "direction": "right",
+    "angle_deg": 214.7,
+    "kind": "corner",
+    "min_radius": 25.4,
+    "used": true
+   },
+   {
+    "s_apex": 1812.0,
+    "direction": "left",
+    "angle_deg": 130.1,
+    "kind": "corner",
+    "min_radius": 78.6,
+    "used": true
+   },
+   {
+    "s_apex": 2098.2,
+    "direction": "right",
+    "angle_deg": 42.2,
+    "kind": "corner",
+    "min_radius": 161.1,
+    "used": true
+   },
+   {
+    "s_apex": 2386.4,
+    "direction": "left",
+    "angle_deg": 155.3,
+    "kind": "corner",
+    "min_radius": 20.3,
+    "used": true
+   },
+   {
+    "s_apex": 2920.5,
+    "direction": "right",
+    "angle_deg": 72.6,
+    "kind": "corner",
+    "min_radius": 54.1,
+    "used": true
+   },
+   {
+    "s_apex": 3067.6,
+    "direction": "right",
+    "angle_deg": 113.7,
+    "kind": "corner",
+    "min_radius": 61.0,
+    "used": true
+   },
+   {
+    "s_apex": 3361.9,
+    "direction": "left",
+    "angle_deg": 59.2,
+    "kind": "corner",
+    "min_radius": 55.9,
+    "used": true
+   },
+   {
+    "s_apex": 3539.3,
+    "direction": "right",
+    "angle_deg": 183.7,
+    "kind": "corner",
+    "min_radius": 45.0,
+    "used": true
+   },
+   {
+    "s_apex": 3619.9,
+    "direction": "left",
+    "angle_deg": 48.5,
+    "kind": "corner",
+    "min_radius": 41.9,
+    "used": true
+   },
+   {
+    "s_apex": 3738.8,
+    "direction": "left",
+    "angle_deg": 90.2,
+    "kind": "corner",
+    "min_radius": 45.4,
+    "used": true
+   },
+   {
+    "s_apex": 4039.1,
+    "direction": "right",
+    "angle_deg": 98.8,
+    "kind": "corner",
+    "min_radius": 50.4,
+    "used": true
+   },
+   {
+    "s_apex": 4105.6,
+    "direction": "right",
+    "angle_deg": 51.3,
+    "kind": "corner",
+    "min_radius": 47.2,
+    "used": true
+   },
+   {
+    "s_apex": 4204.4,
+    "direction": "left",
+    "angle_deg": 28.8,
+    "kind": "corner",
+    "min_radius": 60.8,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (33.037583, 130.975287). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

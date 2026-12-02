@@ -1,0 +1,28 @@
+# Minimal build (shape and elevation only) for event(s) kart_lonato.
+
+id = "lonato_kart"
+series = "circuit"
+name = "Lonato del Garda"
+grand_prix = "World kart final · Lonato"
+country = "Italy"
+country_code = "IT"
+city = "Lonato del Garda"
+# OSM loop length (calendar figure unverified).
+# OSM loop length (calendar figure unverified).
+# OSM loop length (calendar figure unverified).
+length_m = 1180
+
+[osm]
+# Picked by hand from the map ways, unverified.
+ways = [75490872]
+bbox = [10.5001, 45.4210, 10.5121, 45.4290]
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+plan_sigma_m = 2.0
+[road]
+base_width = 8.0
+grid_width = 8.0
+

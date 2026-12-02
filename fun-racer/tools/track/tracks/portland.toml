@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) aow_portland.
+
+id = "portland"
+series = "circuit"
+name = "Portland"
+grand_prix = "Road course · Portland"
+country = "United States"
+country_code = "US"
+city = "Portland"
+length_m = 3161
+turns = 12
+
+[osm]
+bbox = [-122.7105, 45.5860, -122.6775, 45.6080]
+
+[elevation]
+dataset = "terrarium"

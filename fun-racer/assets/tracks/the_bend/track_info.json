@@ -1,0 +1,15 @@
+{
+  "id": "the_bend",
+  "name": "Tailem Bend",
+  "grand_prix": "Round · Tailem Bend",
+  "country": "Australia",
+  "country_code": "AU",
+  "city": "Tailem Bend",
+  "length_m": 4950,
+  "turns": 18,
+  "scene": "res://scenes/tracks/the_bend.tscn",
+  "track_json": "res://assets/tracks/the_bend/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

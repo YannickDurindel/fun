@@ -1,0 +1,303 @@
+{
+ "id": "sugo",
+ "recipe": "tools/track/tracks/sugo.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   107581031,
+   107580358,
+   107580877,
+   107581644
+  ],
+  "raw_length_m": 3584.8,
+  "length_m": 3582.3,
+  "official_length_m": 3586.0,
+  "length_error": -0.00104,
+  "candidates": [
+   {
+    "length_m": 3584.8,
+    "ways": [
+     107581031,
+     107580358,
+     107580877,
+     107581644
+    ]
+   },
+   {
+    "length_m": 3564.4,
+    "ways": [
+     107581031,
+     107580358,
+     107580877,
+     573824385,
+     107580877,
+     573824372,
+     107581644
+    ]
+   },
+   {
+    "length_m": 3621.4,
+    "ways": [
+     107581031,
+     107580358,
+     107580877,
+     573824385,
+     107580877,
+     107581644
+    ]
+   },
+   {
+    "length_m": 3527.8,
+    "ways": [
+     107581031,
+     107580358,
+     107580877,
+     573824372,
+     107581644
+    ]
+   },
+   {
+    "length_m": 1155.3,
+    "ways": [
+     573824373,
+     573824384,
+     573824374,
+     573824384,
+     573824378,
+     573824377,
+     573824384,
+     573824383,
+     573824382,
+     573824384,
+     573824381,
+     573824384,
+     573824375,
+     573824384
+    ]
+   },
+   {
+    "length_m": 1149.9,
+    "ways": [
+     573824373,
+     573824384,
+     573824374,
+     573824384,
+     573824383,
+     573824382,
+     573824384,
+     573824381,
+     573824384,
+     573824375,
+     573824384
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 78.87,
+  "max_grade": 0.1263,
+  "min_grade": -0.1552,
+  "origin_m": 260.25
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "スポーツランドSUGO",
+    "direction": "right",
+    "s_apex": 392.4,
+    "min_radius": 28.5
+   },
+   {
+    "id": "T2",
+    "name": "スポーツランドSUGO",
+    "direction": "right",
+    "s_apex": 506.6,
+    "min_radius": 32.3
+   },
+   {
+    "id": "T3",
+    "name": "スポーツランドSUGO",
+    "direction": "left",
+    "s_apex": 646.7,
+    "min_radius": 42.6
+   },
+   {
+    "id": "T4",
+    "name": "スポーツランドSUGO",
+    "direction": "left",
+    "s_apex": 881.0,
+    "min_radius": 27.9
+   },
+   {
+    "id": "T5",
+    "name": "スポーツランドSUGO",
+    "direction": "left",
+    "s_apex": 993.1,
+    "min_radius": 28.6
+   },
+   {
+    "id": "T6",
+    "name": "スポーツランドSUGO",
+    "direction": "right",
+    "s_apex": 1031.2,
+    "min_radius": 29.5
+   },
+   {
+    "id": "T7",
+    "name": "スポーツランドSUGO",
+    "direction": "right",
+    "s_apex": 1279.4,
+    "min_radius": 31.6
+   },
+   {
+    "id": "T8",
+    "name": "スポーツランドSUGO",
+    "direction": "right",
+    "s_apex": 1457.6,
+    "min_radius": 39.7
+   },
+   {
+    "id": "T9",
+    "name": "スポーツランドSUGO",
+    "direction": "right",
+    "s_apex": 2180.4,
+    "min_radius": 34.5
+   },
+   {
+    "id": "T10",
+    "name": "スポーツランドSUGO",
+    "direction": "left",
+    "s_apex": 2436.7,
+    "min_radius": 40.7
+   },
+   {
+    "id": "T11",
+    "name": "スポーツランドSUGO",
+    "direction": "left",
+    "s_apex": 2574.9,
+    "min_radius": 44.2
+   },
+   {
+    "id": "T12",
+    "name": "スポーツランドSUGO",
+    "direction": "right",
+    "s_apex": 3013.4,
+    "min_radius": 78.1
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 392.4,
+    "direction": "right",
+    "angle_deg": 85.9,
+    "kind": "corner",
+    "min_radius": 28.5,
+    "used": true
+   },
+   {
+    "s_apex": 506.6,
+    "direction": "right",
+    "angle_deg": 93.1,
+    "kind": "corner",
+    "min_radius": 32.3,
+    "used": true
+   },
+   {
+    "s_apex": 646.7,
+    "direction": "left",
+    "angle_deg": 71.7,
+    "kind": "corner",
+    "min_radius": 42.6,
+    "used": true
+   },
+   {
+    "s_apex": 881.0,
+    "direction": "left",
+    "angle_deg": 130.3,
+    "kind": "corner",
+    "min_radius": 27.9,
+    "used": true
+   },
+   {
+    "s_apex": 993.1,
+    "direction": "left",
+    "angle_deg": 69.4,
+    "kind": "corner",
+    "min_radius": 28.6,
+    "used": true
+   },
+   {
+    "s_apex": 1031.2,
+    "direction": "right",
+    "angle_deg": 54.0,
+    "kind": "corner",
+    "min_radius": 29.5,
+    "used": true
+   },
+   {
+    "s_apex": 1279.4,
+    "direction": "right",
+    "angle_deg": 77.4,
+    "kind": "corner",
+    "min_radius": 31.6,
+    "used": true
+   },
+   {
+    "s_apex": 1457.6,
+    "direction": "right",
+    "angle_deg": 117.6,
+    "kind": "corner",
+    "min_radius": 39.7,
+    "used": true
+   },
+   {
+    "s_apex": 2006.2,
+    "direction": "right",
+    "angle_deg": 7.6,
+    "kind": "kink",
+    "min_radius": 199.5,
+    "used": false
+   },
+   {
+    "s_apex": 2180.4,
+    "direction": "right",
+    "angle_deg": 130.0,
+    "kind": "corner",
+    "min_radius": 34.5,
+    "used": true
+   },
+   {
+    "s_apex": 2436.7,
+    "direction": "left",
+    "angle_deg": 64.7,
+    "kind": "corner",
+    "min_radius": 40.7,
+    "used": true
+   },
+   {
+    "s_apex": 2574.9,
+    "direction": "left",
+    "angle_deg": 64.9,
+    "kind": "corner",
+    "min_radius": 44.2,
+    "used": true
+   },
+   {
+    "s_apex": 3013.4,
+    "direction": "right",
+    "angle_deg": 200.3,
+    "kind": "corner",
+    "min_radius": 78.1,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (38.142412, 140.776490). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

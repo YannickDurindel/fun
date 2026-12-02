@@ -1,0 +1,21 @@
+# Minimal build (shape and elevation only) for event(s) kart_genk.
+
+id = "genk_kart"
+series = "circuit"
+name = "Genk"
+grand_prix = "Kart championship · Genk"
+country = "Belgium"
+country_code = "BE"
+city = "Genk"
+length_m = 1360
+
+[osm]
+length_tolerance = 0.035
+bbox = [5.5550, 50.9810, 5.5730, 50.9930]
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+# Direction from memory, unverified.
+direction = "clockwise"

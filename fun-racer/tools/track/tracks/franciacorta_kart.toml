@@ -1,0 +1,20 @@
+# Minimal build (shape and elevation only) for event(s) kart_franciacorta.
+
+id = "franciacorta_kart"
+series = "circuit"
+name = "Franciacorta"
+grand_prix = "Kart championship · Franciacorta"
+country = "Italy"
+country_code = "IT"
+city = "Castrezzato"
+length_m = 1300
+
+[osm]
+bbox = [9.9965, 45.5067, 10.0145, 45.5187]
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+# Direction from memory, unverified.
+direction = "clockwise"

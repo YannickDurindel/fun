@@ -1,0 +1,15 @@
+{
+  "id": "jerez",
+  "name": "Jerez",
+  "grand_prix": "Motorcycle GP · Spain",
+  "country": "Spain",
+  "country_code": "ES",
+  "city": "Jerez de la Frontera",
+  "length_m": 4423,
+  "turns": 13,
+  "scene": "res://scenes/tracks/jerez.tscn",
+  "track_json": "res://assets/tracks/jerez/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

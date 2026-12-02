@@ -1,0 +1,15 @@
+{
+  "id": "genk_kart",
+  "name": "Genk",
+  "grand_prix": "Kart championship · Genk",
+  "country": "Belgium",
+  "country_code": "BE",
+  "city": "Genk",
+  "length_m": 1360,
+  "turns": 14,
+  "scene": "res://scenes/tracks/genk_kart.tscn",
+  "track_json": "res://assets/tracks/genk_kart/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

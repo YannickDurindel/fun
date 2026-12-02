@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2157127 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1369736707" visible="true" version="2" changeset="59027962" timestamp="2018-05-16T19:00:56Z" user="SSR_317" uid="7960635" lat="39.7974336" lon="-86.2349829"/>
+ <node id="1370051202" visible="true" version="2" changeset="59027962" timestamp="2018-05-16T19:00:56Z" user="SSR_317" uid="7960635" lat="39.7975412" lon="-86.2349850"/>
+ <node id="3009478476" visible="true" version="4" changeset="59027962" timestamp="2018-05-16T19:00:54Z" user="SSR_317" uid="7960635" lat="39.7989036" lon="-86.2350110"/>
+ <way id="992135043" visible="true" version="1" changeset="112403371" timestamp="2021-10-12T07:10:04Z" user="trackmap" uid="13790961">
+  <nd ref="3009478476"/>
+  <nd ref="1370051202"/>
+  <nd ref="1369736707"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="IMS Road Course - Hulman Straight"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+ </way>
+</osm>

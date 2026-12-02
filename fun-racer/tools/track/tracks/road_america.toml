@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) aow_road_america.
+
+id = "road_america"
+series = "circuit"
+name = "Road America, Elkhart Lake"
+grand_prix = "Road course · Elkhart Lake"
+country = "United States"
+country_code = "US"
+city = "Elkhart Lake"
+length_m = 6515
+turns = 14
+
+[osm]
+bbox = [-88.0155, 43.7850, -87.9705, 43.8150]
+
+[elevation]
+dataset = "terrarium"

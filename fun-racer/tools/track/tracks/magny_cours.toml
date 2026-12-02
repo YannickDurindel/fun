@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) gt_magny_cours.
+
+id = "magny_cours"
+series = "circuit"
+name = "Magny-Cours"
+grand_prix = "Sprint cup · Magny-Cours"
+country = "France"
+country_code = "FR"
+city = "Magny-Cours"
+length_m = 4411
+turns = 17
+
+[osm]
+bbox = [3.1475, 46.8520, 3.1805, 46.8740]
+
+[elevation]
+dataset = "terrarium"

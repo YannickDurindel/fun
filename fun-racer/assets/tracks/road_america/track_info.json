@@ -1,0 +1,15 @@
+{
+  "id": "road_america",
+  "name": "Road America, Elkhart Lake",
+  "grand_prix": "Road course · Elkhart Lake",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Elkhart Lake",
+  "length_m": 6515,
+  "turns": 14,
+  "scene": "res://scenes/tracks/road_america.tscn",
+  "track_json": "res://assets/tracks/road_america/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

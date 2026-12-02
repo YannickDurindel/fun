@@ -1,0 +1,15 @@
+{
+  "id": "taupo",
+  "name": "Taupō",
+  "grand_prix": "Round · Taupō",
+  "country": "New Zealand",
+  "country_code": "NZ",
+  "city": "Taupō",
+  "length_m": 3300,
+  "turns": 14,
+  "scene": "res://scenes/tracks/taupo.tscn",
+  "track_json": "res://assets/tracks/taupo/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

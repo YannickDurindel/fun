@@ -1,0 +1,474 @@
+{
+ "id": "charlotte_roval",
+ "recipe": "tools/track/tracks/charlotte_roval.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   396483278,
+   918050113,
+   396483278,
+   116034341,
+   402168709,
+   1052107104,
+   402168711,
+   116107372,
+   402168714,
+   402168718,
+   402168714,
+   1432059704,
+   116107359,
+   402168711
+  ],
+  "raw_length_m": 3669.6,
+  "length_m": 3668.7,
+  "official_length_m": 3669.0,
+  "length_error": -8e-05,
+  "candidates": [
+   {
+    "length_m": 3669.6,
+    "ways": [
+     396483278,
+     918050113,
+     396483278,
+     116034341,
+     402168709,
+     1052107104,
+     402168711,
+     116107372,
+     402168714,
+     402168718,
+     402168714,
+     1432059704,
+     116107359,
+     402168711
+    ]
+   },
+   {
+    "length_m": 3647.7,
+    "ways": [
+     396483278,
+     918050113,
+     396483278,
+     116034341,
+     402168709,
+     1052107104,
+     402168711,
+     116107372,
+     402168714,
+     402168718,
+     402168714,
+     116107359,
+     585912895,
+     116107359,
+     402168711
+    ]
+   },
+   {
+    "length_m": 3642.4,
+    "ways": [
+     396483278,
+     116034341,
+     402168709,
+     1052107104,
+     402168711,
+     116107372,
+     402168714,
+     402168718,
+     402168714,
+     1432059704,
+     116107359,
+     402168711
+    ]
+   },
+   {
+    "length_m": 3620.5,
+    "ways": [
+     396483278,
+     116034341,
+     402168709,
+     1052107104,
+     402168711,
+     116107372,
+     402168714,
+     402168718,
+     402168714,
+     116107359,
+     585912895,
+     116107359,
+     402168711
+    ]
+   },
+   {
+    "length_m": 3676.7,
+    "ways": [
+     396483278,
+     116034341,
+     402168709,
+     401660627,
+     1052107105,
+     401660628,
+     116107372,
+     402168714,
+     402168718,
+     402168714,
+     116107359,
+     585912895,
+     116107359,
+     402168711
+    ]
+   },
+   {
+    "length_m": 3698.6,
+    "ways": [
+     396483278,
+     116034341,
+     402168709,
+     401660627,
+     1052107105,
+     401660628,
+     116107372,
+     402168714,
+     402168718,
+     402168714,
+     1432059704,
+     116107359,
+     402168711
+    ]
+   }
+  ],
+  "width_tags": [
+   {
+    "s": [
+     1390.4,
+     1540.4
+    ],
+    "width": 13.0,
+    "ways": [
+     1052107104,
+     402168711
+    ]
+   },
+   {
+    "s": [
+     1938.5,
+     2318.6
+    ],
+    "width": 12.8,
+    "ways": [
+     402168714
+    ]
+   },
+   {
+    "s": [
+     2382.6,
+     2616.7
+    ],
+    "width": 12.8,
+    "ways": [
+     402168714,
+     1432059704
+    ]
+   },
+   {
+    "s": [
+     3028.8,
+     160.0
+    ],
+    "width": 13.0,
+    "ways": [
+     402168711
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 10.23,
+  "max_grade": 0.0356,
+  "min_grade": -0.0275,
+  "origin_m": 204.18
+ },
+ "turns": {
+  "official": 17,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Charlotte Motor Speedway Roval Backstretch Chicane",
+    "direction": "left",
+    "s_apex": 176.0,
+    "min_radius": 21.6
+   },
+   {
+    "id": "T2",
+    "name": "Charlotte Motor Speedway Roval Backstretch Chicane",
+    "direction": "right",
+    "s_apex": 204.1,
+    "min_radius": 20.3
+   },
+   {
+    "id": "T3",
+    "name": "Charlotte Motor Speedway Roval Backstretch Chicane",
+    "direction": "left",
+    "s_apex": 314.1,
+    "min_radius": 44.2
+   },
+   {
+    "id": "T4",
+    "name": "Charlotte Motor Speedway",
+    "direction": "left",
+    "s_apex": 536.1,
+    "min_radius": 121.7
+   },
+   {
+    "id": "T5",
+    "name": "Charlotte Motor Speedway",
+    "direction": "left",
+    "s_apex": 854.2,
+    "min_radius": 121.7
+   },
+   {
+    "id": "T6",
+    "name": "Charlotte Motor Speedway",
+    "direction": "left",
+    "s_apex": 890.2,
+    "min_radius": 137.3
+   },
+   {
+    "id": "T7",
+    "name": "Charlotte Motor Speedway",
+    "direction": "left",
+    "s_apex": 1192.3,
+    "min_radius": 134.7
+   },
+   {
+    "id": "T8",
+    "name": "Charlotte Motor Speedway",
+    "direction": "left",
+    "s_apex": 1450.4,
+    "min_radius": 141.7
+   },
+   {
+    "id": "T9",
+    "name": "Charlotte Motor Speedway",
+    "direction": "left",
+    "s_apex": 1528.4,
+    "min_radius": 18.8
+   },
+   {
+    "id": "T10",
+    "name": "Charlotte Motor Speedway Roval",
+    "direction": "left",
+    "s_apex": 1712.5,
+    "min_radius": 56.2
+   },
+   {
+    "id": "T11",
+    "name": "Charlotte Motor Speedway Roval",
+    "direction": "right",
+    "s_apex": 1932.5,
+    "min_radius": 48.5
+   },
+   {
+    "id": "T12",
+    "name": "Charlotte Motor Speedway Roval",
+    "direction": "right",
+    "s_apex": 2066.6,
+    "min_radius": 29.7
+   },
+   {
+    "id": "T13",
+    "name": "Charlotte Motor Speedway Roval",
+    "direction": "right",
+    "s_apex": 2384.6,
+    "min_radius": 39.0
+   },
+   {
+    "id": "T14",
+    "name": "Charlotte Motor Speedway Roval",
+    "direction": "right",
+    "s_apex": 2486.7,
+    "min_radius": 90.0
+   },
+   {
+    "id": "T15",
+    "name": "Charlotte Motor Speedway Roval 2024",
+    "direction": "right",
+    "s_apex": 2622.7,
+    "min_radius": 32.3
+   },
+   {
+    "id": "T16",
+    "name": "Charlotte Motor Speedway Roval 2024",
+    "direction": "left",
+    "s_apex": 2832.8,
+    "min_radius": 15.1
+   },
+   {
+    "id": "T17",
+    "name": "Charlotte Motor Speedway Roval 2024",
+    "direction": "left",
+    "s_apex": 3022.8,
+    "min_radius": 101.7
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 176.0,
+    "direction": "left",
+    "angle_deg": 70.3,
+    "kind": "corner",
+    "min_radius": 21.6,
+    "used": true
+   },
+   {
+    "s_apex": 204.1,
+    "direction": "right",
+    "angle_deg": 100.9,
+    "kind": "corner",
+    "min_radius": 20.3,
+    "used": true
+   },
+   {
+    "s_apex": 314.1,
+    "direction": "left",
+    "angle_deg": 32.9,
+    "kind": "corner",
+    "min_radius": 44.2,
+    "used": true
+   },
+   {
+    "s_apex": 536.1,
+    "direction": "left",
+    "angle_deg": 40.5,
+    "kind": "corner",
+    "min_radius": 121.7,
+    "used": true
+   },
+   {
+    "s_apex": 854.2,
+    "direction": "left",
+    "angle_deg": 93.3,
+    "kind": "corner",
+    "min_radius": 121.7,
+    "used": true
+   },
+   {
+    "s_apex": 890.2,
+    "direction": "left",
+    "angle_deg": 22.5,
+    "kind": "corner",
+    "min_radius": 137.3,
+    "used": true
+   },
+   {
+    "s_apex": 1192.3,
+    "direction": "left",
+    "angle_deg": 19.8,
+    "kind": "corner",
+    "min_radius": 134.7,
+    "used": true
+   },
+   {
+    "s_apex": 1450.4,
+    "direction": "left",
+    "angle_deg": 18.5,
+    "kind": "corner",
+    "min_radius": 141.7,
+    "used": true
+   },
+   {
+    "s_apex": 1528.4,
+    "direction": "left",
+    "angle_deg": 90.4,
+    "kind": "corner",
+    "min_radius": 18.8,
+    "used": true
+   },
+   {
+    "s_apex": 1712.5,
+    "direction": "left",
+    "angle_deg": 59.0,
+    "kind": "corner",
+    "min_radius": 56.2,
+    "used": true
+   },
+   {
+    "s_apex": 1932.5,
+    "direction": "right",
+    "angle_deg": 84.2,
+    "kind": "corner",
+    "min_radius": 48.5,
+    "used": true
+   },
+   {
+    "s_apex": 2066.6,
+    "direction": "right",
+    "angle_deg": 90.9,
+    "kind": "corner",
+    "min_radius": 29.7,
+    "used": true
+   },
+   {
+    "s_apex": 2384.6,
+    "direction": "right",
+    "angle_deg": 57.8,
+    "kind": "corner",
+    "min_radius": 39.0,
+    "used": true
+   },
+   {
+    "s_apex": 2486.7,
+    "direction": "right",
+    "angle_deg": 11.3,
+    "kind": "kink",
+    "min_radius": 90.0,
+    "used": true
+   },
+   {
+    "s_apex": 2506.7,
+    "direction": "left",
+    "angle_deg": 6.8,
+    "kind": "kink",
+    "min_radius": 139.2,
+    "used": false
+   },
+   {
+    "s_apex": 2622.7,
+    "direction": "right",
+    "angle_deg": 103.4,
+    "kind": "corner",
+    "min_radius": 32.3,
+    "used": true
+   },
+   {
+    "s_apex": 2832.8,
+    "direction": "left",
+    "angle_deg": 184.2,
+    "kind": "corner",
+    "min_radius": 15.1,
+    "used": true
+   },
+   {
+    "s_apex": 3022.8,
+    "direction": "left",
+    "angle_deg": 154.6,
+    "kind": "corner",
+    "min_radius": 101.7,
+    "used": true
+   },
+   {
+    "s_apex": 3543.0,
+    "direction": "left",
+    "angle_deg": 4.4,
+    "kind": "kink",
+    "min_radius": 286.0,
+    "used": false
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (35.350251, -80.680947). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

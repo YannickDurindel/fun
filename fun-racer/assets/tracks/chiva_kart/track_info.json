@@ -1,0 +1,15 @@
+{
+  "id": "chiva_kart",
+  "name": "Chiva, Valencia",
+  "grand_prix": "Kart championship · Valencia",
+  "country": "Spain",
+  "country_code": "ES",
+  "city": "Chiva",
+  "length_m": 1428,
+  "turns": 12,
+  "scene": "res://scenes/tracks/chiva_kart.tscn",
+  "track_json": "res://assets/tracks/chiva_kart/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

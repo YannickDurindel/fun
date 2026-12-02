@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2236395 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="561295609" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6664559" lon="115.7898955"/>
+ <node id="561295871" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6647327" lon="115.7906327"/>
+ <node id="561296177" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6654241" lon="115.7946203"/>
+ <node id="561296228" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6649840" lon="115.7938573"/>
+ <node id="561296235" visible="true" version="3" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6650744" lon="115.7941892"/>
+ <node id="561296241" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6652424" lon="115.7944810"/>
+ <node id="561296256" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6656568" lon="115.7946426"/>
+ <node id="561296267" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6658757" lon="115.7945549"/>
+ <node id="561296277" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6660449" lon="115.7944015"/>
+ <node id="561296293" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6662172" lon="115.7941218"/>
+ <node id="561296308" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6663802" lon="115.7936265"/>
+ <node id="561296330" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6664468" lon="115.7931970"/>
+ <node id="561296351" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6664553" lon="115.7915086"/>
+ <node id="6344029040" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6657737" lon="115.7946087"/>
+ <node id="6344029041" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6659667" lon="115.7944846"/>
+ <node id="6344029042" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6661206" lon="115.7943001"/>
+ <node id="6344029043" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6649616" lon="115.7936563"/>
+ <node id="6344029044" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6663161" lon="115.7938706"/>
+ <node id="14242003205" visible="true" version="1" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6650203" lon="115.7940268"/>
+ <node id="14242003206" visible="true" version="1" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6651519" lon="115.7943445"/>
+ <node id="14242003207" visible="true" version="1" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6653293" lon="115.7945629"/>
+ <node id="14242003208" visible="true" version="1" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6655399" lon="115.7946478"/>
+ <node id="14242003209" visible="true" version="1" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6664214" lon="115.7934117"/>
+ <node id="14242003218" visible="true" version="1" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6664602" lon="115.7928705"/>
+ <way id="44192080" visible="true" version="8" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010">
+  <nd ref="561295871"/>
+  <nd ref="6344029043"/>
+  <nd ref="561296228"/>
+  <nd ref="14242003205"/>
+  <nd ref="561296235"/>
+  <nd ref="14242003206"/>
+  <nd ref="561296241"/>
+  <nd ref="14242003207"/>
+  <nd ref="561296177"/>
+  <nd ref="14242003208"/>
+  <nd ref="561296256"/>
+  <nd ref="6344029040"/>
+  <nd ref="561296267"/>
+  <nd ref="6344029041"/>
+  <nd ref="561296277"/>
+  <nd ref="6344029042"/>
+  <nd ref="561296293"/>
+  <nd ref="6344029044"/>
+  <nd ref="561296308"/>
+  <nd ref="14242003209"/>
+  <nd ref="561296330"/>
+  <nd ref="14242003218"/>
+  <nd ref="561296351"/>
+  <nd ref="561295609"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+ </way>
+</osm>

@@ -13,6 +13,7 @@
   },
   {
    "id": "fe_mexico_city",
+   "track": "mexico_city_eprix",
    "name": "Mexico City",
    "grand_prix": "City race · Mexico City",
    "country": "Mexico",
@@ -44,6 +45,7 @@
   },
   {
    "id": "fe_madrid",
+   "track": "jarama",
    "name": "Jarama, Madrid",
    "grand_prix": "City race · Madrid",
    "country": "Spain",

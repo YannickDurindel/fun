@@ -1,0 +1,18 @@
+# Minimal build (shape and elevation only) for event(s) atc_christchurch.
+
+id = "ruapuna"
+series = "circuit"
+name = "Ruapuna, Christchurch"
+grand_prix = "Round · Christchurch"
+country = "New Zealand"
+country_code = "NZ"
+city = "Christchurch"
+length_m = 3330
+
+[osm]
+# Picked by hand from the map ways, unverified.
+ways = [1494157810]
+bbox = [172.4530, -43.5380, 172.4770, -43.5220]
+
+[elevation]
+dataset = "terrarium"

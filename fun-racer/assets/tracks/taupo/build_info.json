@@ -1,0 +1,302 @@
+{
+ "id": "taupo",
+ "recipe": "tools/track/tracks/taupo.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   90114329
+  ],
+  "raw_length_m": 3401.3,
+  "length_m": 3397.9,
+  "official_length_m": 3300.0,
+  "length_error": 0.02967,
+  "candidates": [
+   {
+    "length_m": 3401.4,
+    "ways": [
+     90114329
+    ]
+   },
+   {
+    "length_m": 3414.1,
+    "ways": [
+     90114329,
+     1266786789
+    ]
+   },
+   {
+    "length_m": 3437.2,
+    "ways": [
+     90114329,
+     90114324,
+     1266786789
+    ]
+   },
+   {
+    "length_m": 3465.2,
+    "ways": [
+     90114329,
+     90114338,
+     1334256646,
+     90114324
+    ]
+   },
+   {
+    "length_m": 3477.9,
+    "ways": [
+     90114329,
+     90114338,
+     1334256646,
+     90114324,
+     90114329,
+     1266786789
+    ]
+   },
+   {
+    "length_m": 3495.1,
+    "ways": [
+     90114329,
+     1111695334
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 12.53,
+  "max_grade": 0.0351,
+  "min_grade": -0.0275,
+  "origin_m": 465.24
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Taupo International Motorsport Park",
+    "direction": "right",
+    "s_apex": 439.0,
+    "min_radius": 33.6
+   },
+   {
+    "id": "T2",
+    "name": "Taupo International Motorsport Park",
+    "direction": "left",
+    "s_apex": 668.2,
+    "min_radius": 85.9
+   },
+   {
+    "id": "T3",
+    "name": "Taupo International Motorsport Park",
+    "direction": "left",
+    "s_apex": 1041.1,
+    "min_radius": 41.8
+   },
+   {
+    "id": "T4",
+    "name": "Taupo International Motorsport Park",
+    "direction": "right",
+    "s_apex": 1196.5,
+    "min_radius": 81.5
+   },
+   {
+    "id": "T5",
+    "name": "Taupo International Motorsport Park",
+    "direction": "right",
+    "s_apex": 1464.5,
+    "min_radius": 26.4
+   },
+   {
+    "id": "T6",
+    "name": "Taupo International Motorsport Park",
+    "direction": "left",
+    "s_apex": 1592.7,
+    "min_radius": 117.9
+   },
+   {
+    "id": "T7",
+    "name": "Taupo International Motorsport Park",
+    "direction": "left",
+    "s_apex": 1775.3,
+    "min_radius": 23.3
+   },
+   {
+    "id": "T8",
+    "name": "Taupo International Motorsport Park",
+    "direction": "left",
+    "s_apex": 1907.4,
+    "min_radius": 35.7
+   },
+   {
+    "id": "T9",
+    "name": "Taupo International Motorsport Park",
+    "direction": "right",
+    "s_apex": 2056.9,
+    "min_radius": 63.7
+   },
+   {
+    "id": "T10",
+    "name": "Taupo International Motorsport Park",
+    "direction": "left",
+    "s_apex": 2181.2,
+    "min_radius": 42.2
+   },
+   {
+    "id": "T11",
+    "name": "Taupo International Motorsport Park",
+    "direction": "right",
+    "s_apex": 2354.1,
+    "min_radius": 25.4
+   },
+   {
+    "id": "T12",
+    "name": "Taupo International Motorsport Park",
+    "direction": "right",
+    "s_apex": 2775.6,
+    "min_radius": 29.3
+   },
+   {
+    "id": "T13",
+    "name": "Taupo International Motorsport Park",
+    "direction": "left",
+    "s_apex": 2853.3,
+    "min_radius": 27.2
+   },
+   {
+    "id": "T14",
+    "name": "Taupo International Motorsport Park",
+    "direction": "right",
+    "s_apex": 2915.4,
+    "min_radius": 32.3
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 439.0,
+    "direction": "right",
+    "angle_deg": 197.2,
+    "kind": "corner",
+    "min_radius": 33.6,
+    "used": true
+   },
+   {
+    "s_apex": 668.2,
+    "direction": "left",
+    "angle_deg": 17.0,
+    "kind": "corner",
+    "min_radius": 85.9,
+    "used": true
+   },
+   {
+    "s_apex": 868.2,
+    "direction": "left",
+    "angle_deg": 5.5,
+    "kind": "kink",
+    "min_radius": 495.5,
+    "used": false
+   },
+   {
+    "s_apex": 1041.1,
+    "direction": "left",
+    "angle_deg": 63.7,
+    "kind": "corner",
+    "min_radius": 41.8,
+    "used": true
+   },
+   {
+    "s_apex": 1196.5,
+    "direction": "right",
+    "angle_deg": 72.8,
+    "kind": "corner",
+    "min_radius": 81.5,
+    "used": true
+   },
+   {
+    "s_apex": 1464.5,
+    "direction": "right",
+    "angle_deg": 167.8,
+    "kind": "corner",
+    "min_radius": 26.4,
+    "used": true
+   },
+   {
+    "s_apex": 1592.7,
+    "direction": "left",
+    "angle_deg": 40.8,
+    "kind": "corner",
+    "min_radius": 117.9,
+    "used": true
+   },
+   {
+    "s_apex": 1775.3,
+    "direction": "left",
+    "angle_deg": 125.4,
+    "kind": "corner",
+    "min_radius": 23.3,
+    "used": true
+   },
+   {
+    "s_apex": 1907.4,
+    "direction": "left",
+    "angle_deg": 64.5,
+    "kind": "corner",
+    "min_radius": 35.7,
+    "used": true
+   },
+   {
+    "s_apex": 2056.9,
+    "direction": "right",
+    "angle_deg": 46.7,
+    "kind": "corner",
+    "min_radius": 63.7,
+    "used": true
+   },
+   {
+    "s_apex": 2181.2,
+    "direction": "left",
+    "angle_deg": 80.6,
+    "kind": "corner",
+    "min_radius": 42.2,
+    "used": true
+   },
+   {
+    "s_apex": 2354.1,
+    "direction": "right",
+    "angle_deg": 190.3,
+    "kind": "corner",
+    "min_radius": 25.4,
+    "used": true
+   },
+   {
+    "s_apex": 2775.6,
+    "direction": "right",
+    "angle_deg": 119.7,
+    "kind": "corner",
+    "min_radius": 29.3,
+    "used": true
+   },
+   {
+    "s_apex": 2853.3,
+    "direction": "left",
+    "angle_deg": 84.2,
+    "kind": "corner",
+    "min_radius": 27.2,
+    "used": true
+   },
+   {
+    "s_apex": 2915.4,
+    "direction": "right",
+    "angle_deg": 55.7,
+    "kind": "corner",
+    "min_radius": 32.3,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (-38.667280, 176.143896). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "the OSM loop is +3.0 % off the official length (3398 m vs 3300 m): check that it is the right layout"
+ ]
+}

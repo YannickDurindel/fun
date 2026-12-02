@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2211872 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="4416919151" visible="true" version="2" changeset="57758524" timestamp="2018-04-03T03:59:40Z" user="Tim_HH" uid="5743731" lat="40.6939389" lon="-82.6320465"/>
+ <node id="4416919152" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:15Z" user="ncmh91" uid="3872822" lat="40.6932888" lon="-82.6320116"/>
+ <node id="4416919153" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:15Z" user="ncmh91" uid="3872822" lat="40.6924493" lon="-82.6319879"/>
+ <node id="4416919154" visible="true" version="2" changeset="57758524" timestamp="2018-04-03T03:59:40Z" user="Tim_HH" uid="5743731" lat="40.6922429" lon="-82.6320167"/>
+ <node id="4416919155" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:15Z" user="ncmh91" uid="3872822" lat="40.6918825" lon="-82.6321417"/>
+ <node id="4416919156" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:15Z" user="ncmh91" uid="3872822" lat="40.6914329" lon="-82.6324663"/>
+ <node id="4416919157" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:15Z" user="ncmh91" uid="3872822" lat="40.6910147" lon="-82.6328677"/>
+ <node id="4416919158" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:15Z" user="ncmh91" uid="3872822" lat="40.6908782" lon="-82.6329685"/>
+ <node id="4416919159" visible="true" version="2" changeset="57758524" timestamp="2018-04-03T03:59:40Z" user="Tim_HH" uid="5743731" lat="40.6905642" lon="-82.6329985"/>
+ <node id="4416919162" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:15Z" user="ncmh91" uid="3872822" lat="40.6903550" lon="-82.6328736"/>
+ <node id="4416919163" visible="true" version="2" changeset="57758524" timestamp="2018-04-03T03:59:40Z" user="Tim_HH" uid="5743731" lat="40.6899351" lon="-82.6324847"/>
+ <node id="4416919182" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:15Z" user="ncmh91" uid="3872822" lat="40.6916577" lon="-82.6322860"/>
+ <node id="4416919183" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:15Z" user="ncmh91" uid="3872822" lat="40.6920579" lon="-82.6320695"/>
+ <node id="5524112140" visible="true" version="1" changeset="57758524" timestamp="2018-04-03T03:59:39Z" user="Tim_HH" uid="5743731" lat="40.6928629" lon="-82.6319783"/>
+ <node id="5524112141" visible="true" version="1" changeset="57758524" timestamp="2018-04-03T03:59:39Z" user="Tim_HH" uid="5743731" lat="40.6926500" lon="-82.6319724"/>
+ <node id="5524112142" visible="true" version="1" changeset="57758524" timestamp="2018-04-03T03:59:39Z" user="Tim_HH" uid="5743731" lat="40.6909465" lon="-82.6329295"/>
+ <node id="5524112143" visible="true" version="1" changeset="57758524" timestamp="2018-04-03T03:59:39Z" user="Tim_HH" uid="5743731" lat="40.6907241" lon="-82.6330139"/>
+ <node id="5524112144" visible="true" version="1" changeset="57758524" timestamp="2018-04-03T03:59:39Z" user="Tim_HH" uid="5743731" lat="40.6908011" lon="-82.6330007"/>
+ <node id="5524112145" visible="true" version="1" changeset="57758524" timestamp="2018-04-03T03:59:39Z" user="Tim_HH" uid="5743731" lat="40.6906442" lon="-82.6330119"/>
+ <node id="5524112146" visible="true" version="1" changeset="57758524" timestamp="2018-04-03T03:59:39Z" user="Tim_HH" uid="5743731" lat="40.6904524" lon="-82.6329417"/>
+ <way id="1315957515" visible="true" version="1" changeset="156694610" timestamp="2024-09-16T15:47:59Z" user="Spyder_Monkey" uid="21177877">
+  <nd ref="4416919151"/>
+  <nd ref="4416919152"/>
+  <nd ref="5524112140"/>
+  <nd ref="5524112141"/>
+  <nd ref="4416919153"/>
+  <nd ref="4416919154"/>
+  <nd ref="4416919183"/>
+  <nd ref="4416919155"/>
+  <nd ref="4416919182"/>
+  <nd ref="4416919156"/>
+  <nd ref="4416919157"/>
+  <nd ref="5524112142"/>
+  <nd ref="4416919158"/>
+  <nd ref="5524112144"/>
+  <nd ref="5524112143"/>
+  <nd ref="5524112145"/>
+  <nd ref="4416919159"/>
+  <nd ref="5524112146"/>
+  <nd ref="4416919162"/>
+  <nd ref="4416919163"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Thunder Valley"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

@@ -1,0 +1,15 @@
+{
+  "id": "okayama",
+  "name": "Okayama",
+  "grand_prix": "Round · Mimasaka",
+  "country": "Japan",
+  "country_code": "JP",
+  "city": "Mimasaka",
+  "length_m": 3703,
+  "turns": 13,
+  "scene": "res://scenes/tracks/okayama.tscn",
+  "track_json": "res://assets/tracks/okayama/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) fe_madrid.
+
+id = "jarama"
+series = "circuit"
+name = "Jarama, Madrid"
+grand_prix = "City race · Madrid"
+country = "Spain"
+country_code = "ES"
+city = "San Sebastián de los Reyes"
+length_m = 3850
+turns = 13
+
+[osm]
+bbox = [-3.5995, 40.6080, -3.5725, 40.6260]
+
+[elevation]
+dataset = "terrarium"

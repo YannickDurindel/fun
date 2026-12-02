@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2240016 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="449345128" visible="true" version="6" changeset="12781219" timestamp="2012-08-19T09:33:04Z" user="Andrés31" uid="811230" lat="37.2351875" lon="-8.6300588"/>
+ <node id="469811448" visible="true" version="3" changeset="12781219" timestamp="2012-08-19T09:33:04Z" user="Andrés31" uid="811230" lat="37.2349367" lon="-8.6300742"/>
+ <node id="1872423172" visible="true" version="1" changeset="12781219" timestamp="2012-08-19T09:32:58Z" user="Andrés31" uid="811230" lat="37.2352557" lon="-8.6300235"/>
+ <node id="1872423236" visible="true" version="1" changeset="12781219" timestamp="2012-08-19T09:32:59Z" user="Andrés31" uid="811230" lat="37.2350279" lon="-8.6300864"/>
+ <node id="1872423290" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:02:15Z" user="ViriatoLusitano" uid="1963239" lat="37.2353972" lon="-8.6299080"/>
+ <node id="1872423320" visible="true" version="1" changeset="12781219" timestamp="2012-08-19T09:33:01Z" user="Andrés31" uid="811230" lat="37.2351025" lon="-8.6300827"/>
+ <node id="1872423362" visible="true" version="1" changeset="12781219" timestamp="2012-08-19T09:33:01Z" user="Andrés31" uid="811230" lat="37.2353257" lon="-8.6299763"/>
+ <node id="5006082193" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:02:14Z" user="ViriatoLusitano" uid="1963239" lat="37.2354713" lon="-8.6298090"/>
+ <node id="5006084808" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:09:36Z" user="ViriatoLusitano" uid="1963239" lat="37.2348659" lon="-8.6300571"/>
+ <way id="363133201" visible="true" version="6" changeset="80081472" timestamp="2020-01-25T18:50:15Z" user="luisforte" uid="3305165">
+  <nd ref="5006082193"/>
+  <nd ref="1872423290"/>
+  <nd ref="1872423362"/>
+  <nd ref="1872423172"/>
+  <nd ref="449345128"/>
+  <nd ref="1872423320"/>
+  <nd ref="1872423236"/>
+  <nd ref="469811448"/>
+  <nd ref="5006084808"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="lanes" v="1"/>
+  <tag k="maxspeed" v="none"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="5"/>
+  <tag k="smoothness" v="excellent"/>
+  <tag k="source" v="https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_de_Algarve.svg"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="width" v="14"/>
+ </way>
+</osm>

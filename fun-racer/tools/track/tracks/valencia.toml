@@ -1,0 +1,19 @@
+# Minimal build (shape and elevation only) for event(s) gt_valencia, mgp_valencia.
+
+id = "valencia"
+series = "circuit"
+name = "Cheste, Valencia"
+grand_prix = "Sprint cup · Valencia"
+country = "Spain"
+country_code = "ES"
+city = "Cheste"
+length_m = 4005
+turns = 14
+
+[osm]
+# Picked by hand from the map ways, unverified.
+ways = [1336518434, 1007068425, 51765219]
+bbox = [-0.6435, 39.4770, -0.6165, 39.4950]
+
+[elevation]
+dataset = "terrarium"

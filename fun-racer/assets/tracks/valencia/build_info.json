@@ -1,0 +1,285 @@
+{
+ "id": "valencia",
+ "recipe": "tools/track/tracks/valencia.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   1336518434,
+   1007068425,
+   51765219
+  ],
+  "raw_length_m": 4004.3,
+  "length_m": 4003.5,
+  "official_length_m": 4005.0,
+  "length_error": -0.00039,
+  "candidates": []
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 19.62,
+  "max_grade": 0.0419,
+  "min_grade": -0.0488,
+  "origin_m": 149.08
+ },
+ "turns": {
+  "official": 14,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "right",
+    "s_apex": 516.1,
+    "min_radius": 20.6
+   },
+   {
+    "id": "T2",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "right",
+    "s_apex": 638.2,
+    "min_radius": 145.1
+   },
+   {
+    "id": "T3",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "right",
+    "s_apex": 714.2,
+    "min_radius": 130.4
+   },
+   {
+    "id": "T4",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "right",
+    "s_apex": 874.2,
+    "min_radius": 140.4
+   },
+   {
+    "id": "T5",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "left",
+    "s_apex": 1056.3,
+    "min_radius": 23.3
+   },
+   {
+    "id": "T6",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "left",
+    "s_apex": 1412.4,
+    "min_radius": 30.0
+   },
+   {
+    "id": "T7",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "left",
+    "s_apex": 1546.4,
+    "min_radius": 50.2
+   },
+   {
+    "id": "T8",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "right",
+    "s_apex": 1650.4,
+    "min_radius": 53.6
+   },
+   {
+    "id": "T9",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "right",
+    "s_apex": 1814.5,
+    "min_radius": 41.1
+   },
+   {
+    "id": "T10",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "right",
+    "s_apex": 2064.5,
+    "min_radius": 58.0
+   },
+   {
+    "id": "T11",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "right",
+    "s_apex": 2432.6,
+    "min_radius": 29.4
+   },
+   {
+    "id": "T12",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "left",
+    "s_apex": 2698.7,
+    "min_radius": 41.7
+   },
+   {
+    "id": "T13",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "left",
+    "s_apex": 2872.7,
+    "min_radius": 25.1
+   },
+   {
+    "id": "T14",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "right",
+    "s_apex": 3042.8,
+    "min_radius": 33.2
+   },
+   {
+    "id": "T15",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "right",
+    "s_apex": 3220.8,
+    "min_radius": 25.5
+   },
+   {
+    "id": "T16",
+    "name": "Circuit Ricardo Tormo",
+    "direction": "right",
+    "s_apex": 3594.9,
+    "min_radius": 61.6
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 516.1,
+    "direction": "right",
+    "angle_deg": 116.8,
+    "kind": "corner",
+    "min_radius": 20.6,
+    "used": true
+   },
+   {
+    "s_apex": 638.2,
+    "direction": "right",
+    "angle_deg": 17.6,
+    "kind": "corner",
+    "min_radius": 145.1,
+    "used": true
+   },
+   {
+    "s_apex": 714.2,
+    "direction": "right",
+    "angle_deg": 21.6,
+    "kind": "corner",
+    "min_radius": 130.4,
+    "used": true
+   },
+   {
+    "s_apex": 874.2,
+    "direction": "right",
+    "angle_deg": 52.3,
+    "kind": "corner",
+    "min_radius": 140.4,
+    "used": true
+   },
+   {
+    "s_apex": 988.2,
+    "direction": "right",
+    "angle_deg": 11.3,
+    "kind": "kink",
+    "min_radius": 86.8,
+    "used": false
+   },
+   {
+    "s_apex": 1056.3,
+    "direction": "left",
+    "angle_deg": 64.7,
+    "kind": "corner",
+    "min_radius": 23.3,
+    "used": true
+   },
+   {
+    "s_apex": 1412.4,
+    "direction": "left",
+    "angle_deg": 157.9,
+    "kind": "corner",
+    "min_radius": 30.0,
+    "used": true
+   },
+   {
+    "s_apex": 1546.4,
+    "direction": "left",
+    "angle_deg": 40.0,
+    "kind": "corner",
+    "min_radius": 50.2,
+    "used": true
+   },
+   {
+    "s_apex": 1650.4,
+    "direction": "right",
+    "angle_deg": 44.3,
+    "kind": "corner",
+    "min_radius": 53.6,
+    "used": true
+   },
+   {
+    "s_apex": 1814.5,
+    "direction": "right",
+    "angle_deg": 153.5,
+    "kind": "corner",
+    "min_radius": 41.1,
+    "used": true
+   },
+   {
+    "s_apex": 2064.5,
+    "direction": "right",
+    "angle_deg": 21.5,
+    "kind": "corner",
+    "min_radius": 58.0,
+    "used": true
+   },
+   {
+    "s_apex": 2432.6,
+    "direction": "right",
+    "angle_deg": 122.9,
+    "kind": "corner",
+    "min_radius": 29.4,
+    "used": true
+   },
+   {
+    "s_apex": 2698.7,
+    "direction": "left",
+    "angle_deg": 123.6,
+    "kind": "corner",
+    "min_radius": 41.7,
+    "used": true
+   },
+   {
+    "s_apex": 2872.7,
+    "direction": "left",
+    "angle_deg": 92.3,
+    "kind": "corner",
+    "min_radius": 25.1,
+    "used": true
+   },
+   {
+    "s_apex": 3042.8,
+    "direction": "right",
+    "angle_deg": 47.4,
+    "kind": "corner",
+    "min_radius": 33.2,
+    "used": true
+   },
+   {
+    "s_apex": 3220.8,
+    "direction": "right",
+    "angle_deg": 146.6,
+    "kind": "corner",
+    "min_radius": 25.5,
+    "used": true
+   },
+   {
+    "s_apex": 3594.9,
+    "direction": "right",
+    "angle_deg": 73.1,
+    "kind": "corner",
+    "min_radius": 61.6,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (39.484219, -0.629814). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "turn detection found 16 turns (16 corners, 1 kinks) but the official count is 14: check the plot and, if needed, pin the turns with [[turn]] entries (id, name, direction, s) in the recipe"
+ ]
+}

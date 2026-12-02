@@ -1,0 +1,15 @@
+{
+  "id": "kristianstad_kart",
+  "name": "Kristianstad",
+  "grand_prix": "Kart championship · Kristianstad",
+  "country": "Sweden",
+  "country_code": "SE",
+  "city": "Kristianstad",
+  "length_m": 1240,
+  "turns": 12,
+  "scene": "res://scenes/tracks/kristianstad_kart.tscn",
+  "track_json": "res://assets/tracks/kristianstad_kart/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

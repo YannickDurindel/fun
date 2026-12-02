@@ -1,0 +1,15 @@
+{
+  "id": "barber",
+  "name": "Barber, Birmingham",
+  "grand_prix": "Road course · Birmingham",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Birmingham",
+  "length_m": 3701,
+  "turns": 17,
+  "scene": "res://scenes/tracks/barber.tscn",
+  "track_json": "res://assets/tracks/barber/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

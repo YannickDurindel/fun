@@ -1,0 +1,230 @@
+{
+ "id": "ruapuna",
+ "recipe": "tools/track/tracks/ruapuna.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   1494157810
+  ],
+  "raw_length_m": 3285.4,
+  "length_m": 3282.4,
+  "official_length_m": 3330.0,
+  "length_error": -0.01428,
+  "candidates": []
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 4.71,
+  "max_grade": 0.0068,
+  "min_grade": -0.0062,
+  "origin_m": 46.65
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Euromarque Motorsport Park",
+    "direction": "left",
+    "s_apex": 401.8,
+    "min_radius": 134.7
+   },
+   {
+    "id": "T2",
+    "name": "Euromarque Motorsport Park",
+    "direction": "left",
+    "s_apex": 556.0,
+    "min_radius": 33.1
+   },
+   {
+    "id": "T3",
+    "name": "Euromarque Motorsport Park",
+    "direction": "left",
+    "s_apex": 937.5,
+    "min_radius": 33.5
+   },
+   {
+    "id": "T4",
+    "name": "Euromarque Motorsport Park",
+    "direction": "left",
+    "s_apex": 1300.7,
+    "min_radius": 19.7
+   },
+   {
+    "id": "T5",
+    "name": "Euromarque Motorsport Park",
+    "direction": "right",
+    "s_apex": 1428.6,
+    "min_radius": 61.0
+   },
+   {
+    "id": "T6",
+    "name": "Euromarque Motorsport Park",
+    "direction": "left",
+    "s_apex": 1521.9,
+    "min_radius": 82.4
+   },
+   {
+    "id": "T7",
+    "name": "Euromarque Motorsport Park",
+    "direction": "right",
+    "s_apex": 1633.5,
+    "min_radius": 23.3
+   },
+   {
+    "id": "T8",
+    "name": "Euromarque Motorsport Park",
+    "direction": "left",
+    "s_apex": 1749.2,
+    "min_radius": 35.6
+   },
+   {
+    "id": "T9",
+    "name": "Euromarque Motorsport Park",
+    "direction": "right",
+    "s_apex": 1954.2,
+    "min_radius": 22.9
+   },
+   {
+    "id": "T10",
+    "name": "Euromarque Motorsport Park",
+    "direction": "right",
+    "s_apex": 2276.8,
+    "min_radius": 26.7
+   },
+   {
+    "id": "T11",
+    "name": "Euromarque Motorsport Park",
+    "direction": "left",
+    "s_apex": 2445.2,
+    "min_radius": 33.5
+   },
+   {
+    "id": "T12",
+    "name": "Euromarque Motorsport Park",
+    "direction": "left",
+    "s_apex": 2946.5,
+    "min_radius": 37.3
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 349.0,
+    "direction": "left",
+    "angle_deg": 9.8,
+    "kind": "kink",
+    "min_radius": 150.3,
+    "used": false
+   },
+   {
+    "s_apex": 401.8,
+    "direction": "left",
+    "angle_deg": 18.4,
+    "kind": "corner",
+    "min_radius": 134.7,
+    "used": true
+   },
+   {
+    "s_apex": 556.0,
+    "direction": "left",
+    "angle_deg": 120.8,
+    "kind": "corner",
+    "min_radius": 33.1,
+    "used": true
+   },
+   {
+    "s_apex": 773.1,
+    "direction": "right",
+    "angle_deg": 8.9,
+    "kind": "kink",
+    "min_radius": 228.6,
+    "used": false
+   },
+   {
+    "s_apex": 937.5,
+    "direction": "left",
+    "angle_deg": 52.3,
+    "kind": "corner",
+    "min_radius": 33.5,
+    "used": true
+   },
+   {
+    "s_apex": 1300.7,
+    "direction": "left",
+    "angle_deg": 182.2,
+    "kind": "corner",
+    "min_radius": 19.7,
+    "used": true
+   },
+   {
+    "s_apex": 1428.6,
+    "direction": "right",
+    "angle_deg": 23.4,
+    "kind": "corner",
+    "min_radius": 61.0,
+    "used": true
+   },
+   {
+    "s_apex": 1521.9,
+    "direction": "left",
+    "angle_deg": 18.4,
+    "kind": "corner",
+    "min_radius": 82.4,
+    "used": true
+   },
+   {
+    "s_apex": 1633.5,
+    "direction": "right",
+    "angle_deg": 94.3,
+    "kind": "corner",
+    "min_radius": 23.3,
+    "used": true
+   },
+   {
+    "s_apex": 1749.2,
+    "direction": "left",
+    "angle_deg": 91.7,
+    "kind": "corner",
+    "min_radius": 35.6,
+    "used": true
+   },
+   {
+    "s_apex": 1954.2,
+    "direction": "right",
+    "angle_deg": 183.3,
+    "kind": "corner",
+    "min_radius": 22.9,
+    "used": true
+   },
+   {
+    "s_apex": 2276.8,
+    "direction": "right",
+    "angle_deg": 61.7,
+    "kind": "corner",
+    "min_radius": 26.7,
+    "used": true
+   },
+   {
+    "s_apex": 2445.2,
+    "direction": "left",
+    "angle_deg": 72.1,
+    "kind": "corner",
+    "min_radius": 33.5,
+    "used": true
+   },
+   {
+    "s_apex": 2946.5,
+    "direction": "left",
+    "angle_deg": 164.5,
+    "kind": "corner",
+    "min_radius": 37.3,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (-43.530450, 172.480641). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

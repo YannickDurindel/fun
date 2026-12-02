@@ -1,0 +1,15 @@
+{
+  "id": "autopolis",
+  "name": "Autopolis",
+  "grand_prix": "Round · Autopolis",
+  "country": "Japan",
+  "country_code": "JP",
+  "city": "Hita",
+  "length_m": 4674,
+  "turns": 18,
+  "scene": "res://scenes/tracks/autopolis.tscn",
+  "track_json": "res://assets/tracks/autopolis/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

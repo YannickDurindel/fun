@@ -1,0 +1,15 @@
+{
+  "id": "lonato_kart",
+  "name": "Lonato del Garda",
+  "grand_prix": "World kart final · Lonato",
+  "country": "Italy",
+  "country_code": "IT",
+  "city": "Lonato del Garda",
+  "length_m": 1180,
+  "turns": 14,
+  "scene": "res://scenes/tracks/lonato_kart.tscn",
+  "track_json": "res://assets/tracks/lonato_kart/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

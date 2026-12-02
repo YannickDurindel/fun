@@ -34,6 +34,7 @@
   },
   {
    "id": "aow_barber",
+   "track": "barber",
    "name": "Barber, Birmingham",
    "grand_prix": "Road course · Birmingham",
    "country": "United States",
@@ -54,6 +55,7 @@
   },
   {
    "id": "aow_indy_road",
+   "track": "indianapolis_road",
    "name": "Indianapolis road course",
    "grand_prix": "Road course · Indianapolis",
    "country": "United States",
@@ -96,6 +98,7 @@
   },
   {
    "id": "aow_road_america",
+   "track": "road_america",
    "name": "Road America, Elkhart Lake",
    "grand_prix": "Road course · Elkhart Lake",
    "country": "United States",
@@ -106,6 +109,7 @@
   },
   {
    "id": "aow_mid_ohio",
+   "track": "mid_ohio",
    "name": "Mid-Ohio, Lexington",
    "grand_prix": "Road course · Lexington",
    "country": "United States",
@@ -127,6 +131,7 @@
   },
   {
    "id": "aow_portland",
+   "track": "portland",
    "name": "Portland",
    "grand_prix": "Road course · Portland",
    "country": "United States",
@@ -168,6 +173,7 @@
   },
   {
    "id": "aow_laguna_seca",
+   "track": "laguna_seca",
    "name": "Laguna Seca, Monterey",
    "grand_prix": "Season finale · Monterey",
    "country": "United States",

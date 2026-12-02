@@ -1,0 +1,15 @@
+{
+  "id": "mugello",
+  "name": "Mugello",
+  "grand_prix": "Motorcycle GP · Italy",
+  "country": "Italy",
+  "country_code": "IT",
+  "city": "Scarperia",
+  "length_m": 5245,
+  "turns": 15,
+  "scene": "res://scenes/tracks/mugello.tscn",
+  "track_json": "res://assets/tracks/mugello/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2199615 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="7703891538" visible="true" version="2" changeset="103140576" timestamp="2021-04-18T14:35:54Z" user="seichan1028" uid="6427548" lat="33.0393344" lon="130.9721295"/>
+ <node id="7703891539" visible="true" version="1" changeset="87840125" timestamp="2020-07-11T00:18:22Z" user="motogp74" uid="11338324" lat="33.0392000" lon="130.9725339"/>
+ <node id="7703891540" visible="true" version="1" changeset="87840125" timestamp="2020-07-11T00:18:22Z" user="motogp74" uid="11338324" lat="33.0390012" lon="130.9729653"/>
+ <node id="7703891541" visible="true" version="1" changeset="87840125" timestamp="2020-07-11T00:18:22Z" user="motogp74" uid="11338324" lat="33.0389923" lon="130.9730055"/>
+ <node id="7703891542" visible="true" version="1" changeset="87840125" timestamp="2020-07-11T00:18:22Z" user="motogp74" uid="11338324" lat="33.0390069" lon="130.9730591"/>
+ <node id="7703891543" visible="true" version="1" changeset="87840125" timestamp="2020-07-11T00:18:22Z" user="motogp74" uid="11338324" lat="33.0390203" lon="130.9731086"/>
+ <node id="7703891544" visible="true" version="1" changeset="87840125" timestamp="2020-07-11T00:18:22Z" user="motogp74" uid="11338324" lat="33.0390113" lon="130.9731636"/>
+ <node id="7703891545" visible="true" version="1" changeset="87840125" timestamp="2020-07-11T00:18:22Z" user="motogp74" uid="11338324" lat="33.0387890" lon="130.9734034"/>
+ <node id="7703891546" visible="true" version="1" changeset="87840125" timestamp="2020-07-11T00:18:22Z" user="motogp74" uid="11338324" lat="33.0387137" lon="130.9735467"/>
+ <node id="7703891547" visible="true" version="1" changeset="87840125" timestamp="2020-07-11T00:18:22Z" user="motogp74" uid="11338324" lat="33.0380702" lon="130.9746989"/>
+ <node id="7703891548" visible="true" version="1" changeset="87840125" timestamp="2020-07-11T00:18:22Z" user="motogp74" uid="11338324" lat="33.0375064" lon="130.9757171"/>
+ <node id="7703891549" visible="true" version="1" changeset="87840125" timestamp="2020-07-11T00:18:22Z" user="motogp74" uid="11338324" lat="33.0373896" lon="130.9759314"/>
+ <node id="7703891550" visible="true" version="1" changeset="87840125" timestamp="2020-07-11T00:18:22Z" user="motogp74" uid="11338324" lat="33.0371066" lon="130.9763802"/>
+ <node id="7703891551" visible="true" version="1" changeset="87840125" timestamp="2020-07-11T00:18:22Z" user="motogp74" uid="11338324" lat="33.0368572" lon="130.9767674"/>
+ <node id="7703891552" visible="true" version="2" changeset="103140576" timestamp="2021-04-18T14:35:54Z" user="seichan1028" uid="6427548" lat="33.0364954" lon="130.9772344"/>
+ <way id="825060569" visible="true" version="1" changeset="87840125" timestamp="2020-07-11T00:18:22Z" user="motogp74" uid="11338324">
+  <nd ref="7703891538"/>
+  <nd ref="7703891539"/>
+  <nd ref="7703891540"/>
+  <nd ref="7703891541"/>
+  <nd ref="7703891542"/>
+  <nd ref="7703891543"/>
+  <nd ref="7703891544"/>
+  <nd ref="7703891545"/>
+  <nd ref="7703891546"/>
+  <nd ref="7703891547"/>
+  <nd ref="7703891548"/>
+  <nd ref="7703891549"/>
+  <nd ref="7703891550"/>
+  <nd ref="7703891551"/>
+  <nd ref="7703891552"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="オートポリス"/>
+  <tag k="name:en" v="AUTOPOLIS"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+ </way>
+</osm>

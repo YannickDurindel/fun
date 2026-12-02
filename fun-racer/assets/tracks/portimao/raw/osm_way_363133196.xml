@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2157127 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="449345142" visible="true" version="6" changeset="50735429" timestamp="2017-08-01T00:23:06Z" user="ViriatoLusitano" uid="1963239" lat="37.2286374" lon="-8.6255402"/>
+ <node id="449345143" visible="true" version="6" changeset="50735429" timestamp="2017-08-01T00:23:06Z" user="ViriatoLusitano" uid="1963239" lat="37.2287594" lon="-8.6250422"/>
+ <node id="449345144" visible="true" version="6" changeset="50735429" timestamp="2017-08-01T00:23:06Z" user="ViriatoLusitano" uid="1963239" lat="37.2277148" lon="-8.6247424"/>
+ <node id="469811457" visible="true" version="4" changeset="50735429" timestamp="2017-08-01T00:23:06Z" user="ViriatoLusitano" uid="1963239" lat="37.2287365" lon="-8.6253799"/>
+ <node id="469811459" visible="true" version="4" changeset="50735429" timestamp="2017-08-01T00:23:06Z" user="ViriatoLusitano" uid="1963239" lat="37.2286128" lon="-8.6247807"/>
+ <node id="1699902597" visible="true" version="3" changeset="50735429" timestamp="2017-08-01T00:23:07Z" user="ViriatoLusitano" uid="1963239" lat="37.2280052" lon="-8.6245818"/>
+ <node id="1699903724" visible="true" version="3" changeset="50735429" timestamp="2017-08-01T00:23:07Z" user="ViriatoLusitano" uid="1963239" lat="37.2283094" lon="-8.6245878"/>
+ <node id="1872423175" visible="true" version="1" changeset="12781219" timestamp="2012-08-19T09:32:58Z" user="Andrés31" uid="811230" lat="37.2281561" lon="-8.6245645"/>
+ <node id="1872423194" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:07Z" user="ViriatoLusitano" uid="1963239" lat="37.2286825" lon="-8.6248686"/>
+ <node id="1872423212" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:07Z" user="ViriatoLusitano" uid="1963239" lat="37.2287739" lon="-8.6251337"/>
+ <node id="1872423234" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:07Z" user="ViriatoLusitano" uid="1963239" lat="37.2278341" lon="-8.6246540"/>
+ <node id="1872423281" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:07Z" user="ViriatoLusitano" uid="1963239" lat="37.2287738" lon="-8.6252234"/>
+ <node id="1872423291" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:08Z" user="ViriatoLusitano" uid="1963239" lat="37.2276396" lon="-8.6248080"/>
+ <node id="1872423307" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:08Z" user="ViriatoLusitano" uid="1963239" lat="37.2279079" lon="-8.6246106"/>
+ <node id="1872423314" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:08Z" user="ViriatoLusitano" uid="1963239" lat="37.2284015" lon="-8.6246231"/>
+ <node id="1872423349" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:08Z" user="ViriatoLusitano" uid="1963239" lat="37.2287294" lon="-8.6249561"/>
+ <node id="1872423357" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:08Z" user="ViriatoLusitano" uid="1963239" lat="37.2286946" lon="-8.6254613"/>
+ <node id="1872423359" visible="true" version="1" changeset="12781219" timestamp="2012-08-19T09:33:01Z" user="Andrés31" uid="811230" lat="37.2284881" lon="-8.6246700"/>
+ <node id="5006090679" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:23:03Z" user="ViriatoLusitano" uid="1963239" lat="37.2280806" lon="-8.6245673"/>
+ <node id="5006090680" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:23:03Z" user="ViriatoLusitano" uid="1963239" lat="37.2282392" lon="-8.6245734"/>
+ <node id="5006090681" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:23:03Z" user="ViriatoLusitano" uid="1963239" lat="37.2285510" lon="-8.6247236"/>
+ <node id="5006090682" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:23:03Z" user="ViriatoLusitano" uid="1963239" lat="37.2287619" lon="-8.6253029"/>
+ <way id="363133196" visible="true" version="5" changeset="80081472" timestamp="2020-01-25T18:50:15Z" user="luisforte" uid="3305165">
+  <nd ref="449345142"/>
+  <nd ref="1872423357"/>
+  <nd ref="469811457"/>
+  <nd ref="5006090682"/>
+  <nd ref="1872423281"/>
+  <nd ref="1872423212"/>
+  <nd ref="449345143"/>
+  <nd ref="1872423349"/>
+  <nd ref="1872423194"/>
+  <nd ref="469811459"/>
+  <nd ref="5006090681"/>
+  <nd ref="1872423359"/>
+  <nd ref="1872423314"/>
+  <nd ref="1699903724"/>
+  <nd ref="5006090680"/>
+  <nd ref="1872423175"/>
+  <nd ref="5006090679"/>
+  <nd ref="1699902597"/>
+  <nd ref="1872423307"/>
+  <nd ref="1872423234"/>
+  <nd ref="449345144"/>
+  <nd ref="1872423291"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="lanes" v="1"/>
+  <tag k="maxspeed" v="none"/>
+  <tag k="name" v="Curva Sagres"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="14"/>
+  <tag k="smoothness" v="excellent"/>
+  <tag k="source" v="https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_de_Algarve.svg"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="width" v="14"/>
+ </way>
+</osm>

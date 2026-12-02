@@ -1,0 +1,214 @@
+{
+ "id": "kristianstad_kart",
+ "recipe": "tools/track/tracks/kristianstad_kart.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   87888593
+  ],
+  "raw_length_m": 1241.6,
+  "length_m": 1227.8,
+  "official_length_m": 1240.0,
+  "length_error": -0.00983,
+  "candidates": []
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 3.56,
+  "max_grade": 0.0144,
+  "min_grade": -0.0217,
+  "origin_m": 26.52
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Åsum ring",
+    "direction": "right",
+    "s_apex": 135.3,
+    "min_radius": 27.6
+   },
+   {
+    "id": "T2",
+    "name": "Åsum ring",
+    "direction": "right",
+    "s_apex": 195.9,
+    "min_radius": 14.8
+   },
+   {
+    "id": "T3",
+    "name": "Åsum ring",
+    "direction": "left",
+    "s_apex": 224.2,
+    "min_radius": 13.9
+   },
+   {
+    "id": "T4",
+    "name": "Åsum ring",
+    "direction": "right",
+    "s_apex": 335.2,
+    "min_radius": 12.8
+   },
+   {
+    "id": "T5",
+    "name": "Åsum ring",
+    "direction": "left",
+    "s_apex": 432.2,
+    "min_radius": 16.1
+   },
+   {
+    "id": "T6",
+    "name": "Åsum ring",
+    "direction": "left",
+    "s_apex": 515.0,
+    "min_radius": 12.9
+   },
+   {
+    "id": "T7",
+    "name": "Åsum ring",
+    "direction": "right",
+    "s_apex": 656.4,
+    "min_radius": 11.0
+   },
+   {
+    "id": "T8",
+    "name": "Åsum ring",
+    "direction": "left",
+    "s_apex": 777.5,
+    "min_radius": 10.7
+   },
+   {
+    "id": "T9",
+    "name": "Åsum ring",
+    "direction": "right",
+    "s_apex": 834.1,
+    "min_radius": 12.7
+   },
+   {
+    "id": "T10",
+    "name": "Åsum ring",
+    "direction": "right",
+    "s_apex": 916.9,
+    "min_radius": 16.2
+   },
+   {
+    "id": "T11",
+    "name": "Åsum ring",
+    "direction": "left",
+    "s_apex": 1023.9,
+    "min_radius": 15.2
+   },
+   {
+    "id": "T12",
+    "name": "Åsum ring",
+    "direction": "right",
+    "s_apex": 1128.9,
+    "min_radius": 11.0
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 135.3,
+    "direction": "right",
+    "angle_deg": 95.9,
+    "kind": "corner",
+    "min_radius": 27.6,
+    "used": true
+   },
+   {
+    "s_apex": 195.9,
+    "direction": "right",
+    "angle_deg": 81.2,
+    "kind": "corner",
+    "min_radius": 14.8,
+    "used": true
+   },
+   {
+    "s_apex": 224.2,
+    "direction": "left",
+    "angle_deg": 111.9,
+    "kind": "corner",
+    "min_radius": 13.9,
+    "used": true
+   },
+   {
+    "s_apex": 335.2,
+    "direction": "right",
+    "angle_deg": 238.2,
+    "kind": "corner",
+    "min_radius": 12.8,
+    "used": true
+   },
+   {
+    "s_apex": 432.2,
+    "direction": "left",
+    "angle_deg": 53.1,
+    "kind": "corner",
+    "min_radius": 16.1,
+    "used": true
+   },
+   {
+    "s_apex": 515.0,
+    "direction": "left",
+    "angle_deg": 155.7,
+    "kind": "corner",
+    "min_radius": 12.9,
+    "used": true
+   },
+   {
+    "s_apex": 656.4,
+    "direction": "right",
+    "angle_deg": 183.0,
+    "kind": "corner",
+    "min_radius": 11.0,
+    "used": true
+   },
+   {
+    "s_apex": 777.5,
+    "direction": "left",
+    "angle_deg": 186.0,
+    "kind": "corner",
+    "min_radius": 10.7,
+    "used": true
+   },
+   {
+    "s_apex": 834.1,
+    "direction": "right",
+    "angle_deg": 170.2,
+    "kind": "corner",
+    "min_radius": 12.7,
+    "used": true
+   },
+   {
+    "s_apex": 916.9,
+    "direction": "right",
+    "angle_deg": 119.3,
+    "kind": "corner",
+    "min_radius": 16.2,
+    "used": true
+   },
+   {
+    "s_apex": 1023.9,
+    "direction": "left",
+    "angle_deg": 210.0,
+    "kind": "corner",
+    "min_radius": 15.2,
+    "used": true
+   },
+   {
+    "s_apex": 1128.9,
+    "direction": "right",
+    "angle_deg": 192.0,
+    "kind": "corner",
+    "min_radius": 11.0,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (55.986150, 14.123516). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

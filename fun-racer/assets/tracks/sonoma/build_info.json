@@ -1,0 +1,359 @@
+{
+ "id": "sonoma",
+ "recipe": "tools/track/tracks/sonoma.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   505453048,
+   834724050,
+   230287122,
+   1494191149,
+   1494191150
+  ],
+  "raw_length_m": 3205.4,
+  "length_m": 3184.3,
+  "official_length_m": 3203.0,
+  "length_error": -0.00585,
+  "candidates": [
+   {
+    "length_m": 3205.4,
+    "ways": [
+     505453048,
+     834724050,
+     230287122,
+     1494191149,
+     1494191150
+    ]
+   },
+   {
+    "length_m": 3217.2,
+    "ways": [
+     505453048,
+     834724050,
+     230287122,
+     1494191149,
+     913592144,
+     505453048,
+     834728156,
+     116036857
+    ]
+   },
+   {
+    "length_m": 3185.1,
+    "ways": [
+     505453048,
+     834724050,
+     230287122,
+     1494191149,
+     1494191150,
+     505453048,
+     834728156,
+     116036857
+    ]
+   },
+   {
+    "length_m": 3237.5,
+    "ways": [
+     505453048,
+     834724050,
+     230287122,
+     1494191149,
+     913592144
+    ]
+   },
+   {
+    "length_m": 3260.7,
+    "ways": [
+     505453048,
+     1494191149,
+     834724051,
+     380830038,
+     505453048,
+     834728156,
+     116036857,
+     505453048,
+     28825444
+    ]
+   },
+   {
+    "length_m": 3281.0,
+    "ways": [
+     505453048,
+     1494191149,
+     834724051,
+     380830038,
+     505453048,
+     28825444
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 47.22,
+  "max_grade": 0.1452,
+  "min_grade": -0.071,
+  "origin_m": 4.85
+ },
+ "turns": {
+  "official": 12,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Sonoma Raceway",
+    "direction": "right",
+    "s_apex": 197.2,
+    "min_radius": 23.5
+   },
+   {
+    "id": "T2",
+    "name": "Sonoma Raceway",
+    "direction": "left",
+    "s_apex": 458.7,
+    "min_radius": 86.0
+   },
+   {
+    "id": "T3",
+    "name": "Sonoma Raceway",
+    "direction": "left",
+    "s_apex": 720.3,
+    "min_radius": 90.2
+   },
+   {
+    "id": "T4",
+    "name": "Sonoma Raceway",
+    "direction": "left",
+    "s_apex": 885.3,
+    "min_radius": 77.5
+   },
+   {
+    "id": "T5",
+    "name": "Sonoma Raceway",
+    "direction": "right",
+    "s_apex": 1044.2,
+    "min_radius": 42.9
+   },
+   {
+    "id": "T6",
+    "name": "Sonoma Raceway",
+    "direction": "left",
+    "s_apex": 1344.0,
+    "min_radius": 51.3
+   },
+   {
+    "id": "T7",
+    "name": "Sonoma Raceway",
+    "direction": "right",
+    "s_apex": 1432.5,
+    "min_radius": 43.4
+   },
+   {
+    "id": "T8",
+    "name": "Sonoma Raceway",
+    "direction": "right",
+    "s_apex": 1720.2,
+    "min_radius": 23.6
+   },
+   {
+    "id": "T9",
+    "name": "Sonoma Raceway",
+    "direction": "right",
+    "s_apex": 1995.8,
+    "min_radius": 12.9
+   },
+   {
+    "id": "T10",
+    "name": "Sonoma Raceway",
+    "direction": "left",
+    "s_apex": 2164.8,
+    "min_radius": 87.5
+   },
+   {
+    "id": "T11",
+    "name": "Sonoma Raceway",
+    "direction": "right",
+    "s_apex": 2217.2,
+    "min_radius": 64.3
+   },
+   {
+    "id": "T12",
+    "name": "Sonoma Raceway",
+    "direction": "left",
+    "s_apex": 2311.7,
+    "min_radius": 81.4
+   },
+   {
+    "id": "T13",
+    "name": "Sonoma Raceway",
+    "direction": "right",
+    "s_apex": 2422.4,
+    "min_radius": 76.7
+   },
+   {
+    "id": "T14",
+    "name": "Sonoma Raceway",
+    "direction": "right",
+    "s_apex": 2768.4,
+    "min_radius": 18.5
+   },
+   {
+    "id": "T15",
+    "name": "Sonoma Raceway",
+    "direction": "left",
+    "s_apex": 2806.6,
+    "min_radius": 18.1
+   },
+   {
+    "id": "T16",
+    "name": "Sonoma Raceway",
+    "direction": "right",
+    "s_apex": 2945.5,
+    "min_radius": 87.4
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 197.2,
+    "direction": "right",
+    "angle_deg": 178.0,
+    "kind": "corner",
+    "min_radius": 23.5,
+    "used": true
+   },
+   {
+    "s_apex": 458.7,
+    "direction": "left",
+    "angle_deg": 32.7,
+    "kind": "corner",
+    "min_radius": 86.0,
+    "used": true
+   },
+   {
+    "s_apex": 720.3,
+    "direction": "left",
+    "angle_deg": 38.2,
+    "kind": "corner",
+    "min_radius": 90.2,
+    "used": true
+   },
+   {
+    "s_apex": 885.3,
+    "direction": "left",
+    "angle_deg": 64.7,
+    "kind": "corner",
+    "min_radius": 77.5,
+    "used": true
+   },
+   {
+    "s_apex": 1044.2,
+    "direction": "right",
+    "angle_deg": 109.2,
+    "kind": "corner",
+    "min_radius": 42.9,
+    "used": true
+   },
+   {
+    "s_apex": 1237.3,
+    "direction": "right",
+    "angle_deg": 12.5,
+    "kind": "kink",
+    "min_radius": 141.7,
+    "used": false
+   },
+   {
+    "s_apex": 1344.0,
+    "direction": "left",
+    "angle_deg": 62.8,
+    "kind": "corner",
+    "min_radius": 51.3,
+    "used": true
+   },
+   {
+    "s_apex": 1432.5,
+    "direction": "right",
+    "angle_deg": 60.5,
+    "kind": "corner",
+    "min_radius": 43.4,
+    "used": true
+   },
+   {
+    "s_apex": 1720.2,
+    "direction": "right",
+    "angle_deg": 70.3,
+    "kind": "corner",
+    "min_radius": 23.6,
+    "used": true
+   },
+   {
+    "s_apex": 1995.8,
+    "direction": "right",
+    "angle_deg": 94.9,
+    "kind": "corner",
+    "min_radius": 12.9,
+    "used": true
+   },
+   {
+    "s_apex": 2164.8,
+    "direction": "left",
+    "angle_deg": 28.6,
+    "kind": "corner",
+    "min_radius": 87.5,
+    "used": true
+   },
+   {
+    "s_apex": 2217.2,
+    "direction": "right",
+    "angle_deg": 37.0,
+    "kind": "corner",
+    "min_radius": 64.3,
+    "used": true
+   },
+   {
+    "s_apex": 2311.7,
+    "direction": "left",
+    "angle_deg": 52.7,
+    "kind": "corner",
+    "min_radius": 81.4,
+    "used": true
+   },
+   {
+    "s_apex": 2422.4,
+    "direction": "right",
+    "angle_deg": 42.2,
+    "kind": "corner",
+    "min_radius": 76.7,
+    "used": true
+   },
+   {
+    "s_apex": 2768.4,
+    "direction": "right",
+    "angle_deg": 74.7,
+    "kind": "corner",
+    "min_radius": 18.5,
+    "used": true
+   },
+   {
+    "s_apex": 2806.6,
+    "direction": "left",
+    "angle_deg": 107.5,
+    "kind": "corner",
+    "min_radius": 18.1,
+    "used": true
+   },
+   {
+    "s_apex": 2945.5,
+    "direction": "right",
+    "angle_deg": 64.9,
+    "kind": "corner",
+    "min_radius": 87.4,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (38.160296, -122.452402). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "turn detection found 16 turns (16 corners, 1 kinks) but the official count is 12: check the plot and, if needed, pin the turns with [[turn]] entries (id, name, direction, s) in the recipe"
+ ]
+}

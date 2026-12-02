@@ -1,0 +1,21 @@
+# Minimal build (shape and elevation only) for event(s) kart_kristianstad.
+
+id = "kristianstad_kart"
+series = "circuit"
+name = "Kristianstad"
+grand_prix = "Kart championship · Kristianstad"
+country = "Sweden"
+country_code = "SE"
+city = "Kristianstad"
+# OSM loop length (calendar figure unverified).
+# OSM loop length (calendar figure unverified).
+# OSM loop length (calendar figure unverified).
+length_m = 1240
+
+[osm]
+# Picked by hand from the map ways, unverified.
+ways = [87888593]
+bbox = [14.1140, 55.9801, 14.1320, 55.9921]
+
+[elevation]
+dataset = "terrarium"

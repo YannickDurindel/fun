@@ -1,0 +1,299 @@
+{
+ "id": "sandown",
+ "recipe": "tools/track/tracks/sandown.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   770953497,
+   770953498,
+   25927060
+  ],
+  "raw_length_m": 3157.4,
+  "length_m": 3154.7,
+  "official_length_m": 3104.0,
+  "length_error": 0.01634,
+  "candidates": [
+   {
+    "length_m": 3157.5,
+    "ways": [
+     770953497,
+     770953498,
+     25927060
+    ]
+   },
+   {
+    "length_m": 3157.5,
+    "ways": [
+     770953497,
+     770953033,
+     770953497,
+     770953498,
+     25927060
+    ]
+   },
+   {
+    "length_m": 3157.5,
+    "ways": [
+     770953497,
+     770953033,
+     770953497,
+     770953498,
+     25927060
+    ]
+   },
+   {
+    "length_m": 3157.5,
+    "ways": [
+     770953497,
+     770953033,
+     770953497,
+     770953498,
+     25927060
+    ]
+   },
+   {
+    "length_m": 3157.5,
+    "ways": [
+     770953033,
+     770953497,
+     770953498,
+     25927060,
+     770953497
+    ]
+   },
+   {
+    "length_m": 3157.5,
+    "ways": [
+     770953497,
+     770953033,
+     770953497,
+     770953498,
+     25927060
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 17.23,
+  "max_grade": 0.0651,
+  "min_grade": -0.0784,
+  "origin_m": 49.66
+ },
+ "turns": {
+  "official": 6,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Sandown Motor Circuit",
+    "direction": "left",
+    "s_apex": 381.8,
+    "min_radius": 33.7
+   },
+   {
+    "id": "T2",
+    "name": "Sandown Motor Circuit",
+    "direction": "right",
+    "s_apex": 627.9,
+    "min_radius": 21.8
+   },
+   {
+    "id": "T3",
+    "name": "Sandown Motor Circuit",
+    "direction": "left",
+    "s_apex": 675.1,
+    "min_radius": 30.9
+   },
+   {
+    "id": "T4",
+    "name": "Sandown Motor Circuit",
+    "direction": "left",
+    "s_apex": 773.5,
+    "min_radius": 18.2
+   },
+   {
+    "id": "T5",
+    "name": "Sandown Motor Circuit",
+    "direction": "right",
+    "s_apex": 1041.2,
+    "min_radius": 77.8
+   },
+   {
+    "id": "T6",
+    "name": "Sandown Motor Circuit",
+    "direction": "left",
+    "s_apex": 1867.9,
+    "min_radius": 77.7
+   },
+   {
+    "id": "T7",
+    "name": "Sandown Motor Circuit",
+    "direction": "right",
+    "s_apex": 1950.6,
+    "min_radius": 44.7
+   },
+   {
+    "id": "T8",
+    "name": "Sandown Motor Circuit",
+    "direction": "left",
+    "s_apex": 1999.8,
+    "min_radius": 65.0
+   },
+   {
+    "id": "T9",
+    "name": "Sandown Motor Circuit",
+    "direction": "left",
+    "s_apex": 2092.3,
+    "min_radius": 15.3
+   },
+   {
+    "id": "T10",
+    "name": "Sandown Motor Circuit",
+    "direction": "right",
+    "s_apex": 2255.7,
+    "min_radius": 113.5
+   },
+   {
+    "id": "T11",
+    "name": "Sandown Motor Circuit",
+    "direction": "right",
+    "s_apex": 2466.3,
+    "min_radius": 28.2
+   },
+   {
+    "id": "T12",
+    "name": "Sandown Motor Circuit",
+    "direction": "left",
+    "s_apex": 2525.3,
+    "min_radius": 16.3
+   },
+   {
+    "id": "T13",
+    "name": "Sandown Motor Circuit",
+    "direction": "left",
+    "s_apex": 2655.2,
+    "min_radius": 110.8
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 381.8,
+    "direction": "left",
+    "angle_deg": 75.9,
+    "kind": "corner",
+    "min_radius": 33.7,
+    "used": true
+   },
+   {
+    "s_apex": 627.9,
+    "direction": "right",
+    "angle_deg": 62.8,
+    "kind": "corner",
+    "min_radius": 21.8,
+    "used": true
+   },
+   {
+    "s_apex": 675.1,
+    "direction": "left",
+    "angle_deg": 65.3,
+    "kind": "corner",
+    "min_radius": 30.9,
+    "used": true
+   },
+   {
+    "s_apex": 773.5,
+    "direction": "left",
+    "angle_deg": 98.7,
+    "kind": "corner",
+    "min_radius": 18.2,
+    "used": true
+   },
+   {
+    "s_apex": 1041.2,
+    "direction": "right",
+    "angle_deg": 15.9,
+    "kind": "corner",
+    "min_radius": 77.8,
+    "used": true
+   },
+   {
+    "s_apex": 1867.9,
+    "direction": "left",
+    "angle_deg": 50.1,
+    "kind": "corner",
+    "min_radius": 77.7,
+    "used": true
+   },
+   {
+    "s_apex": 1950.6,
+    "direction": "right",
+    "angle_deg": 29.9,
+    "kind": "corner",
+    "min_radius": 44.7,
+    "used": true
+   },
+   {
+    "s_apex": 1999.8,
+    "direction": "left",
+    "angle_deg": 25.5,
+    "kind": "corner",
+    "min_radius": 65.0,
+    "used": true
+   },
+   {
+    "s_apex": 2092.3,
+    "direction": "left",
+    "angle_deg": 95.7,
+    "kind": "corner",
+    "min_radius": 15.3,
+    "used": true
+   },
+   {
+    "s_apex": 2204.5,
+    "direction": "left",
+    "angle_deg": 5.7,
+    "kind": "kink",
+    "min_radius": 165.0,
+    "used": false
+   },
+   {
+    "s_apex": 2255.7,
+    "direction": "right",
+    "angle_deg": 16.6,
+    "kind": "corner",
+    "min_radius": 113.5,
+    "used": true
+   },
+   {
+    "s_apex": 2466.3,
+    "direction": "right",
+    "angle_deg": 55.3,
+    "kind": "corner",
+    "min_radius": 28.2,
+    "used": true
+   },
+   {
+    "s_apex": 2525.3,
+    "direction": "left",
+    "angle_deg": 90.4,
+    "kind": "corner",
+    "min_radius": 16.3,
+    "used": true
+   },
+   {
+    "s_apex": 2655.2,
+    "direction": "left",
+    "angle_deg": 24.1,
+    "kind": "corner",
+    "min_radius": 110.8,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (-37.952043, 145.164459). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "turn detection found 13 turns (13 corners, 1 kinks) but the official count is 6: check the plot and, if needed, pin the turns with [[turn]] entries (id, name, direction, s) in the recipe"
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "id": "jarama",
+ "recipe": "tools/track/tracks/jarama.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   15732824,
+   1558812389
+  ],
+  "raw_length_m": 3910.2,
+  "length_m": 3906.1,
+  "official_length_m": 3850.0,
+  "length_error": 0.01457,
+  "candidates": [
+   {
+    "length_m": 3910.2,
+    "ways": [
+     15732824,
+     1558812389
+    ]
+   },
+   {
+    "length_m": 3913.0,
+    "ways": [
+     15732824,
+     414118822
+    ]
+   },
+   {
+    "length_m": 544.6,
+    "ways": [
+     1329416371
+    ]
+   },
+   {
+    "length_m": 536.9,
+    "ways": [
+     1329416371,
+     1329416372
+    ]
+   },
+   {
+    "length_m": 289.7,
+    "ways": [
+     415635961,
+     415635962
+    ]
+   },
+   {
+    "length_m": 267.2,
+    "ways": [
+     415635959,
+     415635961,
+     415635962
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 29.53,
+  "max_grade": 0.0766,
+  "min_grade": -0.0604,
+  "origin_m": 611.11
+ },
+ "turns": {
+  "official": 13,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Circuito del Jarama",
+    "direction": "right",
+    "s_apex": 484.9,
+    "min_radius": 24.5
+   },
+   {
+    "id": "T2",
+    "name": "Circuito del Jarama",
+    "direction": "right",
+    "s_apex": 818.1,
+    "min_radius": 63.2
+   },
+   {
+    "id": "T3",
+    "name": "Circuito del Jarama",
+    "direction": "left",
+    "s_apex": 1072.4,
+    "min_radius": 21.2
+   },
+   {
+    "id": "T4",
+    "name": "Circuito del Jarama",
+    "direction": "right",
+    "s_apex": 1188.7,
+    "min_radius": 17.1
+   },
+   {
+    "id": "T5",
+    "name": "Circuito del Jarama",
+    "direction": "left",
+    "s_apex": 1411.5,
+    "min_radius": 55.6
+   },
+   {
+    "id": "T6",
+    "name": "Circuito del Jarama",
+    "direction": "right",
+    "s_apex": 1784.1,
+    "min_radius": 100.8
+   },
+   {
+    "id": "T7",
+    "name": "Circuito del Jarama",
+    "direction": "left",
+    "s_apex": 1916.1,
+    "min_radius": 139.1
+   },
+   {
+    "id": "T8",
+    "name": "Circuito del Jarama",
+    "direction": "right",
+    "s_apex": 2065.9,
+    "min_radius": 37.4
+   },
+   {
+    "id": "T9",
+    "name": "Circuito del Jarama",
+    "direction": "right",
+    "s_apex": 2353.8,
+    "min_radius": 191.7
+   },
+   {
+    "id": "T10",
+    "name": "Circuito del Jarama",
+    "direction": "left",
+    "s_apex": 2586.4,
+    "min_radius": 89.1
+   },
+   {
+    "id": "T11",
+    "name": "Circuito del Jarama",
+    "direction": "left",
+    "s_apex": 2781.5,
+    "min_radius": 24.7
+   },
+   {
+    "id": "T12",
+    "name": "Circuito del Jarama",
+    "direction": "right",
+    "s_apex": 3083.2,
+    "min_radius": 31.0
+   },
+   {
+    "id": "T13",
+    "name": "Circuito del Jarama",
+    "direction": "right",
+    "s_apex": 3164.0,
+    "min_radius": 27.7
+   },
+   {
+    "id": "T14",
+    "name": "Circuito del Jarama",
+    "direction": "right",
+    "s_apex": 3418.3,
+    "min_radius": 66.4
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 484.9,
+    "direction": "right",
+    "angle_deg": 166.0,
+    "kind": "corner",
+    "min_radius": 24.5,
+    "used": true
+   },
+   {
+    "s_apex": 818.1,
+    "direction": "right",
+    "angle_deg": 51.9,
+    "kind": "corner",
+    "min_radius": 63.2,
+    "used": true
+   },
+   {
+    "s_apex": 1072.4,
+    "direction": "left",
+    "angle_deg": 168.7,
+    "kind": "corner",
+    "min_radius": 21.2,
+    "used": true
+   },
+   {
+    "s_apex": 1188.7,
+    "direction": "right",
+    "angle_deg": 157.1,
+    "kind": "corner",
+    "min_radius": 17.1,
+    "used": true
+   },
+   {
+    "s_apex": 1411.5,
+    "direction": "left",
+    "angle_deg": 63.4,
+    "kind": "corner",
+    "min_radius": 55.6,
+    "used": true
+   },
+   {
+    "s_apex": 1784.1,
+    "direction": "right",
+    "angle_deg": 41.0,
+    "kind": "corner",
+    "min_radius": 100.8,
+    "used": true
+   },
+   {
+    "s_apex": 1916.1,
+    "direction": "left",
+    "angle_deg": 44.3,
+    "kind": "corner",
+    "min_radius": 139.1,
+    "used": true
+   },
+   {
+    "s_apex": 2065.9,
+    "direction": "right",
+    "angle_deg": 187.3,
+    "kind": "corner",
+    "min_radius": 37.4,
+    "used": true
+   },
+   {
+    "s_apex": 2353.8,
+    "direction": "right",
+    "angle_deg": 22.3,
+    "kind": "corner",
+    "min_radius": 191.7,
+    "used": true
+   },
+   {
+    "s_apex": 2586.4,
+    "direction": "left",
+    "angle_deg": 48.8,
+    "kind": "corner",
+    "min_radius": 89.1,
+    "used": true
+   },
+   {
+    "s_apex": 2718.5,
+    "direction": "right",
+    "angle_deg": 14.0,
+    "kind": "kink",
+    "min_radius": 130.4,
+    "used": false
+   },
+   {
+    "s_apex": 2781.5,
+    "direction": "left",
+    "angle_deg": 174.2,
+    "kind": "corner",
+    "min_radius": 24.7,
+    "used": true
+   },
+   {
+    "s_apex": 3083.2,
+    "direction": "right",
+    "angle_deg": 52.7,
+    "kind": "corner",
+    "min_radius": 31.0,
+    "used": true
+   },
+   {
+    "s_apex": 3164.0,
+    "direction": "right",
+    "angle_deg": 108.7,
+    "kind": "corner",
+    "min_radius": 27.7,
+    "used": true
+   },
+   {
+    "s_apex": 3418.3,
+    "direction": "right",
+    "angle_deg": 62.4,
+    "kind": "corner",
+    "min_radius": 66.4,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (40.615986, -3.583707). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "turn detection found 14 turns (14 corners, 1 kinks) but the official count is 13: check the plot and, if needed, pin the turns with [[turn]] entries (id, name, direction, s) in the recipe"
+ ]
+}

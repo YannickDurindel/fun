@@ -1,0 +1,245 @@
+{
+ "id": "brno",
+ "recipe": "tools/track/tracks/brno.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   8585805,
+   8585804
+  ],
+  "raw_length_m": 5407.5,
+  "length_m": 5405.3,
+  "official_length_m": 5403.0,
+  "length_error": 0.00043,
+  "candidates": []
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 72.18,
+  "max_grade": 0.0844,
+  "min_grade": -0.081,
+  "origin_m": 439.68
+ },
+ "turns": {
+  "official": 14,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Masarykův okruh",
+    "direction": "right",
+    "s_apex": 341.8,
+    "min_radius": 59.3
+   },
+   {
+    "id": "T2",
+    "name": "Masarykův okruh",
+    "direction": "left",
+    "s_apex": 703.6,
+    "min_radius": 187.3
+   },
+   {
+    "id": "T3",
+    "name": "Masarykův okruh",
+    "direction": "left",
+    "s_apex": 1323.3,
+    "min_radius": 49.6
+   },
+   {
+    "id": "T4",
+    "name": "Masarykův okruh",
+    "direction": "right",
+    "s_apex": 1593.1,
+    "min_radius": 50.8
+   },
+   {
+    "id": "T5",
+    "name": "Masarykův okruh",
+    "direction": "right",
+    "s_apex": 2114.8,
+    "min_radius": 46.9
+   },
+   {
+    "id": "T6",
+    "name": "Masarykův okruh",
+    "direction": "right",
+    "s_apex": 2300.7,
+    "min_radius": 45.5
+   },
+   {
+    "id": "T7",
+    "name": "Masarykův okruh",
+    "direction": "left",
+    "s_apex": 2564.6,
+    "min_radius": 47.4
+   },
+   {
+    "id": "T8",
+    "name": "Masarykův okruh",
+    "direction": "left",
+    "s_apex": 2816.4,
+    "min_radius": 43.3
+   },
+   {
+    "id": "T9",
+    "name": "Masarykův okruh",
+    "direction": "right",
+    "s_apex": 2970.4,
+    "min_radius": 53.5
+   },
+   {
+    "id": "T10",
+    "name": "Masarykův okruh",
+    "direction": "right",
+    "s_apex": 3632.0,
+    "min_radius": 55.0
+   },
+   {
+    "id": "T11",
+    "name": "Masarykův okruh",
+    "direction": "left",
+    "s_apex": 4071.7,
+    "min_radius": 43.5
+   },
+   {
+    "id": "T12",
+    "name": "Masarykův okruh",
+    "direction": "right",
+    "s_apex": 4153.7,
+    "min_radius": 38.4
+   },
+   {
+    "id": "T13",
+    "name": "Masarykův okruh",
+    "direction": "left",
+    "s_apex": 4795.3,
+    "min_radius": 40.6
+   },
+   {
+    "id": "T14",
+    "name": "Masarykův okruh",
+    "direction": "right",
+    "s_apex": 4939.3,
+    "min_radius": 50.4
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 341.8,
+    "direction": "right",
+    "angle_deg": 181.4,
+    "kind": "corner",
+    "min_radius": 59.3,
+    "used": true
+   },
+   {
+    "s_apex": 703.6,
+    "direction": "left",
+    "angle_deg": 26.4,
+    "kind": "corner",
+    "min_radius": 187.3,
+    "used": true
+   },
+   {
+    "s_apex": 1323.3,
+    "direction": "left",
+    "angle_deg": 114.0,
+    "kind": "corner",
+    "min_radius": 49.6,
+    "used": true
+   },
+   {
+    "s_apex": 1593.1,
+    "direction": "right",
+    "angle_deg": 100.1,
+    "kind": "corner",
+    "min_radius": 50.8,
+    "used": true
+   },
+   {
+    "s_apex": 2114.8,
+    "direction": "right",
+    "angle_deg": 111.0,
+    "kind": "corner",
+    "min_radius": 46.9,
+    "used": true
+   },
+   {
+    "s_apex": 2300.7,
+    "direction": "right",
+    "angle_deg": 82.0,
+    "kind": "corner",
+    "min_radius": 45.5,
+    "used": true
+   },
+   {
+    "s_apex": 2564.6,
+    "direction": "left",
+    "angle_deg": 153.0,
+    "kind": "corner",
+    "min_radius": 47.4,
+    "used": true
+   },
+   {
+    "s_apex": 2816.4,
+    "direction": "left",
+    "angle_deg": 103.0,
+    "kind": "corner",
+    "min_radius": 43.3,
+    "used": true
+   },
+   {
+    "s_apex": 2970.4,
+    "direction": "right",
+    "angle_deg": 130.4,
+    "kind": "corner",
+    "min_radius": 53.5,
+    "used": true
+   },
+   {
+    "s_apex": 3632.0,
+    "direction": "right",
+    "angle_deg": 154.4,
+    "kind": "corner",
+    "min_radius": 55.0,
+    "used": true
+   },
+   {
+    "s_apex": 4071.7,
+    "direction": "left",
+    "angle_deg": 104.7,
+    "kind": "corner",
+    "min_radius": 43.5,
+    "used": true
+   },
+   {
+    "s_apex": 4153.7,
+    "direction": "right",
+    "angle_deg": 93.4,
+    "kind": "corner",
+    "min_radius": 38.4,
+    "used": true
+   },
+   {
+    "s_apex": 4795.3,
+    "direction": "left",
+    "angle_deg": 94.0,
+    "kind": "corner",
+    "min_radius": 40.6,
+    "used": true
+   },
+   {
+    "s_apex": 4939.3,
+    "direction": "right",
+    "angle_deg": 97.6,
+    "kind": "corner",
+    "min_radius": 50.4,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (49.203242, 16.444068). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

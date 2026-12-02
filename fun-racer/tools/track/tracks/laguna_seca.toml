@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) aow_laguna_seca.
+
+id = "laguna_seca"
+series = "circuit"
+name = "Laguna Seca, Monterey"
+grand_prix = "Season finale · Monterey"
+country = "United States"
+country_code = "US"
+city = "Monterey"
+length_m = 3602
+turns = 11
+
+[osm]
+bbox = [-121.7690, 36.5750, -121.7390, 36.5950]
+
+[elevation]
+dataset = "terrarium"

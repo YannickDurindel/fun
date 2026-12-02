@@ -1,0 +1,15 @@
+{
+  "id": "balaton_park",
+  "name": "Lake Balaton",
+  "grand_prix": "Motorcycle GP · Hungary",
+  "country": "Hungary",
+  "country_code": "HU",
+  "city": "Balatonfőkajár",
+  "length_m": 4075,
+  "turns": 17,
+  "scene": "res://scenes/tracks/balaton_park.tscn",
+  "track_json": "res://assets/tracks/balaton_park/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

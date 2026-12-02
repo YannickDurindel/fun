@@ -1,0 +1,15 @@
+{
+  "id": "sugo",
+  "name": "Sugo",
+  "grand_prix": "Round · Sugo",
+  "country": "Japan",
+  "country_code": "JP",
+  "city": "Murata",
+  "length_m": 3586,
+  "turns": 12,
+  "scene": "res://scenes/tracks/sugo.tscn",
+  "track_json": "res://assets/tracks/sugo/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

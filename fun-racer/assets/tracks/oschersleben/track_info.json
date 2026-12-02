@@ -1,0 +1,15 @@
+{
+  "id": "oschersleben",
+  "name": "Oschersleben",
+  "grand_prix": "Round · Oschersleben",
+  "country": "Germany",
+  "country_code": "DE",
+  "city": "Oschersleben",
+  "length_m": 3696,
+  "turns": 14,
+  "scene": "res://scenes/tracks/oschersleben.tscn",
+  "track_json": "res://assets/tracks/oschersleben/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

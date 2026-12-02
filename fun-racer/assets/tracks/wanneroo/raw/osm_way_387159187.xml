@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2093662 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="561295618" visible="true" version="2" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6660553" lon="115.7863306"/>
+ <node id="561296075" visible="true" version="3" changeset="189863925" timestamp="2026-10-02T08:10:17Z" user="Sleepy Puppy" uid="24568010" lat="-31.6651955" lon="115.7865702"/>
+ <way id="387159187" visible="true" version="1" changeset="36107351" timestamp="2015-12-22T15:03:12Z" user="Mistikal" uid="286648">
+  <nd ref="561295618"/>
+  <nd ref="561296075"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+ </way>
+</osm>

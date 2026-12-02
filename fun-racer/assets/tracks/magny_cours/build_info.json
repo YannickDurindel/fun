@@ -1,0 +1,375 @@
+{
+ "id": "magny_cours",
+ "recipe": "tools/track/tracks/magny_cours.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   63951656
+  ],
+  "raw_length_m": 4462.8,
+  "length_m": 4456.2,
+  "official_length_m": 4411.0,
+  "length_error": 0.01026,
+  "candidates": [
+   {
+    "length_m": 4462.8,
+    "ways": [
+     63951656
+    ]
+   },
+   {
+    "length_m": 4429.3,
+    "ways": [
+     63951656,
+     195975305
+    ]
+   },
+   {
+    "length_m": 2853.2,
+    "ways": [
+     45854557,
+     45854558,
+     45854560,
+     45854558,
+     45854564,
+     45854558,
+     45854556,
+     45854558,
+     1151205995
+    ]
+   },
+   {
+    "length_m": 2828.7,
+    "ways": [
+     45854557,
+     45854558,
+     45854560,
+     45854558,
+     45854556,
+     45854558,
+     1151205995
+    ]
+   },
+   {
+    "length_m": 2826.0,
+    "ways": [
+     45854557,
+     45854558,
+     45854564,
+     45854558,
+     45854556,
+     45854558,
+     1151205995
+    ]
+   },
+   {
+    "length_m": 2801.5,
+    "ways": [
+     45854557,
+     45854558,
+     45854556,
+     45854558,
+     1151205995
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 28.53,
+  "max_grade": 0.0402,
+  "min_grade": -0.0547,
+  "origin_m": 218.45
+ },
+ "turns": {
+  "official": 17,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "left",
+    "s_apex": 221.7,
+    "min_radius": 72.3
+   },
+   {
+    "id": "T2",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "left",
+    "s_apex": 399.9,
+    "min_radius": 54.6
+   },
+   {
+    "id": "T3",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "right",
+    "s_apex": 506.8,
+    "min_radius": 66.8
+   },
+   {
+    "id": "T4",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "right",
+    "s_apex": 1304.7,
+    "min_radius": 335.3
+   },
+   {
+    "id": "T5",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "right",
+    "s_apex": 1669.0,
+    "min_radius": 12.5
+   },
+   {
+    "id": "T6",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "right",
+    "s_apex": 1781.8,
+    "min_radius": 78.9
+   },
+   {
+    "id": "T7",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "right",
+    "s_apex": 2211.4,
+    "min_radius": 30.6
+   },
+   {
+    "id": "T8",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "left",
+    "s_apex": 2585.6,
+    "min_radius": 32.7
+   },
+   {
+    "id": "T9",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "right",
+    "s_apex": 2662.8,
+    "min_radius": 105.5
+   },
+   {
+    "id": "T10",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "left",
+    "s_apex": 2833.1,
+    "min_radius": 176.7
+   },
+   {
+    "id": "T11",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "right",
+    "s_apex": 3171.6,
+    "min_radius": 42.7
+   },
+   {
+    "id": "T12",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "left",
+    "s_apex": 3235.0,
+    "min_radius": 44.3
+   },
+   {
+    "id": "T13",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "right",
+    "s_apex": 3454.8,
+    "min_radius": 13.6
+   },
+   {
+    "id": "T14",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "left",
+    "s_apex": 3868.5,
+    "min_radius": 182.7
+   },
+   {
+    "id": "T15",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "right",
+    "s_apex": 4062.6,
+    "min_radius": 13.8
+   },
+   {
+    "id": "T16",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "right",
+    "s_apex": 4171.4,
+    "min_radius": 14.4
+   },
+   {
+    "id": "T17",
+    "name": "Circuit de Nevers Magny-Cours",
+    "direction": "left",
+    "s_apex": 4197.2,
+    "min_radius": 14.6
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 221.7,
+    "direction": "left",
+    "angle_deg": 48.8,
+    "kind": "corner",
+    "min_radius": 72.3,
+    "used": true
+   },
+   {
+    "s_apex": 399.9,
+    "direction": "left",
+    "angle_deg": 27.6,
+    "kind": "corner",
+    "min_radius": 54.6,
+    "used": true
+   },
+   {
+    "s_apex": 506.8,
+    "direction": "right",
+    "angle_deg": 182.1,
+    "kind": "corner",
+    "min_radius": 66.8,
+    "used": true
+   },
+   {
+    "s_apex": 869.1,
+    "direction": "right",
+    "angle_deg": 7.6,
+    "kind": "kink",
+    "min_radius": 226.8,
+    "used": false
+   },
+   {
+    "s_apex": 902.8,
+    "direction": "right",
+    "angle_deg": 13.0,
+    "kind": "kink",
+    "min_radius": 221.7,
+    "used": false
+   },
+   {
+    "s_apex": 1304.7,
+    "direction": "right",
+    "angle_deg": 16.9,
+    "kind": "corner",
+    "min_radius": 335.3,
+    "used": true
+   },
+   {
+    "s_apex": 1669.0,
+    "direction": "right",
+    "angle_deg": 155.4,
+    "kind": "corner",
+    "min_radius": 12.5,
+    "used": true
+   },
+   {
+    "s_apex": 1781.8,
+    "direction": "right",
+    "angle_deg": 16.4,
+    "kind": "corner",
+    "min_radius": 78.9,
+    "used": true
+   },
+   {
+    "s_apex": 1934.3,
+    "direction": "left",
+    "angle_deg": 11.3,
+    "kind": "kink",
+    "min_radius": 118.9,
+    "used": false
+   },
+   {
+    "s_apex": 2211.4,
+    "direction": "right",
+    "angle_deg": 48.8,
+    "kind": "corner",
+    "min_radius": 30.6,
+    "used": true
+   },
+   {
+    "s_apex": 2585.6,
+    "direction": "left",
+    "angle_deg": 261.1,
+    "kind": "corner",
+    "min_radius": 32.7,
+    "used": true
+   },
+   {
+    "s_apex": 2662.8,
+    "direction": "right",
+    "angle_deg": 50.0,
+    "kind": "corner",
+    "min_radius": 105.5,
+    "used": true
+   },
+   {
+    "s_apex": 2833.1,
+    "direction": "left",
+    "angle_deg": 16.9,
+    "kind": "corner",
+    "min_radius": 176.7,
+    "used": true
+   },
+   {
+    "s_apex": 3171.6,
+    "direction": "right",
+    "angle_deg": 46.0,
+    "kind": "corner",
+    "min_radius": 42.7,
+    "used": true
+   },
+   {
+    "s_apex": 3235.0,
+    "direction": "left",
+    "angle_deg": 60.6,
+    "kind": "corner",
+    "min_radius": 44.3,
+    "used": true
+   },
+   {
+    "s_apex": 3454.8,
+    "direction": "right",
+    "angle_deg": 156.4,
+    "kind": "corner",
+    "min_radius": 13.6,
+    "used": true
+   },
+   {
+    "s_apex": 3868.5,
+    "direction": "left",
+    "angle_deg": 26.8,
+    "kind": "corner",
+    "min_radius": 182.7,
+    "used": true
+   },
+   {
+    "s_apex": 4062.6,
+    "direction": "right",
+    "angle_deg": 113.3,
+    "kind": "corner",
+    "min_radius": 13.8,
+    "used": true
+   },
+   {
+    "s_apex": 4171.4,
+    "direction": "right",
+    "angle_deg": 80.0,
+    "kind": "corner",
+    "min_radius": 14.4,
+    "used": true
+   },
+   {
+    "s_apex": 4197.2,
+    "direction": "left",
+    "angle_deg": 70.3,
+    "kind": "corner",
+    "min_radius": 14.6,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (46.863913, 3.163421). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

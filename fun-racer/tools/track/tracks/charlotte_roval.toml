@@ -1,0 +1,19 @@
+# Minimal build (shape and elevation only) for event(s) stk_charlotte_roval.
+
+id = "charlotte_roval"
+series = "circuit"
+name = "Charlotte infield road course"
+grand_prix = "Roval · Concord"
+country = "United States"
+country_code = "US"
+city = "Concord"
+length_m = 3669
+turns = 17
+
+[osm]
+# Dropped to pick one of several layouts, unverified.
+exclude_ways = [676112675]
+bbox = [-80.6965, 35.3430, -80.6695, 35.3610]
+
+[elevation]
+dataset = "terrarium"

@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) atc_symmons_plains.
+
+id = "symmons_plains"
+series = "circuit"
+name = "Symmons Plains"
+grand_prix = "Round · Launceston"
+country = "Australia"
+country_code = "AU"
+city = "Launceston"
+length_m = 2411
+turns = 7
+
+[osm]
+bbox = [147.2410, -41.6650, 147.2650, -41.6490]
+
+[elevation]
+dataset = "terrarium"

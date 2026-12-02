@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2248689 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="8526490848" visible="true" version="1" changeset="101148701" timestamp="2021-03-16T23:52:16Z" user="Bobby3" uid="12793995" lat="35.3516289" lon="-80.6805142"/>
+ <node id="8526490849" visible="true" version="1" changeset="101148701" timestamp="2021-03-16T23:52:16Z" user="Bobby3" uid="12793995" lat="35.3517548" lon="-80.6805338"/>
+ <node id="8526490850" visible="true" version="1" changeset="101148701" timestamp="2021-03-16T23:52:16Z" user="Bobby3" uid="12793995" lat="35.3518327" lon="-80.6806109"/>
+ <node id="8526490851" visible="true" version="1" changeset="101148701" timestamp="2021-03-16T23:52:16Z" user="Bobby3" uid="12793995" lat="35.3518704" lon="-80.6807125"/>
+ <node id="8526490852" visible="true" version="2" changeset="165561021" timestamp="2025-04-28T18:12:43Z" user="THUNDERBOLT1003" uid="22842442" lat="35.3519301" lon="-80.6807725"/>
+ <node id="8526490853" visible="true" version="2" changeset="165561021" timestamp="2025-04-28T18:12:43Z" user="THUNDERBOLT1003" uid="22842442" lat="35.3519974" lon="-80.6807994"/>
+ <node id="8526490854" visible="true" version="2" changeset="165561021" timestamp="2025-04-28T18:12:43Z" user="THUNDERBOLT1003" uid="22842442" lat="35.3522789" lon="-80.6806898"/>
+ <node id="8526490855" visible="true" version="1" changeset="101148701" timestamp="2021-03-16T23:52:16Z" user="Bobby3" uid="12793995" lat="35.3525790" lon="-80.6803336"/>
+ <node id="8526490856" visible="true" version="1" changeset="101148701" timestamp="2021-03-16T23:52:16Z" user="Bobby3" uid="12793995" lat="35.3526569" lon="-80.6802442"/>
+ <node id="8526490857" visible="true" version="1" changeset="101148701" timestamp="2021-03-16T23:52:16Z" user="Bobby3" uid="12793995" lat="35.3527562" lon="-80.6801612"/>
+ <node id="12795910782" visible="true" version="1" changeset="165561021" timestamp="2025-04-28T18:12:43Z" user="THUNDERBOLT1003" uid="22842442" lat="35.3518020" lon="-80.6805647"/>
+ <way id="918050113" visible="true" version="4" changeset="165561021" timestamp="2025-04-28T18:12:43Z" user="THUNDERBOLT1003" uid="22842442">
+  <nd ref="8526490848"/>
+  <nd ref="8526490849"/>
+  <nd ref="12795910782"/>
+  <nd ref="8526490850"/>
+  <nd ref="8526490851"/>
+  <nd ref="8526490852"/>
+  <nd ref="8526490853"/>
+  <nd ref="8526490854"/>
+  <nd ref="8526490855"/>
+  <nd ref="8526490856"/>
+  <nd ref="8526490857"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Charlotte Motor Speedway Roval Backstretch Chicane"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="paved"/>
+ </way>
+</osm>

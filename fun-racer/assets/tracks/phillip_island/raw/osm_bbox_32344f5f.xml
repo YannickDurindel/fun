@@ -1,0 +1,843 @@
+<?xml version='1.0' encoding='utf-8'?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2173980 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/"><node id="550694751" visible="true" version="3" changeset="15880457" timestamp="2013-04-27T08:56:46Z" user="Andrés31" uid="811230" lat="-38.4996016" lon="145.2309823" />
+ <node id="550694754" visible="true" version="3" changeset="15880457" timestamp="2013-04-27T08:56:47Z" user="Andrés31" uid="811230" lat="-38.5022764" lon="145.2320953" />
+ <node id="550694757" visible="true" version="3" changeset="15880457" timestamp="2013-04-27T08:56:46Z" user="Andrés31" uid="811230" lat="-38.5031187" lon="145.2324355" />
+ <node id="550694764" visible="true" version="5" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4985028" lon="145.2306566" />
+ <node id="550694771" visible="true" version="2" changeset="7376720" timestamp="2011-02-23T21:04:15Z" user="Leon K" uid="46482" lat="-38.5034236" lon="145.2324556" />
+ <node id="550694775" visible="true" version="3" changeset="15880457" timestamp="2013-04-27T07:59:33Z" user="Andrés31" uid="811230" lat="-38.5058494" lon="145.2335022" />
+ <node id="550694789" visible="true" version="5" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4972561" lon="145.2330291" />
+ <node id="550694795" visible="true" version="5" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4973994" lon="145.2319201" />
+ <node id="550694803" visible="true" version="5" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4981535" lon="145.2307931" />
+ <node id="550694805" visible="true" version="4" changeset="15880457" timestamp="2013-04-27T08:56:46Z" user="Andrés31" uid="811230" lat="-38.4991932" lon="145.2306769" />
+ <node id="550694812" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4973685" lon="145.2325598" />
+ <node id="550694815" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4974353" lon="145.2323755" />
+ <node id="550694817" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4989976" lon="145.2311006" />
+ <node id="550694821" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4991175" lon="145.2310462" />
+ <node id="673980089" visible="true" version="4" changeset="15880457" timestamp="2013-04-27T07:59:33Z" user="Andrés31" uid="811230" lat="-38.5066510" lon="145.2338286" />
+ <node id="673980090" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5075696" lon="145.2337948" />
+ <node id="673980094" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5089050" lon="145.2319391" />
+ <node id="673980097" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5090465" lon="145.2316431" />
+ <node id="673980104" visible="true" version="4" changeset="175339804" timestamp="2025-12-01T04:17:25Z" user="Steve Pizzati" uid="22409706" lat="-38.5091903" lon="145.2314087" />
+ <node id="673980105" visible="true" version="3" changeset="15880457" timestamp="2013-04-27T07:59:33Z" user="Andrés31" uid="811230" lat="-38.5099254" lon="145.2310285" />
+ <node id="673980110" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5106361" lon="145.2316996" />
+ <node id="673980116" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5106665" lon="145.2318534" />
+ <node id="673980120" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5105776" lon="145.2325914" />
+ <node id="673980122" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5088245" lon="145.2347822" />
+ <node id="673980124" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5085121" lon="145.2351171" />
+ <node id="673980126" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5080292" lon="145.2354933" />
+ <node id="673980128" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5071010" lon="145.2357589" />
+ <node id="673980144" visible="true" version="3" changeset="15880457" timestamp="2013-04-27T07:59:33Z" user="Andrés31" uid="811230" lat="-38.5062494" lon="145.2356430" />
+ <node id="673980228" visible="true" version="3" changeset="15880457" timestamp="2013-04-27T07:59:34Z" user="Andrés31" uid="811230" lat="-38.5048865" lon="145.2352713" />
+ <node id="673980243" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5047076" lon="145.2353045" />
+ <node id="673980271" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5046927" lon="145.2359460" />
+ <node id="673980281" visible="true" version="3" changeset="15880457" timestamp="2013-04-27T07:59:34Z" user="Andrés31" uid="811230" lat="-38.5060705" lon="145.2368067" />
+ <node id="673980291" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5062779" lon="145.2369730" />
+ <node id="673980308" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5063468" lon="145.2370582" />
+ <node id="673980320" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5064147" lon="145.2371736" />
+ <node id="673980332" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5064568" lon="145.2372874" />
+ <node id="673980339" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5049906" lon="145.2381608" />
+ <node id="673980346" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5045799" lon="145.2381247" />
+ <node id="673980350" visible="true" version="2" changeset="7376720" timestamp="2011-02-23T21:04:21Z" user="Leon K" uid="46482" lat="-38.5030080" lon="145.2373472" />
+ <node id="673980354" visible="true" version="3" changeset="15880457" timestamp="2013-04-27T08:56:47Z" user="Andrés31" uid="811230" lat="-38.5024716" lon="145.2371673" />
+ <node id="673980356" visible="true" version="5" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5019400" lon="145.2372334" />
+ <node id="673980358" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5006560" lon="145.2379159" />
+ <node id="673980361" visible="true" version="5" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5005384" lon="145.2379543" />
+ <node id="673980363" visible="true" version="4" changeset="15880457" timestamp="2013-04-27T08:56:46Z" user="Andrés31" uid="811230" lat="-38.4998808" lon="145.2380408" />
+ <node id="673980367" visible="true" version="3" changeset="15880457" timestamp="2013-04-27T08:56:46Z" user="Andrés31" uid="811230" lat="-38.4994805" lon="145.2378717" />
+ <node id="673980369" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4990841" lon="145.2373659" />
+ <node id="673980392" visible="true" version="5" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4988741" lon="145.2346061" />
+ <node id="673980394" visible="true" version="5" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4985113" lon="145.2348599" />
+ <node id="673980396" visible="true" version="3" changeset="15880457" timestamp="2013-04-27T08:56:46Z" user="Andrés31" uid="811230" lat="-38.4978069" lon="145.2349641" />
+ <node id="673980397" visible="true" version="3" changeset="15880457" timestamp="2013-04-27T08:56:46Z" user="Andrés31" uid="811230" lat="-38.4977545" lon="145.2349371" />
+ <node id="673980400" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4973428" lon="145.2342888" />
+ <node id="1168852627" visible="true" version="2" changeset="15880457" timestamp="2013-04-27T07:59:34Z" user="Andrés31" uid="811230" lat="-38.4999442" lon="145.2309564" />
+ <node id="1168852662" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5051978" lon="145.2363492" />
+ <node id="1168852687" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5106148" lon="145.2324730" />
+ <node id="1168854411" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5073660" lon="145.2338563" />
+ <node id="1168854412" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5077226" lon="145.2337294" />
+ <node id="1168854413" visible="true" version="2" changeset="15880457" timestamp="2013-04-27T07:59:33Z" user="Andrés31" uid="811230" lat="-38.5065182" lon="145.2337950" />
+ <node id="1168854954" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4973333" lon="145.2326970" />
+ <node id="1793986115" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5087363" lon="145.2307484" />
+ <node id="1793986117" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5084376" lon="145.2310862" />
+ <node id="1793986118" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5084680" lon="145.2311128" />
+ <node id="1793986119" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5073504" lon="145.2314938" />
+ <node id="1793986120" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5085312" lon="145.2308729" />
+ <node id="1793986121" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5070162" lon="145.2311123" />
+ <node id="1793986122" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5090024" lon="145.2301617" />
+ <node id="1793986123" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5069498" lon="145.2310153" />
+ <node id="1793986124" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5079325" lon="145.2312981" />
+ <node id="1793986125" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5084899" lon="145.2311572" />
+ <node id="1793986139" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5074537" lon="145.2315599" />
+ <node id="1793986142" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5069344" lon="145.2309582" />
+ <node id="1793986144" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5081927" lon="145.2310302" />
+ <node id="1793986147" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5070947" lon="145.2311191" />
+ <node id="1793986149" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5086874" lon="145.2300453" />
+ <node id="1793986151" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5071126" lon="145.2304499" />
+ <node id="1793986152" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5087411" lon="145.2299774" />
+ <node id="1793986153" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5083969" lon="145.2310680" />
+ <node id="1793986154" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5083222" lon="145.2305676" />
+ <node id="1793986155" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5072304" lon="145.2310219" />
+ <node id="1793986156" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5083969" lon="145.2305695" />
+ <node id="1793986157" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5069837" lon="145.2310834" />
+ <node id="1793986158" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5082071" lon="145.2308868" />
+ <node id="1793986159" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5087102" lon="145.2300068" />
+ <node id="1793986160" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5072960" lon="145.2312304" />
+ <node id="1793986161" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5070546" lon="145.2311286" />
+ <node id="1793986162" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5089690" lon="145.2300563" />
+ <node id="1793986164" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5072966" lon="145.2310860" />
+ <node id="1793986166" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5075726" lon="145.2315363" />
+ <node id="1793986168" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5081704" lon="145.2309186" />
+ <node id="1793986186" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5073009" lon="145.2311235" />
+ <node id="1793986187" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5087029" lon="145.2307932" />
+ <node id="1793986188" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5085430" lon="145.2304461" />
+ <node id="1793986189" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5082405" lon="145.2308789" />
+ <node id="1793986190" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5087818" lon="145.2299523" />
+ <node id="1793986191" visible="true" version="3" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5072657" lon="145.2310405" />
+ <node id="2282836129" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5071821" lon="145.2310367" />
+ <node id="2282836130" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:27Z" user="Andrés31" uid="811230" lat="-38.5068134" lon="145.2310197" />
+ <node id="2282836131" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5073107" lon="145.2314152" />
+ <node id="2282836132" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:27Z" user="Andrés31" uid="811230" lat="-38.5061286" lon="145.2368452" />
+ <node id="2282836133" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5081856" lon="145.2309010" />
+ <node id="2282836134" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5073040" lon="145.2313661" />
+ <node id="2282836135" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5084373" lon="145.2305580" />
+ <node id="2282836136" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:27Z" user="Andrés31" uid="811230" lat="-38.5071000" lon="145.2338766" />
+ <node id="2282836137" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5083136" lon="145.2331428" />
+ <node id="2282836139" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:27Z" user="Andrés31" uid="811230" lat="-38.5055491" lon="145.2365918" />
+ <node id="2282836140" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5067736" lon="145.2306495" />
+ <node id="2282836141" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5103560" lon="145.2329861" />
+ <node id="2282836143" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5077965" lon="145.2313321" />
+ <node id="2282836144" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5070662" lon="145.2304705" />
+ <node id="2282836145" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5069541" lon="145.2311773" />
+ <node id="2282836146" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5089564" lon="145.2303328" />
+ <node id="2282836147" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5088957" lon="145.2299729" />
+ <node id="2282836148" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5084086" lon="145.2313205" />
+ <node id="2282836149" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5081481" lon="145.2354211" />
+ <node id="2282836150" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5106771" lon="145.2319675" />
+ <node id="2282836151" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5045818" lon="145.2357701" />
+ <node id="2282836152" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5045835" lon="145.2354332" />
+ <node id="2282836153" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5080053" lon="145.2335220" />
+ <node id="2282836154" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5073848" lon="145.2315293" />
+ <node id="2282836155" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5070684" lon="145.2312477" />
+ <node id="2282836156" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5089938" lon="145.2301107" />
+ <node id="2282836157" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5105495" lon="145.2314919" />
+ <node id="2282836159" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5085780" lon="145.2308654" />
+ <node id="2282836160" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5071782" lon="145.2304436" />
+ <node id="2282836162" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5067589" lon="145.2307086" />
+ <node id="2282836164" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5067945" lon="145.2306334" />
+ <node id="2282836166" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:28Z" user="Andrés31" uid="811230" lat="-38.5056202" lon="145.2366211" />
+ <node id="2282836168" visible="true" version="2" changeset="175339804" timestamp="2025-12-01T04:17:25Z" user="Steve Pizzati" uid="22409706" lat="-38.5093305" lon="145.2312446" />
+ <node id="2282836169" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5075033" lon="145.2315626" />
+ <node id="2282836170" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5046666" lon="145.2353298" />
+ <node id="2282836171" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5086243" lon="145.2308483" />
+ <node id="2282836173" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5088577" lon="145.2299506" />
+ <node id="2282836174" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5069207" lon="145.2306831" />
+ <node id="2282836175" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:28Z" user="Andrés31" uid="811230" lat="-38.5063832" lon="145.2337482" />
+ <node id="2282836177" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5069348" lon="145.2306240" />
+ <node id="2282836178" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5084043" lon="145.2329866" />
+ <node id="2282836180" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5082025" lon="145.2332981" />
+ <node id="2282836181" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5072503" lon="145.2310278" />
+ <node id="2282836183" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5083178" lon="145.2313432" />
+ <node id="2282836184" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5077156" lon="145.2356518" />
+ <node id="2282836188" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:28Z" user="Andrés31" uid="811230" lat="-38.5101061" lon="145.2310818" />
+ <node id="2282836191" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5106765" lon="145.2320884" />
+ <node id="2282836193" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5084773" lon="145.2305354" />
+ <node id="2282836195" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5046131" lon="145.2353785" />
+ <node id="2282836197" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5086667" lon="145.2308223" />
+ <node id="2282836199" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5073229" lon="145.2314499" />
+ <node id="2282836200" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5088169" lon="145.2299433" />
+ <node id="2282836201" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5046190" lon="145.2358522" />
+ <node id="2282836204" visible="true" version="2" changeset="175339804" timestamp="2025-12-01T04:17:25Z" user="Steve Pizzati" uid="22409706" lat="-38.5092579" lon="145.2313154" />
+ <node id="2282836206" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5105367" lon="145.2326970" />
+ <node id="2282836207" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5100493" lon="145.2333866" />
+ <node id="2282836210" visible="true" version="2" changeset="175339804" timestamp="2025-12-01T04:17:25Z" user="Steve Pizzati" uid="22409706" lat="-38.5095009" lon="145.2311270" />
+ <node id="2282836212" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5082529" lon="145.2353400" />
+ <node id="2282836214" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5084498" lon="145.2308749" />
+ <node id="2282836220" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5072456" lon="145.2357633" />
+ <node id="2282836221" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5047683" lon="145.2352856" />
+ <node id="2282836222" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5084694" lon="145.2312760" />
+ <node id="2282836223" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5104154" lon="145.2313040" />
+ <node id="2282836224" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5053678" lon="145.2364824" />
+ <node id="2282836226" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5069158" lon="145.2308359" />
+ <node id="2282836227" visible="true" version="2" changeset="175339804" timestamp="2025-12-01T04:17:25Z" user="Steve Pizzati" uid="22409706" lat="-38.5096770" lon="145.2310487" />
+ <node id="2282836233" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5081593" lon="145.2309691" />
+ <node id="2282836237" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5069273" lon="145.2311719" />
+ <node id="2282836240" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5068418" lon="145.2306093" />
+ <node id="2282836241" visible="true" version="2" changeset="175339804" timestamp="2025-12-01T04:17:25Z" user="Steve Pizzati" uid="22409706" lat="-38.5095774" lon="145.2310812" />
+ <node id="2282836243" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5073800" lon="145.2357495" />
+ <node id="2282836245" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5047887" lon="145.2360171" />
+ <node id="2282836246" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5072848" lon="145.2310602" />
+ <node id="2282836248" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:29Z" user="Andrés31" uid="811230" lat="-38.5064719" lon="145.2356882" />
+ <node id="2282836249" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5071094" lon="145.2312651" />
+ <node id="2282836250" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5052887" lon="145.2364225" />
+ <node id="2282836251" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5081074" lon="145.2334148" />
+ <node id="2282836252" visible="true" version="2" changeset="175339804" timestamp="2025-12-01T04:17:25Z" user="Steve Pizzati" uid="22409706" lat="-38.5093957" lon="145.2311890" />
+ <node id="2282836254" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5081707" lon="145.2313325" />
+ <node id="2282836255" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5083715" lon="145.2313333" />
+ <node id="2282836256" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5045625" lon="145.2355144" />
+ <node id="2282836257" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5070752" lon="145.2311285" />
+ <node id="2282836258" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5105949" lon="145.2315884" />
+ <node id="2282836259" visible="true" version="2" changeset="175339804" timestamp="2025-12-01T04:17:25Z" user="Steve Pizzati" uid="22409706" lat="-38.5097564" lon="145.2310282" />
+ <node id="2282836260" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5072074" lon="145.2310241" />
+ <node id="2282836261" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:30Z" user="Andrés31" uid="811230" lat="-38.5068638" lon="145.2311404" />
+ <node id="2282836262" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5074181" lon="145.2315452" />
+ <node id="2282836263" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5089360" lon="145.2300116" />
+ <node id="2282836265" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5070107" lon="145.2311860" />
+ <node id="2282836266" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5078910" lon="145.2355722" />
+ <node id="2282836269" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5077515" lon="145.2313659" />
+ <node id="2282836270" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5069132" lon="145.2307523" />
+ <node id="2282836271" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5106434" lon="145.2323361" />
+ <node id="2282836272" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5104889" lon="145.2313922" />
+ <node id="2282836274" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5082507" lon="145.2313432" />
+ <node id="2282836275" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5069619" lon="145.2305680" />
+ <node id="2282836276" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5103397" lon="145.2312328" />
+ <node id="2282836278" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:30Z" user="Andrés31" uid="811230" lat="-38.5069517" lon="145.2338697" />
+ <node id="2282836279" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:30Z" user="Andrés31" uid="811230" lat="-38.5067973" lon="145.2338552" />
+ <node id="2282836280" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5084397" lon="145.2313022" />
+ <node id="2282836281" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5078840" lon="145.2313022" />
+ <node id="2282836282" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5070005" lon="145.2305202" />
+ <node id="2282836284" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5089829" lon="145.2302735" />
+ <node id="2282836285" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:30Z" user="Andrés31" uid="811230" lat="-38.5062767" lon="145.2337038" />
+ <node id="2282836286" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5081635" lon="145.2309944" />
+ <node id="2282836287" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5067589" lon="145.2306737" />
+ <node id="2282836288" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5072406" lon="145.2338761" />
+ <node id="2282836289" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5084850" lon="145.2312386" />
+ <node id="2282836290" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5081736" lon="145.2310152" />
+ <node id="2282836292" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:30Z" user="Andrés31" uid="811230" lat="-38.5098393" lon="145.2310181" />
+ <node id="2282836293" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5082136" lon="145.2310373" />
+ <node id="2282836294" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5085161" lon="145.2304975" />
+ <node id="2282836295" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5089982" lon="145.2302167" />
+ <node id="2282836296" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5082375" lon="145.2310444" />
+ <node id="2282836297" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5071374" lon="145.2310789" />
+ <node id="2282836298" visible="true" version="2" changeset="175339804" timestamp="2025-12-01T04:17:25Z" user="Steve Pizzati" uid="22409706" lat="-38.5101792" lon="145.2311170" />
+ <node id="2282836299" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5071666" lon="145.2312993" />
+ <node id="2282836301" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5106646" lon="145.2322017" />
+ <node id="2282836302" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:31Z" user="Andrés31" uid="811230" lat="-38.5066006" lon="145.2357090" />
+ <node id="2282836303" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:31Z" user="Andrés31" uid="811230" lat="-38.5067572" lon="145.2357315" />
+ <node id="2282836304" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5078358" lon="145.2313106" />
+ <node id="2282836306" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:31Z" user="Andrés31" uid="811230" lat="-38.5100114" lon="145.2310480" />
+ <node id="2282836307" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5081618" lon="145.2309417" />
+ <node id="2282836308" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5069845" lon="145.2311847" />
+ <node id="2282836309" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5070248" lon="145.2304919" />
+ <node id="2282836310" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:31Z" user="Andrés31" uid="811230" lat="-38.5068323" lon="145.2310841" />
+ <node id="2282836311" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5082884" lon="145.2310523" />
+ <node id="2282836312" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5045619" lon="145.2357051" />
+ <node id="2282836314" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5076841" lon="145.2304884" />
+ <node id="2282836315" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5075389" lon="145.2315546" />
+ <node id="2282836318" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5104862" lon="145.2327834" />
+ <node id="2282836319" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5045542" lon="145.2356027" />
+ <node id="2282836321" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5070045" lon="145.2312128" />
+ <node id="2282836322" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:31Z" user="Andrés31" uid="811230" lat="-38.5069160" lon="145.2357445" />
+ <node id="2282836324" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5084950" lon="145.2311973" />
+ <node id="2282836325" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5102774" lon="145.2330736" />
+ <node id="2282836326" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:31Z" user="Andrés31" uid="811230" lat="-38.5055729" lon="145.2354645" />
+ <node id="2282836327" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T07:59:31Z" user="Andrés31" uid="811230" lat="-38.5061081" lon="145.2336280" />
+ <node id="2282840227" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5059760" lon="145.2381328" />
+ <node id="2282840228" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5060600" lon="145.2381202" />
+ <node id="2282840231" visible="true" version="2" changeset="15880457" timestamp="2013-04-27T08:56:47Z" user="Andrés31" uid="811230" lat="-38.5041159" lon="145.2379726" />
+ <node id="2282840232" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5064727" lon="145.2373727" />
+ <node id="2282840235" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5053978" lon="145.2381685" />
+ <node id="2282840236" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5058395" lon="145.2381507" />
+ <node id="2282840237" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5061568" lon="145.2380801" />
+ <node id="2282840241" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5057591" lon="145.2381597" />
+ <node id="2282886113" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:42Z" user="Andrés31" uid="811230" lat="-38.5058416" lon="145.2336778" />
+ <node id="2282886114" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5044657" lon="145.2380997" />
+ <node id="2282886117" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4995342" lon="145.2309806" />
+ <node id="2282886118" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4974326" lon="145.2345498" />
+ <node id="2282886121" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:42Z" user="Andrés31" uid="811230" lat="-38.4977040" lon="145.2349010" />
+ <node id="2282886122" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:42Z" user="Andrés31" uid="811230" lat="-38.5023741" lon="145.2371575" />
+ <node id="2282886123" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5064902" lon="145.2339084" />
+ <node id="2282886124" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4988718" lon="145.2306354" />
+ <node id="2282886125" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4993884" lon="145.2378035" />
+ <node id="2282886127" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4980691" lon="145.2350236" />
+ <node id="2282886128" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4989301" lon="145.2365385" />
+ <node id="2282886129" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4974877" lon="145.2346542" />
+ <node id="2282886132" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:43Z" user="Andrés31" uid="811230" lat="-38.5039106" lon="145.2328516" />
+ <node id="2282886133" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5017874" lon="145.2372982" />
+ <node id="2282886134" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4991422" lon="145.2374810" />
+ <node id="2282886135" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:43Z" user="Andrés31" uid="811230" lat="-38.5022600" lon="145.2371560" />
+ <node id="2282886136" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4989977" lon="145.2359299" />
+ <node id="2282886138" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4974498" lon="145.2317302" />
+ <node id="2282886139" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4992217" lon="145.2375991" />
+ <node id="2282886140" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:43Z" user="Andrés31" uid="811230" lat="-38.4975967" lon="145.2347995" />
+ <node id="2282886142" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:43Z" user="Andrés31" uid="811230" lat="-38.5027529" lon="145.2372338" />
+ <node id="2282886143" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4973514" lon="145.2321273" />
+ <node id="2282886144" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4980430" lon="145.2308646" />
+ <node id="2282886145" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4990289" lon="145.2372383" />
+ <node id="2282886146" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4989855" lon="145.2370821" />
+ <node id="2282886147" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4976454" lon="145.2312954" />
+ <node id="2282886148" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4972671" lon="145.2336389" />
+ <node id="2282886149" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4978172" lon="145.2317399" />
+ <node id="2282886150" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4979833" lon="145.2350168" />
+ <node id="2282886152" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4987644" lon="145.2312119" />
+ <node id="2282886155" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:43Z" user="Andrés31" uid="811230" lat="-38.4996534" lon="145.2379712" />
+ <node id="2282886156" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:43Z" user="Andrés31" uid="811230" lat="-38.5039753" lon="145.2379069" />
+ <node id="2282886158" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:43Z" user="Andrés31" uid="811230" lat="-38.5053358" lon="145.2334578" />
+ <node id="2282886159" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:43Z" user="Andrés31" uid="811230" lat="-38.4996695" lon="145.2310037" />
+ <node id="2282886161" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:43Z" user="Andrés31" uid="811230" lat="-38.4998180" lon="145.2380299" />
+ <node id="2282886162" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4972805" lon="145.2326474" />
+ <node id="2282886163" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5003967" lon="145.2380018" />
+ <node id="2282886168" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5002702" lon="145.2380246" />
+ <node id="2282886169" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:43Z" user="Andrés31" uid="811230" lat="-38.4976487" lon="145.2348531" />
+ <node id="2282886170" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4982601" lon="145.2307435" />
+ <node id="2282886171" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4975127" lon="145.2315613" />
+ <node id="2282886174" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4990410" lon="145.2306534" />
+ <node id="2282886177" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4979252" lon="145.2309636" />
+ <node id="2282886178" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5016176" lon="145.2373869" />
+ <node id="2282886180" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4976026" lon="145.2320296" />
+ <node id="2282886181" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:44Z" user="Andrés31" uid="811230" lat="-38.5063160" lon="145.2338736" />
+ <node id="2282886183" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:44Z" user="Andrés31" uid="811230" lat="-38.4995622" lon="145.2379249" />
+ <node id="2282886185" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4979009" lon="145.2316839" />
+ <node id="2282886186" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4972578" lon="145.2334554" />
+ <node id="2282886188" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4973966" lon="145.2344573" />
+ <node id="2282886190" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4989435" lon="145.2363789" />
+ <node id="2282886192" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5020205" lon="145.2372038" />
+ <node id="2282886193" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5013306" lon="145.2375502" />
+ <node id="2282886196" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4973178" lon="145.2323113" />
+ <node id="2282886197" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4989571" lon="145.2362311" />
+ <node id="2282886198" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:44Z" user="Andrés31" uid="811230" lat="-38.5033207" lon="145.2325378" />
+ <node id="2282886199" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:44Z" user="Andrés31" uid="811230" lat="-38.4975495" lon="145.2347513" />
+ <node id="2282886200" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:44Z" user="Andrés31" uid="811230" lat="-38.4993436" lon="145.2307151" />
+ <node id="2282886201" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4980161" lon="145.2316179" />
+ <node id="2282886202" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:44Z" user="Andrés31" uid="811230" lat="-38.4996879" lon="145.2308431" />
+ <node id="2282886203" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:44Z" user="Andrés31" uid="811230" lat="-38.5043073" lon="145.2330206" />
+ <node id="2282886204" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:44Z" user="Andrés31" uid="811230" lat="-38.5032053" lon="145.2324788" />
+ <node id="2282886205" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4982882" lon="145.2349844" />
+ <node id="2282886206" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5001892" lon="145.2380355" />
+ <node id="2282886209" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5068596" lon="145.2339218" />
+ <node id="2282886210" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4978244" lon="145.2310596" />
+ <node id="2282886211" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4993037" lon="145.2377040" />
+ <node id="2282886213" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:44Z" user="Andrés31" uid="811230" lat="-38.4994806" lon="145.2307627" />
+ <node id="2282886214" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4977229" lon="145.2311814" />
+ <node id="2282886215" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:44Z" user="Andrés31" uid="811230" lat="-38.5041750" lon="145.2329670" />
+ <node id="2282886218" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4989582" lon="145.2369549" />
+ <node id="2282886221" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:44Z" user="Andrés31" uid="811230" lat="-38.4999681" lon="145.2380416" />
+ <node id="2282886225" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4994416" lon="145.2309809" />
+ <node id="2282886226" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4976990" lon="145.2318793" />
+ <node id="2282886227" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:45Z" user="Andrés31" uid="811230" lat="-38.5040659" lon="145.2329187" />
+ <node id="2282886228" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4972537" lon="145.2332267" />
+ <node id="2282886229" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4981349" lon="145.2350229" />
+ <node id="2282886230" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4988242" lon="145.2346242" />
+ <node id="2282886231" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4992047" lon="145.2310313" />
+ <node id="2282886232" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5066938" lon="145.2339299" />
+ <node id="2282886234" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:45Z" user="Andrés31" uid="811230" lat="-38.5061754" lon="145.2338253" />
+ <node id="2282886236" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:45Z" user="Andrés31" uid="811230" lat="-38.4998887" lon="145.2310784" />
+ <node id="2282886237" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4989289" lon="145.2367257" />
+ <node id="2282886238" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4983639" lon="145.2349511" />
+ <node id="2282886239" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4993344" lon="145.2310014" />
+ <node id="2282886240" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:45Z" user="Andrés31" uid="811230" lat="-38.4978700" lon="145.2349896" />
+ <node id="2282886241" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4982186" lon="145.2350115" />
+ <node id="2282886242" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:45Z" user="Andrés31" uid="811230" lat="-38.5042508" lon="145.2380244" />
+ <node id="2282886244" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:45Z" user="Andrés31" uid="811230" lat="-38.5035244" lon="145.2326639" />
+ <node id="2282886245" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4979233" lon="145.2350058" />
+ <node id="2282886246" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4977521" lon="145.2318156" />
+ <node id="2282886247" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:45Z" user="Andrés31" uid="811230" lat="-38.5037846" lon="145.2328007" />
+ <node id="2282886249" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4983705" lon="145.2306989" />
+ <node id="2282886251" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:45Z" user="Andrés31" uid="811230" lat="-38.5026177" lon="145.2371953" />
+ <node id="2282886252" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4987809" lon="145.2346506" />
+ <node id="2282886253" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:45Z" user="Andrés31" uid="811230" lat="-38.4997358" lon="145.2380068" />
+ <node id="2282886254" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:45Z" user="Andrés31" uid="811230" lat="-38.5036566" lon="145.2327417" />
+ <node id="2282886255" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5065846" lon="145.2339191" />
+ <node id="2282886256" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:45Z" user="Andrés31" uid="811230" lat="-38.5028859" lon="145.2372906" />
+ <node id="2282886257" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5021396" lon="145.2371754" />
+ <node id="2282886258" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:45Z" user="Andrés31" uid="811230" lat="-38.5034194" lon="145.2325995" />
+ <node id="2282886259" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5043399" lon="145.2380606" />
+ <node id="2282886260" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:45Z" user="Andrés31" uid="811230" lat="-38.5064104" lon="145.2338950" />
+ <node id="2282886262" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:45Z" user="Andrés31" uid="811230" lat="-38.5062425" lon="145.2338494" />
+ <node id="2282886263" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4975213" lon="145.2321842" />
+ <node id="2282886265" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4986184" lon="145.2306347" />
+ <node id="2282886266" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4975799" lon="145.2314110" />
+ <node id="2282886267" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4989396" lon="145.2368374" />
+ <node id="2282886268" visible="true" version="1" changeset="15880457" timestamp="2013-04-27T08:56:45Z" user="Andrés31" uid="811230" lat="-38.5048110" lon="145.2332325" />
+ <node id="2282886269" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4987179" lon="145.2306358" />
+ <node id="2282886270" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4972751" lon="145.2338596" />
+ <node id="8387465124" visible="true" version="1" changeset="98582029" timestamp="2021-02-02T13:34:55Z" user="Mrbear1321" uid="12095933" lat="-38.5039101" lon="145.2326651" />
+ <node id="10703978478" visible="true" version="1" changeset="133204824" timestamp="2023-03-02T10:08:03Z" user="ITBeyond_David" uid="1775032" lat="-38.5042143" lon="145.2327961" />
+ <node id="10703978479" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5078570" lon="145.2336496" />
+ <node id="10703978482" visible="true" version="2" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5102546" lon="145.2311626" />
+ <node id="12394549108" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5038966" lon="145.2378613" />
+ <node id="12394549129" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5069986" lon="145.2338988" />
+ <node id="12394549139" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4981583" lon="145.2315407" />
+ <node id="12394549140" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4973685" lon="145.2343693" />
+ <node id="12394549169" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5084153" lon="145.2351943" />
+ <node id="12394549170" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5075632" lon="145.2357066" />
+ <node id="12394549308" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4989761" lon="145.2360606" />
+ <node id="12394549309" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4990800" lon="145.2355027" />
+ <node id="12394549310" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4991713" lon="145.2350293" />
+ <node id="12394549311" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4991745" lon="145.2349247" />
+ <node id="12394549312" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4991745" lon="145.2348590" />
+ <node id="12394549313" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4991587" lon="145.2347705" />
+ <node id="12394549314" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4991377" lon="145.2347168" />
+ <node id="12394549315" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4990968" lon="145.2346632" />
+ <node id="12394549316" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4990517" lon="145.2346297" />
+ <node id="12394549317" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4990034" lon="145.2346082" />
+ <node id="12394549318" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4989404" lon="145.2346028" />
+ <node id="12394549319" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4991566" lon="145.2351178" />
+ <node id="12394549368" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5070684" lon="145.2311495" />
+ <node id="12394549369" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5070432" lon="145.2311736" />
+ <node id="12394549370" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5072106" lon="145.2313326" />
+ <node id="12394549371" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5071471" lon="145.2312823" />
+ <node id="12394549372" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4973009" lon="145.2341214" />
+ <node id="12394549373" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4972800" lon="145.2339739" />
+ <node id="12394549374" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.4988816" lon="145.2311522" />
+ <node id="12394549389" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5054412" lon="145.2365300" />
+ <node id="12394549390" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5061968" lon="145.2368948" />
+ <node id="12394549391" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5064739" lon="145.2375036" />
+ <node id="12394549392" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5064529" lon="145.2376753" />
+ <node id="12394549393" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5062262" lon="145.2380294" />
+ <node id="12394549394" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5063059" lon="145.2379489" />
+ <node id="12394549395" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5063983" lon="145.2378282" />
+ <node id="12394549398" visible="true" version="1" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936" lat="-38.5047968" lon="145.2381474" />
+ <node id="13302729297" visible="true" version="1" changeset="174628442" timestamp="2025-11-14T01:05:43Z" user="Steve Pizzati" uid="22409706" lat="-38.5022392" lon="145.2320795" />
+ <way id="43598473" visible="true" version="21" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936">
+  <nd ref="2282886148" />
+  <nd ref="2282886186" />
+  <nd ref="2282886228" />
+  <nd ref="550694789" />
+  <nd ref="2282886162" />
+  <nd ref="2282886196" />
+  <nd ref="2282886143" />
+  <nd ref="550694795" />
+  <nd ref="2282886138" />
+  <nd ref="2282886171" />
+  <nd ref="2282886266" />
+  <nd ref="2282886147" />
+  <nd ref="2282886214" />
+  <nd ref="2282886210" />
+  <nd ref="2282886177" />
+  <nd ref="2282886144" />
+  <nd ref="550694803" />
+  <nd ref="2282886170" />
+  <nd ref="2282886249" />
+  <nd ref="550694764" />
+  <nd ref="2282886265" />
+  <nd ref="2282886269" />
+  <nd ref="2282886124" />
+  <nd ref="2282886174" />
+  <nd ref="550694805" />
+  <nd ref="2282886200" />
+  <nd ref="2282886213" />
+  <nd ref="2282886202" />
+  <nd ref="1168852627" />
+  <nd ref="550694771" />
+  <nd ref="8387465124" />
+  <nd ref="10703978478" />
+  <nd ref="550694775" />
+  <nd ref="2282836327" />
+  <nd ref="2282836285" />
+  <nd ref="2282836175" />
+  <nd ref="1168854413" />
+  <nd ref="673980089" />
+  <nd ref="2282836279" />
+  <nd ref="2282836278" />
+  <nd ref="2282836136" />
+  <nd ref="2282836288" />
+  <nd ref="1168854411" />
+  <nd ref="673980090" />
+  <nd ref="1168854412" />
+  <nd ref="10703978479" />
+  <nd ref="2282836153" />
+  <nd ref="2282836251" />
+  <nd ref="2282836180" />
+  <nd ref="2282836137" />
+  <nd ref="2282836178" />
+  <nd ref="673980094" />
+  <nd ref="673980097" />
+  <nd ref="673980104" />
+  <nd ref="2282836204" />
+  <nd ref="2282836168" />
+  <nd ref="2282836252" />
+  <nd ref="2282836210" />
+  <nd ref="2282836241" />
+  <nd ref="2282836227" />
+  <nd ref="2282836259" />
+  <nd ref="2282836292" />
+  <nd ref="673980105" />
+  <nd ref="2282836306" />
+  <nd ref="2282836188" />
+  <nd ref="2282836298" />
+  <nd ref="10703978482" />
+  <nd ref="2282836276" />
+  <nd ref="2282836223" />
+  <nd ref="2282836272" />
+  <nd ref="2282836157" />
+  <nd ref="2282836258" />
+  <nd ref="673980110" />
+  <nd ref="673980116" />
+  <nd ref="2282836150" />
+  <nd ref="2282836191" />
+  <nd ref="2282836301" />
+  <nd ref="2282836271" />
+  <nd ref="1168852687" />
+  <nd ref="673980120" />
+  <nd ref="2282836206" />
+  <nd ref="2282836318" />
+  <nd ref="2282836141" />
+  <nd ref="2282836325" />
+  <nd ref="2282836207" />
+  <nd ref="673980122" />
+  <nd ref="673980124" />
+  <nd ref="12394549169" />
+  <nd ref="2282836212" />
+  <nd ref="2282836149" />
+  <nd ref="673980126" />
+  <nd ref="2282836266" />
+  <nd ref="2282836184" />
+  <nd ref="12394549170" />
+  <nd ref="2282836243" />
+  <nd ref="2282836220" />
+  <nd ref="673980128" />
+  <nd ref="2282836322" />
+  <nd ref="2282836303" />
+  <nd ref="2282836302" />
+  <nd ref="2282836248" />
+  <nd ref="673980144" />
+  <nd ref="2282836326" />
+  <nd ref="673980228" />
+  <nd ref="2282836221" />
+  <nd ref="673980243" />
+  <nd ref="2282836170" />
+  <nd ref="2282836195" />
+  <nd ref="2282836152" />
+  <nd ref="2282836256" />
+  <nd ref="2282836319" />
+  <nd ref="2282836312" />
+  <nd ref="2282836151" />
+  <nd ref="2282836201" />
+  <nd ref="673980271" />
+  <nd ref="2282836245" />
+  <nd ref="1168852662" />
+  <nd ref="2282836250" />
+  <nd ref="2282836224" />
+  <nd ref="12394549389" />
+  <nd ref="2282836139" />
+  <nd ref="2282836166" />
+  <nd ref="673980281" />
+  <nd ref="2282836132" />
+  <nd ref="12394549390" />
+  <nd ref="673980291" />
+  <nd ref="673980308" />
+  <nd ref="673980320" />
+  <nd ref="673980332" />
+  <nd ref="2282840232" />
+  <nd ref="12394549391" />
+  <nd ref="12394549392" />
+  <nd ref="12394549395" />
+  <nd ref="12394549394" />
+  <nd ref="12394549393" />
+  <nd ref="2282840237" />
+  <nd ref="2282840228" />
+  <nd ref="2282840227" />
+  <nd ref="2282840236" />
+  <nd ref="2282840241" />
+  <nd ref="2282840235" />
+  <nd ref="673980339" />
+  <nd ref="12394549398" />
+  <nd ref="673980346" />
+  <nd ref="2282886114" />
+  <nd ref="2282886259" />
+  <nd ref="2282886242" />
+  <nd ref="2282840231" />
+  <nd ref="2282886156" />
+  <nd ref="12394549108" />
+  <nd ref="673980350" />
+  <nd ref="2282886256" />
+  <nd ref="2282886142" />
+  <nd ref="2282886251" />
+  <nd ref="673980354" />
+  <nd ref="2282886122" />
+  <nd ref="2282886135" />
+  <nd ref="2282886257" />
+  <nd ref="2282886192" />
+  <nd ref="673980356" />
+  <nd ref="2282886133" />
+  <nd ref="2282886178" />
+  <nd ref="2282886193" />
+  <nd ref="673980358" />
+  <nd ref="673980361" />
+  <nd ref="2282886163" />
+  <nd ref="2282886168" />
+  <nd ref="2282886206" />
+  <nd ref="2282886221" />
+  <nd ref="673980363" />
+  <nd ref="2282886161" />
+  <nd ref="2282886253" />
+  <nd ref="2282886155" />
+  <nd ref="2282886183" />
+  <nd ref="673980367" />
+  <nd ref="2282886125" />
+  <nd ref="2282886211" />
+  <nd ref="2282886139" />
+  <nd ref="2282886134" />
+  <nd ref="673980369" />
+  <nd ref="2282886145" />
+  <nd ref="2282886146" />
+  <nd ref="2282886218" />
+  <nd ref="2282886267" />
+  <nd ref="2282886237" />
+  <nd ref="2282886128" />
+  <nd ref="2282886190" />
+  <nd ref="2282886197" />
+  <nd ref="12394549308" />
+  <nd ref="2282886136" />
+  <nd ref="12394549309" />
+  <nd ref="12394549319" />
+  <nd ref="12394549310" />
+  <nd ref="12394549311" />
+  <nd ref="12394549312" />
+  <nd ref="12394549313" />
+  <nd ref="12394549314" />
+  <nd ref="12394549315" />
+  <nd ref="12394549316" />
+  <nd ref="12394549317" />
+  <nd ref="12394549318" />
+  <nd ref="673980392" />
+  <nd ref="2282886230" />
+  <nd ref="2282886252" />
+  <nd ref="673980394" />
+  <nd ref="2282886238" />
+  <nd ref="2282886205" />
+  <nd ref="2282886241" />
+  <nd ref="2282886229" />
+  <nd ref="2282886127" />
+  <nd ref="2282886150" />
+  <nd ref="2282886245" />
+  <nd ref="2282886240" />
+  <nd ref="673980396" />
+  <nd ref="673980397" />
+  <nd ref="2282886121" />
+  <nd ref="2282886169" />
+  <nd ref="2282886140" />
+  <nd ref="2282886199" />
+  <nd ref="2282886129" />
+  <nd ref="2282886118" />
+  <nd ref="2282886188" />
+  <nd ref="12394549140" />
+  <nd ref="673980400" />
+  <nd ref="12394549372" />
+  <nd ref="12394549373" />
+  <nd ref="2282886270" />
+  <nd ref="2282886148" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Phillip Island GP Circuit" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="43598484" visible="true" version="9" changeset="175339804" timestamp="2025-12-01T04:17:25Z" user="Steve Pizzati" uid="22409706">
+  <nd ref="550694757" />
+  <nd ref="2282886204" />
+  <nd ref="2282886198" />
+  <nd ref="2282886258" />
+  <nd ref="2282886244" />
+  <nd ref="2282886254" />
+  <nd ref="2282886247" />
+  <nd ref="2282886132" />
+  <nd ref="2282886227" />
+  <nd ref="2282886215" />
+  <nd ref="2282886203" />
+  <nd ref="2282886268" />
+  <nd ref="2282886158" />
+  <nd ref="2282886113" />
+  <nd ref="2282886234" />
+  <nd ref="2282886262" />
+  <nd ref="2282886181" />
+  <nd ref="2282886260" />
+  <nd ref="2282886123" />
+  <nd ref="2282886255" />
+  <nd ref="2282886232" />
+  <nd ref="2282886209" />
+  <nd ref="12394549129" />
+  <nd ref="2282836136" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Pit exit - Motorcycles" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="168090004" visible="true" version="5" changeset="132607805" timestamp="2023-02-16T02:40:06Z" user="ITBeyond_David" uid="1775032">
+  <nd ref="1793986147" />
+  <nd ref="2282836257" />
+  <nd ref="1793986161" />
+  <nd ref="1793986121" />
+  <nd ref="1793986157" />
+  <nd ref="1793986123" />
+  <nd ref="1793986142" />
+  <nd ref="2282836226" />
+  <nd ref="2282836270" />
+  <nd ref="2282836174" />
+  <nd ref="2282836177" />
+  <nd ref="2282836275" />
+  <nd ref="2282836282" />
+  <nd ref="2282836309" />
+  <nd ref="2282836144" />
+  <nd ref="1793986151" />
+  <nd ref="2282836160" />
+  <nd ref="2282836314" />
+  <nd ref="1793986154" />
+  <nd ref="1793986156" />
+  <nd ref="2282836135" />
+  <nd ref="2282836193" />
+  <nd ref="2282836294" />
+  <nd ref="1793986188" />
+  <nd ref="1793986149" />
+  <nd ref="1793986159" />
+  <nd ref="1793986152" />
+  <nd ref="1793986190" />
+  <nd ref="2282836200" />
+  <nd ref="2282836173" />
+  <nd ref="2282836147" />
+  <nd ref="2282836263" />
+  <nd ref="1793986162" />
+  <nd ref="2282836156" />
+  <nd ref="1793986122" />
+  <nd ref="2282836295" />
+  <nd ref="2282836284" />
+  <nd ref="2282836146" />
+  <nd ref="1793986115" />
+  <nd ref="1793986187" />
+  <nd ref="2282836197" />
+  <nd ref="2282836171" />
+  <nd ref="2282836159" />
+  <nd ref="1793986120" />
+  <nd ref="2282836214" />
+  <nd ref="1793986189" />
+  <nd ref="1793986158" />
+  <nd ref="2282836133" />
+  <nd ref="1793986168" />
+  <nd ref="2282836307" />
+  <nd ref="2282836233" />
+  <nd ref="2282836286" />
+  <nd ref="2282836290" />
+  <nd ref="1793986144" />
+  <nd ref="2282836293" />
+  <nd ref="2282836296" />
+  <nd ref="2282836311" />
+  <nd ref="1793986153" />
+  <nd ref="1793986117" />
+  <nd ref="1793986118" />
+  <nd ref="1793986125" />
+  <nd ref="2282836324" />
+  <nd ref="2282836289" />
+  <nd ref="2282836222" />
+  <nd ref="2282836280" />
+  <nd ref="2282836148" />
+  <nd ref="2282836255" />
+  <nd ref="2282836183" />
+  <nd ref="2282836274" />
+  <nd ref="2282836254" />
+  <nd ref="1793986124" />
+  <nd ref="2282836281" />
+  <nd ref="2282836304" />
+  <nd ref="2282836143" />
+  <nd ref="2282836269" />
+  <nd ref="1793986166" />
+  <nd ref="2282836315" />
+  <nd ref="2282836169" />
+  <nd ref="1793986139" />
+  <nd ref="2282836262" />
+  <nd ref="2282836154" />
+  <nd ref="1793986119" />
+  <nd ref="2282836199" />
+  <nd ref="2282836131" />
+  <nd ref="2282836134" />
+  <nd ref="1793986160" />
+  <nd ref="1793986186" />
+  <nd ref="1793986164" />
+  <nd ref="2282836246" />
+  <nd ref="1793986191" />
+  <nd ref="2282836181" />
+  <nd ref="1793986155" />
+  <nd ref="2282836260" />
+  <nd ref="2282836129" />
+  <nd ref="2282836297" />
+  <nd ref="1793986147" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Go Cart Track" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="219077061" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936">
+  <nd ref="2282836282" />
+  <nd ref="2282836240" />
+  <nd ref="2282836164" />
+  <nd ref="2282836140" />
+  <nd ref="2282836287" />
+  <nd ref="2282836162" />
+  <nd ref="2282836130" />
+  <nd ref="2282836310" />
+  <nd ref="2282836261" />
+  <nd ref="2282836237" />
+  <nd ref="2282836145" />
+  <nd ref="2282836308" />
+  <nd ref="2282836265" />
+  <nd ref="12394549369" />
+  <nd ref="12394549368" />
+  <nd ref="1793986147" />
+  <tag k="highway" v="raceway" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="219077062" visible="true" version="4" changeset="159894806" timestamp="2024-12-03T19:48:09Z" user="palimpadum" uid="155936">
+  <nd ref="2282836237" />
+  <nd ref="2282836321" />
+  <nd ref="2282836155" />
+  <nd ref="2282836249" />
+  <nd ref="12394549371" />
+  <nd ref="2282836299" />
+  <nd ref="12394549370" />
+  <nd ref="1793986119" />
+  <tag k="highway" v="raceway" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="903048485" visible="true" version="2" changeset="173078022" timestamp="2025-10-10T06:20:49Z" user="Steve Pizzati" uid="22409706">
+  <nd ref="550694757" />
+  <nd ref="8387465124" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Pit exit - Supercars" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1436851708" visible="true" version="1" changeset="173078022" timestamp="2025-10-10T06:20:49Z" user="Steve Pizzati" uid="22409706">
+  <nd ref="550694789" />
+  <nd ref="1168854954" />
+  <nd ref="550694812" />
+  <nd ref="550694815" />
+  <nd ref="2282886263" />
+  <nd ref="2282886180" />
+  <nd ref="2282886226" />
+  <nd ref="2282886246" />
+  <nd ref="2282886149" />
+  <nd ref="2282886185" />
+  <nd ref="2282886201" />
+  <nd ref="12394549139" />
+  <nd ref="2282886152" />
+  <nd ref="12394549374" />
+  <nd ref="550694817" />
+  <nd ref="550694821" />
+  <nd ref="2282886231" />
+  <nd ref="2282886239" />
+  <nd ref="2282886225" />
+  <nd ref="2282886117" />
+  <nd ref="550694751" />
+  <nd ref="2282886159" />
+  <nd ref="2282886236" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Pit entry" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1436851709" visible="true" version="2" changeset="174628442" timestamp="2025-11-14T01:05:43Z" user="Steve Pizzati" uid="22409706">
+  <nd ref="2282886236" />
+  <nd ref="13302729297" />
+  <nd ref="550694754" />
+  <nd ref="550694757" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Pit lane" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ </osm>

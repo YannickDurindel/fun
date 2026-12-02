@@ -1,0 +1,15 @@
+{
+  "id": "jarama",
+  "name": "Jarama, Madrid",
+  "grand_prix": "City race · Madrid",
+  "country": "Spain",
+  "country_code": "ES",
+  "city": "San Sebastián de los Reyes",
+  "length_m": 3850,
+  "turns": 13,
+  "scene": "res://scenes/tracks/jarama.tscn",
+  "track_json": "res://assets/tracks/jarama/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

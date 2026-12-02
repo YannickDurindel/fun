@@ -1,0 +1,15 @@
+{
+  "id": "queensland_raceway",
+  "name": "Ipswich",
+  "grand_prix": "Round · Ipswich",
+  "country": "Australia",
+  "country_code": "AU",
+  "city": "Ipswich",
+  "length_m": 3120,
+  "turns": 6,
+  "scene": "res://scenes/tracks/queensland_raceway.tscn",
+  "track_json": "res://assets/tracks/queensland_raceway/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

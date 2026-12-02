@@ -1,0 +1,398 @@
+{
+ "id": "the_bend",
+ "recipe": "tools/track/tracks/the_bend.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   845760682,
+   542888895,
+   542888894,
+   542888895,
+   542888897,
+   1092252218
+  ],
+  "raw_length_m": 4949.2,
+  "length_m": 4946.2,
+  "official_length_m": 4950.0,
+  "length_error": -0.00076,
+  "candidates": [
+   {
+    "length_m": 4949.2,
+    "ways": [
+     845760682,
+     542888895,
+     542888894,
+     542888895,
+     542888897,
+     1092252218
+    ]
+   },
+   {
+    "length_m": 5204.4,
+    "ways": [
+     845760682,
+     542888895,
+     542888894,
+     542888895,
+     542888897,
+     1092252218,
+     1091735176,
+     1092252218
+    ]
+   },
+   {
+    "length_m": 3663.1,
+    "ways": [
+     1378241558,
+     542888895,
+     542888897,
+     1092252218,
+     1091735176,
+     1092252218
+    ]
+   },
+   {
+    "length_m": 3407.8,
+    "ways": [
+     1378241558,
+     542888895,
+     542888897,
+     1092252218
+    ]
+   },
+   {
+    "length_m": 7759.0,
+    "ways": [
+     845760682,
+     542888895,
+     1092252219,
+     542888895,
+     542888897,
+     1092252218
+    ]
+   },
+   {
+    "length_m": 7768.1,
+    "ways": [
+     845760682,
+     542888895,
+     542888897,
+     1092252218
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 12.6,
+  "max_grade": 0.0335,
+  "min_grade": -0.0567,
+  "origin_m": 14.07
+ },
+ "turns": {
+  "official": 18,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "The Bend West",
+    "direction": "right",
+    "s_apex": 524.4,
+    "min_radius": 24.2
+   },
+   {
+    "id": "T2",
+    "name": "The Bend West",
+    "direction": "left",
+    "s_apex": 660.5,
+    "min_radius": 61.7
+   },
+   {
+    "id": "T3",
+    "name": "The Bend West",
+    "direction": "right",
+    "s_apex": 772.6,
+    "min_radius": 30.7
+   },
+   {
+    "id": "T4",
+    "name": "The Bend West",
+    "direction": "right",
+    "s_apex": 958.8,
+    "min_radius": 136.2
+   },
+   {
+    "id": "T5",
+    "name": "The Bend West",
+    "direction": "left",
+    "s_apex": 1263.0,
+    "min_radius": 99.8
+   },
+   {
+    "id": "T6",
+    "name": "The Bend Asian Le Mans Series Circuit",
+    "direction": "left",
+    "s_apex": 1609.3,
+    "min_radius": 28.1
+   },
+   {
+    "id": "T7",
+    "name": "The Bend Asian Le Mans Series Circuit",
+    "direction": "right",
+    "s_apex": 1765.4,
+    "min_radius": 111.3
+   },
+   {
+    "id": "T8",
+    "name": "The Bend Asian Le Mans Series Circuit",
+    "direction": "right",
+    "s_apex": 1939.6,
+    "min_radius": 98.8
+   },
+   {
+    "id": "T9",
+    "name": "The Bend International Circuit Link",
+    "direction": "right",
+    "s_apex": 2159.7,
+    "min_radius": 59.8
+   },
+   {
+    "id": "T10",
+    "name": "The Bend International Circuit Link",
+    "direction": "right",
+    "s_apex": 2285.8,
+    "min_radius": 34.9
+   },
+   {
+    "id": "T11",
+    "name": "The Bend International Circuit Link",
+    "direction": "left",
+    "s_apex": 2524.0,
+    "min_radius": 75.6
+   },
+   {
+    "id": "T12",
+    "name": "The Bend International Circuit Link",
+    "direction": "right",
+    "s_apex": 2584.1,
+    "min_radius": 48.1
+   },
+   {
+    "id": "T13",
+    "name": "The Bend Asian Le Mans Series Circuit",
+    "direction": "right",
+    "s_apex": 3140.5,
+    "min_radius": 54.9
+   },
+   {
+    "id": "T14",
+    "name": "The Bend Asian Le Mans Series Circuit",
+    "direction": "left",
+    "s_apex": 3444.8,
+    "min_radius": 37.2
+   },
+   {
+    "id": "T15",
+    "name": "The Bend West",
+    "direction": "left",
+    "s_apex": 3568.9,
+    "min_radius": 46.0
+   },
+   {
+    "id": "T16",
+    "name": "The Bend West",
+    "direction": "right",
+    "s_apex": 3789.1,
+    "min_radius": 95.7
+   },
+   {
+    "id": "T17",
+    "name": "The Bend West",
+    "direction": "right",
+    "s_apex": 4137.3,
+    "min_radius": 19.3
+   },
+   {
+    "id": "T18",
+    "name": "The Bend West",
+    "direction": "right",
+    "s_apex": 4403.6,
+    "min_radius": 41.3
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 524.4,
+    "direction": "right",
+    "angle_deg": 86.9,
+    "kind": "corner",
+    "min_radius": 24.2,
+    "used": true
+   },
+   {
+    "s_apex": 660.5,
+    "direction": "left",
+    "angle_deg": 63.3,
+    "kind": "corner",
+    "min_radius": 61.7,
+    "used": true
+   },
+   {
+    "s_apex": 772.6,
+    "direction": "right",
+    "angle_deg": 148.9,
+    "kind": "corner",
+    "min_radius": 30.7,
+    "used": true
+   },
+   {
+    "s_apex": 958.8,
+    "direction": "right",
+    "angle_deg": 20.7,
+    "kind": "corner",
+    "min_radius": 136.2,
+    "used": true
+   },
+   {
+    "s_apex": 1100.9,
+    "direction": "right",
+    "angle_deg": 6.7,
+    "kind": "kink",
+    "min_radius": 242.9,
+    "used": false
+   },
+   {
+    "s_apex": 1263.0,
+    "direction": "left",
+    "angle_deg": 56.5,
+    "kind": "corner",
+    "min_radius": 99.8,
+    "used": true
+   },
+   {
+    "s_apex": 1609.3,
+    "direction": "left",
+    "angle_deg": 162.6,
+    "kind": "corner",
+    "min_radius": 28.1,
+    "used": true
+   },
+   {
+    "s_apex": 1765.4,
+    "direction": "right",
+    "angle_deg": 30.5,
+    "kind": "corner",
+    "min_radius": 111.3,
+    "used": true
+   },
+   {
+    "s_apex": 1939.6,
+    "direction": "right",
+    "angle_deg": 63.2,
+    "kind": "corner",
+    "min_radius": 98.8,
+    "used": true
+   },
+   {
+    "s_apex": 2159.7,
+    "direction": "right",
+    "angle_deg": 49.2,
+    "kind": "corner",
+    "min_radius": 59.8,
+    "used": true
+   },
+   {
+    "s_apex": 2285.8,
+    "direction": "right",
+    "angle_deg": 48.2,
+    "kind": "corner",
+    "min_radius": 34.9,
+    "used": true
+   },
+   {
+    "s_apex": 2524.0,
+    "direction": "left",
+    "angle_deg": 54.7,
+    "kind": "corner",
+    "min_radius": 75.6,
+    "used": true
+   },
+   {
+    "s_apex": 2584.1,
+    "direction": "right",
+    "angle_deg": 117.8,
+    "kind": "corner",
+    "min_radius": 48.1,
+    "used": true
+   },
+   {
+    "s_apex": 2790.3,
+    "direction": "right",
+    "angle_deg": 4.6,
+    "kind": "kink",
+    "min_radius": 197.5,
+    "used": false
+   },
+   {
+    "s_apex": 2846.3,
+    "direction": "left",
+    "angle_deg": 7.5,
+    "kind": "kink",
+    "min_radius": 141.7,
+    "used": false
+   },
+   {
+    "s_apex": 3140.5,
+    "direction": "right",
+    "angle_deg": 84.1,
+    "kind": "corner",
+    "min_radius": 54.9,
+    "used": true
+   },
+   {
+    "s_apex": 3444.8,
+    "direction": "left",
+    "angle_deg": 101.1,
+    "kind": "corner",
+    "min_radius": 37.2,
+    "used": true
+   },
+   {
+    "s_apex": 3568.9,
+    "direction": "left",
+    "angle_deg": 109.4,
+    "kind": "corner",
+    "min_radius": 46.0,
+    "used": true
+   },
+   {
+    "s_apex": 3789.1,
+    "direction": "right",
+    "angle_deg": 51.1,
+    "kind": "corner",
+    "min_radius": 95.7,
+    "used": true
+   },
+   {
+    "s_apex": 4137.3,
+    "direction": "right",
+    "angle_deg": 109.0,
+    "kind": "corner",
+    "min_radius": 19.3,
+    "used": true
+   },
+   {
+    "s_apex": 4403.6,
+    "direction": "right",
+    "angle_deg": 75.4,
+    "kind": "corner",
+    "min_radius": 41.3,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (-35.307040, 139.511236). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

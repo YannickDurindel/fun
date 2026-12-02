@@ -1,0 +1,19 @@
+# Minimal build (shape and elevation only) for event(s) mgp_jerez.
+
+id = "jerez"
+series = "circuit"
+name = "Jerez"
+grand_prix = "Motorcycle GP · Spain"
+country = "Spain"
+country_code = "ES"
+city = "Jerez de la Frontera"
+length_m = 4423
+turns = 13
+
+[osm]
+# Several layouts fit; the closest to the official length, unverified.
+ways = [773658472, 773658473, 773658474, 773658475, 773658476, 773658477, 2497152, 773658479, 773658480, 773658481, 773658482, 773658483, 80864063, 80804175, 773658465, 773658466, 773658467, 773658468, 2497139, 773658469, 773658470, 773658471]
+bbox = [-6.0480, 36.6990, -6.0180, 36.7190]
+
+[elevation]
+dataset = "terrarium"

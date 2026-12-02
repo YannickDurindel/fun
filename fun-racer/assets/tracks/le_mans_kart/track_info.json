@@ -1,0 +1,15 @@
+{
+  "id": "le_mans_kart",
+  "name": "Le Mans",
+  "grand_prix": "Kart championship · Le Mans",
+  "country": "France",
+  "country_code": "FR",
+  "city": "Le Mans",
+  "length_m": 1355,
+  "turns": 14,
+  "scene": "res://scenes/tracks/le_mans_kart.tscn",
+  "track_json": "res://assets/tracks/le_mans_kart/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

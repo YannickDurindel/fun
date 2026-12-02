@@ -1,0 +1,380 @@
+{
+ "id": "nurburgring_sprint",
+ "recipe": "tools/track/tracks/nurburgring_sprint.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   1149161208,
+   1443047846,
+   1443047847,
+   1149161209,
+   1443047845,
+   1443047844,
+   27852990,
+   1149161211,
+   1149161210
+  ],
+  "raw_length_m": 3616.0,
+  "length_m": 3610.6,
+  "official_length_m": 3629.0,
+  "length_error": -0.00506,
+  "candidates": [
+   {
+    "length_m": 3616.0,
+    "ways": [
+     1149161208,
+     1443047846,
+     1443047847,
+     1149161209,
+     1443047845,
+     1443047844,
+     27852990,
+     1149161211,
+     1149161210
+    ]
+   },
+   {
+    "length_m": 3604.5,
+    "ways": [
+     1149161208,
+     1443047846,
+     1443047847,
+     1149161209,
+     1443047845,
+     1443047844,
+     27852990,
+     820679450,
+     1149161210
+    ]
+   },
+   {
+    "length_m": 3846.5,
+    "ways": [
+     1113009320,
+     1113009324,
+     1113009325,
+     820330153,
+     820330152,
+     1079809245,
+     1443047845,
+     1443047844,
+     27852990,
+     820679450,
+     1149161210,
+     1149161208,
+     31010602,
+     1149161208,
+     1443047846,
+     1443047847,
+     1079809244,
+     820679447,
+     820679448,
+     820679446,
+     1113009623
+    ]
+   },
+   {
+    "length_m": 3858.0,
+    "ways": [
+     1113009320,
+     1113009324,
+     1113009325,
+     820330153,
+     820330152,
+     1079809245,
+     1443047845,
+     1443047844,
+     27852990,
+     1149161211,
+     1149161210,
+     1149161208,
+     31010602,
+     1149161208,
+     1443047846,
+     1443047847,
+     1079809244,
+     820679447,
+     820679448,
+     820679446,
+     1113009623
+    ]
+   },
+   {
+    "length_m": 3893.8,
+    "ways": [
+     1113009623,
+     1113009622,
+     1113009320,
+     1113009324,
+     1113009325,
+     820330153,
+     820330152,
+     1079809245,
+     1443047845,
+     1443047844,
+     27852990,
+     820679450,
+     1149161210,
+     1149161208,
+     31010602,
+     1149161208,
+     1443047846,
+     1443047847,
+     1079809244,
+     820679447,
+     820679448,
+     820679446
+    ]
+   },
+   {
+    "length_m": 3905.3,
+    "ways": [
+     1113009623,
+     1113009622,
+     1113009320,
+     1113009324,
+     1113009325,
+     820330153,
+     820330152,
+     1079809245,
+     1443047845,
+     1443047844,
+     27852990,
+     1149161211,
+     1149161210,
+     1149161208,
+     31010602,
+     1149161208,
+     1443047846,
+     1443047847,
+     1079809244,
+     820679447,
+     820679448,
+     820679446
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 34.06,
+  "max_grade": 0.082,
+  "min_grade": -0.0794,
+  "origin_m": 619.57
+ },
+ "turns": {
+  "official": 13,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Nürburgring Sprintstrecke",
+    "direction": "right",
+    "s_apex": 530.8,
+    "min_radius": 14.3
+   },
+   {
+    "id": "T2",
+    "name": "Nürburgring Sprintstrecke",
+    "direction": "left",
+    "s_apex": 766.0,
+    "min_radius": 50.3
+   },
+   {
+    "id": "T3",
+    "name": "Nürburgring Sprintstrecke",
+    "direction": "left",
+    "s_apex": 977.1,
+    "min_radius": 28.5
+   },
+   {
+    "id": "T4",
+    "name": "Nürburgring Sprintstrecke",
+    "direction": "right",
+    "s_apex": 1091.7,
+    "min_radius": 21.6
+   },
+   {
+    "id": "T5",
+    "name": "Nürburgring Sprintstrecke",
+    "direction": "right",
+    "s_apex": 1343.0,
+    "min_radius": 232.1
+   },
+   {
+    "id": "T6",
+    "name": "Nürburgring Sprintstrecke",
+    "direction": "right",
+    "s_apex": 1540.1,
+    "min_radius": 32.0
+   },
+   {
+    "id": "T7",
+    "name": "Nürburgring Sprintstrecke",
+    "direction": "left",
+    "s_apex": 1789.4,
+    "min_radius": 35.4
+   },
+   {
+    "id": "T8",
+    "name": "Nürburgring Sprintstrecke",
+    "direction": "right",
+    "s_apex": 2042.7,
+    "min_radius": 46.7
+   },
+   {
+    "id": "T9",
+    "name": "Nürburgring Sprintstrecke",
+    "direction": "right",
+    "s_apex": 2440.8,
+    "min_radius": 97.8
+   },
+   {
+    "id": "T10",
+    "name": "Nürburgring Sprintstrecke",
+    "direction": "left",
+    "s_apex": 2899.2,
+    "min_radius": 12.5
+   },
+   {
+    "id": "T11",
+    "name": "Nürburgring Sprintstrecke",
+    "direction": "right",
+    "s_apex": 2933.4,
+    "min_radius": 21.4
+   },
+   {
+    "id": "T12",
+    "name": "Nürburgring Sprintstrecke",
+    "direction": "right",
+    "s_apex": 3019.8,
+    "min_radius": 260.1
+   },
+   {
+    "id": "T13",
+    "name": "Nürburgring Sprintstrecke",
+    "direction": "right",
+    "s_apex": 3241.0,
+    "min_radius": 38.1
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 384.0,
+    "direction": "right",
+    "angle_deg": 6.5,
+    "kind": "kink",
+    "min_radius": 454.2,
+    "used": false
+   },
+   {
+    "s_apex": 530.8,
+    "direction": "right",
+    "angle_deg": 152.7,
+    "kind": "corner",
+    "min_radius": 14.3,
+    "used": true
+   },
+   {
+    "s_apex": 766.0,
+    "direction": "left",
+    "angle_deg": 128.5,
+    "kind": "corner",
+    "min_radius": 50.3,
+    "used": true
+   },
+   {
+    "s_apex": 977.1,
+    "direction": "left",
+    "angle_deg": 173.0,
+    "kind": "corner",
+    "min_radius": 28.5,
+    "used": true
+   },
+   {
+    "s_apex": 1091.7,
+    "direction": "right",
+    "angle_deg": 99.3,
+    "kind": "corner",
+    "min_radius": 21.6,
+    "used": true
+   },
+   {
+    "s_apex": 1343.0,
+    "direction": "right",
+    "angle_deg": 6.7,
+    "kind": "kink",
+    "min_radius": 232.1,
+    "used": true
+   },
+   {
+    "s_apex": 1540.1,
+    "direction": "right",
+    "angle_deg": 180.6,
+    "kind": "corner",
+    "min_radius": 32.0,
+    "used": true
+   },
+   {
+    "s_apex": 1789.4,
+    "direction": "left",
+    "angle_deg": 83.3,
+    "kind": "corner",
+    "min_radius": 35.4,
+    "used": true
+   },
+   {
+    "s_apex": 2042.7,
+    "direction": "right",
+    "angle_deg": 105.3,
+    "kind": "corner",
+    "min_radius": 46.7,
+    "used": true
+   },
+   {
+    "s_apex": 2440.8,
+    "direction": "right",
+    "angle_deg": 35.3,
+    "kind": "corner",
+    "min_radius": 97.8,
+    "used": true
+   },
+   {
+    "s_apex": 2899.2,
+    "direction": "left",
+    "angle_deg": 85.0,
+    "kind": "corner",
+    "min_radius": 12.5,
+    "used": true
+   },
+   {
+    "s_apex": 2933.4,
+    "direction": "right",
+    "angle_deg": 75.3,
+    "kind": "corner",
+    "min_radius": 21.4,
+    "used": true
+   },
+   {
+    "s_apex": 3019.8,
+    "direction": "right",
+    "angle_deg": 7.8,
+    "kind": "kink",
+    "min_radius": 260.1,
+    "used": true
+   },
+   {
+    "s_apex": 3241.0,
+    "direction": "right",
+    "angle_deg": 146.0,
+    "kind": "corner",
+    "min_radius": 38.1,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (50.334844, 6.946602). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

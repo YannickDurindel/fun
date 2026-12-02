@@ -1,0 +1,15 @@
+{
+  "id": "charlotte_roval",
+  "name": "Charlotte infield road course",
+  "grand_prix": "Roval · Concord",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Concord",
+  "length_m": 3669,
+  "turns": 17,
+  "scene": "res://scenes/tracks/charlotte_roval.tscn",
+  "track_json": "res://assets/tracks/charlotte_roval/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2157127 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="449345147" visible="true" version="6" changeset="50735429" timestamp="2017-08-01T00:23:06Z" user="ViriatoLusitano" uid="1963239" lat="37.2269164" lon="-8.6289264"/>
+ <node id="469811440" visible="true" version="4" changeset="50735429" timestamp="2017-08-01T00:23:06Z" user="ViriatoLusitano" uid="1963239" lat="37.2264399" lon="-8.6284776"/>
+ <node id="1700481867" visible="true" version="3" changeset="50735429" timestamp="2017-08-01T00:23:07Z" user="ViriatoLusitano" uid="1963239" lat="37.2348608" lon="-8.6318173"/>
+ <node id="1700482286" visible="true" version="3" changeset="50735429" timestamp="2017-08-01T00:23:07Z" user="ViriatoLusitano" uid="1963239" lat="37.2266379" lon="-8.6287121"/>
+ <node id="1700482826" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:07Z" user="ViriatoLusitano" uid="1963239" lat="37.2272127" lon="-8.6290539"/>
+ <node id="1872423298" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:08Z" user="ViriatoLusitano" uid="1963239" lat="37.2265251" lon="-8.6285908"/>
+ <node id="1872423316" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:08Z" user="ViriatoLusitano" uid="1963239" lat="37.2267961" lon="-8.6288496"/>
+ <node id="5006070798" visible="true" version="3" changeset="50735429" timestamp="2017-08-01T00:23:08Z" user="ViriatoLusitano" uid="1963239" lat="37.2298018" lon="-8.6299791">
+  <tag k="raceway" v="finish"/>
+ </node>
+ <node id="5006082198" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:23:08Z" user="ViriatoLusitano" uid="1963239" lat="37.2321164" lon="-8.6308098">
+  <tag k="raceway" v="start"/>
+ </node>
+ <node id="5006090671" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:23:03Z" user="ViriatoLusitano" uid="1963239" lat="37.2270619" lon="-8.6289943"/>
+ <node id="5006090672" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:23:03Z" user="ViriatoLusitano" uid="1963239" lat="37.2267133" lon="-8.6287831"/>
+ <node id="5006093050" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:26:45Z" user="ViriatoLusitano" uid="1963239" lat="37.2273736" lon="-8.6291114"/>
+ <node id="5006094949" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:31:17Z" user="ViriatoLusitano" uid="1963239" lat="37.2323902" lon="-8.6309103">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <way id="363133199" visible="true" version="8" changeset="84426317" timestamp="2020-04-30T16:34:07Z" user="SimLola661" uid="11049185">
+  <nd ref="469811440"/>
+  <nd ref="1872423298"/>
+  <nd ref="1700482286"/>
+  <nd ref="5006090672"/>
+  <nd ref="1872423316"/>
+  <nd ref="449345147"/>
+  <nd ref="5006090671"/>
+  <nd ref="1700482826"/>
+  <nd ref="5006093050"/>
+  <nd ref="5006070798"/>
+  <nd ref="5006082198"/>
+  <nd ref="5006094949"/>
+  <nd ref="1700481867"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="lanes" v="1"/>
+  <tag k="maxspeed" v="none"/>
+  <tag k="name" v="Autódromo Internacional do Algarve"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="smoothness" v="excellent"/>
+  <tag k="source" v="https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_de_Algarve.svg"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="width" v="18"/>
+ </way>
+</osm>

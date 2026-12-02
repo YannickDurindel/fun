@@ -1,0 +1,191 @@
+{
+ "id": "wanneroo",
+ "recipe": "tools/track/tracks/wanneroo.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   44192005,
+   44192080
+  ],
+  "raw_length_m": 2463.0,
+  "length_m": 2462.7,
+  "official_length_m": 2411.0,
+  "length_error": 0.02146,
+  "candidates": [
+   {
+    "length_m": 2463.0,
+    "ways": [
+     44192005,
+     44192080
+    ]
+   },
+   {
+    "length_m": 2427.6,
+    "ways": [
+     44192005,
+     387159187,
+     387159184,
+     44192005,
+     44192080
+    ]
+   },
+   {
+    "length_m": 1777.3,
+    "ways": [
+     44192005,
+     44192118
+    ]
+   },
+   {
+    "length_m": 2348.1,
+    "ways": [
+     387159184,
+     44192005,
+     44192080,
+     44192005
+    ]
+   },
+   {
+    "length_m": 3647.1,
+    "ways": [
+     571162581
+    ]
+   },
+   {
+    "length_m": 1741.9,
+    "ways": [
+     44192005,
+     387159187,
+     387159184,
+     44192005,
+     44192118
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 18.2,
+  "max_grade": 0.0756,
+  "min_grade": -0.0911,
+  "origin_m": 89.07
+ },
+ "turns": {
+  "official": 7,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Turn 1",
+    "direction": "right",
+    "s_apex": 342.7,
+    "min_radius": 34.1
+   },
+   {
+    "id": "T2",
+    "name": "Turn 2",
+    "direction": "right",
+    "s_apex": 850.0,
+    "min_radius": 40.8
+   },
+   {
+    "id": "T3",
+    "name": "Turn 3",
+    "direction": "left",
+    "s_apex": 1014.5,
+    "min_radius": 75.4
+   },
+   {
+    "id": "T4",
+    "name": "Turn 4",
+    "direction": "right",
+    "s_apex": 1136.0,
+    "min_radius": 96.3
+   },
+   {
+    "id": "T5",
+    "name": "Turn 5",
+    "direction": "left",
+    "s_apex": 1255.4,
+    "min_radius": 61.8
+   },
+   {
+    "id": "T6",
+    "name": "Turn 6",
+    "direction": "right",
+    "s_apex": 1478.7,
+    "min_radius": 73.5
+   },
+   {
+    "id": "T7",
+    "name": "Turn 7",
+    "direction": "right",
+    "s_apex": 1915.5,
+    "min_radius": 47.1
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 342.7,
+    "direction": "right",
+    "angle_deg": 90.4,
+    "kind": "corner",
+    "min_radius": 34.1,
+    "used": true
+   },
+   {
+    "s_apex": 850.0,
+    "direction": "right",
+    "angle_deg": 172.8,
+    "kind": "corner",
+    "min_radius": 40.8,
+    "used": true
+   },
+   {
+    "s_apex": 1014.5,
+    "direction": "left",
+    "angle_deg": 27.8,
+    "kind": "corner",
+    "min_radius": 75.4,
+    "used": true
+   },
+   {
+    "s_apex": 1136.0,
+    "direction": "right",
+    "angle_deg": 45.9,
+    "kind": "corner",
+    "min_radius": 96.3,
+    "used": true
+   },
+   {
+    "s_apex": 1255.4,
+    "direction": "left",
+    "angle_deg": 153.4,
+    "kind": "corner",
+    "min_radius": 61.8,
+    "used": true
+   },
+   {
+    "s_apex": 1478.7,
+    "direction": "right",
+    "angle_deg": 54.1,
+    "kind": "corner",
+    "min_radius": 73.5,
+    "used": true
+   },
+   {
+    "s_apex": 1915.5,
+    "direction": "right",
+    "angle_deg": 172.0,
+    "kind": "corner",
+    "min_radius": 47.1,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (-31.666456, 115.789980). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "the OSM loop is +2.1 % off the official length (2463 m vs 2411 m): check that it is the right layout"
+ ]
+}

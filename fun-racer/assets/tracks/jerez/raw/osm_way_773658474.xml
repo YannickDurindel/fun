@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2173975 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2058791857" visible="true" version="3" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7060495" lon="-6.0365604"/>
+ <node id="2058791863" visible="true" version="3" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7060255" lon="-6.0369396"/>
+ <node id="2058791875" visible="true" version="3" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7060070" lon="-6.0367672"/>
+ <node id="2058791883" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7063054" lon="-6.0363237"/>
+ <node id="2388182632" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7060121" lon="-6.0366878"/>
+ <node id="2388182634" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7060110" lon="-6.0368599"/>
+ <node id="2388182645" visible="true" version="1" changeset="16996065" timestamp="2013-07-18T07:31:26Z" user="flo79" uid="590160" lat="36.7061163" lon="-6.0364493"/>
+ <node id="10302463519" visible="true" version="1" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7061973" lon="-6.0363824"/>
+ <node id="10302463520" visible="true" version="1" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7061547" lon="-6.0364125"/>
+ <node id="10302463521" visible="true" version="1" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7060797" lon="-6.0365042"/>
+ <node id="10302463522" visible="true" version="1" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7060259" lon="-6.0366214"/>
+ <way id="773658474" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257">
+  <nd ref="2058791883"/>
+  <nd ref="10302463519"/>
+  <nd ref="10302463520"/>
+  <nd ref="2388182645"/>
+  <nd ref="10302463521"/>
+  <nd ref="2058791857"/>
+  <nd ref="10302463522"/>
+  <nd ref="2388182632"/>
+  <nd ref="2058791875"/>
+  <nd ref="2388182634"/>
+  <nd ref="2058791863"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Curva Angel Nieto"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

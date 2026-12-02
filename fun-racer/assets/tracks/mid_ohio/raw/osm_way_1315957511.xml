@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2231645 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="4416919106" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:15Z" user="ncmh91" uid="3872822" lat="40.6842882" lon="-82.6389966"/>
+ <node id="4416919107" visible="true" version="2" changeset="57758524" timestamp="2018-04-03T03:59:40Z" user="Tim_HH" uid="5743731" lat="40.6841367" lon="-82.6390650"/>
+ <node id="4416919108" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:15Z" user="ncmh91" uid="3872822" lat="40.6839953" lon="-82.6392058"/>
+ <node id="4416919109" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:15Z" user="ncmh91" uid="3872822" lat="40.6838977" lon="-82.6394204"/>
+ <node id="4416919110" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:15Z" user="ncmh91" uid="3872822" lat="40.6838814" lon="-82.6396135"/>
+ <node id="4416919111" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:15Z" user="ncmh91" uid="3872822" lat="40.6839384" lon="-82.6398549"/>
+ <node id="4416919112" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:15Z" user="ncmh91" uid="3872822" lat="40.6840563" lon="-82.6400212"/>
+ <node id="4416919113" visible="true" version="2" changeset="57758524" timestamp="2018-04-03T03:59:40Z" user="Tim_HH" uid="5743731" lat="40.6842069" lon="-82.6401151"/>
+ <node id="4416919596" visible="true" version="1" changeset="42413315" timestamp="2016-09-24T22:31:16Z" user="ncmh91" uid="3872822" lat="40.6844361" lon="-82.6390088"/>
+ <node id="5524111402" visible="true" version="1" changeset="57758524" timestamp="2018-04-03T03:59:38Z" user="Tim_HH" uid="5743731" lat="40.6842089" lon="-82.6390221"/>
+ <node id="5524111403" visible="true" version="1" changeset="57758524" timestamp="2018-04-03T03:59:38Z" user="Tim_HH" uid="5743731" lat="40.6840609" lon="-82.6391287"/>
+ <node id="5524111404" visible="true" version="1" changeset="57758524" timestamp="2018-04-03T03:59:39Z" user="Tim_HH" uid="5743731" lat="40.6839394" lon="-82.6393104"/>
+ <node id="5524111405" visible="true" version="1" changeset="57758524" timestamp="2018-04-03T03:59:39Z" user="Tim_HH" uid="5743731" lat="40.6838824" lon="-82.6395170"/>
+ <node id="5524111406" visible="true" version="1" changeset="57758524" timestamp="2018-04-03T03:59:39Z" user="Tim_HH" uid="5743731" lat="40.6839038" lon="-82.6397369"/>
+ <node id="5524111407" visible="true" version="1" changeset="57758524" timestamp="2018-04-03T03:59:39Z" user="Tim_HH" uid="5743731" lat="40.6839943" lon="-82.6399488"/>
+ <node id="5524111408" visible="true" version="1" changeset="57758524" timestamp="2018-04-03T03:59:39Z" user="Tim_HH" uid="5743731" lat="40.6841285" lon="-82.6400815"/>
+ <node id="12173802595" visible="true" version="1" changeset="156547446" timestamp="2024-09-12T21:45:53Z" user="Spyder_Monkey" uid="21177877" lat="40.6843694" lon="-82.6401586"/>
+ <way id="1315957511" visible="true" version="1" changeset="156694610" timestamp="2024-09-16T15:47:59Z" user="Spyder_Monkey" uid="21177877">
+  <nd ref="4416919596"/>
+  <nd ref="4416919106"/>
+  <nd ref="5524111402"/>
+  <nd ref="4416919107"/>
+  <nd ref="5524111403"/>
+  <nd ref="4416919108"/>
+  <nd ref="5524111404"/>
+  <nd ref="4416919109"/>
+  <nd ref="5524111405"/>
+  <nd ref="4416919110"/>
+  <nd ref="5524111406"/>
+  <nd ref="4416919111"/>
+  <nd ref="5524111407"/>
+  <nd ref="4416919112"/>
+  <nd ref="5524111408"/>
+  <nd ref="4416919113"/>
+  <nd ref="12173802595"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="The Keyhole"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

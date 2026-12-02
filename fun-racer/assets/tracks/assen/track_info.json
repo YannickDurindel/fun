@@ -1,0 +1,15 @@
+{
+  "id": "assen",
+  "name": "Assen",
+  "grand_prix": "Motorcycle GP · Netherlands",
+  "country": "Netherlands",
+  "country_code": "NL",
+  "city": "Assen",
+  "length_m": 4542,
+  "turns": 18,
+  "scene": "res://scenes/tracks/assen.tscn",
+  "track_json": "res://assets/tracks/assen/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

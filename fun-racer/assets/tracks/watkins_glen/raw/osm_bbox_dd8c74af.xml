@@ -1,0 +1,709 @@
+<?xml version='1.0' encoding='utf-8'?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2118331 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/"><node id="213218903" visible="true" version="5" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3307346" lon="-76.9230588" />
+ <node id="213218905" visible="true" version="3" changeset="3870461" timestamp="2010-02-14T04:55:06Z" user="nfgusedautoparts" uid="113450" lat="42.3312808" lon="-76.9236661" />
+ <node id="213218906" visible="true" version="2" changeset="2250416" timestamp="2009-08-24T22:26:08Z" user="woodpeck_fixbot" uid="147510" lat="42.3322110" lon="-76.9246390" />
+ <node id="213218924" visible="true" version="4" changeset="24204746" timestamp="2014-07-17T16:32:57Z" user="nfgusedautoparts" uid="113450" lat="42.3316377" lon="-76.9263991" />
+ <node id="213218926" visible="true" version="3" changeset="3873837" timestamp="2010-02-14T13:45:44Z" user="nfgusedautoparts" uid="113450" lat="42.3293364" lon="-76.9262244" />
+ <node id="213218928" visible="true" version="5" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3286790" lon="-76.9263698" />
+ <node id="213218932" visible="true" version="4" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3285134" lon="-76.9267018" />
+ <node id="213218935" visible="true" version="4" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3284958" lon="-76.9271910" />
+ <node id="213218939" visible="true" version="3" changeset="3873837" timestamp="2010-02-14T13:45:45Z" user="nfgusedautoparts" uid="113450" lat="42.3287494" lon="-76.9276407" />
+ <node id="213218941" visible="true" version="3" changeset="3873837" timestamp="2010-02-14T13:45:45Z" user="nfgusedautoparts" uid="113450" lat="42.3290271" lon="-76.9277909" />
+ <node id="213218945" visible="true" version="4" changeset="24204746" timestamp="2014-07-17T16:32:57Z" user="nfgusedautoparts" uid="113450" lat="42.3338013" lon="-76.9283702" />
+ <node id="213218947" visible="true" version="4" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3343674" lon="-76.9279369" />
+ <node id="213218949" visible="true" version="3" changeset="3873837" timestamp="2010-02-14T13:45:46Z" user="nfgusedautoparts" uid="113450" lat="42.3343252" lon="-76.9273402" />
+ <node id="213218951" visible="true" version="4" changeset="24204746" timestamp="2014-07-17T16:32:57Z" user="nfgusedautoparts" uid="113450" lat="42.3335367" lon="-76.9251866" />
+ <node id="213218954" visible="true" version="4" changeset="24204746" timestamp="2014-07-17T16:32:57Z" user="nfgusedautoparts" uid="113450" lat="42.3334841" lon="-76.9250278" />
+ <node id="213218958" visible="true" version="3" changeset="3873837" timestamp="2010-02-14T13:45:59Z" user="nfgusedautoparts" uid="113450" lat="42.3335559" lon="-76.9239392" />
+ <node id="213218959" visible="true" version="3" changeset="24204746" timestamp="2014-07-17T16:32:57Z" user="nfgusedautoparts" uid="113450" lat="42.3316727" lon="-76.9233911" />
+ <node id="213218963" visible="true" version="4" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3305450" lon="-76.9228353" />
+ <node id="213218966" visible="true" version="5" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3302799" lon="-76.9222982" />
+ <node id="213218969" visible="true" version="4" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3302001" lon="-76.9217307" />
+ <node id="213218972" visible="true" version="3" changeset="3870461" timestamp="2010-02-14T04:55:08Z" user="nfgusedautoparts" uid="113450" lat="42.3302894" lon="-76.9211770" />
+ <node id="213218975" visible="true" version="4" changeset="24204746" timestamp="2014-07-17T16:32:57Z" user="nfgusedautoparts" uid="113450" lat="42.3304313" lon="-76.9208796" />
+ <node id="213218978" visible="true" version="5" changeset="24204746" timestamp="2014-07-17T16:32:57Z" user="nfgusedautoparts" uid="113450" lat="42.3310129" lon="-76.9203577" />
+ <node id="213218985" visible="true" version="4" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3395055" lon="-76.9210050" />
+ <node id="213218988" visible="true" version="3" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3398281" lon="-76.9212359" />
+ <node id="213218991" visible="true" version="4" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3410213" lon="-76.9228218" />
+ <node id="213218994" visible="true" version="5" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3414776" lon="-76.9232568" />
+ <node id="213218997" visible="true" version="5" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3417835" lon="-76.9234209" />
+ <node id="213219001" visible="true" version="5" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3425904" lon="-76.9235806" />
+ <node id="213219004" visible="true" version="4" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3430280" lon="-76.9237700" />
+ <node id="213219007" visible="true" version="4" changeset="24204746" timestamp="2014-07-17T16:32:57Z" user="nfgusedautoparts" uid="113450" lat="42.3434915" lon="-76.9241899" />
+ <node id="213219010" visible="true" version="5" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3439675" lon="-76.9257086" />
+ <node id="213219012" visible="true" version="4" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3440486" lon="-76.9262909" />
+ <node id="213219015" visible="true" version="6" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3440600" lon="-76.9263617" />
+ <node id="213219018" visible="true" version="5" changeset="146166002" timestamp="2024-01-12T04:41:15Z" user="Matthew Grund" uid="1239330" lat="42.3442596" lon="-76.9281486" />
+ <node id="213219021" visible="true" version="5" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3439737" lon="-76.9285605" />
+ <node id="213219023" visible="true" version="4" changeset="24204746" timestamp="2014-07-17T16:32:57Z" user="nfgusedautoparts" uid="113450" lat="42.3436526" lon="-76.9286041" />
+ <node id="213219026" visible="true" version="4" changeset="24204746" timestamp="2014-07-17T16:32:57Z" user="nfgusedautoparts" uid="113450" lat="42.3383123" lon="-76.9290697" />
+ <node id="213219028" visible="true" version="5" changeset="146168632" timestamp="2024-01-12T06:57:56Z" user="Matthew Grund" uid="1239330" lat="42.3376712" lon="-76.9289900" />
+ <node id="213219030" visible="true" version="5" changeset="146168632" timestamp="2024-01-12T06:57:56Z" user="Matthew Grund" uid="1239330" lat="42.3373651" lon="-76.9286411" />
+ <node id="213219032" visible="true" version="5" changeset="146168632" timestamp="2024-01-12T06:57:56Z" user="Matthew Grund" uid="1239330" lat="42.3372802" lon="-76.9282595" />
+ <node id="213219033" visible="true" version="6" changeset="146165707" timestamp="2024-01-12T04:24:59Z" user="Matthew Grund" uid="1239330" lat="42.3371868" lon="-76.9261006" />
+ <node id="213219035" visible="true" version="5" changeset="146165707" timestamp="2024-01-12T04:24:59Z" user="Matthew Grund" uid="1239330" lat="42.3368149" lon="-76.9250105" />
+ <node id="213219037" visible="true" version="4" changeset="24204746" timestamp="2014-07-17T16:32:57Z" user="nfgusedautoparts" uid="113450" lat="42.3364852" lon="-76.9248288" />
+ <node id="213223417" visible="true" version="5" changeset="24204746" timestamp="2014-07-17T16:32:57Z" user="nfgusedautoparts" uid="113450" lat="42.3428481" lon="-76.9285258" />
+ <node id="213223420" visible="true" version="5" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3439968" lon="-76.9280042" />
+ <node id="213223422" visible="true" version="5" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3441098" lon="-76.9276828" />
+ <node id="638781625" visible="true" version="3" changeset="24204746" timestamp="2014-07-17T16:32:58Z" user="nfgusedautoparts" uid="113450" lat="42.3340249" lon="-76.9240827" />
+ <node id="638875810" visible="true" version="2" changeset="24204746" timestamp="2014-07-17T16:32:58Z" user="nfgusedautoparts" uid="113450" lat="42.3436331" lon="-76.9283386" />
+ <node id="638875815" visible="true" version="4" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3337080" lon="-76.9204346" />
+ <node id="638875818" visible="true" version="3" changeset="40374600" timestamp="2016-06-29T19:12:21Z" user="ajphall" uid="3768571" lat="42.3317255" lon="-76.9203568" />
+ <node id="638875820" visible="true" version="2" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3437803" lon="-76.9247614" />
+ <node id="638991383" visible="true" version="2" changeset="24204746" timestamp="2014-07-17T16:32:58Z" user="nfgusedautoparts" uid="113450" lat="42.3289187" lon="-76.9262332" />
+ <node id="638991386" visible="true" version="2" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3342118" lon="-76.9282692" />
+ <node id="638991388" visible="true" version="2" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3343911" lon="-76.9277431" />
+ <node id="638991391" visible="true" version="2" changeset="24204746" timestamp="2014-07-17T16:32:58Z" user="nfgusedautoparts" uid="113450" lat="42.3334666" lon="-76.9247469" />
+ <node id="638991392" visible="true" version="2" changeset="24204746" timestamp="2014-07-17T16:32:58Z" user="nfgusedautoparts" uid="113450" lat="42.3335773" lon="-76.9244005" />
+ <node id="638991397" visible="true" version="2" changeset="24204746" timestamp="2014-07-17T16:32:58Z" user="nfgusedautoparts" uid="113450" lat="42.3337309" lon="-76.9242055" />
+ <node id="638991418" visible="true" version="4" changeset="146168632" timestamp="2024-01-12T06:57:56Z" user="Matthew Grund" uid="1239330" lat="42.3379234" lon="-76.9290792" />
+ <node id="638991419" visible="true" version="2" changeset="24204746" timestamp="2014-07-17T16:32:58Z" user="nfgusedautoparts" uid="113450" lat="42.3387472" lon="-76.9289074" />
+ <node id="638991422" visible="true" version="1" changeset="3873837" timestamp="2010-02-14T13:45:51Z" user="nfgusedautoparts" uid="113450" lat="42.3388695" lon="-76.9288745" />
+ <node id="638991424" visible="true" version="2" changeset="24204746" timestamp="2014-07-17T16:32:58Z" user="nfgusedautoparts" uid="113450" lat="42.3396214" lon="-76.9287984" />
+ <node id="638991431" visible="true" version="2" changeset="24204746" timestamp="2014-07-17T16:32:58Z" user="nfgusedautoparts" uid="113450" lat="42.3418434" lon="-76.9286122" />
+ <node id="638991437" visible="true" version="2" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3370217" lon="-76.9252857" />
+ <node id="638991438" visible="true" version="2" changeset="146168632" timestamp="2024-01-12T06:57:56Z" user="Matthew Grund" uid="1239330" lat="42.3374459" lon="-76.9287734" />
+ <node id="638991439" visible="true" version="3" changeset="146166002" timestamp="2024-01-12T04:41:15Z" user="Matthew Grund" uid="1239330" lat="42.3442009" lon="-76.9283642" />
+ <node id="638991440" visible="true" version="1" changeset="3873837" timestamp="2010-02-14T13:45:59Z" user="nfgusedautoparts" uid="113450" lat="42.3442541" lon="-76.9278016" />
+ <node id="638991442" visible="true" version="3" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3439201" lon="-76.9253946" />
+ <node id="638991443" visible="true" version="1" changeset="3873837" timestamp="2010-02-14T13:45:59Z" user="nfgusedautoparts" uid="113450" lat="42.3403605" lon="-76.9217827" />
+ <node id="638991444" visible="true" version="2" changeset="24204746" timestamp="2014-07-17T16:32:58Z" user="nfgusedautoparts" uid="113450" lat="42.3313101" lon="-76.9203266" />
+ <node id="638991445" visible="true" version="2" changeset="24204746" timestamp="2014-07-17T16:32:58Z" user="nfgusedautoparts" uid="113450" lat="42.3307115" lon="-76.9205372" />
+ <node id="638991446" visible="true" version="2" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3302165" lon="-76.9219948" />
+ <node id="638991447" visible="true" version="2" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3303924" lon="-76.9225906" />
+ <node id="2967812525" visible="true" version="2" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3287896" lon="-76.9262814" />
+ <node id="2967812526" visible="true" version="1" changeset="24204746" timestamp="2014-07-17T16:32:50Z" user="nfgusedautoparts" uid="113450" lat="42.3292700" lon="-76.9278411" />
+ <node id="2967812529" visible="true" version="1" changeset="24204746" timestamp="2014-07-17T16:32:50Z" user="nfgusedautoparts" uid="113450" lat="42.3339452" lon="-76.9283831" />
+ <node id="2967812530" visible="true" version="2" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3340779" lon="-76.9283622" />
+ <node id="2967812531" visible="true" version="1" changeset="24204746" timestamp="2014-07-17T16:32:50Z" user="nfgusedautoparts" uid="113450" lat="42.3342252" lon="-76.9270720" />
+ <node id="2967812532" visible="true" version="2" changeset="146165707" timestamp="2024-01-12T04:24:59Z" user="Matthew Grund" uid="1239330" lat="42.3371563" lon="-76.9256816" />
+ <node id="2967820335" visible="true" version="1" changeset="24204746" timestamp="2014-07-17T16:32:50Z" user="nfgusedautoparts" uid="113450" lat="42.3384086" lon="-76.9206675" />
+ <node id="2967820339" visible="true" version="1" changeset="24204746" timestamp="2014-07-17T16:32:50Z" user="nfgusedautoparts" uid="113450" lat="42.3385685" lon="-76.9290404" />
+ <node id="2967820342" visible="true" version="1" changeset="24204746" timestamp="2014-07-17T16:32:50Z" user="nfgusedautoparts" uid="113450" lat="42.3388089" lon="-76.9288910" />
+ <node id="2967820343" visible="true" version="2" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3392596" lon="-76.9208740" />
+ <node id="2967820352" visible="true" version="2" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3396786" lon="-76.9211247" />
+ <node id="2967820356" visible="true" version="2" changeset="146164773" timestamp="2024-01-12T03:33:31Z" user="Matthew Grund" uid="1239330" lat="42.3398165" lon="-76.9287777" />
+ <node id="2967820362" visible="true" version="1" changeset="24204746" timestamp="2014-07-17T16:32:51Z" user="nfgusedautoparts" uid="113450" lat="42.3400873" lon="-76.9214742" />
+ <node id="2967820363" visible="true" version="2" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3406799" lon="-76.9222809" />
+ <node id="2967820366" visible="true" version="2" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3412524" lon="-76.9230746" />
+ <node id="2967820369" visible="true" version="2" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3416175" lon="-76.9233388" />
+ <node id="2967820370" visible="true" version="2" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3420412" lon="-76.9234876" />
+ <node id="2967820371" visible="true" version="2" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3423866" lon="-76.9235432" />
+ <node id="2967820372" visible="true" version="2" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3428730" lon="-76.9236885" />
+ <node id="2967820373" visible="true" version="1" changeset="24204746" timestamp="2014-07-17T16:32:51Z" user="nfgusedautoparts" uid="113450" lat="42.3432882" lon="-76.9239632" />
+ <node id="2967820375" visible="true" version="2" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3436496" lon="-76.9244289" />
+ <node id="2967820376" visible="true" version="2" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3438218" lon="-76.9282167" />
+ <node id="2967820378" visible="true" version="2" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3440912" lon="-76.9277721" />
+ <node id="2967820379" visible="true" version="1" changeset="24204746" timestamp="2014-07-17T16:32:51Z" user="nfgusedautoparts" uid="113450" lat="42.3442346" lon="-76.9276485" />
+ <node id="4117038479" visible="true" version="2" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3323354" lon="-76.9247690" />
+ <node id="4117038480" visible="true" version="1" changeset="38504330" timestamp="2016-04-12T16:21:48Z" user="Yoshinion" uid="3151684" lat="42.3324050" lon="-76.9248698" />
+ <node id="4117038481" visible="true" version="1" changeset="38504330" timestamp="2016-04-12T16:21:48Z" user="Yoshinion" uid="3151684" lat="42.3324482" lon="-76.9249759" />
+ <node id="4117038482" visible="true" version="2" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3325135" lon="-76.9251403" />
+ <node id="4117038483" visible="true" version="1" changeset="38504330" timestamp="2016-04-12T16:21:48Z" user="Yoshinion" uid="3151684" lat="42.3325462" lon="-76.9253207" />
+ <node id="4117038484" visible="true" version="1" changeset="38504330" timestamp="2016-04-12T16:21:48Z" user="Yoshinion" uid="3151684" lat="42.3325580" lon="-76.9254374" />
+ <node id="4117038485" visible="true" version="1" changeset="38504330" timestamp="2016-04-12T16:21:48Z" user="Yoshinion" uid="3151684" lat="42.3325540" lon="-76.9255753" />
+ <node id="4117038486" visible="true" version="1" changeset="38504330" timestamp="2016-04-12T16:21:48Z" user="Yoshinion" uid="3151684" lat="42.3325383" lon="-76.9257133" />
+ <node id="4117038487" visible="true" version="1" changeset="38504330" timestamp="2016-04-12T16:21:48Z" user="Yoshinion" uid="3151684" lat="42.3325109" lon="-76.9258671" />
+ <node id="4117038488" visible="true" version="1" changeset="38504330" timestamp="2016-04-12T16:21:48Z" user="Yoshinion" uid="3151684" lat="42.3324717" lon="-76.9259732" />
+ <node id="4117039089" visible="true" version="1" changeset="38504330" timestamp="2016-04-12T16:21:48Z" user="Yoshinion" uid="3151684" lat="42.3324089" lon="-76.9260952" />
+ <node id="4117039090" visible="true" version="1" changeset="38504330" timestamp="2016-04-12T16:21:48Z" user="Yoshinion" uid="3151684" lat="42.3323305" lon="-76.9261907" />
+ <node id="4117039091" visible="true" version="1" changeset="38504330" timestamp="2016-04-12T16:21:48Z" user="Yoshinion" uid="3151684" lat="42.3322482" lon="-76.9262650" />
+ <node id="4117039092" visible="true" version="1" changeset="38504330" timestamp="2016-04-12T16:21:48Z" user="Yoshinion" uid="3151684" lat="42.3321736" lon="-76.9263180" />
+ <node id="4117039093" visible="true" version="1" changeset="38504330" timestamp="2016-04-12T16:21:48Z" user="Yoshinion" uid="3151684" lat="42.3320638" lon="-76.9263551" />
+ <node id="4117039094" visible="true" version="1" changeset="38504330" timestamp="2016-04-12T16:21:48Z" user="Yoshinion" uid="3151684" lat="42.3319305" lon="-76.9263923" />
+ <node id="4117039095" visible="true" version="1" changeset="38504330" timestamp="2016-04-12T16:21:48Z" user="Yoshinion" uid="3151684" lat="42.3317736" lon="-76.9264029" />
+ <node id="4271812298" visible="true" version="3" changeset="146166642" timestamp="2024-01-12T05:24:10Z" user="Matthew Grund" uid="1239330" lat="42.3335471" lon="-76.9204706" />
+ <node id="4271812299" visible="true" version="2" changeset="146166642" timestamp="2024-01-12T05:24:10Z" user="Matthew Grund" uid="1239330" lat="42.3332415" lon="-76.9207993" />
+ <node id="4271812300" visible="true" version="2" changeset="146166642" timestamp="2024-01-12T05:24:10Z" user="Matthew Grund" uid="1239330" lat="42.3331838" lon="-76.9208321" />
+ <node id="4271812301" visible="true" version="2" changeset="146166642" timestamp="2024-01-12T05:24:10Z" user="Matthew Grund" uid="1239330" lat="42.3330986" lon="-76.9208412" />
+ <node id="4271812302" visible="true" version="2" changeset="146166642" timestamp="2024-01-12T05:24:10Z" user="Matthew Grund" uid="1239330" lat="42.3329165" lon="-76.9208365" />
+ <node id="4271812303" visible="true" version="1" changeset="40370747" timestamp="2016-06-29T15:52:00Z" user="ajphall" uid="3768571" lat="42.3327687" lon="-76.9208345" />
+ <node id="4271812304" visible="true" version="2" changeset="146166642" timestamp="2024-01-12T05:24:10Z" user="Matthew Grund" uid="1239330" lat="42.3326346" lon="-76.9208334" />
+ <node id="4271812305" visible="true" version="2" changeset="146166642" timestamp="2024-01-12T05:24:10Z" user="Matthew Grund" uid="1239330" lat="42.3324801" lon="-76.9207958" />
+ <node id="4271812306" visible="true" version="2" changeset="146166642" timestamp="2024-01-12T05:24:10Z" user="Matthew Grund" uid="1239330" lat="42.3322559" lon="-76.9205319" />
+ <node id="4271812307" visible="true" version="2" changeset="146166642" timestamp="2024-01-12T05:24:10Z" user="Matthew Grund" uid="1239330" lat="42.3321191" lon="-76.9204441" />
+ <node id="6340979899" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3338825" lon="-76.9241195" />
+ <node id="6340979900" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3335083" lon="-76.9245552" />
+ <node id="6340979901" visible="true" version="2" changeset="146165707" timestamp="2024-01-12T04:24:59Z" user="Matthew Grund" uid="1239330" lat="42.3367086" lon="-76.9249282" />
+ <node id="6340979902" visible="true" version="2" changeset="146165707" timestamp="2024-01-12T04:24:59Z" user="Matthew Grund" uid="1239330" lat="42.3369487" lon="-76.9251649" />
+ <node id="6340979903" visible="true" version="2" changeset="146165707" timestamp="2024-01-12T04:24:59Z" user="Matthew Grund" uid="1239330" lat="42.3370883" lon="-76.9254314" />
+ <node id="6340979904" visible="true" version="2" changeset="146168632" timestamp="2024-01-12T06:57:56Z" user="Matthew Grund" uid="1239330" lat="42.3377783" lon="-76.9290483" />
+ <node id="6340979905" visible="true" version="2" changeset="146168632" timestamp="2024-01-12T06:57:56Z" user="Matthew Grund" uid="1239330" lat="42.3375593" lon="-76.9288996" />
+ <node id="6340979906" visible="true" version="2" changeset="146168632" timestamp="2024-01-12T06:57:56Z" user="Matthew Grund" uid="1239330" lat="42.3372922" lon="-76.9284036" />
+ <node id="6340979907" visible="true" version="2" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3435523" lon="-76.9283611" />
+ <node id="6340979908" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3440947" lon="-76.9285048" />
+ <node id="6340979909" visible="true" version="2" changeset="146166002" timestamp="2024-01-12T04:41:15Z" user="Matthew Grund" uid="1239330" lat="42.3442408" lon="-76.9282599" />
+ <node id="6340979910" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3438600" lon="-76.9250509" />
+ <node id="6340979911" visible="true" version="2" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3419334" lon="-76.9234669" />
+ <node id="6340979912" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3402101" lon="-76.9216051" />
+ <node id="6340979913" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3388530" lon="-76.9207218" />
+ <node id="6340979914" visible="true" version="2" changeset="146166642" timestamp="2024-01-12T05:24:10Z" user="Matthew Grund" uid="1239330" lat="42.3334703" lon="-76.9205181" />
+ <node id="6340979915" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3308553" lon="-76.9204241" />
+ <node id="6340979916" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3305679" lon="-76.9206944" />
+ <node id="6340979917" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3302344" lon="-76.9214585" />
+ <node id="6340979918" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3309693" lon="-76.9231874" />
+ <node id="6340979919" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3311691" lon="-76.9232472" />
+ <node id="6340979920" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3290752" lon="-76.9262182" />
+ <node id="6340979921" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3285726" lon="-76.9265181" />
+ <node id="6340979922" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3284719" lon="-76.9269340" />
+ <node id="6340979923" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3285729" lon="-76.9274017" />
+ <node id="6340979924" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:28Z" user="patodiez" uid="1856060" lat="42.3286716" lon="-76.9275531" />
+ <node id="6340979925" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3289013" lon="-76.9277406" />
+ <node id="6340979926" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3343053" lon="-76.9281083" />
+ <node id="6340979927" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3343712" lon="-76.9275346" />
+ <node id="6340979928" visible="true" version="1" changeset="68195948" timestamp="2019-03-16T05:26:29Z" user="patodiez" uid="1856060" lat="42.3334597" lon="-76.9248590" />
+ <node id="11509965245" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3438992" lon="-76.9252482" />
+ <node id="11509965246" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3441015" lon="-76.9265398" />
+ <node id="11509965247" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3440572" lon="-76.9265576" />
+ <node id="11509965248" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3441114" lon="-76.9269567" />
+ <node id="11509965249" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3441295" lon="-76.9271268" />
+ <node id="11509965250" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3441361" lon="-76.9272976" />
+ <node id="11509965251" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3441322" lon="-76.9274506" />
+ <node id="11509965252" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3441257" lon="-76.9275599" />
+ <node id="11509965253" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3440674" lon="-76.9278526" />
+ <node id="11509965254" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3440343" lon="-76.9279311" />
+ <node id="11509965255" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3439516" lon="-76.9280715" />
+ <node id="11509965256" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3439099" lon="-76.9281288" />
+ <node id="11509965257" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3438721" lon="-76.9281725" />
+ <node id="11509965258" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3437619" lon="-76.9282672" />
+ <node id="11509965259" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3436978" lon="-76.9283086" />
+ <node id="11509965260" visible="true" version="1" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330" lat="42.3431931" lon="-76.9284360" />
+ <node id="11510080853" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3438215" lon="-76.9249054" />
+ <node id="11510080854" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3437212" lon="-76.9245904" />
+ <node id="11510080855" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3435652" lon="-76.9242912" />
+ <node id="11510080856" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3434001" lon="-76.9240735" />
+ <node id="11510080857" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3431346" lon="-76.9238414" />
+ <node id="11510080858" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3427292" lon="-76.9236252" />
+ <node id="11510080859" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3418574" lon="-76.9234460" />
+ <node id="11510080860" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3417114" lon="-76.9233904" />
+ <node id="11510080861" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3413448" lon="-76.9231580" />
+ <node id="11510080862" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3411486" lon="-76.9229732" />
+ <node id="11510080863" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3409504" lon="-76.9227256" />
+ <node id="11510080864" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3408622" lon="-76.9225914" />
+ <node id="11510080865" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3404710" lon="-76.9219361" />
+ <node id="11510080866" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3399507" lon="-76.9213462" />
+ <node id="11510080867" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3393718" lon="-76.9209323" />
+ <node id="11510080868" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3396010" lon="-76.9210683" />
+ <node id="11510080869" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3390833" lon="-76.9207943" />
+ <node id="11510080870" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3389862" lon="-76.9207587" />
+ <node id="11510080871" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3386445" lon="-76.9206800" />
+ <node id="11510080877" visible="true" version="1" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330" lat="42.3385213" lon="-76.9206735" />
+ <node id="11510098829" visible="true" version="1" changeset="146165707" timestamp="2024-01-12T04:24:59Z" user="Matthew Grund" uid="1239330" lat="42.3371256" lon="-76.9255363" />
+ <node id="11510098830" visible="true" version="1" changeset="146165707" timestamp="2024-01-12T04:24:59Z" user="Matthew Grund" uid="1239330" lat="42.3371716" lon="-76.9258285" />
+ <node id="11510098831" visible="true" version="1" changeset="146165707" timestamp="2024-01-12T04:24:59Z" user="Matthew Grund" uid="1239330" lat="42.3366045" lon="-76.9248719" />
+ <node id="11510098832" visible="true" version="1" changeset="146165707" timestamp="2024-01-12T04:24:59Z" user="Matthew Grund" uid="1239330" lat="42.3368794" lon="-76.9250812" />
+ <node id="11510142180" visible="true" version="1" changeset="146166002" timestamp="2024-01-12T04:41:15Z" user="Matthew Grund" uid="1239330" lat="42.3440459" lon="-76.9285379" />
+ <node id="11510142181" visible="true" version="1" changeset="146166002" timestamp="2024-01-12T04:41:15Z" user="Matthew Grund" uid="1239330" lat="42.3441438" lon="-76.9284549" />
+ <node id="11510142182" visible="true" version="1" changeset="146166002" timestamp="2024-01-12T04:41:15Z" user="Matthew Grund" uid="1239330" lat="42.3442677" lon="-76.9279689" />
+ <node id="11510173368" visible="true" version="1" changeset="146166642" timestamp="2024-01-12T05:24:10Z" user="Matthew Grund" uid="1239330" lat="42.3320036" lon="-76.9204108" />
+ <node id="11510215169" visible="true" version="1" changeset="146166642" timestamp="2024-01-12T05:24:10Z" user="Matthew Grund" uid="1239330" lat="42.3323898" lon="-76.9206971" />
+ <node id="11510215170" visible="true" version="1" changeset="146166642" timestamp="2024-01-12T05:24:10Z" user="Matthew Grund" uid="1239330" lat="42.3325478" lon="-76.9208262" />
+ <node id="11510215171" visible="true" version="1" changeset="146166642" timestamp="2024-01-12T05:24:10Z" user="Matthew Grund" uid="1239330" lat="42.3332941" lon="-76.9207356" />
+ <node id="11510215172" visible="true" version="1" changeset="146166642" timestamp="2024-01-12T05:24:10Z" user="Matthew Grund" uid="1239330" lat="42.3333697" lon="-76.9206173" />
+ <node id="11510310579" visible="true" version="1" changeset="146168632" timestamp="2024-01-12T06:57:56Z" user="Matthew Grund" uid="1239330" lat="42.3373190" lon="-76.9285285" />
+ <way id="20163576" visible="true" version="8" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="2967820379" />
+  <nd ref="11509965246" />
+  <nd ref="213219015" />
+  <nd ref="213219012" />
+  <nd ref="213219010" />
+  <nd ref="638991442" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Watkins Glen International" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="20164027" visible="true" version="7" changeset="146164528" timestamp="2024-01-12T03:20:29Z" user="Matthew Grund" uid="1239330">
+  <nd ref="638991424" />
+  <nd ref="2967820356" />
+  <nd ref="638991431" />
+  <nd ref="213223417" />
+  <nd ref="11509965260" />
+  <nd ref="6340979907" />
+  <nd ref="638875810" />
+  <nd ref="11509965259" />
+  <nd ref="11509965258" />
+  <nd ref="2967820376" />
+  <nd ref="11509965257" />
+  <nd ref="11509965256" />
+  <nd ref="11509965255" />
+  <nd ref="213223420" />
+  <nd ref="11509965254" />
+  <nd ref="11509965253" />
+  <nd ref="2967820378" />
+  <nd ref="213223422" />
+  <nd ref="11509965252" />
+  <nd ref="11509965251" />
+  <nd ref="11509965250" />
+  <nd ref="11509965249" />
+  <nd ref="11509965248" />
+  <nd ref="11509965247" />
+  <nd ref="213219015" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Pit Lane" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="50262689" visible="true" version="4" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="213218903" />
+  <nd ref="213218905" />
+  <nd ref="213218906" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Watkins Glen International" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="50289311" visible="true" version="3" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="2967820339" />
+  <nd ref="638991419" />
+  <nd ref="2967820342" />
+  <nd ref="638991422" />
+  <nd ref="638991424" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Pit Lane" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+ </way>
+ <way id="293208056" visible="true" version="5" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="638875818" />
+  <nd ref="638991444" />
+  <nd ref="213218978" />
+  <nd ref="6340979915" />
+  <nd ref="638991445" />
+  <nd ref="6340979916" />
+  <nd ref="213218975" />
+  <nd ref="213218972" />
+  <nd ref="6340979917" />
+  <nd ref="213218969" />
+  <nd ref="638991446" />
+  <nd ref="213218966" />
+  <nd ref="638991447" />
+  <nd ref="213218963" />
+  <nd ref="213218903" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Outer Loop" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="293208060" visible="true" version="3" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="213218903" />
+  <nd ref="6340979918" />
+  <nd ref="6340979919" />
+  <nd ref="213218959" />
+  <nd ref="213218958" />
+  <nd ref="638781625" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Short Course" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="293208062" visible="true" version="3" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330">
+  <nd ref="2967820371" />
+  <nd ref="2967820370" />
+  <nd ref="6340979911" />
+  <nd ref="11510080859" />
+  <nd ref="213218997" />
+  <nd ref="11510080860" />
+  <nd ref="2967820369" />
+  <nd ref="213218994" />
+  <nd ref="11510080861" />
+  <nd ref="2967820366" />
+  <nd ref="11510080862" />
+  <nd ref="213218991" />
+  <nd ref="11510080863" />
+  <nd ref="11510080864" />
+  <nd ref="2967820363" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="The Esses" />
+  <tag k="oneway" v="yes" />
+  <tag k="ref" v="3" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="293208063" visible="true" version="4" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330">
+  <nd ref="638991442" />
+  <nd ref="11509965245" />
+  <nd ref="6340979910" />
+  <nd ref="11510080853" />
+  <nd ref="638875820" />
+  <nd ref="11510080854" />
+  <nd ref="2967820375" />
+  <nd ref="11510080855" />
+  <nd ref="213219007" />
+  <nd ref="11510080856" />
+  <nd ref="2967820373" />
+  <nd ref="11510080857" />
+  <nd ref="213219004" />
+  <nd ref="2967820372" />
+  <nd ref="11510080858" />
+  <nd ref="213219001" />
+  <nd ref="2967820371" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="The Esses" />
+  <tag k="oneway" v="yes" />
+  <tag k="ref" v="2" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="293208064" visible="true" version="3" changeset="146165466" timestamp="2024-01-12T04:10:58Z" user="Matthew Grund" uid="1239330">
+  <nd ref="2967820363" />
+  <nd ref="11510080865" />
+  <nd ref="638991443" />
+  <nd ref="6340979912" />
+  <nd ref="2967820362" />
+  <nd ref="11510080866" />
+  <nd ref="213218988" />
+  <nd ref="2967820352" />
+  <nd ref="11510080868" />
+  <nd ref="213218985" />
+  <nd ref="11510080867" />
+  <nd ref="2967820343" />
+  <nd ref="11510080869" />
+  <nd ref="11510080870" />
+  <nd ref="6340979913" />
+  <nd ref="11510080871" />
+  <nd ref="11510080877" />
+  <nd ref="2967820335" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="The Esses" />
+  <tag k="oneway" v="yes" />
+  <tag k="ref" v="4" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="293208065" visible="true" version="4" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="213219037" />
+  <nd ref="11510098831" />
+  <nd ref="6340979901" />
+  <nd ref="213219035" />
+  <nd ref="11510098832" />
+  <nd ref="6340979902" />
+  <nd ref="638991437" />
+  <nd ref="6340979903" />
+  <nd ref="11510098829" />
+  <nd ref="2967812532" />
+  <nd ref="11510098830" />
+  <nd ref="213219033" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="The Fast Lefthander" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="293208066" visible="true" version="3" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="213218945" />
+  <nd ref="2967812529" />
+  <nd ref="2967812530" />
+  <nd ref="638991386" />
+  <nd ref="6340979926" />
+  <nd ref="213218947" />
+  <nd ref="638991388" />
+  <nd ref="6340979927" />
+  <nd ref="213218949" />
+  <nd ref="2967812531" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="The Heel" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="293208067" visible="true" version="4" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="213219023" />
+  <nd ref="213219021" />
+  <nd ref="11510142180" />
+  <nd ref="6340979908" />
+  <nd ref="11510142181" />
+  <nd ref="638991439" />
+  <nd ref="6340979909" />
+  <nd ref="213219018" />
+  <nd ref="11510142182" />
+  <nd ref="638991440" />
+  <nd ref="2967820379" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="The Ninety" />
+  <tag k="oneway" v="yes" />
+  <tag k="ref" v="1" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="293208068" visible="true" version="4" changeset="182184869" timestamp="2026-05-04T03:05:55Z" user="Adon Dela Rosa" uid="23928894">
+  <nd ref="213218951" />
+  <nd ref="213218954" />
+  <nd ref="6340979928" />
+  <nd ref="638991391" />
+  <nd ref="6340979900" />
+  <nd ref="638991392" />
+  <nd ref="638991397" />
+  <nd ref="6340979899" />
+  <nd ref="638781625" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="The Boot" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="293208069" visible="true" version="3" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="213218926" />
+  <nd ref="6340979920" />
+  <nd ref="638991383" />
+  <nd ref="2967812525" />
+  <nd ref="213218928" />
+  <nd ref="6340979921" />
+  <nd ref="213218932" />
+  <nd ref="6340979922" />
+  <nd ref="213218935" />
+  <nd ref="6340979923" />
+  <nd ref="6340979924" />
+  <nd ref="213218939" />
+  <nd ref="6340979925" />
+  <nd ref="213218941" />
+  <nd ref="2967812526" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="The Toe" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="293208070" visible="true" version="2" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="638781625" />
+  <nd ref="213219037" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Watkins Glen International" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="293208071" visible="true" version="2" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="2967812531" />
+  <nd ref="213218951" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Watkins Glen International" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="293208072" visible="true" version="2" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="213218924" />
+  <nd ref="213218926" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Watkins Glen International" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="293208073" visible="true" version="2" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="2967812526" />
+  <nd ref="213218945" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Watkins Glen International" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="293208074" visible="true" version="5" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="2967820335" />
+  <nd ref="638875815" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Watkins Glen International" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="293208075" visible="true" version="3" changeset="146168632" timestamp="2024-01-12T06:57:56Z" user="Matthew Grund" uid="1239330">
+  <nd ref="213219033" />
+  <nd ref="213219032" />
+  <nd ref="6340979906" />
+  <nd ref="11510310579" />
+  <nd ref="213219030" />
+  <nd ref="638991438" />
+  <nd ref="6340979905" />
+  <nd ref="213219028" />
+  <nd ref="6340979904" />
+  <nd ref="638991418" />
+  <nd ref="213219026" />
+  <nd ref="2967820339" />
+  <nd ref="213219023" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Watkins Glen International" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="343460633" visible="true" version="2" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="638875815" />
+  <nd ref="638875818" />
+  <tag k="disused" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Watkins Glen International" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="tiger:cfcc" v="A41" />
+  <tag k="tiger:county" v="Schuyler, NY" />
+ </way>
+ <way id="409834185" visible="true" version="3" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="213218906" />
+  <nd ref="4117038479" />
+  <nd ref="4117038480" />
+  <nd ref="4117038481" />
+  <nd ref="4117038482" />
+  <nd ref="4117038483" />
+  <nd ref="4117038484" />
+  <nd ref="4117038485" />
+  <nd ref="4117038486" />
+  <nd ref="4117038487" />
+  <nd ref="4117038488" />
+  <nd ref="4117039089" />
+  <nd ref="4117039090" />
+  <nd ref="4117039091" />
+  <nd ref="4117039092" />
+  <nd ref="4117039093" />
+  <nd ref="4117039094" />
+  <nd ref="4117039095" />
+  <nd ref="213218924" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="The Chute" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+ </way>
+ <way id="428026652" visible="true" version="5" changeset="171522702" timestamp="2025-09-06T02:01:31Z" user="Mr Matt K" uid="20380615">
+  <nd ref="638875815" />
+  <nd ref="4271812298" />
+  <nd ref="6340979914" />
+  <nd ref="11510215172" />
+  <nd ref="11510215171" />
+  <nd ref="4271812299" />
+  <nd ref="4271812300" />
+  <nd ref="4271812301" />
+  <nd ref="4271812302" />
+  <nd ref="4271812303" />
+  <nd ref="4271812304" />
+  <nd ref="11510215170" />
+  <nd ref="4271812305" />
+  <nd ref="11510215169" />
+  <nd ref="4271812306" />
+  <nd ref="4271812307" />
+  <nd ref="11510173368" />
+  <nd ref="638875818" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Inner Loop" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+ </way>
+ <relation id="4872324" visible="true" version="4" changeset="46724873" timestamp="2017-03-09T23:31:37Z" user="nfgusedautoparts" uid="113450">
+  <member type="way" ref="293208069" role="" />
+  <member type="way" ref="293208072" role="" />
+  <member type="way" ref="50262689" role="" />
+  <member type="way" ref="293208056" role="" />
+  <member type="way" ref="428026652" role="" />
+  <member type="way" ref="293208074" role="" />
+  <member type="way" ref="293208064" role="" />
+  <member type="way" ref="293208062" role="" />
+  <member type="way" ref="293208063" role="" />
+  <member type="way" ref="20163576" role="" />
+  <member type="way" ref="293208067" role="" />
+  <member type="way" ref="293208075" role="" />
+  <member type="way" ref="293208065" role="" />
+  <member type="way" ref="293208070" role="" />
+  <member type="way" ref="293208068" role="" />
+  <member type="way" ref="293208071" role="" />
+  <member type="way" ref="293208066" role="" />
+  <member type="way" ref="293208073" role="" />
+  <member type="way" ref="20164027" role="" />
+  <member type="way" ref="50289311" role="" />
+  <member type="way" ref="409834185" role="" />
+  <tag k="name" v="Watkins Glen Long Course" />
+  <tag k="start_date" v="1991" />
+  <tag k="type" v="circuit" />
+ </relation>
+ <relation id="4872325" visible="true" version="3" changeset="46724873" timestamp="2017-03-09T23:31:37Z" user="nfgusedautoparts" uid="113450">
+  <member type="way" ref="293208073" role="" />
+  <member type="way" ref="293208066" role="" />
+  <member type="way" ref="293208071" role="" />
+  <member type="way" ref="293208068" role="" />
+  <member type="way" ref="293208070" role="" />
+  <member type="way" ref="293208065" role="" />
+  <member type="way" ref="293208075" role="" />
+  <member type="way" ref="293208067" role="" />
+  <member type="way" ref="20163576" role="" />
+  <member type="way" ref="293208063" role="" />
+  <member type="way" ref="293208062" role="" />
+  <member type="way" ref="293208064" role="" />
+  <member type="way" ref="293208074" role="" />
+  <member type="way" ref="343460633" role="" />
+  <member type="way" ref="293208056" role="" />
+  <member type="way" ref="50262689" role="" />
+  <member type="way" ref="293208072" role="" />
+  <member type="way" ref="293208069" role="" />
+  <member type="way" ref="20164027" role="" />
+  <member type="way" ref="50289311" role="" />
+  <member type="way" ref="409834185" role="" />
+  <tag k="end_date" v="1991" />
+  <tag k="name" v="Watkins Glen Long Course" />
+  <tag k="start_date" v="1971" />
+  <tag k="type" v="circuit" />
+ </relation>
+ <relation id="4872326" visible="true" version="2" changeset="40374600" timestamp="2016-06-29T19:12:22Z" user="ajphall" uid="3768571">
+  <member type="way" ref="50289311" role="" />
+  <member type="way" ref="20164027" role="" />
+  <member type="way" ref="293208056" role="" />
+  <member type="way" ref="428026652" role="" />
+  <member type="way" ref="293208060" role="" />
+  <member type="way" ref="293208070" role="" />
+  <member type="way" ref="293208065" role="" />
+  <member type="way" ref="293208075" role="" />
+  <member type="way" ref="293208067" role="" />
+  <member type="way" ref="20163576" role="" />
+  <member type="way" ref="293208063" role="" />
+  <member type="way" ref="293208062" role="" />
+  <member type="way" ref="293208064" role="" />
+  <member type="way" ref="293208074" role="" />
+  <tag k="name" v="Watkins Glen Short Course" />
+  <tag k="start_date" v="1992" />
+  <tag k="type" v="circuit" />
+ </relation>
+ <relation id="4872327" visible="true" version="1" changeset="30873312" timestamp="2015-05-07T13:10:07Z" user="nfgusedautoparts" uid="113450">
+  <member type="way" ref="50289311" role="" />
+  <member type="way" ref="20164027" role="" />
+  <member type="way" ref="293208056" role="" />
+  <member type="way" ref="293208060" role="" />
+  <member type="way" ref="293208070" role="" />
+  <member type="way" ref="293208065" role="" />
+  <member type="way" ref="293208075" role="" />
+  <member type="way" ref="293208067" role="" />
+  <member type="way" ref="20163576" role="" />
+  <member type="way" ref="293208063" role="" />
+  <member type="way" ref="293208062" role="" />
+  <member type="way" ref="293208064" role="" />
+  <member type="way" ref="293208074" role="" />
+  <member type="way" ref="343460633" role="" />
+  <tag k="end_date" v="1991" />
+  <tag k="name" v="Watkins Glen Short Course" />
+  <tag k="start_date" v="1971" />
+  <tag k="type" v="circuit" />
+ </relation>
+ </osm>

@@ -1,0 +1,336 @@
+{
+ "id": "assen",
+ "recipe": "tools/track/tracks/assen.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   359172905
+  ],
+  "raw_length_m": 4552.2,
+  "length_m": 4551.1,
+  "official_length_m": 4542.0,
+  "length_error": 0.002,
+  "candidates": []
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 2.88,
+  "max_grade": 0.0098,
+  "min_grade": -0.0148,
+  "origin_m": 12.02
+ },
+ "turns": {
+  "official": 18,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "TT Circuit",
+    "direction": "right",
+    "s_apex": 271.4,
+    "min_radius": 25.0
+   },
+   {
+    "id": "T2",
+    "name": "TT Circuit",
+    "direction": "right",
+    "s_apex": 433.0,
+    "min_radius": 36.6
+   },
+   {
+    "id": "T3",
+    "name": "TT Circuit",
+    "direction": "right",
+    "s_apex": 594.7,
+    "min_radius": 44.9
+   },
+   {
+    "id": "T4",
+    "name": "TT Circuit",
+    "direction": "right",
+    "s_apex": 788.3,
+    "min_radius": 45.6
+   },
+   {
+    "id": "T5",
+    "name": "TT Circuit",
+    "direction": "left",
+    "s_apex": 920.0,
+    "min_radius": 20.0
+   },
+   {
+    "id": "T6",
+    "name": "TT Circuit",
+    "direction": "right",
+    "s_apex": 1716.2,
+    "min_radius": 33.5
+   },
+   {
+    "id": "T7",
+    "name": "TT Circuit",
+    "direction": "left",
+    "s_apex": 1784.1,
+    "min_radius": 72.3
+   },
+   {
+    "id": "T8",
+    "name": "TT Circuit",
+    "direction": "right",
+    "s_apex": 2097.4,
+    "min_radius": 50.4
+   },
+   {
+    "id": "T9",
+    "name": "TT Circuit",
+    "direction": "left",
+    "s_apex": 2564.4,
+    "min_radius": 40.2
+   },
+   {
+    "id": "T10",
+    "name": "TT Circuit",
+    "direction": "right",
+    "s_apex": 2787.9,
+    "min_radius": 42.9
+   },
+   {
+    "id": "T11",
+    "name": "TT Circuit",
+    "direction": "right",
+    "s_apex": 2999.4,
+    "min_radius": 78.0
+   },
+   {
+    "id": "T12",
+    "name": "TT Circuit",
+    "direction": "right",
+    "s_apex": 3252.8,
+    "min_radius": 65.8
+   },
+   {
+    "id": "T13",
+    "name": "TT Circuit",
+    "direction": "right",
+    "s_apex": 3550.2,
+    "min_radius": 74.0
+   },
+   {
+    "id": "T14",
+    "name": "TT Circuit",
+    "direction": "left",
+    "s_apex": 3656.0,
+    "min_radius": 101.0
+   },
+   {
+    "id": "T15",
+    "name": "TT Circuit",
+    "direction": "left",
+    "s_apex": 3805.6,
+    "min_radius": 101.9
+   },
+   {
+    "id": "T16",
+    "name": "TT Circuit",
+    "direction": "right",
+    "s_apex": 4142.9,
+    "min_radius": 20.2
+   },
+   {
+    "id": "T17",
+    "name": "TT Circuit",
+    "direction": "left",
+    "s_apex": 4186.8,
+    "min_radius": 26.3
+   },
+   {
+    "id": "T18",
+    "name": "TT Circuit",
+    "direction": "right",
+    "s_apex": 4260.6,
+    "min_radius": 124.6
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 271.4,
+    "direction": "right",
+    "angle_deg": 76.1,
+    "kind": "corner",
+    "min_radius": 25.0,
+    "used": true
+   },
+   {
+    "s_apex": 433.0,
+    "direction": "right",
+    "angle_deg": 44.6,
+    "kind": "corner",
+    "min_radius": 36.6,
+    "used": true
+   },
+   {
+    "s_apex": 594.7,
+    "direction": "right",
+    "angle_deg": 120.3,
+    "kind": "corner",
+    "min_radius": 44.9,
+    "used": true
+   },
+   {
+    "s_apex": 788.3,
+    "direction": "right",
+    "angle_deg": 100.0,
+    "kind": "corner",
+    "min_radius": 45.6,
+    "used": true
+   },
+   {
+    "s_apex": 920.0,
+    "direction": "left",
+    "angle_deg": 182.8,
+    "kind": "corner",
+    "min_radius": 20.0,
+    "used": true
+   },
+   {
+    "s_apex": 1039.7,
+    "direction": "left",
+    "angle_deg": 11.9,
+    "kind": "kink",
+    "min_radius": 187.0,
+    "used": false
+   },
+   {
+    "s_apex": 1109.6,
+    "direction": "right",
+    "angle_deg": 14.3,
+    "kind": "kink",
+    "min_radius": 155.7,
+    "used": false
+   },
+   {
+    "s_apex": 1716.2,
+    "direction": "right",
+    "angle_deg": 50.7,
+    "kind": "corner",
+    "min_radius": 33.5,
+    "used": true
+   },
+   {
+    "s_apex": 1784.1,
+    "direction": "left",
+    "angle_deg": 84.5,
+    "kind": "corner",
+    "min_radius": 72.3,
+    "used": true
+   },
+   {
+    "s_apex": 2097.4,
+    "direction": "right",
+    "angle_deg": 92.7,
+    "kind": "corner",
+    "min_radius": 50.4,
+    "used": true
+   },
+   {
+    "s_apex": 2271.0,
+    "direction": "left",
+    "angle_deg": 11.7,
+    "kind": "kink",
+    "min_radius": 223.3,
+    "used": false
+   },
+   {
+    "s_apex": 2362.8,
+    "direction": "right",
+    "angle_deg": 5.9,
+    "kind": "kink",
+    "min_radius": 340.6,
+    "used": false
+   },
+   {
+    "s_apex": 2564.4,
+    "direction": "left",
+    "angle_deg": 80.1,
+    "kind": "corner",
+    "min_radius": 40.2,
+    "used": true
+   },
+   {
+    "s_apex": 2787.9,
+    "direction": "right",
+    "angle_deg": 112.8,
+    "kind": "corner",
+    "min_radius": 42.9,
+    "used": true
+   },
+   {
+    "s_apex": 2999.4,
+    "direction": "right",
+    "angle_deg": 87.9,
+    "kind": "corner",
+    "min_radius": 78.0,
+    "used": true
+   },
+   {
+    "s_apex": 3252.8,
+    "direction": "right",
+    "angle_deg": 32.0,
+    "kind": "corner",
+    "min_radius": 65.8,
+    "used": true
+   },
+   {
+    "s_apex": 3550.2,
+    "direction": "right",
+    "angle_deg": 17.1,
+    "kind": "corner",
+    "min_radius": 74.0,
+    "used": true
+   },
+   {
+    "s_apex": 3656.0,
+    "direction": "left",
+    "angle_deg": 20.1,
+    "kind": "corner",
+    "min_radius": 101.0,
+    "used": true
+   },
+   {
+    "s_apex": 3805.6,
+    "direction": "left",
+    "angle_deg": 58.4,
+    "kind": "corner",
+    "min_radius": 101.9,
+    "used": true
+   },
+   {
+    "s_apex": 4142.9,
+    "direction": "right",
+    "angle_deg": 79.0,
+    "kind": "corner",
+    "min_radius": 20.2,
+    "used": true
+   },
+   {
+    "s_apex": 4186.8,
+    "direction": "left",
+    "angle_deg": 54.7,
+    "kind": "corner",
+    "min_radius": 26.3,
+    "used": true
+   },
+   {
+    "s_apex": 4260.6,
+    "direction": "right",
+    "angle_deg": 21.7,
+    "kind": "corner",
+    "min_radius": 124.6,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (52.963165, 6.525850). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

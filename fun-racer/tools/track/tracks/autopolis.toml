@@ -1,0 +1,19 @@
+# Minimal build (shape and elevation only) for event(s) jsf_autopolis, jgt_autopolis.
+
+id = "autopolis"
+series = "circuit"
+name = "Autopolis"
+grand_prix = "Round · Autopolis"
+country = "Japan"
+country_code = "JP"
+city = "Hita"
+length_m = 4674
+turns = 18
+
+[osm]
+# Picked by hand from the map ways, unverified.
+ways = [115069063]
+bbox = [130.9600, 33.0270, 130.9900, 33.0470]
+
+[elevation]
+dataset = "terrarium"

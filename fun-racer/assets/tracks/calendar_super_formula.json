@@ -3,6 +3,7 @@
  "tracks": [
   {
    "id": "jsf_motegi",
+   "track": "motegi",
    "name": "Motegi",
    "grand_prix": "Season opener · Motegi",
    "country": "Japan",
@@ -13,6 +14,7 @@
   },
   {
    "id": "jsf_autopolis",
+   "track": "autopolis",
    "name": "Autopolis",
    "grand_prix": "Round · Autopolis",
    "country": "Japan",
@@ -23,6 +25,7 @@
   },
   {
    "id": "jsf_sugo",
+   "track": "sugo",
    "name": "Sugo",
    "grand_prix": "Round · Sugo",
    "country": "Japan",
@@ -44,6 +47,7 @@
   },
   {
    "id": "jsf_okayama",
+   "track": "okayama",
    "name": "Okayama",
    "grand_prix": "Round · Mimasaka",
    "country": "Japan",

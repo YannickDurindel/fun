@@ -1,0 +1,15 @@
+{
+  "id": "mid_ohio",
+  "name": "Mid-Ohio, Lexington",
+  "grand_prix": "Road course · Lexington",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Lexington",
+  "length_m": 3634,
+  "turns": 13,
+  "scene": "res://scenes/tracks/mid_ohio.tscn",
+  "track_json": "res://assets/tracks/mid_ohio/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

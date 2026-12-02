@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2196670 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="469811446" visible="true" version="3" changeset="50735429" timestamp="2017-08-01T00:02:15Z" user="ViriatoLusitano" uid="1963239" lat="37.2358315" lon="-8.6290559"/>
+ <node id="469811447" visible="true" version="4" changeset="50735429" timestamp="2017-08-01T00:02:15Z" user="ViriatoLusitano" uid="1963239" lat="37.2355453" lon="-8.6296692"/>
+ <node id="5006082193" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:02:14Z" user="ViriatoLusitano" uid="1963239" lat="37.2354713" lon="-8.6298090"/>
+ <way id="511858549" visible="true" version="2" changeset="80081472" timestamp="2020-01-25T18:50:15Z" user="luisforte" uid="3305165">
+  <nd ref="469811446"/>
+  <nd ref="469811447"/>
+  <nd ref="5006082193"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="lanes" v="1"/>
+  <tag k="maxspeed" v="none"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="smoothness" v="excellent"/>
+  <tag k="source" v="https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_de_Algarve.svg"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="width" v="14"/>
+ </way>
+</osm>

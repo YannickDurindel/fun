@@ -1,0 +1,326 @@
+{
+ "id": "phillip_island",
+ "recipe": "tools/track/tracks/phillip_island.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   43598473
+  ],
+  "raw_length_m": 4458.7,
+  "length_m": 4457.3,
+  "official_length_m": 4448.0,
+  "length_error": 0.00209,
+  "candidates": [
+   {
+    "length_m": 4458.6,
+    "ways": [
+     43598473
+    ]
+   },
+   {
+    "length_m": 4400.0,
+    "ways": [
+     43598473,
+     1436851708,
+     1436851709,
+     903048485
+    ]
+   },
+   {
+    "length_m": 4403.3,
+    "ways": [
+     43598473,
+     1436851708,
+     1436851709,
+     43598484
+    ]
+   },
+   {
+    "length_m": 749.8,
+    "ways": [
+     168090004,
+     219077061
+    ]
+   },
+   {
+    "length_m": 727.4,
+    "ways": [
+     168090004,
+     219077061,
+     219077062
+    ]
+   },
+   {
+    "length_m": 720.4,
+    "ways": [
+     168090004,
+     219077061,
+     219077062
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 25.93,
+  "max_grade": 0.0577,
+  "min_grade": -0.0599,
+  "origin_m": 45.54
+ },
+ "turns": {
+  "official": 12,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Phillip Island GP Circuit",
+    "direction": "right",
+    "s_apex": 554.8,
+    "min_radius": 111.3
+   },
+   {
+    "id": "T2",
+    "name": "Phillip Island GP Circuit",
+    "direction": "left",
+    "s_apex": 886.0,
+    "min_radius": 64.8
+   },
+   {
+    "id": "T3",
+    "name": "Phillip Island GP Circuit",
+    "direction": "left",
+    "s_apex": 1546.5,
+    "min_radius": 144.8
+   },
+   {
+    "id": "T4",
+    "name": "Phillip Island GP Circuit",
+    "direction": "right",
+    "s_apex": 1851.8,
+    "min_radius": 23.8
+   },
+   {
+    "id": "T5",
+    "name": "Phillip Island GP Circuit",
+    "direction": "right",
+    "s_apex": 2013.5,
+    "min_radius": 137.1
+   },
+   {
+    "id": "T6",
+    "name": "Phillip Island GP Circuit",
+    "direction": "left",
+    "s_apex": 2183.1,
+    "min_radius": 43.6
+   },
+   {
+    "id": "T7",
+    "name": "Phillip Island GP Circuit",
+    "direction": "right",
+    "s_apex": 2670.0,
+    "min_radius": 109.5
+   },
+   {
+    "id": "T8",
+    "name": "Phillip Island GP Circuit",
+    "direction": "left",
+    "s_apex": 3007.2,
+    "min_radius": 71.8
+   },
+   {
+    "id": "T9",
+    "name": "Phillip Island GP Circuit",
+    "direction": "right",
+    "s_apex": 3298.6,
+    "min_radius": 22.8
+   },
+   {
+    "id": "T10",
+    "name": "Phillip Island GP Circuit",
+    "direction": "left",
+    "s_apex": 3410.3,
+    "min_radius": 66.6
+   },
+   {
+    "id": "T11",
+    "name": "Phillip Island GP Circuit",
+    "direction": "left",
+    "s_apex": 3927.2,
+    "min_radius": 95.8
+   },
+   {
+    "id": "T12",
+    "name": "Phillip Island GP Circuit",
+    "direction": "left",
+    "s_apex": 3961.1,
+    "min_radius": 209.5
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 554.8,
+    "direction": "right",
+    "angle_deg": 76.7,
+    "kind": "corner",
+    "min_radius": 111.3,
+    "used": true
+   },
+   {
+    "s_apex": 886.0,
+    "direction": "left",
+    "angle_deg": 195.2,
+    "kind": "corner",
+    "min_radius": 64.8,
+    "used": true
+   },
+   {
+    "s_apex": 1163.4,
+    "direction": "left",
+    "angle_deg": 4.1,
+    "kind": "kink",
+    "min_radius": 321.4,
+    "used": false
+   },
+   {
+    "s_apex": 1394.9,
+    "direction": "left",
+    "angle_deg": 7.0,
+    "kind": "kink",
+    "min_radius": 148.0,
+    "used": false
+   },
+   {
+    "s_apex": 1546.5,
+    "direction": "left",
+    "angle_deg": 37.7,
+    "kind": "corner",
+    "min_radius": 144.8,
+    "used": true
+   },
+   {
+    "s_apex": 1630.3,
+    "direction": "left",
+    "angle_deg": 4.9,
+    "kind": "kink",
+    "min_radius": 365.6,
+    "used": false
+   },
+   {
+    "s_apex": 1851.8,
+    "direction": "right",
+    "angle_deg": 161.8,
+    "kind": "corner",
+    "min_radius": 23.8,
+    "used": true
+   },
+   {
+    "s_apex": 2013.5,
+    "direction": "right",
+    "angle_deg": 14.5,
+    "kind": "kink",
+    "min_radius": 137.1,
+    "used": true
+   },
+   {
+    "s_apex": 2183.1,
+    "direction": "left",
+    "angle_deg": 156.1,
+    "kind": "corner",
+    "min_radius": 43.6,
+    "used": true
+   },
+   {
+    "s_apex": 2306.8,
+    "direction": "left",
+    "angle_deg": 5.0,
+    "kind": "kink",
+    "min_radius": 267.6,
+    "used": false
+   },
+   {
+    "s_apex": 2402.6,
+    "direction": "left",
+    "angle_deg": 12.5,
+    "kind": "kink",
+    "min_radius": 171.5,
+    "used": false
+   },
+   {
+    "s_apex": 2464.5,
+    "direction": "left",
+    "angle_deg": 7.1,
+    "kind": "kink",
+    "min_radius": 206.7,
+    "used": false
+   },
+   {
+    "s_apex": 2670.0,
+    "direction": "right",
+    "angle_deg": 46.9,
+    "kind": "corner",
+    "min_radius": 109.5,
+    "used": true
+   },
+   {
+    "s_apex": 2861.6,
+    "direction": "left",
+    "angle_deg": 7.8,
+    "kind": "kink",
+    "min_radius": 140.6,
+    "used": false
+   },
+   {
+    "s_apex": 3007.2,
+    "direction": "left",
+    "angle_deg": 110.5,
+    "kind": "corner",
+    "min_radius": 71.8,
+    "used": true
+   },
+   {
+    "s_apex": 3176.9,
+    "direction": "left",
+    "angle_deg": 6.1,
+    "kind": "kink",
+    "min_radius": 224.1,
+    "used": false
+   },
+   {
+    "s_apex": 3298.6,
+    "direction": "right",
+    "angle_deg": 135.6,
+    "kind": "corner",
+    "min_radius": 22.8,
+    "used": true
+   },
+   {
+    "s_apex": 3410.3,
+    "direction": "left",
+    "angle_deg": 118.6,
+    "kind": "corner",
+    "min_radius": 66.6,
+    "used": true
+   },
+   {
+    "s_apex": 3927.2,
+    "direction": "left",
+    "angle_deg": 92.9,
+    "kind": "corner",
+    "min_radius": 95.8,
+    "used": true
+   },
+   {
+    "s_apex": 3961.1,
+    "direction": "left",
+    "angle_deg": 15.8,
+    "kind": "corner",
+    "min_radius": 209.5,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (-38.503055, 145.232297). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

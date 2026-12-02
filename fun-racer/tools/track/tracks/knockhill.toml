@@ -1,0 +1,21 @@
+# Minimal build (shape and elevation only) for event(s) tc_knockhill.
+
+id = "knockhill"
+series = "circuit"
+name = "Knockhill"
+grand_prix = "Round · Knockhill"
+country = "United Kingdom"
+country_code = "GB"
+city = "Dunfermline"
+length_m = 2045
+turns = 9
+
+[osm]
+bbox = [-3.5185, 56.1230, -3.4975, 56.1370]
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+# OSM has no oneway tags here; direction from memory, unverified.
+direction = "clockwise"

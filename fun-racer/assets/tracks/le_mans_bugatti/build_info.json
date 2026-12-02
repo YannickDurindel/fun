@@ -1,0 +1,434 @@
+{
+ "id": "le_mans_bugatti",
+ "recipe": "tools/track/tracks/le_mans_bugatti.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   1101935465,
+   1101935466,
+   258242164,
+   773623629,
+   773623628,
+   1101935455,
+   773623626,
+   773623627,
+   1101935457,
+   1101935456,
+   1101935458,
+   1101935459,
+   1101935460,
+   1101935461,
+   1101935462,
+   1101935463,
+   1101935464,
+   2313153
+  ],
+  "raw_length_m": 4168.3,
+  "length_m": 4163.5,
+  "official_length_m": 4185.0,
+  "length_error": -0.00514,
+  "candidates": [
+   {
+    "length_m": 4168.4,
+    "ways": [
+     1101935465,
+     1101935466,
+     258242164,
+     773623629,
+     773623628,
+     1101935455,
+     773623626,
+     773623627,
+     1101935457,
+     1101935456,
+     1101935458,
+     1101935459,
+     1101935460,
+     1101935461,
+     1101935462,
+     1101935463,
+     1101935464,
+     2313153
+    ]
+   },
+   {
+    "length_m": 4332.7,
+    "ways": [
+     1101935465,
+     904846605,
+     226901626,
+     226901639,
+     258242164,
+     773623629,
+     773623628,
+     1101935455,
+     773623626,
+     773623627,
+     1101935457,
+     1101935456,
+     1101935458,
+     1101935459,
+     1101935460,
+     1101935461,
+     1101935462,
+     1101935463,
+     1101935464,
+     2313153
+    ]
+   },
+   {
+    "length_m": 4299.8,
+    "ways": [
+     1101935465,
+     904846605,
+     258179494,
+     1101935466,
+     258242164,
+     773623629,
+     773623628,
+     1101935455,
+     773623626,
+     773623627,
+     1101935457,
+     1101935456,
+     1101935458,
+     1101935459,
+     1101935460,
+     1101935461,
+     1101935462,
+     1101935463,
+     1101935464,
+     2313153
+    ]
+   },
+   {
+    "length_m": 4202.1,
+    "ways": [
+     1101935465,
+     1101935466,
+     258242164,
+     773623629,
+     773623628,
+     1101935455,
+     773623626,
+     773623627,
+     1101935457,
+     1101935456,
+     1101935458,
+     1101935459,
+     1101935460,
+     791563023,
+     1101935462,
+     1101935463,
+     1101935464,
+     2313153
+    ]
+   },
+   {
+    "length_m": 4366.4,
+    "ways": [
+     1101935465,
+     904846605,
+     226901626,
+     226901639,
+     258242164,
+     773623629,
+     773623628,
+     1101935455,
+     773623626,
+     773623627,
+     1101935457,
+     1101935456,
+     1101935458,
+     1101935459,
+     1101935460,
+     791563023,
+     1101935462,
+     1101935463,
+     1101935464,
+     2313153
+    ]
+   },
+   {
+    "length_m": 4333.5,
+    "ways": [
+     1101935465,
+     904846605,
+     258179494,
+     1101935466,
+     258242164,
+     773623629,
+     773623628,
+     1101935455,
+     773623626,
+     773623627,
+     1101935457,
+     1101935456,
+     1101935458,
+     1101935459,
+     1101935460,
+     791563023,
+     1101935462,
+     1101935463,
+     1101935464,
+     2313153
+    ]
+   }
+  ],
+  "width_tags": [
+   {
+    "s": [
+     3875.4,
+     180.9
+    ],
+    "width": 13.0,
+    "ways": [
+     773623629
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "start: node tagged raceway=start (finish line = start line)",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 32.87,
+  "max_grade": 0.0721,
+  "min_grade": -0.1274,
+  "origin_m": 59.74
+ },
+ "turns": {
+  "official": 14,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Courbe Dunlop",
+    "direction": "right",
+    "s_apex": 530.7,
+    "min_radius": 130.8
+   },
+   {
+    "id": "T2",
+    "name": "Chicane Dunlop",
+    "direction": "left",
+    "s_apex": 699.5,
+    "min_radius": 21.9
+   },
+   {
+    "id": "T3",
+    "name": "Chicane Dunlop",
+    "direction": "right",
+    "s_apex": 761.8,
+    "min_radius": 26.0
+   },
+   {
+    "id": "T4",
+    "name": "Turn 4",
+    "direction": "left",
+    "s_apex": 974.9,
+    "min_radius": 138.9
+   },
+   {
+    "id": "T5",
+    "name": "Virage de la Chapelle",
+    "direction": "right",
+    "s_apex": 1177.9,
+    "min_radius": 52.9
+   },
+   {
+    "id": "T6",
+    "name": "Virage du Musée",
+    "direction": "left",
+    "s_apex": 1660.3,
+    "min_radius": 41.5
+   },
+   {
+    "id": "T7",
+    "name": "Virage du Garage Vert",
+    "direction": "right",
+    "s_apex": 2191.0,
+    "min_radius": 26.6
+   },
+   {
+    "id": "T8",
+    "name": "Virage du Garage Vert",
+    "direction": "right",
+    "s_apex": 2251.3,
+    "min_radius": 24.6
+   },
+   {
+    "id": "T9",
+    "name": "Virage du Chemin aux Bœufs",
+    "direction": "left",
+    "s_apex": 2995.0,
+    "min_radius": 41.4
+   },
+   {
+    "id": "T10",
+    "name": "Virage du Chemin aux Bœufs",
+    "direction": "right",
+    "s_apex": 3039.3,
+    "min_radius": 50.5
+   },
+   {
+    "id": "T11",
+    "name": "Le « S » du Garage Bleu",
+    "direction": "right",
+    "s_apex": 3383.0,
+    "min_radius": 38.8
+   },
+   {
+    "id": "T12",
+    "name": "Le « S » du Garage Bleu",
+    "direction": "left",
+    "s_apex": 3555.8,
+    "min_radius": 51.0
+   },
+   {
+    "id": "T13",
+    "name": "Virage du Raccordement",
+    "direction": "right",
+    "s_apex": 3783.0,
+    "min_radius": 15.7
+   },
+   {
+    "id": "T14",
+    "name": "Virage du Raccordement",
+    "direction": "right",
+    "s_apex": 3855.3,
+    "min_radius": 18.0
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 373.9,
+    "direction": "right",
+    "angle_deg": 4.1,
+    "kind": "kink",
+    "min_radius": 419.7,
+    "used": false
+   },
+   {
+    "s_apex": 530.7,
+    "direction": "right",
+    "angle_deg": 36.0,
+    "kind": "corner",
+    "min_radius": 130.8,
+    "used": true
+   },
+   {
+    "s_apex": 699.5,
+    "direction": "left",
+    "angle_deg": 71.3,
+    "kind": "corner",
+    "min_radius": 21.9,
+    "used": true
+   },
+   {
+    "s_apex": 761.8,
+    "direction": "right",
+    "angle_deg": 70.2,
+    "kind": "corner",
+    "min_radius": 26.0,
+    "used": true
+   },
+   {
+    "s_apex": 974.9,
+    "direction": "left",
+    "angle_deg": 21.9,
+    "kind": "corner",
+    "min_radius": 138.9,
+    "used": true
+   },
+   {
+    "s_apex": 1177.9,
+    "direction": "right",
+    "angle_deg": 183.9,
+    "kind": "corner",
+    "min_radius": 52.9,
+    "used": true
+   },
+   {
+    "s_apex": 1384.9,
+    "direction": "right",
+    "angle_deg": 8.2,
+    "kind": "kink",
+    "min_radius": 371.8,
+    "used": false
+   },
+   {
+    "s_apex": 1660.3,
+    "direction": "left",
+    "angle_deg": 185.1,
+    "kind": "corner",
+    "min_radius": 41.5,
+    "used": true
+   },
+   {
+    "s_apex": 2191.0,
+    "direction": "right",
+    "angle_deg": 92.7,
+    "kind": "corner",
+    "min_radius": 26.6,
+    "used": true
+   },
+   {
+    "s_apex": 2251.3,
+    "direction": "right",
+    "angle_deg": 87.4,
+    "kind": "corner",
+    "min_radius": 24.6,
+    "used": true
+   },
+   {
+    "s_apex": 2995.0,
+    "direction": "left",
+    "angle_deg": 76.8,
+    "kind": "corner",
+    "min_radius": 41.4,
+    "used": true
+   },
+   {
+    "s_apex": 3039.3,
+    "direction": "right",
+    "angle_deg": 55.9,
+    "kind": "corner",
+    "min_radius": 50.5,
+    "used": true
+   },
+   {
+    "s_apex": 3383.0,
+    "direction": "right",
+    "angle_deg": 112.9,
+    "kind": "corner",
+    "min_radius": 38.8,
+    "used": true
+   },
+   {
+    "s_apex": 3555.8,
+    "direction": "left",
+    "angle_deg": 113.2,
+    "kind": "corner",
+    "min_radius": 51.0,
+    "used": true
+   },
+   {
+    "s_apex": 3783.0,
+    "direction": "right",
+    "angle_deg": 86.9,
+    "kind": "corner",
+    "min_radius": 15.7,
+    "used": true
+   },
+   {
+    "s_apex": 3855.3,
+    "direction": "right",
+    "angle_deg": 80.0,
+    "kind": "corner",
+    "min_radius": 18.0,
+    "used": true
+   }
+  ]
+ },
+ "warnings": []
+}

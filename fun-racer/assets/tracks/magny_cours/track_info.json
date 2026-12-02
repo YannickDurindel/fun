@@ -1,0 +1,15 @@
+{
+  "id": "magny_cours",
+  "name": "Magny-Cours",
+  "grand_prix": "Sprint cup · Magny-Cours",
+  "country": "France",
+  "country_code": "FR",
+  "city": "Magny-Cours",
+  "length_m": 4411,
+  "turns": 17,
+  "scene": "res://scenes/tracks/magny_cours.tscn",
+  "track_json": "res://assets/tracks/magny_cours/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

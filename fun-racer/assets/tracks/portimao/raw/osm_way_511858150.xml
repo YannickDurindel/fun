@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2199618 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="449345127" visible="true" version="6" changeset="50735429" timestamp="2017-08-01T00:02:15Z" user="ViriatoLusitano" uid="1963239" lat="37.2359505" lon="-8.6288926"/>
+ <node id="469811444" visible="true" version="3" changeset="50735429" timestamp="2017-08-01T00:02:15Z" user="ViriatoLusitano" uid="1963239" lat="37.2362164" lon="-8.6290606"/>
+ <node id="469811445" visible="true" version="4" changeset="50735429" timestamp="2017-08-01T00:02:15Z" user="ViriatoLusitano" uid="1963239" lat="37.2361501" lon="-8.6289127"/>
+ <node id="469811446" visible="true" version="3" changeset="50735429" timestamp="2017-08-01T00:02:15Z" user="ViriatoLusitano" uid="1963239" lat="37.2358315" lon="-8.6290559"/>
+ <node id="1872423169" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:02:15Z" user="ViriatoLusitano" uid="1963239" lat="37.2358900" lon="-8.6289554"/>
+ <node id="1872423243" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:02:15Z" user="ViriatoLusitano" uid="1963239" lat="37.2361820" lon="-8.6289621"/>
+ <node id="1872423339" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:02:15Z" user="ViriatoLusitano" uid="1963239" lat="37.2360356" lon="-8.6288579"/>
+ <node id="5006082194" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:02:14Z" user="ViriatoLusitano" uid="1963239" lat="37.2359848" lon="-8.6288696"/>
+ <node id="5006082195" visible="true" version="1" changeset="50735429" timestamp="2017-08-01T00:02:14Z" user="ViriatoLusitano" uid="1963239" lat="37.2360954" lon="-8.6288723"/>
+ <way id="511858150" visible="true" version="3" changeset="80081472" timestamp="2020-01-25T18:50:15Z" user="luisforte" uid="3305165">
+  <nd ref="469811444"/>
+  <nd ref="1872423243"/>
+  <nd ref="469811445"/>
+  <nd ref="5006082195"/>
+  <nd ref="1872423339"/>
+  <nd ref="5006082194"/>
+  <nd ref="449345127"/>
+  <nd ref="1872423169"/>
+  <nd ref="469811446"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="lanes" v="1"/>
+  <tag k="maxspeed" v="none"/>
+  <tag k="name" v="Curva Lagos"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="4"/>
+  <tag k="smoothness" v="excellent"/>
+  <tag k="source" v="https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_de_Algarve.svg"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="width" v="14"/>
+ </way>
+</osm>

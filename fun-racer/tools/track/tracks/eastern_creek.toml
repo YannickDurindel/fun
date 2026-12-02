@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) atc_sydney.
+
+id = "eastern_creek"
+series = "circuit"
+name = "Eastern Creek, Sydney"
+grand_prix = "Season opener · Sydney"
+country = "Australia"
+country_code = "AU"
+city = "Eastern Creek"
+length_m = 3930
+turns = 10
+
+[osm]
+bbox = [150.8575, -33.8130, 150.8845, -33.7950]
+
+[elevation]
+dataset = "terrarium"

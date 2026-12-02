@@ -1,0 +1,285 @@
+{
+ "id": "hidden_valley",
+ "recipe": "tools/track/tracks/hidden_valley.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   122524476
+  ],
+  "raw_length_m": 2870.3,
+  "length_m": 2867.7,
+  "official_length_m": 2870.0,
+  "length_error": -0.00078,
+  "candidates": [
+   {
+    "length_m": 2870.4,
+    "ways": [
+     122524476
+    ]
+   },
+   {
+    "length_m": 2875.7,
+    "ways": [
+     122524476,
+     383559071
+    ]
+   },
+   {
+    "length_m": 1722.3,
+    "ways": [
+     1550064212,
+     1550064215
+    ]
+   },
+   {
+    "length_m": 1718.9,
+    "ways": [
+     1550064212
+    ]
+   },
+   {
+    "length_m": 1613.8,
+    "ways": [
+     1550064217
+    ]
+   },
+   {
+    "length_m": 1055.0,
+    "ways": [
+     222836918
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 9.31,
+  "max_grade": 0.0247,
+  "min_grade": -0.0304,
+  "origin_m": 9.0
+ },
+ "turns": {
+  "official": 11,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Hidden Valley Raceway",
+    "direction": "left",
+    "s_apex": 564.4,
+    "min_radius": 45.5
+   },
+   {
+    "id": "T2",
+    "name": "Hidden Valley Raceway",
+    "direction": "right",
+    "s_apex": 844.6,
+    "min_radius": 142.7
+   },
+   {
+    "id": "T3",
+    "name": "Hidden Valley Raceway",
+    "direction": "right",
+    "s_apex": 940.7,
+    "min_radius": 91.0
+   },
+   {
+    "id": "T4",
+    "name": "Hidden Valley Raceway",
+    "direction": "left",
+    "s_apex": 1008.7,
+    "min_radius": 104.7
+   },
+   {
+    "id": "T5",
+    "name": "Hidden Valley Raceway",
+    "direction": "right",
+    "s_apex": 1224.9,
+    "min_radius": 38.8
+   },
+   {
+    "id": "T6",
+    "name": "Hidden Valley Raceway",
+    "direction": "left",
+    "s_apex": 1487.0,
+    "min_radius": 22.7
+   },
+   {
+    "id": "T7",
+    "name": "Hidden Valley Raceway",
+    "direction": "right",
+    "s_apex": 1681.2,
+    "min_radius": 57.5
+   },
+   {
+    "id": "T8",
+    "name": "Hidden Valley Raceway",
+    "direction": "right",
+    "s_apex": 1811.3,
+    "min_radius": 47.5
+   },
+   {
+    "id": "T9",
+    "name": "Hidden Valley Raceway",
+    "direction": "left",
+    "s_apex": 2039.4,
+    "min_radius": 41.2
+   },
+   {
+    "id": "T10",
+    "name": "Hidden Valley Raceway",
+    "direction": "left",
+    "s_apex": 2109.5,
+    "min_radius": 42.7
+   },
+   {
+    "id": "T11",
+    "name": "Hidden Valley Raceway",
+    "direction": "right",
+    "s_apex": 2191.5,
+    "min_radius": 89.4
+   },
+   {
+    "id": "T12",
+    "name": "Hidden Valley Raceway",
+    "direction": "left",
+    "s_apex": 2265.6,
+    "min_radius": 44.0
+   },
+   {
+    "id": "T13",
+    "name": "Hidden Valley Raceway",
+    "direction": "left",
+    "s_apex": 2337.6,
+    "min_radius": 25.1
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 564.4,
+    "direction": "left",
+    "angle_deg": 199.0,
+    "kind": "corner",
+    "min_radius": 45.5,
+    "used": true
+   },
+   {
+    "s_apex": 844.6,
+    "direction": "right",
+    "angle_deg": 16.3,
+    "kind": "corner",
+    "min_radius": 142.7,
+    "used": true
+   },
+   {
+    "s_apex": 940.7,
+    "direction": "right",
+    "angle_deg": 23.9,
+    "kind": "corner",
+    "min_radius": 91.0,
+    "used": true
+   },
+   {
+    "s_apex": 1008.7,
+    "direction": "left",
+    "angle_deg": 20.1,
+    "kind": "corner",
+    "min_radius": 104.7,
+    "used": true
+   },
+   {
+    "s_apex": 1224.9,
+    "direction": "right",
+    "angle_deg": 103.5,
+    "kind": "corner",
+    "min_radius": 38.8,
+    "used": true
+   },
+   {
+    "s_apex": 1302.9,
+    "direction": "left",
+    "angle_deg": 4.3,
+    "kind": "kink",
+    "min_radius": 269.6,
+    "used": false
+   },
+   {
+    "s_apex": 1487.0,
+    "direction": "left",
+    "angle_deg": 170.8,
+    "kind": "corner",
+    "min_radius": 22.7,
+    "used": true
+   },
+   {
+    "s_apex": 1681.2,
+    "direction": "right",
+    "angle_deg": 67.3,
+    "kind": "corner",
+    "min_radius": 57.5,
+    "used": true
+   },
+   {
+    "s_apex": 1811.3,
+    "direction": "right",
+    "angle_deg": 30.3,
+    "kind": "corner",
+    "min_radius": 47.5,
+    "used": true
+   },
+   {
+    "s_apex": 1927.3,
+    "direction": "left",
+    "angle_deg": 13.9,
+    "kind": "kink",
+    "min_radius": 94.7,
+    "used": false
+   },
+   {
+    "s_apex": 2039.4,
+    "direction": "left",
+    "angle_deg": 41.3,
+    "kind": "corner",
+    "min_radius": 41.2,
+    "used": true
+   },
+   {
+    "s_apex": 2109.5,
+    "direction": "left",
+    "angle_deg": 50.2,
+    "kind": "corner",
+    "min_radius": 42.7,
+    "used": true
+   },
+   {
+    "s_apex": 2191.5,
+    "direction": "right",
+    "angle_deg": 20.4,
+    "kind": "corner",
+    "min_radius": 89.4,
+    "used": true
+   },
+   {
+    "s_apex": 2265.6,
+    "direction": "left",
+    "angle_deg": 44.4,
+    "kind": "corner",
+    "min_radius": 44.0,
+    "used": true
+   },
+   {
+    "s_apex": 2337.6,
+    "direction": "left",
+    "angle_deg": 80.1,
+    "kind": "corner",
+    "min_radius": 25.1,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (-12.448292, 130.907850). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "turn detection found 13 turns (13 corners, 2 kinks) but the official count is 11: check the plot and, if needed, pin the turns with [[turn]] entries (id, name, direction, s) in the recipe"
+ ]
+}

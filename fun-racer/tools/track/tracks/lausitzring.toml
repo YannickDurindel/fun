@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) dtc_lausitzring.
+
+id = "lausitzring"
+series = "circuit"
+name = "Lausitzring"
+grand_prix = "Round · Klettwitz"
+country = "Germany"
+country_code = "DE"
+city = "Klettwitz"
+length_m = 3478
+turns = 12
+
+[osm]
+bbox = [13.9050, 51.5210, 13.9470, 51.5490]
+
+[elevation]
+dataset = "terrarium"

@@ -1,0 +1,15 @@
+{
+  "id": "symmons_plains",
+  "name": "Symmons Plains",
+  "grand_prix": "Round · Launceston",
+  "country": "Australia",
+  "country_code": "AU",
+  "city": "Launceston",
+  "length_m": 2411,
+  "turns": 7,
+  "scene": "res://scenes/tracks/symmons_plains.tscn",
+  "track_json": "res://assets/tracks/symmons_plains/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

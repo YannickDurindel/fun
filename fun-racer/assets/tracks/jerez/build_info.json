@@ -1,0 +1,250 @@
+{
+ "id": "jerez",
+ "recipe": "tools/track/tracks/jerez.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   773658472,
+   773658473,
+   773658474,
+   773658475,
+   773658476,
+   773658477,
+   2497152,
+   773658479,
+   773658480,
+   773658481,
+   773658482,
+   773658483,
+   80864063,
+   80804175,
+   773658465,
+   773658466,
+   773658467,
+   773658468,
+   2497139,
+   773658469,
+   773658470,
+   773658471
+  ],
+  "raw_length_m": 4430.7,
+  "length_m": 4428.4,
+  "official_length_m": 4423.0,
+  "length_error": 0.00122,
+  "candidates": []
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 19.88,
+  "max_grade": 0.0596,
+  "min_grade": -0.063,
+  "origin_m": 43.36
+ },
+ "turns": {
+  "official": 13,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Curva Dry Sac",
+    "direction": "right",
+    "s_apex": 359.6,
+    "min_radius": 27.4
+   },
+   {
+    "id": "T2",
+    "name": "Circuito de Jerez",
+    "direction": "left",
+    "s_apex": 631.3,
+    "min_radius": 82.4
+   },
+   {
+    "id": "T3",
+    "name": "Curva Aspar",
+    "direction": "left",
+    "s_apex": 871.0,
+    "min_radius": 70.8
+   },
+   {
+    "id": "T4",
+    "name": "Curva Angel Nieto",
+    "direction": "right",
+    "s_apex": 1264.6,
+    "min_radius": 37.7
+   },
+   {
+    "id": "T5",
+    "name": "Curva Peluqui",
+    "direction": "right",
+    "s_apex": 1404.4,
+    "min_radius": 34.4
+   },
+   {
+    "id": "T6",
+    "name": "Curva Alex Criville",
+    "direction": "right",
+    "s_apex": 1694.1,
+    "min_radius": 84.6
+   },
+   {
+    "id": "T7",
+    "name": "Curva Ferrari",
+    "direction": "right",
+    "s_apex": 1931.8,
+    "min_radius": 48.2
+   },
+   {
+    "id": "T8",
+    "name": "Curva Lorenzo",
+    "direction": "left",
+    "s_apex": 2291.4,
+    "min_radius": 27.2
+   },
+   {
+    "id": "T9",
+    "name": "Curva Expo '92",
+    "direction": "right",
+    "s_apex": 2982.6,
+    "min_radius": 34.8
+   },
+   {
+    "id": "T10",
+    "name": "Curva Michelin",
+    "direction": "right",
+    "s_apex": 3202.4,
+    "min_radius": 27.4
+   },
+   {
+    "id": "T11",
+    "name": "Circuito de Jerez",
+    "direction": "left",
+    "s_apex": 3358.2,
+    "min_radius": 73.0
+   },
+   {
+    "id": "T12",
+    "name": "Circuito de Jerez",
+    "direction": "left",
+    "s_apex": 3582.0,
+    "min_radius": 92.1
+   },
+   {
+    "id": "T13",
+    "name": "Curva Sito Pons",
+    "direction": "right",
+    "s_apex": 3933.6,
+    "min_radius": 74.0
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 359.6,
+    "direction": "right",
+    "angle_deg": 154.3,
+    "kind": "corner",
+    "min_radius": 27.4,
+    "used": true
+   },
+   {
+    "s_apex": 631.3,
+    "direction": "left",
+    "angle_deg": 63.5,
+    "kind": "corner",
+    "min_radius": 82.4,
+    "used": true
+   },
+   {
+    "s_apex": 871.0,
+    "direction": "left",
+    "angle_deg": 120.6,
+    "kind": "corner",
+    "min_radius": 70.8,
+    "used": true
+   },
+   {
+    "s_apex": 1264.6,
+    "direction": "right",
+    "angle_deg": 105.4,
+    "kind": "corner",
+    "min_radius": 37.7,
+    "used": true
+   },
+   {
+    "s_apex": 1404.4,
+    "direction": "right",
+    "angle_deg": 77.9,
+    "kind": "corner",
+    "min_radius": 34.4,
+    "used": true
+   },
+   {
+    "s_apex": 1694.1,
+    "direction": "right",
+    "angle_deg": 67.3,
+    "kind": "corner",
+    "min_radius": 84.6,
+    "used": true
+   },
+   {
+    "s_apex": 1931.8,
+    "direction": "right",
+    "angle_deg": 43.9,
+    "kind": "corner",
+    "min_radius": 48.2,
+    "used": true
+   },
+   {
+    "s_apex": 2291.4,
+    "direction": "left",
+    "angle_deg": 162.9,
+    "kind": "corner",
+    "min_radius": 27.2,
+    "used": true
+   },
+   {
+    "s_apex": 2982.6,
+    "direction": "right",
+    "angle_deg": 110.4,
+    "kind": "corner",
+    "min_radius": 34.8,
+    "used": true
+   },
+   {
+    "s_apex": 3202.4,
+    "direction": "right",
+    "angle_deg": 143.4,
+    "kind": "corner",
+    "min_radius": 27.4,
+    "used": true
+   },
+   {
+    "s_apex": 3358.2,
+    "direction": "left",
+    "angle_deg": 56.6,
+    "kind": "corner",
+    "min_radius": 73.0,
+    "used": true
+   },
+   {
+    "s_apex": 3582.0,
+    "direction": "left",
+    "angle_deg": 77.5,
+    "kind": "corner",
+    "min_radius": 92.1,
+    "used": true
+   },
+   {
+    "s_apex": 3933.6,
+    "direction": "right",
+    "angle_deg": 131.6,
+    "kind": "corner",
+    "min_radius": 74.0,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (36.705898, -6.030262). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

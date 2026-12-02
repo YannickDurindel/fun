@@ -1,0 +1,319 @@
+{
+ "id": "knockhill",
+ "recipe": "tools/track/tracks/knockhill.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   170005851,
+   170005871,
+   170005853,
+   170005860,
+   170005850,
+   170005857,
+   170005876,
+   170005884,
+   170005859,
+   170005872,
+   170005848,
+   170005855,
+   170005865,
+   170005879,
+   170005882
+  ],
+  "raw_length_m": 2037.1,
+  "length_m": 2035.3,
+  "official_length_m": 2045.0,
+  "length_error": -0.00475,
+  "candidates": [
+   {
+    "length_m": 2037.2,
+    "ways": [
+     170005851,
+     170005871,
+     170005853,
+     170005860,
+     170005850,
+     170005857,
+     170005876,
+     170005884,
+     170005859,
+     170005872,
+     170005848,
+     170005855,
+     170005865,
+     170005879,
+     170005882
+    ]
+   },
+   {
+    "length_m": 1798.4,
+    "ways": [
+     170005851,
+     170005874,
+     170005853,
+     170005860,
+     170005850,
+     170005857,
+     170005876,
+     170005884,
+     170005859,
+     170005872,
+     170005848,
+     170005855,
+     170005865,
+     170005879,
+     170005882
+    ]
+   },
+   {
+    "length_m": 2039.4,
+    "ways": [
+     170005851,
+     5064300,
+     170005851,
+     170005871,
+     170005853,
+     170005860,
+     170005850,
+     170005857,
+     170005876,
+     170005884,
+     170005859,
+     170005872,
+     170005848,
+     170005855,
+     170005865,
+     170005879,
+     170005882
+    ]
+   },
+   {
+    "length_m": 1623.0,
+    "ways": [
+     170005851,
+     170005871,
+     170005853,
+     170005860,
+     170005869,
+     170005879,
+     170005882
+    ]
+   },
+   {
+    "length_m": 1538.6,
+    "ways": [
+     170005850,
+     170005857,
+     170005876,
+     170005884,
+     170005859,
+     170005872,
+     170005848,
+     170005855,
+     170005865,
+     170005879,
+     170005869,
+     170005860
+    ]
+   },
+   {
+    "length_m": 1384.2,
+    "ways": [
+     170005851,
+     170005874,
+     170005853,
+     170005860,
+     170005869,
+     170005879,
+     170005882
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 28.34,
+  "max_grade": 0.0423,
+  "min_grade": -0.0626,
+  "origin_m": 257.04
+ },
+ "turns": {
+  "official": 9,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Duffus Dip",
+    "direction": "right",
+    "s_apex": 458.0,
+    "min_radius": 39.6
+   },
+   {
+    "id": "T2",
+    "name": "Leslie's",
+    "direction": "left",
+    "s_apex": 540.4,
+    "min_radius": 59.0
+   },
+   {
+    "id": "T3",
+    "name": "Scotsman",
+    "direction": "right",
+    "s_apex": 675.0,
+    "min_radius": 20.4
+   },
+   {
+    "id": "T4",
+    "name": "Butcher's",
+    "direction": "right",
+    "s_apex": 797.5,
+    "min_radius": 38.0
+   },
+   {
+    "id": "T5",
+    "name": "Arnold Clark Chicane",
+    "direction": "left",
+    "s_apex": 902.0,
+    "min_radius": 33.7
+   },
+   {
+    "id": "T6",
+    "name": "Arnold Clark Chicane",
+    "direction": "right",
+    "s_apex": 924.1,
+    "min_radius": 23.6
+   },
+   {
+    "id": "T7",
+    "name": "Clark's",
+    "direction": "right",
+    "s_apex": 1243.5,
+    "min_radius": 32.7
+   },
+   {
+    "id": "T8",
+    "name": "Turn 8 (kink)",
+    "direction": "left",
+    "s_apex": 1396.1,
+    "min_radius": 217.9
+   },
+   {
+    "id": "T9",
+    "name": "Taylor's Hairpin",
+    "direction": "right",
+    "s_apex": 1840.1,
+    "min_radius": 17.7
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 458.0,
+    "direction": "right",
+    "angle_deg": 51.8,
+    "kind": "corner",
+    "min_radius": 39.6,
+    "used": true
+   },
+   {
+    "s_apex": 504.2,
+    "direction": "left",
+    "angle_deg": 7.8,
+    "kind": "kink",
+    "min_radius": 105.5,
+    "used": false
+   },
+   {
+    "s_apex": 540.4,
+    "direction": "left",
+    "angle_deg": 31.4,
+    "kind": "corner",
+    "min_radius": 59.0,
+    "used": true
+   },
+   {
+    "s_apex": 675.0,
+    "direction": "right",
+    "angle_deg": 85.2,
+    "kind": "corner",
+    "min_radius": 20.4,
+    "used": true
+   },
+   {
+    "s_apex": 797.5,
+    "direction": "right",
+    "angle_deg": 42.3,
+    "kind": "corner",
+    "min_radius": 38.0,
+    "used": true
+   },
+   {
+    "s_apex": 902.0,
+    "direction": "left",
+    "angle_deg": 40.9,
+    "kind": "corner",
+    "min_radius": 33.7,
+    "used": true
+   },
+   {
+    "s_apex": 924.1,
+    "direction": "right",
+    "angle_deg": 61.1,
+    "kind": "corner",
+    "min_radius": 23.6,
+    "used": true
+   },
+   {
+    "s_apex": 1151.1,
+    "direction": "right",
+    "angle_deg": 8.4,
+    "kind": "kink",
+    "min_radius": 191.3,
+    "used": false
+   },
+   {
+    "s_apex": 1243.5,
+    "direction": "right",
+    "angle_deg": 70.7,
+    "kind": "corner",
+    "min_radius": 32.7,
+    "used": true
+   },
+   {
+    "s_apex": 1331.9,
+    "direction": "left",
+    "angle_deg": 13.4,
+    "kind": "kink",
+    "min_radius": 132.6,
+    "used": false
+   },
+   {
+    "s_apex": 1396.1,
+    "direction": "left",
+    "angle_deg": 13.4,
+    "kind": "kink",
+    "min_radius": 217.9,
+    "used": true
+   },
+   {
+    "s_apex": 1502.6,
+    "direction": "left",
+    "angle_deg": 10.5,
+    "kind": "kink",
+    "min_radius": 202.3,
+    "used": false
+   },
+   {
+    "s_apex": 1840.1,
+    "direction": "right",
+    "angle_deg": 153.7,
+    "kind": "corner",
+    "min_radius": 17.7,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (56.131034, -3.509159). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

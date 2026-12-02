@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) atc_sandown.
+
+id = "sandown"
+series = "circuit"
+name = "Sandown, Melbourne"
+grand_prix = "500 km · Sandown"
+country = "Australia"
+country_code = "AU"
+city = "Springvale"
+length_m = 3104
+turns = 6
+
+[osm]
+bbox = [145.1525, -37.9580, 145.1795, -37.9400]
+
+[elevation]
+dataset = "terrarium"

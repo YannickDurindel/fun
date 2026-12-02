@@ -1,0 +1,414 @@
+{
+ "id": "watkins_glen",
+ "recipe": "tools/track/tracks/watkins_glen.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   293208060,
+   293208070,
+   293208065,
+   293208075,
+   293208067,
+   20163576,
+   293208063,
+   293208062,
+   293208064,
+   293208074,
+   428026652,
+   293208056
+  ],
+  "raw_length_m": 3939.8,
+  "length_m": 3939.8,
+  "official_length_m": 3943.0,
+  "length_error": -0.0008,
+  "candidates": [
+   {
+    "length_m": 3939.8,
+    "ways": [
+     293208060,
+     293208070,
+     293208065,
+     293208075,
+     293208067,
+     20163576,
+     293208063,
+     293208062,
+     293208064,
+     293208074,
+     428026652,
+     293208056
+    ]
+   },
+   {
+    "length_m": 3918.3,
+    "ways": [
+     293208060,
+     293208070,
+     293208065,
+     293208075,
+     293208067,
+     20163576,
+     293208063,
+     293208062,
+     293208064,
+     293208074,
+     343460633,
+     293208056
+    ]
+   },
+   {
+    "length_m": 3895.5,
+    "ways": [
+     293208060,
+     293208070,
+     293208065,
+     293208075,
+     50289311,
+     20164027,
+     20163576,
+     293208063,
+     293208062,
+     293208064,
+     293208074,
+     428026652,
+     293208056
+    ]
+   },
+   {
+    "length_m": 3874.0,
+    "ways": [
+     293208060,
+     293208070,
+     293208065,
+     293208075,
+     50289311,
+     20164027,
+     20163576,
+     293208063,
+     293208062,
+     293208064,
+     293208074,
+     343460633,
+     293208056
+    ]
+   },
+   {
+    "length_m": 5457.4,
+    "ways": [
+     50262689,
+     409834185,
+     293208072,
+     293208069,
+     293208073,
+     293208066,
+     293208071,
+     293208068,
+     293208070,
+     293208065,
+     293208075,
+     293208067,
+     20163576,
+     293208063,
+     293208062,
+     293208064,
+     293208074,
+     343460633,
+     293208056
+    ]
+   },
+   {
+    "length_m": 5478.9,
+    "ways": [
+     50262689,
+     409834185,
+     293208072,
+     293208069,
+     293208073,
+     293208066,
+     293208071,
+     293208068,
+     293208070,
+     293208065,
+     293208075,
+     293208067,
+     20163576,
+     293208063,
+     293208062,
+     293208064,
+     293208074,
+     428026652,
+     293208056
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 40.83,
+  "max_grade": 0.0904,
+  "min_grade": -0.06,
+  "origin_m": 484.13
+ },
+ "turns": {
+  "official": 7,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "The Fast Lefthander",
+    "direction": "left",
+    "s_apex": 406.3,
+    "min_radius": 73.1
+   },
+   {
+    "id": "T2",
+    "name": "Watkins Glen International",
+    "direction": "right",
+    "s_apex": 652.5,
+    "min_radius": 52.6
+   },
+   {
+    "id": "T3",
+    "name": "The Ninety",
+    "direction": "right",
+    "s_apex": 1427.1,
+    "min_radius": 35.4
+   },
+   {
+    "id": "T4",
+    "name": "The Esses",
+    "direction": "right",
+    "s_apex": 1779.4,
+    "min_radius": 103.1
+   },
+   {
+    "id": "T5",
+    "name": "The Esses",
+    "direction": "left",
+    "s_apex": 2015.5,
+    "min_radius": 138.2
+   },
+   {
+    "id": "T6",
+    "name": "The Esses",
+    "direction": "right",
+    "s_apex": 2213.7,
+    "min_radius": 206.7
+   },
+   {
+    "id": "T7",
+    "name": "The Esses",
+    "direction": "right",
+    "s_apex": 2437.9,
+    "min_radius": 169.5
+   },
+   {
+    "id": "T8",
+    "name": "Inner Loop",
+    "direction": "right",
+    "s_apex": 3008.3,
+    "min_radius": 50.3
+   },
+   {
+    "id": "T9",
+    "name": "Inner Loop",
+    "direction": "left",
+    "s_apex": 3054.3,
+    "min_radius": 27.6
+   },
+   {
+    "id": "T10",
+    "name": "Inner Loop",
+    "direction": "left",
+    "s_apex": 3134.4,
+    "min_radius": 32.2
+   },
+   {
+    "id": "T11",
+    "name": "Inner Loop",
+    "direction": "right",
+    "s_apex": 3172.4,
+    "min_radius": 55.9
+   },
+   {
+    "id": "T12",
+    "name": "Outer Loop",
+    "direction": "right",
+    "s_apex": 3324.5,
+    "min_radius": 79.4
+   },
+   {
+    "id": "T13",
+    "name": "Outer Loop",
+    "direction": "right",
+    "s_apex": 3418.6,
+    "min_radius": 70.9
+   },
+   {
+    "id": "T14",
+    "name": "Outer Loop",
+    "direction": "right",
+    "s_apex": 3466.6,
+    "min_radius": 80.1
+   },
+   {
+    "id": "T15",
+    "name": "Outer Loop",
+    "direction": "right",
+    "s_apex": 3594.7,
+    "min_radius": 70.3
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 406.3,
+    "direction": "left",
+    "angle_deg": 72.3,
+    "kind": "corner",
+    "min_radius": 73.1,
+    "used": true
+   },
+   {
+    "s_apex": 652.5,
+    "direction": "right",
+    "angle_deg": 87.8,
+    "kind": "corner",
+    "min_radius": 52.6,
+    "used": true
+   },
+   {
+    "s_apex": 1427.1,
+    "direction": "right",
+    "angle_deg": 94.0,
+    "kind": "corner",
+    "min_radius": 35.4,
+    "used": true
+   },
+   {
+    "s_apex": 1597.2,
+    "direction": "right",
+    "angle_deg": 6.3,
+    "kind": "kink",
+    "min_radius": 154.1,
+    "used": false
+   },
+   {
+    "s_apex": 1615.2,
+    "direction": "left",
+    "angle_deg": 5.2,
+    "kind": "kink",
+    "min_radius": 152.4,
+    "used": false
+   },
+   {
+    "s_apex": 1779.4,
+    "direction": "right",
+    "angle_deg": 71.2,
+    "kind": "corner",
+    "min_radius": 103.1,
+    "used": true
+   },
+   {
+    "s_apex": 2015.5,
+    "direction": "left",
+    "angle_deg": 44.2,
+    "kind": "corner",
+    "min_radius": 138.2,
+    "used": true
+   },
+   {
+    "s_apex": 2213.7,
+    "direction": "right",
+    "angle_deg": 16.2,
+    "kind": "corner",
+    "min_radius": 206.7,
+    "used": true
+   },
+   {
+    "s_apex": 2317.8,
+    "direction": "right",
+    "angle_deg": 12.0,
+    "kind": "kink",
+    "min_radius": 203.5,
+    "used": false
+   },
+   {
+    "s_apex": 2437.9,
+    "direction": "right",
+    "angle_deg": 18.8,
+    "kind": "corner",
+    "min_radius": 169.5,
+    "used": true
+   },
+   {
+    "s_apex": 3008.3,
+    "direction": "right",
+    "angle_deg": 45.5,
+    "kind": "corner",
+    "min_radius": 50.3,
+    "used": true
+   },
+   {
+    "s_apex": 3054.3,
+    "direction": "left",
+    "angle_deg": 46.7,
+    "kind": "corner",
+    "min_radius": 27.6,
+    "used": true
+   },
+   {
+    "s_apex": 3134.4,
+    "direction": "left",
+    "angle_deg": 41.8,
+    "kind": "corner",
+    "min_radius": 32.2,
+    "used": true
+   },
+   {
+    "s_apex": 3172.4,
+    "direction": "right",
+    "angle_deg": 38.0,
+    "kind": "corner",
+    "min_radius": 55.9,
+    "used": true
+   },
+   {
+    "s_apex": 3324.5,
+    "direction": "right",
+    "angle_deg": 45.6,
+    "kind": "corner",
+    "min_radius": 79.4,
+    "used": true
+   },
+   {
+    "s_apex": 3418.6,
+    "direction": "right",
+    "angle_deg": 36.7,
+    "kind": "corner",
+    "min_radius": 70.9,
+    "used": true
+   },
+   {
+    "s_apex": 3466.6,
+    "direction": "right",
+    "angle_deg": 56.0,
+    "kind": "corner",
+    "min_radius": 80.1,
+    "used": true
+   },
+   {
+    "s_apex": 3594.7,
+    "direction": "right",
+    "angle_deg": 34.1,
+    "kind": "corner",
+    "min_radius": 70.3,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (42.333776, -76.924006). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "turn detection found 15 turns (15 corners, 3 kinks) but the official count is 7: check the plot and, if needed, pin the turns with [[turn]] entries (id, name, direction, s) in the recipe"
+ ]
+}

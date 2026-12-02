@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) mgp_buriram.
+
+id = "buriram"
+series = "circuit"
+name = "Buriram"
+grand_prix = "Motorcycle GP · Thailand"
+country = "Thailand"
+country_code = "TH"
+city = "Buriram"
+length_m = 4554
+turns = 12
+
+[osm]
+bbox = [103.0700, 14.9510, 103.1000, 14.9710]
+
+[elevation]
+dataset = "terrarium"

@@ -1,0 +1,15 @@
+{
+  "id": "motegi",
+  "name": "Motegi",
+  "grand_prix": "Motorcycle GP · Japan",
+  "country": "Japan",
+  "country_code": "JP",
+  "city": "Motegi",
+  "length_m": 4801,
+  "turns": 14,
+  "scene": "res://scenes/tracks/motegi.tscn",
+  "track_json": "res://assets/tracks/motegi/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

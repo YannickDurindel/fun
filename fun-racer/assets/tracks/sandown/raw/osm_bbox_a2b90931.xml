@@ -1,0 +1,450 @@
+<?xml version='1.0' encoding='utf-8'?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2173980 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/"><node id="282819963" visible="true" version="2" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9483540" lon="145.1642725" />
+ <node id="282819965" visible="true" version="2" changeset="17563795" timestamp="2013-08-28T23:14:10Z" user="Leon K" uid="46482" lat="-37.9555116" lon="145.1646555" />
+ <node id="282819966" visible="true" version="1" changeset="19822" timestamp="2008-08-02T07:17:51Z" user="rexadu" uid="55949" lat="-37.9557099" lon="145.1649447" />
+ <node id="282819968" visible="true" version="2" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9561772" lon="145.1674061" />
+ <node id="282819969" visible="true" version="2" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9564136" lon="145.1674980" />
+ <node id="282819971" visible="true" version="2" changeset="17563795" timestamp="2013-08-28T23:14:10Z" user="Leon K" uid="46482" lat="-37.9566100" lon="145.1685776" />
+ <node id="282819972" visible="true" version="2" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9565211" lon="145.1687424" />
+ <node id="282819975" visible="true" version="4" changeset="17563795" timestamp="2013-08-28T23:14:10Z" user="Leon K" uid="46482" lat="-37.9472472" lon="145.1704555" />
+ <node id="282819976" visible="true" version="4" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9466529" lon="145.1702852" />
+ <node id="282819980" visible="true" version="4" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9450957" lon="145.1691692" />
+ <node id="282819984" visible="true" version="4" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9470157" lon="145.1657461" />
+ <node id="282819985" visible="true" version="4" changeset="17563795" timestamp="2013-08-28T23:14:10Z" user="Leon K" uid="46482" lat="-37.9470528" lon="145.1655646" />
+ <node id="282819988" visible="true" version="2" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9470917" lon="145.1647775" />
+ <node id="282820031" visible="true" version="3" changeset="25150566" timestamp="2014-09-01T00:57:43Z" user="Velo Mapper" uid="1704952" lat="-37.9479578" lon="145.1641245" />
+ <node id="282820033" visible="true" version="2" changeset="17563795" timestamp="2013-08-28T23:14:10Z" user="Leon K" uid="46482" lat="-37.9503498" lon="145.1641754" />
+ <node id="282820034" visible="true" version="2" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9525309" lon="145.1644818" />
+ <node id="282820037" visible="true" version="2" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9564982" lon="145.1675989" />
+ <node id="282820039" visible="true" version="4" changeset="17563795" timestamp="2013-08-28T23:14:10Z" user="Leon K" uid="46482" lat="-37.9475414" lon="145.1704179" />
+ <node id="282820040" visible="true" version="4" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9464826" lon="145.1701375" />
+ <node id="282820041" visible="true" version="4" changeset="17563795" timestamp="2013-08-28T23:14:10Z" user="Leon K" uid="46482" lat="-37.9461983" lon="145.1698465" />
+ <node id="282820043" visible="true" version="4" changeset="17563795" timestamp="2013-08-28T23:14:10Z" user="Leon K" uid="46482" lat="-37.9450117" lon="145.1689909" />
+ <node id="282820045" visible="true" version="4" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9461264" lon="145.1674766" />
+ <node id="282820046" visible="true" version="2" changeset="17563795" timestamp="2013-08-28T23:14:10Z" user="Leon K" uid="46482" lat="-37.9468944" lon="145.1650365" />
+ <node id="282820058" visible="true" version="2" changeset="17563795" timestamp="2013-08-28T23:14:10Z" user="Leon K" uid="46482" lat="-37.9478871" lon="145.1642391" />
+ <node id="282820067" visible="true" version="2" changeset="25150566" timestamp="2014-09-01T00:57:43Z" user="Velo Mapper" uid="1704952" lat="-37.9500688" lon="145.1640745" />
+ <node id="282820101" visible="true" version="4" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9561160" lon="145.1673562">
+  <tag k="alt_name" v="Virgin Australia Corner" />
+  <tag k="alt_name:en" v="Virgin Australia Corner" />
+  <tag k="name" v="Turn 2" />
+  <tag k="name:en" v="Turn 2" />
+  <tag k="ref" v="2" />
+ </node>
+ <node id="282820102" visible="true" version="4" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9540372" lon="145.1686549" />
+ <node id="282820104" visible="true" version="4" changeset="17563795" timestamp="2013-08-28T23:14:10Z" user="Leon K" uid="46482" lat="-37.9459905" lon="145.1676808" />
+ <node id="282820341" visible="true" version="2" changeset="17563795" timestamp="2013-08-28T23:14:10Z" user="Leon K" uid="46482" lat="-37.9553768" lon="145.1646181" />
+ <node id="282820343" visible="true" version="2" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9469535" lon="145.1648616" />
+ <node id="282820592" visible="true" version="4" changeset="17563795" timestamp="2013-08-28T23:14:10Z" user="Leon K" uid="46482" lat="-37.9457691" lon="145.1696993" />
+ <node id="2435904944" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:08Z" user="Leon K" uid="46482" lat="-37.9543183" lon="145.1686462" />
+ <node id="2435904945" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:08Z" user="Leon K" uid="46482" lat="-37.9560589" lon="145.1672045" />
+ <node id="2435904946" visible="true" version="3" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9470147" lon="145.1704303">
+  <tag k="alt_name" v="Coopers Corner" />
+  <tag k="alt_name:en" v="Coopers Corner" />
+  <tag k="name" v="Turn 6" />
+  <tag k="name:en" v="Turn 6" />
+  <tag k="ref" v="6" />
+ </node>
+ <node id="2435904947" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:08Z" user="Leon K" uid="46482" lat="-37.9450527" lon="145.1688851" />
+ <node id="2435904948" visible="true" version="3" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9470472" lon="145.1656420">
+  <tag k="name" v="Turn 11" />
+  <tag k="name:en" v="Turn 11" />
+  <tag k="ref" v="11" />
+ </node>
+ <node id="2435904949" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9455755" lon="145.1681526" />
+ <node id="2435904950" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9527915" lon="145.1690078" />
+ <node id="2435904951" visible="true" version="2" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9564183" lon="145.1687637" />
+ <node id="2435904952" visible="true" version="3" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9468981" lon="145.1649457">
+  <tag k="alt_name" v="Dunlop Corner" />
+  <tag k="alt_name:en" v="Dunlop Corner" />
+  <tag k="name" v="Turn 12" />
+  <tag k="name:en" v="Turn 12" />
+  <tag k="ref" v="12" />
+ </node>
+ <node id="2435904953" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9460675" lon="145.1697612" />
+ <node id="2435904954" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9503627" lon="145.1696431" />
+ <node id="2435904955" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9481494" lon="145.1642878" />
+ <node id="2435904956" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9470276" lon="145.1654494" />
+ <node id="2435904957" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9560183" lon="145.1670090" />
+ <node id="2435904958" visible="true" version="2" changeset="25150566" timestamp="2014-09-01T00:57:44Z" user="Velo Mapper" uid="1704952" lat="-37.9480103" lon="145.1640312" />
+ <node id="2435904959" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9468245" lon="145.1703807" />
+ <node id="2435904960" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9459419" lon="145.1697360" />
+ <node id="2435904961" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9455655" lon="145.1695916" />
+ <node id="2435904962" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9541845" lon="145.1686352" />
+ <node id="2435904963" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9565425" lon="145.1677492" />
+ <node id="2435904964" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9538785" lon="145.1687008" />
+ <node id="2435904965" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9484011" lon="145.1701848" />
+ <node id="2435904966" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9565838" lon="145.1686756" />
+ <node id="2435904967" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9563016" lon="145.1674410" />
+ <node id="2435904968" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9479341" lon="145.1643470" />
+ <node id="2435904969" visible="true" version="3" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9450122" lon="145.1690416">
+  <tag k="alt_name" v="Dandenong Road Corner;Hino Corner" />
+  <tag k="alt_name:en" v="Dandenong Road Corner;Hino Corner" />
+  <tag k="name" v="Turn 9" />
+  <tag k="name:en" v="Turn 9" />
+  <tag k="ref" v="9" />
+ </node>
+ <node id="2435904970" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9501969" lon="145.1643735" />
+ <node id="2435904971" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9566169" lon="145.1684359" />
+ <node id="2435904972" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9450251" lon="145.1690901" />
+ <node id="2435904973" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9556368" lon="145.1647938" />
+ <node id="2435904974" visible="true" version="2" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9456787" lon="145.1696676" />
+ <node id="2435904975" visible="true" version="1" changeset="17563795" timestamp="2013-08-28T23:14:09Z" user="Leon K" uid="46482" lat="-37.9463833" lon="145.1669757" />
+ <node id="3052786045" visible="true" version="1" changeset="25150566" timestamp="2014-09-01T00:57:40Z" user="Velo Mapper" uid="1704952" lat="-37.9489665" lon="145.1640454" />
+ <node id="3052786124" visible="true" version="1" changeset="25150566" timestamp="2014-09-01T00:57:41Z" user="Velo Mapper" uid="1704952" lat="-37.9479282" lon="145.1641873" />
+ <node id="5880391675" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:38Z" user="Tim_HH" uid="5743731" lat="-37.9554442" lon="145.1646323" />
+ <node id="5880391676" visible="true" version="3" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9555831" lon="145.1647201">
+  <tag k="name" v="Turn 1" />
+  <tag k="name:en" v="Turn 1" />
+  <tag k="ref" v="1" />
+ </node>
+ <node id="5880391677" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:38Z" user="Tim_HH" uid="5743731" lat="-37.9556734" lon="145.1648625" />
+ <node id="5880391678" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:38Z" user="Tim_HH" uid="5743731" lat="-37.9560803" lon="145.1672804" />
+ <node id="5880391679" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:38Z" user="Tim_HH" uid="5743731" lat="-37.9561466" lon="145.1673902" />
+ <node id="5880391680" visible="true" version="3" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9564577" lon="145.1675439">
+  <tag k="name" v="Turn 3" />
+  <tag k="name:en" v="Turn 3" />
+  <tag k="ref" v="3" />
+ </node>
+ <node id="5880391681" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:38Z" user="Tim_HH" uid="5743731" lat="-37.9565310" lon="145.1676808" />
+ <node id="5880391682" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:38Z" user="Tim_HH" uid="5743731" lat="-37.9566188" lon="145.1685135" />
+ <node id="5880391683" visible="true" version="3" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9565578" lon="145.1687135">
+  <tag k="alt_name" v="Pirtek Corner" />
+  <tag k="alt_name:en" v="Pirtek Corner" />
+  <tag k="name" v="Turn 4" />
+  <tag k="name:en" v="Turn 4" />
+  <tag k="ref" v="4" />
+ </node>
+ <node id="5880391684" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:38Z" user="Tim_HH" uid="5743731" lat="-37.9564718" lon="145.1687555" />
+ <node id="5880394685" visible="true" version="3" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9541087" lon="145.1686383">
+  <tag k="name" v="Turn 5" />
+  <tag k="name:en" v="Turn 5" />
+  <tag k="ref" v="5" />
+ </node>
+ <node id="5880394686" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9473943" lon="145.1704474" />
+ <node id="5880394687" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9471310" lon="145.1704483" />
+ <node id="5880394688" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9469217" lon="145.1704109" />
+ <node id="5880394689" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9467345" lon="145.1703410" />
+ <node id="5880394690" visible="true" version="3" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9461392" lon="145.1697958">
+  <tag k="name" v="Turn 7" />
+  <tag k="name:en" v="Turn 7" />
+  <tag k="ref" v="7" />
+ </node>
+ <node id="5880394691" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9456241" lon="145.1696354" />
+ <node id="5880394692" visible="true" version="3" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9457156" lon="145.1696830">
+  <tag k="alt_name" v="Coates Hire Corner" />
+  <tag k="alt_name:en" v="Coates Hire Corner" />
+  <tag k="name" v="Turn 8" />
+  <tag k="name:en" v="Turn 8" />
+  <tag k="ref" v="8" />
+ </node>
+ <node id="5880394694" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9450286" lon="145.1689380" />
+ <node id="5880394695" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9450586" lon="145.1691308" />
+ <node id="5880394696" visible="true" version="3" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9458543" lon="145.1678270">
+  <tag k="name" v="Turn 10" />
+  <tag k="name:en" v="Turn 10" />
+  <tag k="ref" v="10" />
+ </node>
+ <node id="5880394697" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9470341" lon="145.1656974" />
+ <node id="5880394698" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9470536" lon="145.1656056" />
+ <node id="5880394699" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9470429" lon="145.1655070" />
+ <node id="5880394700" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9468888" lon="145.1649891" />
+ <node id="5880394701" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9469210" lon="145.1648996" />
+ <node id="5880394702" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9469381" lon="145.1648799" />
+ <node id="5880394703" visible="true" version="3" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9480418" lon="145.1643117">
+  <tag k="name" v="Turn 13" />
+  <tag k="name:en" v="Turn 13" />
+  <tag k="ref" v="13" />
+ </node>
+ <node id="5880394704" visible="true" version="1" changeset="62265785" timestamp="2018-09-04T05:24:39Z" user="Tim_HH" uid="5743731" lat="-37.9482517" lon="145.1642764" />
+ <node id="6950626103" visible="true" version="1" changeset="76686958" timestamp="2019-11-06T09:07:37Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9526388" lon="145.1644870">
+  <tag k="alt_name" v="National Start/Finish Line" />
+  <tag k="name" v="Supercars Start/Finish Line" />
+  <tag k="name:en" v="Supercars Start/Finish Line" />
+ </node>
+ <node id="6950626104" visible="true" version="1" changeset="76686958" timestamp="2019-11-06T09:07:37Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9493320" lon="145.1643261">
+  <tag k="name" v="State Start/Finish Line" />
+  <tag k="name:en" v="State Start/Finish Line" />
+ </node>
+ <node id="6950626105" visible="true" version="1" changeset="76686958" timestamp="2019-11-06T09:07:37Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9456594" lon="145.1680404" />
+ <node id="6950626106" visible="true" version="1" changeset="76686958" timestamp="2019-11-06T09:07:37Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9457159" lon="145.1679785" />
+ <node id="6950626107" visible="true" version="1" changeset="76686958" timestamp="2019-11-06T09:07:37Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9460585" lon="145.1675866" />
+ <node id="6958984981" visible="true" version="1" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9503894" lon="145.1696361" />
+ <node id="6958984982" visible="true" version="1" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9553035" lon="145.1646146">
+  <tag k="name" v="Rabble.Club Sign" />
+  <tag k="name:en" v="Rabble.Club Sign" />
+ </node>
+ <node id="6958984983" visible="true" version="1" changeset="76834473" timestamp="2019-11-09T01:03:39Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9457877" lon="145.1678999">
+  <tag k="name" v="Penrite Sign" />
+  <tag k="name:en" v="Penrite Sign" />
+ </node>
+ <node id="7194714913" visible="true" version="1" changeset="80715678" timestamp="2020-02-08T06:45:46Z" user="Ewen Hill" uid="935037" lat="-37.9470543" lon="145.1705661" />
+ <node id="7194714914" visible="true" version="1" changeset="80715678" timestamp="2020-02-08T06:45:46Z" user="Ewen Hill" uid="935037" lat="-37.9468299" lon="145.1706758" />
+ <node id="7194714915" visible="true" version="1" changeset="80715678" timestamp="2020-02-08T06:45:46Z" user="Ewen Hill" uid="935037" lat="-37.9466279" lon="145.1707246" />
+ <node id="7196524759" visible="true" version="1" changeset="80740469" timestamp="2020-02-09T03:30:32Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9475854" lon="145.1644431" />
+ <node id="7196524760" visible="true" version="1" changeset="80740469" timestamp="2020-02-09T03:30:32Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9477616" lon="145.1643234" />
+ <node id="7196524761" visible="true" version="1" changeset="80740469" timestamp="2020-02-09T03:30:32Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9476084" lon="145.1645151" />
+ <node id="7196524762" visible="true" version="1" changeset="80740469" timestamp="2020-02-09T03:30:32Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9477921" lon="145.1644201" />
+ <node id="7196536529" visible="true" version="1" changeset="80740410" timestamp="2020-02-09T03:25:43Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9461086" lon="145.1700446" />
+ <node id="9215757454" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9474238" lon="145.1677557" />
+ <node id="9215757455" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9467711" lon="145.1688353" />
+ <node id="9215757456" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9463256" lon="145.1689912" />
+ <node id="9215757457" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9461312" lon="145.1690621" />
+ <node id="9215757458" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9459706" lon="145.1690898" />
+ <node id="9215757459" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9459063" lon="145.1691468" />
+ <node id="9215757460" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9458640" lon="145.1692355" />
+ <node id="9215757461" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9458478" lon="145.1692930" />
+ <node id="9215757462" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9458299" lon="145.1694398" />
+ <node id="9215757463" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9457921" lon="145.1695624" />
+ <node id="9215757464" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9457351" lon="145.1696289" />
+ <node id="9215757465" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9456501" lon="145.1696508" />
+ <node id="9215757466" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9458522" lon="145.1692558" />
+ <node id="9215757467" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9460296" lon="145.1690726" />
+ <node id="9215757480" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9465859" lon="145.1689074" />
+ <node id="9215757481" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9468686" lon="145.1686893" />
+ <node id="9215757482" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9468066" lon="145.1687935" />
+ <node id="9215757483" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284" lat="-37.9467126" lon="145.1688666" />
+ <node id="13335353101" visible="true" version="1" changeset="175182033" timestamp="2025-11-27T05:48:09Z" user="Steve Pizzati" uid="22409706" lat="-37.9480591" lon="145.1640319" />
+ <node id="13335353137" visible="true" version="1" changeset="175182033" timestamp="2025-11-27T05:48:09Z" user="Steve Pizzati" uid="22409706" lat="-37.9539623" lon="145.1645504" />
+ <way id="25927060" visible="true" version="24" changeset="175182033" timestamp="2025-11-27T05:48:09Z" user="Steve Pizzati" uid="22409706">
+  <nd ref="7196524762" />
+  <nd ref="2435904968" />
+  <nd ref="5880394703" />
+  <nd ref="2435904955" />
+  <nd ref="5880394704" />
+  <nd ref="282819963" />
+  <nd ref="6950626104" />
+  <nd ref="2435904970" />
+  <nd ref="282820034" />
+  <nd ref="6950626103" />
+  <nd ref="13335353137" />
+  <nd ref="6958984982" />
+  <nd ref="282820341" />
+  <nd ref="5880391675" />
+  <nd ref="282819965" />
+  <nd ref="5880391676" />
+  <nd ref="2435904973" />
+  <nd ref="5880391677" />
+  <nd ref="282819966" />
+  <nd ref="2435904957" />
+  <nd ref="2435904945" />
+  <nd ref="5880391678" />
+  <nd ref="282820101" />
+  <nd ref="5880391679" />
+  <nd ref="282819968" />
+  <nd ref="2435904967" />
+  <nd ref="282819969" />
+  <nd ref="5880391680" />
+  <nd ref="282820037" />
+  <nd ref="5880391681" />
+  <nd ref="2435904963" />
+  <nd ref="2435904971" />
+  <nd ref="5880391682" />
+  <nd ref="282819971" />
+  <nd ref="2435904966" />
+  <nd ref="5880391683" />
+  <nd ref="282819972" />
+  <nd ref="5880391684" />
+  <nd ref="2435904951" />
+  <nd ref="2435904944" />
+  <nd ref="2435904962" />
+  <nd ref="5880394685" />
+  <nd ref="282820102" />
+  <nd ref="2435904964" />
+  <nd ref="2435904950" />
+  <nd ref="6958984981" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Sandown Motor Circuit" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+  <tag k="website" v="www.sandown.net.au" />
+ </way>
+ <way id="25927062" visible="true" version="17" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284">
+  <nd ref="282819988" />
+  <nd ref="7196524759" />
+  <tag k="highway" v="raceway" />
+  <tag k="maxspeed" v="40" />
+  <tag k="name" v="Pit lane" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+ </way>
+ <way id="770953033" visible="true" version="1" changeset="80740410" timestamp="2020-02-09T03:25:43Z" user="Benjamin Ceravolo" uid="8267284">
+  <nd ref="2435904953" />
+  <nd ref="7196536529" />
+  <nd ref="7194714915" />
+  <nd ref="7194714914" />
+  <nd ref="7194714913" />
+  <nd ref="282819975" />
+  <nd ref="5880394687" />
+  <nd ref="2435904946" />
+  <nd ref="5880394688" />
+  <nd ref="2435904959" />
+  <nd ref="5880394689" />
+  <nd ref="282819976" />
+  <nd ref="282820040" />
+  <nd ref="282820041" />
+  <nd ref="5880394690" />
+  <nd ref="2435904953" />
+  <tag k="area" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="name" v="Run-off area" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="770953497" visible="true" version="3" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284">
+  <nd ref="6958984981" />
+  <nd ref="2435904954" />
+  <nd ref="2435904965" />
+  <nd ref="282820039" />
+  <nd ref="5880394686" />
+  <nd ref="282819975" />
+  <nd ref="5880394687" />
+  <nd ref="2435904946" />
+  <nd ref="5880394688" />
+  <nd ref="2435904959" />
+  <nd ref="5880394689" />
+  <nd ref="282819976" />
+  <nd ref="282820040" />
+  <nd ref="282820041" />
+  <nd ref="5880394690" />
+  <nd ref="2435904953" />
+  <nd ref="2435904960" />
+  <nd ref="282820592" />
+  <nd ref="5880394692" />
+  <nd ref="2435904974" />
+  <nd ref="9215757465" />
+  <nd ref="5880394691" />
+  <nd ref="2435904961" />
+  <nd ref="282819980" />
+  <nd ref="5880394695" />
+  <nd ref="2435904972" />
+  <nd ref="2435904969" />
+  <nd ref="282820043" />
+  <nd ref="5880394694" />
+  <nd ref="2435904947" />
+  <nd ref="2435904949" />
+  <nd ref="6950626105" />
+  <nd ref="6950626106" />
+  <nd ref="6958984983" />
+  <nd ref="5880394696" />
+  <nd ref="282820104" />
+  <nd ref="6950626107" />
+  <nd ref="282820045" />
+  <nd ref="2435904975" />
+  <nd ref="282819984" />
+  <nd ref="5880394697" />
+  <nd ref="2435904948" />
+  <nd ref="5880394698" />
+  <nd ref="282819985" />
+  <nd ref="5880394699" />
+  <nd ref="2435904956" />
+  <nd ref="282820046" />
+  <nd ref="5880394700" />
+  <nd ref="2435904952" />
+  <nd ref="5880394701" />
+  <nd ref="5880394702" />
+  <nd ref="282820343" />
+  <nd ref="282819988" />
+  <nd ref="7196524761" />
+  <tag k="highway" v="raceway" />
+  <tag k="lit" v="no" />
+  <tag k="name" v="Sandown Motor Circuit" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+  <tag k="website" v="www.sandown.net.au" />
+ </way>
+ <way id="770953498" visible="true" version="1" changeset="80740469" timestamp="2020-02-09T03:30:32Z" user="Benjamin Ceravolo" uid="8267284">
+  <nd ref="7196524761" />
+  <nd ref="7196524762" />
+  <tag k="bridge" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="layer" v="1" />
+  <tag k="name" v="Sandown Motor Circuit" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+  <tag k="website" v="www.sandown.net.au" />
+ </way>
+ <way id="770953499" visible="true" version="3" changeset="175182033" timestamp="2025-11-27T05:48:09Z" user="Steve Pizzati" uid="22409706">
+  <nd ref="7196524760" />
+  <nd ref="282820058" />
+  <nd ref="3052786124" />
+  <nd ref="282820031" />
+  <nd ref="2435904958" />
+  <nd ref="13335353101" />
+  <nd ref="3052786045" />
+  <nd ref="282820067" />
+  <nd ref="282820033" />
+  <nd ref="282820034" />
+  <tag k="highway" v="raceway" />
+  <tag k="maxspeed" v="40" />
+  <tag k="name" v="Pit lane" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+ </way>
+ <way id="770953500" visible="true" version="2" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284">
+  <nd ref="7196524759" />
+  <nd ref="7196524760" />
+  <tag k="bridge" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="layer" v="1" />
+  <tag k="maxspeed" v="40" />
+  <tag k="name" v="Pit lane" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+ </way>
+ <way id="998099205" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284">
+  <nd ref="9215757454" />
+  <nd ref="9215757481" />
+  <nd ref="9215757482" />
+  <nd ref="9215757455" />
+  <nd ref="9215757483" />
+  <nd ref="9215757480" />
+  <nd ref="9215757456" />
+  <tag k="access" v="private" />
+  <tag k="disused" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="998099206" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284">
+  <nd ref="9215757466" />
+  <nd ref="9215757461" />
+  <nd ref="9215757462" />
+  <nd ref="9215757463" />
+  <nd ref="9215757464" />
+  <nd ref="9215757465" />
+  <tag k="access" v="private" />
+  <tag k="disused" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="998099207" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284">
+  <nd ref="9215757457" />
+  <nd ref="9215757467" />
+  <tag k="access" v="private" />
+  <tag k="disused" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="998099208" visible="true" version="1" changeset="113223523" timestamp="2021-11-01T08:34:48Z" user="Benjamin Ceravolo" uid="8267284">
+  <nd ref="9215757467" />
+  <nd ref="9215757458" />
+  <nd ref="9215757459" />
+  <nd ref="9215757460" />
+  <nd ref="9215757466" />
+  <tag k="access" v="private" />
+  <tag k="disused" v="yes" />
+  <tag k="highway" v="raceway" />
+  <tag k="oneway" v="yes" />
+  <tag k="sport" v="motor" />
+  <tag k="surface" v="asphalt,grass" />
+ </way>
+ </osm>

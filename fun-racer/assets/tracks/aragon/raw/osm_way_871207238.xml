@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2231719 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1871759667" visible="true" version="2" changeset="16991349" timestamp="2013-07-17T20:26:48Z" user="Andrés31" uid="811230" lat="41.0752635" lon="-0.1940000"/>
+ <node id="1871759729" visible="true" version="3" changeset="92960207" timestamp="2020-10-23T16:17:04Z" user="ansuta" uid="3188422" lat="41.0743236" lon="-0.1956706"/>
+ <node id="1871759754" visible="true" version="2" changeset="16991349" timestamp="2013-07-17T20:26:47Z" user="Andrés31" uid="811230" lat="41.0743352" lon="-0.1950364"/>
+ <node id="1871759779" visible="true" version="3" changeset="169783017" timestamp="2025-07-31T17:40:11Z" user="kapazao" uid="7543375" lat="41.0744952" lon="-0.1945719"/>
+ <node id="1871759856" visible="true" version="3" changeset="169783017" timestamp="2025-07-31T17:40:11Z" user="kapazao" uid="7543375" lat="41.0747551" lon="-0.1942384"/>
+ <node id="2387856984" visible="true" version="2" changeset="169783017" timestamp="2025-07-31T17:40:11Z" user="kapazao" uid="7543375" lat="41.0749969" lon="-0.1940755"/>
+ <node id="2387856997" visible="true" version="2" changeset="169783017" timestamp="2025-07-31T17:40:11Z" user="kapazao" uid="7543375" lat="41.0749105" lon="-0.1941225"/>
+ <node id="2387857008" visible="true" version="2" changeset="169783017" timestamp="2025-07-31T17:40:11Z" user="kapazao" uid="7543375" lat="41.0745469" lon="-0.1944830"/>
+ <node id="2387857009" visible="true" version="2" changeset="169783017" timestamp="2025-07-31T17:40:11Z" user="kapazao" uid="7543375" lat="41.0746771" lon="-0.1943152"/>
+ <node id="2387857020" visible="true" version="1" changeset="16991349" timestamp="2013-07-17T20:26:46Z" user="Andrés31" uid="811230" lat="41.0743120" lon="-0.1953336"/>
+ <node id="2387857033" visible="true" version="2" changeset="169783017" timestamp="2025-07-31T17:40:11Z" user="kapazao" uid="7543375" lat="41.0744472" lon="-0.1946704"/>
+ <node id="2387857035" visible="true" version="1" changeset="16991349" timestamp="2013-07-17T20:26:46Z" user="Andrés31" uid="811230" lat="41.0743198" lon="-0.1951566"/>
+ <node id="2387857037" visible="true" version="2" changeset="169783017" timestamp="2025-07-31T17:40:11Z" user="kapazao" uid="7543375" lat="41.0744055" lon="-0.1947778"/>
+ <node id="2387857043" visible="true" version="1" changeset="16991349" timestamp="2013-07-17T20:26:46Z" user="Andrés31" uid="811230" lat="41.0750777" lon="-0.1940432"/>
+ <node id="2387857048" visible="true" version="2" changeset="169783017" timestamp="2025-07-31T17:40:11Z" user="kapazao" uid="7543375" lat="41.0748282" lon="-0.1941758"/>
+ <node id="2387857051" visible="true" version="2" changeset="169783017" timestamp="2025-07-31T17:40:11Z" user="kapazao" uid="7543375" lat="41.0743674" lon="-0.1949082"/>
+ <node id="2387857053" visible="true" version="1" changeset="16991349" timestamp="2013-07-17T20:26:46Z" user="Andrés31" uid="811230" lat="41.0751756" lon="-0.1940168"/>
+ <node id="2387857057" visible="true" version="2" changeset="169783017" timestamp="2025-07-31T17:40:11Z" user="kapazao" uid="7543375" lat="41.0746121" lon="-0.1943948"/>
+ <node id="2387857062" visible="true" version="2" changeset="92960207" timestamp="2020-10-23T16:17:04Z" user="ansuta" uid="3188422" lat="41.0753361" lon="-0.1939828"/>
+ <way id="871207238" visible="true" version="3" changeset="169783017" timestamp="2025-07-31T17:40:11Z" user="kapazao" uid="7543375">
+  <nd ref="1871759729"/>
+  <nd ref="2387857020"/>
+  <nd ref="2387857035"/>
+  <nd ref="1871759754"/>
+  <nd ref="2387857051"/>
+  <nd ref="2387857037"/>
+  <nd ref="2387857033"/>
+  <nd ref="1871759779"/>
+  <nd ref="2387857008"/>
+  <nd ref="2387857057"/>
+  <nd ref="2387857009"/>
+  <nd ref="1871759856"/>
+  <nd ref="2387857048"/>
+  <nd ref="2387856997"/>
+  <nd ref="2387856984"/>
+  <nd ref="2387857043"/>
+  <nd ref="2387857053"/>
+  <nd ref="1871759667"/>
+  <nd ref="2387857062"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Variante FIM"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+ </way>
+</osm>

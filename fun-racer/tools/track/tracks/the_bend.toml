@@ -1,0 +1,19 @@
+# Minimal build (shape and elevation only) for event(s) atc_the_bend.
+
+id = "the_bend"
+series = "circuit"
+name = "Tailem Bend"
+grand_prix = "Round · Tailem Bend"
+country = "Australia"
+country_code = "AU"
+city = "Tailem Bend"
+length_m = 4950
+turns = 18
+
+[osm]
+# Picked by hand from the map ways, unverified.
+exclude_ways = [1093361506, 1093361508, 1093361510, 1093361511, 1093361512, 1176577106, 1176917096, 1177244954, 1177244955, 1177244956, 1177244957, 1177244958, 1177244959, 1177244960, 1177244961, 1177244962, 1177244963, 1177244964, 1177244965, 1177244966, 1177244967, 1177244968, 1177244969, 1177244973, 1177244974, 1177244975, 1177244976, 1327289116, 1327289117, 1327289118, 849390381]
+bbox = [139.4920, -35.3160, 139.5400, -35.2840]
+
+[elevation]
+dataset = "terrarium"

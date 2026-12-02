@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2118313 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="449345135" visible="true" version="5" changeset="50735429" timestamp="2017-08-01T00:09:37Z" user="ViriatoLusitano" uid="1963239" lat="37.2351079" lon="-8.6280855"/>
+ <node id="469234186" visible="true" version="4" changeset="12781219" timestamp="2012-08-19T09:33:04Z" user="Andrés31" uid="811230" lat="37.2351818" lon="-8.6278611"/>
+ <node id="1699902583" visible="true" version="3" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2351249" lon="-8.6276403"/>
+ <node id="1699903180" visible="true" version="3" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2349663" lon="-8.6275157"/>
+ <node id="1872423148" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2351724" lon="-8.6279496"/>
+ <node id="1872423181" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2350211" lon="-8.6275384"/>
+ <node id="1872423201" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2351590" lon="-8.6277099"/>
+ <node id="1872423229" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2351481" lon="-8.6280221"/>
+ <node id="1872423270" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2350804" lon="-8.6275847"/>
+ <node id="1872423323" visible="true" version="2" changeset="50735429" timestamp="2017-08-01T00:09:38Z" user="ViriatoLusitano" uid="1963239" lat="37.2351789" lon="-8.6277858"/>
+ <way id="511858543" visible="true" version="3" changeset="80081472" timestamp="2020-01-25T18:50:15Z" user="luisforte" uid="3305165">
+  <nd ref="449345135"/>
+  <nd ref="1872423229"/>
+  <nd ref="1872423148"/>
+  <nd ref="469234186"/>
+  <nd ref="1872423323"/>
+  <nd ref="1872423201"/>
+  <nd ref="1699902583"/>
+  <nd ref="1872423270"/>
+  <nd ref="1872423181"/>
+  <nd ref="1699903180"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="lanes" v="1"/>
+  <tag k="maxspeed" v="none"/>
+  <tag k="name" v="Curva Samsung"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="9"/>
+  <tag k="smoothness" v="excellent"/>
+  <tag k="source" v="https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_de_Algarve.svg"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="width" v="14"/>
+ </way>
+</osm>

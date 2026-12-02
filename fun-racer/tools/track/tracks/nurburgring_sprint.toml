@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) dtc_nurburgring.
+
+id = "nurburgring_sprint"
+series = "circuit"
+name = "Nürburgring"
+grand_prix = "Round · Nürburg"
+country = "Germany"
+country_code = "DE"
+city = "Nürburg"
+length_m = 3629
+turns = 13
+
+[osm]
+bbox = [6.9260, 50.3210, 6.9620, 50.3450]
+
+[elevation]
+dataset = "terrarium"

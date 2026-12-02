@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2225688 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1871759631" visible="true" version="2" changeset="16989594" timestamp="2013-07-17T16:52:35Z" user="Andrés31" uid="811230" lat="41.0842160" lon="-0.2110785"/>
+ <node id="1871759790" visible="true" version="2" changeset="16989594" timestamp="2013-07-17T16:52:35Z" user="Andrés31" uid="811230" lat="41.0841657" lon="-0.2120371"/>
+ <node id="1871759891" visible="true" version="2" changeset="16989594" timestamp="2013-07-17T16:52:35Z" user="Andrés31" uid="811230" lat="41.0842380" lon="-0.2115683"/>
+ <node id="1871759899" visible="true" version="2" changeset="16989594" timestamp="2013-07-17T16:52:35Z" user="Andrés31" uid="811230" lat="41.0841460" lon="-0.2107242"/>
+ <node id="1871760006" visible="true" version="2" changeset="16989594" timestamp="2013-07-17T16:52:35Z" user="Andrés31" uid="811230" lat="41.0842351" lon="-0.2112817"/>
+ <node id="2387658883" visible="true" version="1" changeset="16989594" timestamp="2013-07-17T16:52:33Z" user="Andrés31" uid="811230" lat="41.0839325" lon="-0.2101828"/>
+ <node id="2387658889" visible="true" version="1" changeset="16989594" timestamp="2013-07-17T16:52:33Z" user="Andrés31" uid="811230" lat="41.0842397" lon="-0.2114222"/>
+ <node id="2387658892" visible="true" version="1" changeset="16989594" timestamp="2013-07-17T16:52:33Z" user="Andrés31" uid="811230" lat="41.0841917" lon="-0.2119312"/>
+ <node id="2387658898" visible="true" version="1" changeset="16989594" timestamp="2013-07-17T16:52:34Z" user="Andrés31" uid="811230" lat="41.0840003" lon="-0.2103189"/>
+ <node id="2387658901" visible="true" version="1" changeset="16989594" timestamp="2013-07-17T16:52:34Z" user="Andrés31" uid="811230" lat="41.0840970" lon="-0.2105663"/>
+ <node id="2387658905" visible="true" version="1" changeset="16989594" timestamp="2013-07-17T16:52:34Z" user="Andrés31" uid="811230" lat="41.0842304" lon="-0.2112012"/>
+ <node id="2387658912" visible="true" version="1" changeset="16989594" timestamp="2013-07-17T16:52:34Z" user="Andrés31" uid="811230" lat="41.0842291" lon="-0.2116985"/>
+ <node id="2387658920" visible="true" version="1" changeset="16989594" timestamp="2013-07-17T16:52:34Z" user="Andrés31" uid="811230" lat="41.0842135" lon="-0.2118204"/>
+ <node id="2387658928" visible="true" version="1" changeset="16989594" timestamp="2013-07-17T16:52:34Z" user="Andrés31" uid="811230" lat="41.0840495" lon="-0.2104349"/>
+ <node id="2387658934" visible="true" version="1" changeset="16989594" timestamp="2013-07-17T16:52:34Z" user="Andrés31" uid="811230" lat="41.0841866" lon="-0.2109025"/>
+ <way id="1418983513" visible="true" version="1" changeset="169783796" timestamp="2025-07-31T17:58:30Z" user="kapazao" uid="7543375">
+  <nd ref="2387658883"/>
+  <nd ref="2387658898"/>
+  <nd ref="2387658928"/>
+  <nd ref="2387658901"/>
+  <nd ref="1871759899"/>
+  <nd ref="2387658934"/>
+  <nd ref="1871759631"/>
+  <nd ref="2387658905"/>
+  <nd ref="1871760006"/>
+  <nd ref="2387658889"/>
+  <nd ref="1871759891"/>
+  <nd ref="2387658912"/>
+  <nd ref="2387658920"/>
+  <nd ref="2387658892"/>
+  <nd ref="1871759790"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Curva Marc Márquez"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="subject:wikidata" v="Q40615"/>
+  <tag k="subject:wikipedia" v="es:Marc Márquez"/>
+ </way>
+</osm>

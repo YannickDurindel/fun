@@ -1,0 +1,205 @@
+{
+ "id": "queensland_raceway",
+ "recipe": "tools/track/tracks/queensland_raceway.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   26175790,
+   26175772
+  ],
+  "raw_length_m": 3161.2,
+  "length_m": 3160.5,
+  "official_length_m": 3120.0,
+  "length_error": 0.01299,
+  "candidates": [
+   {
+    "length_m": 3161.2,
+    "ways": [
+     26175790,
+     26175772
+    ]
+   },
+   {
+    "length_m": 3204.1,
+    "ways": [
+     26175790,
+     26175772,
+     26175790,
+     1217054911,
+     128038373
+    ]
+   },
+   {
+    "length_m": 3219.8,
+    "ways": [
+     26175790,
+     26175772,
+     1217054910
+    ]
+   },
+   {
+    "length_m": 3262.6,
+    "ways": [
+     26175790,
+     26175772,
+     1217054910,
+     26175790,
+     1217054911,
+     128038373
+    ]
+   },
+   {
+    "length_m": 2740.0,
+    "ways": [
+     26175790,
+     26175772,
+     1217054910,
+     26175790,
+     1155940784
+    ]
+   },
+   {
+    "length_m": 2681.4,
+    "ways": [
+     26175790,
+     26175772,
+     26175790,
+     1155940784
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 4.03,
+  "max_grade": 0.0239,
+  "min_grade": -0.0366,
+  "origin_m": 38.08
+ },
+ "turns": {
+  "official": 6,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Queensland Raceway",
+    "direction": "right",
+    "s_apex": 369.3,
+    "min_radius": 27.7
+   },
+   {
+    "id": "T2",
+    "name": "Queensland Raceway Infield",
+    "direction": "left",
+    "s_apex": 999.2,
+    "min_radius": 28.7
+   },
+   {
+    "id": "T3",
+    "name": "Queensland Raceway Infield",
+    "direction": "left",
+    "s_apex": 1184.8,
+    "min_radius": 47.8
+   },
+   {
+    "id": "T4",
+    "name": "Queensland Raceway",
+    "direction": "right",
+    "s_apex": 1650.8,
+    "min_radius": 32.5
+   },
+   {
+    "id": "T5",
+    "name": "Queensland Raceway",
+    "direction": "right",
+    "s_apex": 2375.5,
+    "min_radius": 52.0
+   },
+   {
+    "id": "T6",
+    "name": "Queensland Raceway",
+    "direction": "right",
+    "s_apex": 2667.8,
+    "min_radius": 69.1
+   },
+   {
+    "id": "T7",
+    "name": "Queensland Raceway",
+    "direction": "right",
+    "s_apex": 2736.9,
+    "min_radius": 69.0
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 369.3,
+    "direction": "right",
+    "angle_deg": 175.6,
+    "kind": "corner",
+    "min_radius": 27.7,
+    "used": true
+   },
+   {
+    "s_apex": 955.7,
+    "direction": "left",
+    "angle_deg": 6.4,
+    "kind": "kink",
+    "min_radius": 156.7,
+    "used": false
+   },
+   {
+    "s_apex": 999.2,
+    "direction": "left",
+    "angle_deg": 108.8,
+    "kind": "corner",
+    "min_radius": 28.7,
+    "used": true
+   },
+   {
+    "s_apex": 1184.8,
+    "direction": "left",
+    "angle_deg": 72.1,
+    "kind": "corner",
+    "min_radius": 47.8,
+    "used": true
+   },
+   {
+    "s_apex": 1650.8,
+    "direction": "right",
+    "angle_deg": 176.7,
+    "kind": "corner",
+    "min_radius": 32.5,
+    "used": true
+   },
+   {
+    "s_apex": 2375.5,
+    "direction": "right",
+    "angle_deg": 74.0,
+    "kind": "corner",
+    "min_radius": 52.0,
+    "used": true
+   },
+   {
+    "s_apex": 2667.8,
+    "direction": "right",
+    "angle_deg": 64.0,
+    "kind": "corner",
+    "min_radius": 69.1,
+    "used": true
+   },
+   {
+    "s_apex": 2736.9,
+    "direction": "right",
+    "angle_deg": 43.9,
+    "kind": "corner",
+    "min_radius": 69.0,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (-27.690172, 152.651416). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "turn detection found 7 turns (7 corners, 1 kinks) but the official count is 6: check the plot and, if needed, pin the turns with [[turn]] entries (id, name, direction, s) in the recipe"
+ ]
+}

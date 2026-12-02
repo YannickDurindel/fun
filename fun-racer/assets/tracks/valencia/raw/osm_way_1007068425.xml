@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2239980 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="660611555" visible="true" version="2" changeset="159419383" timestamp="2024-11-21T16:33:02Z" user="Martin RG" uid="17531460" lat="39.4845782" lon="-0.6325958"/>
+ <node id="660611565" visible="true" version="2" changeset="12776000" timestamp="2012-08-18T18:43:22Z" user="Andrés31" uid="811230" lat="39.4845677" lon="-0.6317333"/>
+ <node id="660611574" visible="true" version="1" changeset="4039616" timestamp="2010-03-05T10:42:53Z" user="Antonio Eugenio Burriel" uid="24070" lat="39.4856659" lon="-0.6317482"/>
+ <node id="660611577" visible="true" version="1" changeset="4039616" timestamp="2010-03-05T10:42:53Z" user="Antonio Eugenio Burriel" uid="24070" lat="39.4858997" lon="-0.6315595"/>
+ <node id="660611585" visible="true" version="1" changeset="4039616" timestamp="2010-03-05T10:42:53Z" user="Antonio Eugenio Burriel" uid="24070" lat="39.4855534" lon="-0.6309487"/>
+ <node id="660611587" visible="true" version="2" changeset="12776000" timestamp="2012-08-18T18:43:23Z" user="Andrés31" uid="811230" lat="39.4866121" lon="-0.6313795"/>
+ <node id="660611588" visible="true" version="2" changeset="12776000" timestamp="2012-08-18T18:43:22Z" user="Andrés31" uid="811230" lat="39.4869313" lon="-0.6311225"/>
+ <node id="660611589" visible="true" version="2" changeset="12776000" timestamp="2012-08-18T18:43:23Z" user="Andrés31" uid="811230" lat="39.4867901" lon="-0.6312888"/>
+ <node id="660611590" visible="true" version="3" changeset="159419383" timestamp="2024-11-21T16:33:02Z" user="Martin RG" uid="17531460" lat="39.4872737" lon="-0.6305325"/>
+ <node id="660611591" visible="true" version="2" changeset="12776000" timestamp="2012-08-18T18:43:21Z" user="Andrés31" uid="811230" lat="39.4873110" lon="-0.6302313"/>
+ <node id="660611592" visible="true" version="2" changeset="12776000" timestamp="2012-08-18T18:43:21Z" user="Andrés31" uid="811230" lat="39.4872246" lon="-0.6300180"/>
+ <node id="660611593" visible="true" version="2" changeset="12776000" timestamp="2012-08-18T18:43:22Z" user="Andrés31" uid="811230" lat="39.4870659" lon="-0.6299080"/>
+ <node id="660611594" visible="true" version="1" changeset="4039616" timestamp="2010-03-05T10:42:54Z" user="Antonio Eugenio Burriel" uid="24070" lat="39.4868421" lon="-0.6299465"/>
+ <node id="1871770244" visible="true" version="1" changeset="12776000" timestamp="2012-08-18T18:43:20Z" user="Andrés31" uid="811230" lat="39.4845290" lon="-0.6318229"/>
+ <node id="1871770245" visible="true" version="1" changeset="12776000" timestamp="2012-08-18T18:43:20Z" user="Andrés31" uid="811230" lat="39.4872822" lon="-0.6301127"/>
+ <node id="1871770251" visible="true" version="1" changeset="12776000" timestamp="2012-08-18T18:43:20Z" user="Andrés31" uid="811230" lat="39.4867051" lon="-0.6313511"/>
+ <node id="1871770264" visible="true" version="1" changeset="12776000" timestamp="2012-08-18T18:43:20Z" user="Andrés31" uid="811230" lat="39.4869512" lon="-0.6299019"/>
+ <node id="1871770276" visible="true" version="1" changeset="12776000" timestamp="2012-08-18T18:43:21Z" user="Andrés31" uid="811230" lat="39.4868645" lon="-0.6312172"/>
+ <node id="1871770282" visible="true" version="1" changeset="12776000" timestamp="2012-08-18T18:43:21Z" user="Andrés31" uid="811230" lat="39.4871491" lon="-0.6299534"/>
+ <node id="1871770284" visible="true" version="1" changeset="12776000" timestamp="2012-08-18T18:43:21Z" user="Andrés31" uid="811230" lat="39.4873056" lon="-0.6303876"/>
+ <node id="1871770285" visible="true" version="1" changeset="12776000" timestamp="2012-08-18T18:43:21Z" user="Andrés31" uid="811230" lat="39.4846227" lon="-0.6316724"/>
+ <node id="1871770290" visible="true" version="1" changeset="12776000" timestamp="2012-08-18T18:43:21Z" user="Andrés31" uid="811230" lat="39.4857880" lon="-0.6316196"/>
+ <node id="9290723331" visible="true" version="2" changeset="159419383" timestamp="2024-11-21T16:33:02Z" user="Martin RG" uid="17531460" lat="39.4845748" lon="-0.6325432"/>
+ <node id="12362049951" visible="true" version="1" changeset="159419383" timestamp="2024-11-21T16:33:02Z" user="Martin RG" uid="17531460" lat="39.4873016" lon="-0.6301924"/>
+ <way id="1007068425" visible="true" version="3" changeset="159419383" timestamp="2024-11-21T16:33:02Z" user="Martin RG" uid="17531460">
+  <nd ref="660611574"/>
+  <nd ref="1871770290"/>
+  <nd ref="660611577"/>
+  <nd ref="660611587"/>
+  <nd ref="1871770251"/>
+  <nd ref="660611589"/>
+  <nd ref="1871770276"/>
+  <nd ref="660611588"/>
+  <nd ref="660611590"/>
+  <nd ref="1871770284"/>
+  <nd ref="660611591"/>
+  <nd ref="12362049951"/>
+  <nd ref="1871770245"/>
+  <nd ref="660611592"/>
+  <nd ref="1871770282"/>
+  <nd ref="660611593"/>
+  <nd ref="1871770264"/>
+  <nd ref="660611594"/>
+  <nd ref="660611585"/>
+  <nd ref="1871770285"/>
+  <nd ref="660611565"/>
+  <nd ref="1871770244"/>
+  <nd ref="9290723331"/>
+  <nd ref="660611555"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Circuit Ricardo Tormo"/>
+  <tag k="sport" v="motor"/>
+ </way>
+</osm>

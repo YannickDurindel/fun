@@ -1,0 +1,15 @@
+{
+  "id": "portland",
+  "name": "Portland",
+  "grand_prix": "Road course · Portland",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Portland",
+  "length_m": 3161,
+  "turns": 12,
+  "scene": "res://scenes/tracks/portland.tscn",
+  "track_json": "res://assets/tracks/portland/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

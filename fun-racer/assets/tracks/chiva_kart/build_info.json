@@ -1,0 +1,214 @@
+{
+ "id": "chiva_kart",
+ "recipe": "tools/track/tracks/chiva_kart.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   751513226
+  ],
+  "raw_length_m": 1425.4,
+  "length_m": 1436.3,
+  "official_length_m": 1428.0,
+  "length_error": 0.00578,
+  "candidates": []
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 4.7,
+  "max_grade": 0.0232,
+  "min_grade": -0.0327,
+  "origin_m": 322.26
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Kartodromo Internacional Lucas Guerrero",
+    "direction": "left",
+    "s_apex": 127.3,
+    "min_radius": 26.9
+   },
+   {
+    "id": "T2",
+    "name": "Kartodromo Internacional Lucas Guerrero",
+    "direction": "left",
+    "s_apex": 242.6,
+    "min_radius": 43.0
+   },
+   {
+    "id": "T3",
+    "name": "Kartodromo Internacional Lucas Guerrero",
+    "direction": "left",
+    "s_apex": 443.5,
+    "min_radius": 33.4
+   },
+   {
+    "id": "T4",
+    "name": "Kartodromo Internacional Lucas Guerrero",
+    "direction": "left",
+    "s_apex": 560.9,
+    "min_radius": 12.7
+   },
+   {
+    "id": "T5",
+    "name": "Kartodromo Internacional Lucas Guerrero",
+    "direction": "right",
+    "s_apex": 622.5,
+    "min_radius": 9.4
+   },
+   {
+    "id": "T6",
+    "name": "Kartodromo Internacional Lucas Guerrero",
+    "direction": "right",
+    "s_apex": 781.6,
+    "min_radius": 23.6
+   },
+   {
+    "id": "T7",
+    "name": "Kartodromo Internacional Lucas Guerrero",
+    "direction": "right",
+    "s_apex": 843.3,
+    "min_radius": 19.5
+   },
+   {
+    "id": "T8",
+    "name": "Kartodromo Internacional Lucas Guerrero",
+    "direction": "right",
+    "s_apex": 901.0,
+    "min_radius": 12.8
+   },
+   {
+    "id": "T9",
+    "name": "Kartodromo Internacional Lucas Guerrero",
+    "direction": "left",
+    "s_apex": 956.6,
+    "min_radius": 11.2
+   },
+   {
+    "id": "T10",
+    "name": "Kartodromo Internacional Lucas Guerrero",
+    "direction": "left",
+    "s_apex": 1066.0,
+    "min_radius": 19.5
+   },
+   {
+    "id": "T11",
+    "name": "Kartodromo Internacional Lucas Guerrero",
+    "direction": "right",
+    "s_apex": 1091.9,
+    "min_radius": 9.7
+   },
+   {
+    "id": "T12",
+    "name": "Kartodromo Internacional Lucas Guerrero",
+    "direction": "left",
+    "s_apex": 1209.2,
+    "min_radius": 20.2
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 127.3,
+    "direction": "left",
+    "angle_deg": 93.7,
+    "kind": "corner",
+    "min_radius": 26.9,
+    "used": true
+   },
+   {
+    "s_apex": 242.6,
+    "direction": "left",
+    "angle_deg": 78.5,
+    "kind": "corner",
+    "min_radius": 43.0,
+    "used": true
+   },
+   {
+    "s_apex": 443.5,
+    "direction": "left",
+    "angle_deg": 132.6,
+    "kind": "corner",
+    "min_radius": 33.4,
+    "used": true
+   },
+   {
+    "s_apex": 560.9,
+    "direction": "left",
+    "angle_deg": 191.4,
+    "kind": "corner",
+    "min_radius": 12.7,
+    "used": true
+   },
+   {
+    "s_apex": 622.5,
+    "direction": "right",
+    "angle_deg": 144.2,
+    "kind": "corner",
+    "min_radius": 9.4,
+    "used": true
+   },
+   {
+    "s_apex": 781.6,
+    "direction": "right",
+    "angle_deg": 104.5,
+    "kind": "corner",
+    "min_radius": 23.6,
+    "used": true
+   },
+   {
+    "s_apex": 843.3,
+    "direction": "right",
+    "angle_deg": 76.7,
+    "kind": "corner",
+    "min_radius": 19.5,
+    "used": true
+   },
+   {
+    "s_apex": 901.0,
+    "direction": "right",
+    "angle_deg": 163.8,
+    "kind": "corner",
+    "min_radius": 12.8,
+    "used": true
+   },
+   {
+    "s_apex": 956.6,
+    "direction": "left",
+    "angle_deg": 214.9,
+    "kind": "corner",
+    "min_radius": 11.2,
+    "used": true
+   },
+   {
+    "s_apex": 1066.0,
+    "direction": "left",
+    "angle_deg": 63.8,
+    "kind": "corner",
+    "min_radius": 19.5,
+    "used": true
+   },
+   {
+    "s_apex": 1091.9,
+    "direction": "right",
+    "angle_deg": 162.7,
+    "kind": "corner",
+    "min_radius": 9.7,
+    "used": true
+   },
+   {
+    "s_apex": 1209.2,
+    "direction": "left",
+    "angle_deg": 232.9,
+    "kind": "corner",
+    "min_radius": 20.2,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (39.507477, -0.747084). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

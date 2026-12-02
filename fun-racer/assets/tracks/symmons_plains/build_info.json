@@ -1,0 +1,217 @@
+{
+ "id": "symmons_plains",
+ "recipe": "tools/track/tracks/symmons_plains.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   141008363,
+   219074167
+  ],
+  "raw_length_m": 2411.5,
+  "length_m": 2408.8,
+  "official_length_m": 2411.0,
+  "length_error": -0.00091,
+  "candidates": [
+   {
+    "length_m": 2411.5,
+    "ways": [
+     141008363,
+     219074167
+    ]
+   },
+   {
+    "length_m": 2389.6,
+    "ways": [
+     141008363
+    ]
+   },
+   {
+    "length_m": 2439.4,
+    "ways": [
+     141008363,
+     87207952
+    ]
+   },
+   {
+    "length_m": 2461.3,
+    "ways": [
+     141008363,
+     219074167,
+     141008363,
+     87207952
+    ]
+   },
+   {
+    "length_m": 977.3,
+    "ways": [
+     87207952,
+     141008363
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 7.83,
+  "max_grade": 0.0245,
+  "min_grade": -0.0347,
+  "origin_m": 166.72
+ },
+ "turns": {
+  "official": 7,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Symmons Plains Raceway",
+    "direction": "left",
+    "s_apex": 316.4,
+    "min_radius": 12.4
+   },
+   {
+    "id": "T2",
+    "name": "Symmons Plains Raceway",
+    "direction": "right",
+    "s_apex": 1007.3,
+    "min_radius": 230.5
+   },
+   {
+    "id": "T3",
+    "name": "Symmons Plains Raceway",
+    "direction": "left",
+    "s_apex": 1403.7,
+    "min_radius": 38.8
+   },
+   {
+    "id": "T4",
+    "name": "Symmons Plains Raceway",
+    "direction": "left",
+    "s_apex": 1523.9,
+    "min_radius": 60.4
+   },
+   {
+    "id": "T5",
+    "name": "Symmons Plains Raceway",
+    "direction": "left",
+    "s_apex": 1608.0,
+    "min_radius": 103.4
+   },
+   {
+    "id": "T6",
+    "name": "Symmons Plains Raceway",
+    "direction": "right",
+    "s_apex": 1870.3,
+    "min_radius": 97.4
+   },
+   {
+    "id": "T7",
+    "name": "Symmons Plains Raceway",
+    "direction": "left",
+    "s_apex": 1936.4,
+    "min_radius": 18.5
+   },
+   {
+    "id": "T8",
+    "name": "Turn 8",
+    "direction": "right",
+    "s_apex": 2050.6,
+    "min_radius": 21.6
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 316.4,
+    "direction": "left",
+    "angle_deg": 178.8,
+    "kind": "corner",
+    "min_radius": 12.4,
+    "used": true
+   },
+   {
+    "s_apex": 833.0,
+    "direction": "right",
+    "angle_deg": 12.4,
+    "kind": "kink",
+    "min_radius": 338.8,
+    "used": false
+   },
+   {
+    "s_apex": 1007.3,
+    "direction": "right",
+    "angle_deg": 16.9,
+    "kind": "corner",
+    "min_radius": 230.5,
+    "used": true
+   },
+   {
+    "s_apex": 1073.3,
+    "direction": "right",
+    "angle_deg": 7.7,
+    "kind": "kink",
+    "min_radius": 301.8,
+    "used": false
+   },
+   {
+    "s_apex": 1403.7,
+    "direction": "left",
+    "angle_deg": 108.1,
+    "kind": "corner",
+    "min_radius": 38.8,
+    "used": true
+   },
+   {
+    "s_apex": 1523.9,
+    "direction": "left",
+    "angle_deg": 54.9,
+    "kind": "corner",
+    "min_radius": 60.4,
+    "used": true
+   },
+   {
+    "s_apex": 1608.0,
+    "direction": "left",
+    "angle_deg": 25.3,
+    "kind": "corner",
+    "min_radius": 103.4,
+    "used": true
+   },
+   {
+    "s_apex": 1870.3,
+    "direction": "right",
+    "angle_deg": 32.8,
+    "kind": "corner",
+    "min_radius": 97.4,
+    "used": true
+   },
+   {
+    "s_apex": 1936.4,
+    "direction": "left",
+    "angle_deg": 147.3,
+    "kind": "corner",
+    "min_radius": 18.5,
+    "used": true
+   },
+   {
+    "s_apex": 2050.6,
+    "direction": "right",
+    "angle_deg": 85.2,
+    "kind": "corner",
+    "min_radius": 21.6,
+    "used": true
+   },
+   {
+    "s_apex": 2116.6,
+    "direction": "left",
+    "angle_deg": 5.6,
+    "kind": "kink",
+    "min_radius": 302.6,
+    "used": false
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (-41.661642, 147.254010). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "turn detection found 8 turns (8 corners, 3 kinks) but the official count is 7: check the plot and, if needed, pin the turns with [[turn]] entries (id, name, direction, s) in the recipe"
+ ]
+}

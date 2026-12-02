@@ -1,0 +1,15 @@
+{
+  "id": "brno",
+  "name": "Brno",
+  "grand_prix": "Motorcycle GP · Czechia",
+  "country": "Czechia",
+  "country_code": "CZ",
+  "city": "Brno",
+  "length_m": 5403,
+  "turns": 14,
+  "scene": "res://scenes/tracks/brno.tscn",
+  "track_json": "res://assets/tracks/brno/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

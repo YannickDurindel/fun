@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2239981 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1871759513" visible="true" version="2" changeset="16971472" timestamp="2013-07-16T08:14:25Z" user="Andrés31" uid="811230" lat="41.0791092" lon="-0.2044423"/>
+ <node id="1871759536" visible="true" version="2" changeset="16971472" timestamp="2013-07-16T08:14:25Z" user="Andrés31" uid="811230" lat="41.0793550" lon="-0.2048184"/>
+ <node id="1871759615" visible="true" version="2" changeset="16971472" timestamp="2013-07-16T08:14:25Z" user="Andrés31" uid="811230" lat="41.0791394" lon="-0.2045210"/>
+ <node id="1871759652" visible="true" version="2" changeset="16971472" timestamp="2013-07-16T08:14:25Z" user="Andrés31" uid="811230" lat="41.0796736" lon="-0.2049958"/>
+ <node id="1871759684" visible="true" version="2" changeset="16967591" timestamp="2013-07-15T20:41:27Z" user="Andrés31" uid="811230" lat="41.0790713" lon="-0.2043168"/>
+ <node id="2386147168" visible="true" version="1" changeset="16971472" timestamp="2013-07-16T08:14:24Z" user="Andrés31" uid="811230" lat="41.0795464" lon="-0.2049474"/>
+ <node id="2386147169" visible="true" version="1" changeset="16971472" timestamp="2013-07-16T08:14:24Z" user="Andrés31" uid="811230" lat="41.0792285" lon="-0.2046797"/>
+ <node id="2386147170" visible="true" version="1" changeset="16971472" timestamp="2013-07-16T08:14:24Z" user="Andrés31" uid="811230" lat="41.0794914" lon="-0.2049213"/>
+ <node id="2386147171" visible="true" version="1" changeset="16971472" timestamp="2013-07-16T08:14:24Z" user="Andrés31" uid="811230" lat="41.0794271" lon="-0.2048782"/>
+ <node id="2386147172" visible="true" version="1" changeset="16971472" timestamp="2013-07-16T08:14:25Z" user="Andrés31" uid="811230" lat="41.0791806" lon="-0.2046039"/>
+ <node id="2386147173" visible="true" version="1" changeset="16971472" timestamp="2013-07-16T08:14:25Z" user="Andrés31" uid="811230" lat="41.0792878" lon="-0.2047513"/>
+ <way id="1418983516" visible="true" version="1" changeset="169783796" timestamp="2025-07-31T17:58:30Z" user="kapazao" uid="7543375">
+  <nd ref="1871759684"/>
+  <nd ref="1871759513"/>
+  <nd ref="1871759615"/>
+  <nd ref="2386147172"/>
+  <nd ref="2386147169"/>
+  <nd ref="2386147173"/>
+  <nd ref="1871759536"/>
+  <nd ref="2386147171"/>
+  <nd ref="2386147170"/>
+  <nd ref="2386147168"/>
+  <nd ref="1871759652"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Curva Carlos Checa"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="subject:wikidata" v="Q461580"/>
+  <tag k="subject:wikipedia" v="es:Carlos Checa"/>
+ </way>
+</osm>

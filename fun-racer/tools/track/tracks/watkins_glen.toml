@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) stk_watkins_glen.
+
+id = "watkins_glen"
+series = "circuit"
+name = "Watkins Glen"
+grand_prix = "Road course · Watkins Glen"
+country = "United States"
+country_code = "US"
+city = "Watkins Glen"
+length_m = 3943
+turns = 7
+
+[osm]
+bbox = [-76.9450, 42.3250, -76.9090, 42.3490]
+
+[elevation]
+dataset = "terrarium"

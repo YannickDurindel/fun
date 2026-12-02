@@ -1,0 +1,15 @@
+{
+  "id": "buriram",
+  "name": "Buriram",
+  "grand_prix": "Motorcycle GP · Thailand",
+  "country": "Thailand",
+  "country_code": "TH",
+  "city": "Buriram",
+  "length_m": 4554,
+  "turns": 12,
+  "scene": "res://scenes/tracks/buriram.tscn",
+  "track_json": "res://assets/tracks/buriram/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "valencia",
+  "name": "Cheste, Valencia",
+  "grand_prix": "Sprint cup · Valencia",
+  "country": "Spain",
+  "country_code": "ES",
+  "city": "Cheste",
+  "length_m": 4005,
+  "turns": 14,
+  "scene": "res://scenes/tracks/valencia.tscn",
+  "track_json": "res://assets/tracks/valencia/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

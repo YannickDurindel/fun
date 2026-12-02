@@ -1,0 +1,15 @@
+{
+  "id": "hidden_valley",
+  "name": "Hidden Valley, Darwin",
+  "grand_prix": "Round · Darwin",
+  "country": "Australia",
+  "country_code": "AU",
+  "city": "Darwin",
+  "length_m": 2870,
+  "turns": 11,
+  "scene": "res://scenes/tracks/hidden_valley.tscn",
+  "track_json": "res://assets/tracks/hidden_valley/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

@@ -1,0 +1,25 @@
+# Minimal build (shape and elevation only) for event(s) kart_valencia.
+
+id = "chiva_kart"
+series = "circuit"
+name = "Chiva, Valencia"
+grand_prix = "Kart championship · Valencia"
+country = "Spain"
+country_code = "ES"
+city = "Chiva"
+length_m = 1428
+
+[osm]
+# Picked by hand from the map ways, unverified.
+ways = [751513226]
+bbox = [-0.7560, 39.5020, -0.7380, 39.5140]
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+plan_sigma_m = 2.0
+[road]
+base_width = 8.0
+grid_width = 8.0
+

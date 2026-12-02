@@ -1,0 +1,18 @@
+# Minimal build (shape and elevation only) for event(s) fe_mexico_city.
+
+id = "mexico_city_eprix"
+series = "circuit"
+name = "Mexico City"
+grand_prix = "City race · Mexico City"
+country = "Mexico"
+country_code = "MX"
+city = "Mexico City"
+length_m = 2628
+turns = 16
+
+[osm]
+# Picked by hand from the map ways, unverified.
+relation = 10715575
+
+[elevation]
+dataset = "terrarium"

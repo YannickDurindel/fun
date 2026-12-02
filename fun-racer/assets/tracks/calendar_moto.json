@@ -3,6 +3,7 @@
  "tracks": [
   {
    "id": "mgp_buriram",
+   "track": "buriram",
    "name": "Buriram",
    "grand_prix": "Motorcycle GP · Thailand",
    "country": "Thailand",
@@ -13,6 +14,7 @@
   },
   {
    "id": "mgp_goiania",
+   "track": "goiania",
    "name": "Goiânia",
    "grand_prix": "Motorcycle GP · Brazil",
    "country": "Brazil",
@@ -45,6 +47,7 @@
   },
   {
    "id": "mgp_jerez",
+   "track": "jerez",
    "name": "Jerez",
    "grand_prix": "Motorcycle GP · Spain",
    "country": "Spain",
@@ -55,6 +58,7 @@
   },
   {
    "id": "mgp_le_mans",
+   "track": "le_mans_bugatti",
    "name": "Le Mans",
    "grand_prix": "Motorcycle GP · France",
    "country": "France",
@@ -76,6 +80,7 @@
   },
   {
    "id": "mgp_mugello",
+   "track": "mugello",
    "name": "Mugello",
    "grand_prix": "Motorcycle GP · Italy",
    "country": "Italy",
@@ -86,6 +91,7 @@
   },
   {
    "id": "mgp_balaton",
+   "track": "balaton_park",
    "name": "Lake Balaton",
    "grand_prix": "Motorcycle GP · Hungary",
    "country": "Hungary",
@@ -96,6 +102,7 @@
   },
   {
    "id": "mgp_brno",
+   "track": "brno",
    "name": "Brno",
    "grand_prix": "Motorcycle GP · Czechia",
    "country": "Czechia",
@@ -106,6 +113,7 @@
   },
   {
    "id": "mgp_assen",
+   "track": "assen",
    "name": "Assen",
    "grand_prix": "Motorcycle GP · Netherlands",
    "country": "Netherlands",
@@ -138,6 +146,7 @@
   },
   {
    "id": "mgp_aragon",
+   "track": "aragon",
    "name": "Alcañiz",
    "grand_prix": "Motorcycle GP · Aragón",
    "country": "Spain",
@@ -170,6 +179,7 @@
   },
   {
    "id": "mgp_motegi",
+   "track": "motegi",
    "name": "Motegi",
    "grand_prix": "Motorcycle GP · Japan",
    "country": "Japan",
@@ -180,6 +190,7 @@
   },
   {
    "id": "mgp_mandalika",
+   "track": "mandalika",
    "name": "Mandalika, Lombok",
    "grand_prix": "Motorcycle GP · Indonesia",
    "country": "Indonesia",
@@ -190,6 +201,7 @@
   },
   {
    "id": "mgp_phillip_island",
+   "track": "phillip_island",
    "name": "Phillip Island",
    "grand_prix": "Motorcycle GP · Australia",
    "country": "Australia",
@@ -211,6 +223,7 @@
   },
   {
    "id": "mgp_portimao",
+   "track": "portimao",
    "name": "Portimão",
    "grand_prix": "Motorcycle GP · Portugal",
    "country": "Portugal",
@@ -221,6 +234,7 @@
   },
   {
    "id": "mgp_valencia",
+   "track": "valencia",
    "name": "Cheste, Valencia",
    "grand_prix": "Season finale · Valencia",
    "country": "Spain",

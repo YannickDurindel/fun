@@ -1,0 +1,15 @@
+{
+  "id": "ruapuna",
+  "name": "Ruapuna, Christchurch",
+  "grand_prix": "Round · Christchurch",
+  "country": "New Zealand",
+  "country_code": "NZ",
+  "city": "Christchurch",
+  "length_m": 3330,
+  "turns": 12,
+  "scene": "res://scenes/tracks/ruapuna.tscn",
+  "track_json": "res://assets/tracks/ruapuna/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

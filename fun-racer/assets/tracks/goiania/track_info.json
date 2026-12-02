@@ -1,0 +1,15 @@
+{
+  "id": "goiania",
+  "name": "Goiânia",
+  "grand_prix": "Motorcycle GP · Brazil",
+  "country": "Brazil",
+  "country_code": "BR",
+  "city": "Goiânia",
+  "length_m": 3835,
+  "turns": 13,
+  "scene": "res://scenes/tracks/goiania.tscn",
+  "track_json": "res://assets/tracks/goiania/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

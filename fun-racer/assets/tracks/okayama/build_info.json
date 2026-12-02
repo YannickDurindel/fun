@@ -1,0 +1,281 @@
+{
+ "id": "okayama",
+ "recipe": "tools/track/tracks/okayama.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   177330893
+  ],
+  "raw_length_m": 3703.7,
+  "length_m": 3701.9,
+  "official_length_m": 3703.0,
+  "length_error": -0.00029,
+  "candidates": [
+   {
+    "length_m": 3703.8,
+    "ways": [
+     177330893
+    ]
+   },
+   {
+    "length_m": 3655.7,
+    "ways": [
+     177330893,
+     267173063
+    ]
+   },
+   {
+    "length_m": 1960.3,
+    "ways": [
+     177330893,
+     177337348
+    ]
+   },
+   {
+    "length_m": 543.8,
+    "ways": [
+     825366032
+    ]
+   },
+   {
+    "length_m": 1912.2,
+    "ways": [
+     177330893,
+     267173063,
+     177330893,
+     177337348
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 26.49,
+  "max_grade": 0.0847,
+  "min_grade": -0.0604,
+  "origin_m": 264.01
+ },
+ "turns": {
+  "official": 13,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "岡山国際サーキット",
+    "direction": "right",
+    "s_apex": 362.1,
+    "min_radius": 21.0
+   },
+   {
+    "id": "T2",
+    "name": "岡山国際サーキット",
+    "direction": "left",
+    "s_apex": 534.1,
+    "min_radius": 21.4
+   },
+   {
+    "id": "T3",
+    "name": "岡山国際サーキット",
+    "direction": "left",
+    "s_apex": 704.2,
+    "min_radius": 33.4
+   },
+   {
+    "id": "T4",
+    "name": "岡山国際サーキット",
+    "direction": "left",
+    "s_apex": 1052.3,
+    "min_radius": 27.8
+   },
+   {
+    "id": "T5",
+    "name": "岡山国際サーキット",
+    "direction": "right",
+    "s_apex": 1176.3,
+    "min_radius": 26.7
+   },
+   {
+    "id": "T6",
+    "name": "岡山国際サーキット",
+    "direction": "right",
+    "s_apex": 1390.4,
+    "min_radius": 44.9
+   },
+   {
+    "id": "T7",
+    "name": "岡山国際サーキット",
+    "direction": "right",
+    "s_apex": 1612.4,
+    "min_radius": 39.2
+   },
+   {
+    "id": "T8",
+    "name": "岡山国際サーキット",
+    "direction": "right",
+    "s_apex": 2266.6,
+    "min_radius": 39.8
+   },
+   {
+    "id": "T9",
+    "name": "岡山国際サーキット",
+    "direction": "left",
+    "s_apex": 2488.7,
+    "min_radius": 37.6
+   },
+   {
+    "id": "T10",
+    "name": "岡山国際サーキット",
+    "direction": "left",
+    "s_apex": 2798.8,
+    "min_radius": 70.1
+   },
+   {
+    "id": "T11",
+    "name": "岡山国際サーキット",
+    "direction": "right",
+    "s_apex": 2886.8,
+    "min_radius": 69.2
+   },
+   {
+    "id": "T12",
+    "name": "岡山国際サーキット",
+    "direction": "left",
+    "s_apex": 2970.8,
+    "min_radius": 157.7
+   },
+   {
+    "id": "T13",
+    "name": "岡山国際サーキット",
+    "direction": "right",
+    "s_apex": 3132.8,
+    "min_radius": 29.7
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 362.1,
+    "direction": "right",
+    "angle_deg": 175.8,
+    "kind": "corner",
+    "min_radius": 21.0,
+    "used": true
+   },
+   {
+    "s_apex": 534.1,
+    "direction": "left",
+    "angle_deg": 90.1,
+    "kind": "corner",
+    "min_radius": 21.4,
+    "used": true
+   },
+   {
+    "s_apex": 704.2,
+    "direction": "left",
+    "angle_deg": 102.8,
+    "kind": "corner",
+    "min_radius": 33.4,
+    "used": true
+   },
+   {
+    "s_apex": 1052.3,
+    "direction": "left",
+    "angle_deg": 153.5,
+    "kind": "corner",
+    "min_radius": 27.8,
+    "used": true
+   },
+   {
+    "s_apex": 1176.3,
+    "direction": "right",
+    "angle_deg": 164.3,
+    "kind": "corner",
+    "min_radius": 26.7,
+    "used": true
+   },
+   {
+    "s_apex": 1390.4,
+    "direction": "right",
+    "angle_deg": 62.3,
+    "kind": "corner",
+    "min_radius": 44.9,
+    "used": true
+   },
+   {
+    "s_apex": 1612.4,
+    "direction": "right",
+    "angle_deg": 101.6,
+    "kind": "corner",
+    "min_radius": 39.2,
+    "used": true
+   },
+   {
+    "s_apex": 2192.6,
+    "direction": "left",
+    "angle_deg": 4.2,
+    "kind": "kink",
+    "min_radius": 229.0,
+    "used": false
+   },
+   {
+    "s_apex": 2266.6,
+    "direction": "right",
+    "angle_deg": 131.9,
+    "kind": "corner",
+    "min_radius": 39.8,
+    "used": true
+   },
+   {
+    "s_apex": 2446.7,
+    "direction": "left",
+    "angle_deg": 4.1,
+    "kind": "kink",
+    "min_radius": 318.5,
+    "used": false
+   },
+   {
+    "s_apex": 2488.7,
+    "direction": "left",
+    "angle_deg": 101.4,
+    "kind": "corner",
+    "min_radius": 37.6,
+    "used": true
+   },
+   {
+    "s_apex": 2798.8,
+    "direction": "left",
+    "angle_deg": 39.4,
+    "kind": "corner",
+    "min_radius": 70.1,
+    "used": true
+   },
+   {
+    "s_apex": 2886.8,
+    "direction": "right",
+    "angle_deg": 40.0,
+    "kind": "corner",
+    "min_radius": 69.2,
+    "used": true
+   },
+   {
+    "s_apex": 2970.8,
+    "direction": "left",
+    "angle_deg": 17.7,
+    "kind": "corner",
+    "min_radius": 157.7,
+    "used": true
+   },
+   {
+    "s_apex": 3132.8,
+    "direction": "right",
+    "angle_deg": 193.0,
+    "kind": "corner",
+    "min_radius": 29.7,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (34.916575, 134.223204). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

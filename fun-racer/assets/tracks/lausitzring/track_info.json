@@ -1,0 +1,15 @@
+{
+  "id": "lausitzring",
+  "name": "Lausitzring",
+  "grand_prix": "Round · Klettwitz",
+  "country": "Germany",
+  "country_code": "DE",
+  "city": "Klettwitz",
+  "length_m": 3478,
+  "turns": 12,
+  "scene": "res://scenes/tracks/lausitzring.tscn",
+  "track_json": "res://assets/tracks/lausitzring/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2199618 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1310156108" visible="true" version="2" changeset="101857942" timestamp="2021-03-28T00:08:46Z" user="Bobby3" uid="12793995" lat="35.3509192" lon="-80.6832934"/>
+ <node id="1310156130" visible="true" version="3" changeset="119760761" timestamp="2022-04-15T18:01:23Z" user="SRASC" uid="453655" lat="35.3501273" lon="-80.6845379"/>
+ <node id="1310156158" visible="true" version="2" changeset="101857942" timestamp="2021-03-28T00:08:46Z" user="Bobby3" uid="12793995" lat="35.3501404" lon="-80.6849939"/>
+ <node id="1310156173" visible="true" version="4" changeset="128832069" timestamp="2022-11-13T01:59:20Z" user="KB-01" uid="9509339" lat="35.3502502" lon="-80.6855523"/>
+ <node id="1310156295" visible="true" version="1" changeset="8328630" timestamp="2011-06-03T11:35:15Z" user="Neverwhere" uid="221878" lat="35.3514311" lon="-80.6830198"/>
+ <node id="1310156341" visible="true" version="2" changeset="101857942" timestamp="2021-03-28T00:08:46Z" user="Bobby3" uid="12793995" lat="35.3505998" lon="-80.6834918"/>
+ <node id="1310156421" visible="true" version="1" changeset="8328630" timestamp="2011-06-03T11:35:21Z" user="Neverwhere" uid="221878" lat="35.3517426" lon="-80.6827430"/>
+ <node id="1310156436" visible="true" version="2" changeset="101857942" timestamp="2021-03-28T00:08:46Z" user="Bobby3" uid="12793995" lat="35.3501579" lon="-80.6840658"/>
+ <node id="1310156439" visible="true" version="2" changeset="101857942" timestamp="2021-03-28T00:08:46Z" user="Bobby3" uid="12793995" lat="35.3504029" lon="-80.6836366"/>
+ <node id="4066108102" visible="true" version="3" changeset="101857942" timestamp="2021-03-28T00:08:46Z" user="Bobby3" uid="12793995" lat="35.3503356" lon="-80.6857972"/>
+ <node id="8568158706" visible="true" version="1" changeset="101857942" timestamp="2021-03-28T00:08:46Z" user="Bobby3" uid="12793995" lat="35.3502804" lon="-80.6837788"/>
+ <node id="8568158707" visible="true" version="1" changeset="101857942" timestamp="2021-03-28T00:08:46Z" user="Bobby3" uid="12793995" lat="35.3502016" lon="-80.6839170"/>
+ <node id="8568158708" visible="true" version="1" changeset="101857942" timestamp="2021-03-28T00:08:46Z" user="Bobby3" uid="12793995" lat="35.3501404" lon="-80.6842589"/>
+ <node id="8568158709" visible="true" version="1" changeset="101857942" timestamp="2021-03-28T00:08:46Z" user="Bobby3" uid="12793995" lat="35.3501273" lon="-80.6847471"/>
+ <node id="8568158710" visible="true" version="1" changeset="101857942" timestamp="2021-03-28T00:08:46Z" user="Bobby3" uid="12793995" lat="35.3501925" lon="-80.6853057"/>
+ <node id="8568229921" visible="true" version="1" changeset="101857942" timestamp="2021-03-28T00:08:46Z" user="Bobby3" uid="12793995" lat="35.3510892" lon="-80.6832025"/>
+ <node id="9668619993" visible="true" version="2" changeset="165561021" timestamp="2025-04-28T18:12:43Z" user="THUNDERBOLT1003" uid="22842442" lat="35.3504049" lon="-80.6859039"/>
+ <way id="116107372" visible="true" version="10" changeset="119760761" timestamp="2022-04-15T18:01:23Z" user="SRASC" uid="453655">
+  <nd ref="9668619993"/>
+  <nd ref="4066108102"/>
+  <nd ref="1310156173"/>
+  <nd ref="8568158710"/>
+  <nd ref="1310156158"/>
+  <nd ref="8568158709"/>
+  <nd ref="1310156130"/>
+  <nd ref="8568158708"/>
+  <nd ref="1310156436"/>
+  <nd ref="8568158707"/>
+  <nd ref="8568158706"/>
+  <nd ref="1310156439"/>
+  <nd ref="1310156341"/>
+  <nd ref="1310156108"/>
+  <nd ref="8568229921"/>
+  <nd ref="1310156295"/>
+  <nd ref="1310156421"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Charlotte Motor Speedway Roval"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="paved"/>
+ </way>
+</osm>

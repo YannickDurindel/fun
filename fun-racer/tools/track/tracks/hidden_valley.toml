@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) atc_darwin.
+
+id = "hidden_valley"
+series = "circuit"
+name = "Hidden Valley, Darwin"
+grand_prix = "Round · Darwin"
+country = "Australia"
+country_code = "AU"
+city = "Darwin"
+length_m = 2870
+turns = 11
+
+[osm]
+bbox = [130.8925, -12.4560, 130.9195, -12.4380]
+
+[elevation]
+dataset = "terrarium"

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2173975 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="332679429" visible="true" version="6" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7123494" lon="-6.0338888"/>
+ <node id="332679431" visible="true" version="4" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7126330" lon="-6.0338234"/>
+ <node id="942327949" visible="true" version="5" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7122898" lon="-6.0338686"/>
+ <node id="2058774460" visible="true" version="3" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7126711" lon="-6.0337851"/>
+ <node id="2058774464" visible="true" version="3" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7124732" lon="-6.0338987"/>
+ <node id="2058774488" visible="true" version="3" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7127720" lon="-6.0334872"/>
+ <node id="2058774558" visible="true" version="4" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7124129" lon="-6.0339010"/>
+ <node id="2388183123" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7125303" lon="-6.0338828"/>
+ <node id="2388183128" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7125891" lon="-6.0338554"/>
+ <node id="2388183139" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7127095" lon="-6.0337327"/>
+ <node id="2388183142" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7127394" lon="-6.0336723"/>
+ <node id="2388183143" visible="true" version="2" changeset="130827384" timestamp="2023-01-03T13:44:00Z" user="Lexerati" uid="16953257" lat="36.7127612" lon="-6.0336014"/>
+ <way id="773658465" visible="true" version="1" changeset="81141159" timestamp="2020-02-18T01:00:41Z" user="Official DOWL" uid="8904724">
+  <nd ref="942327949"/>
+  <nd ref="332679429"/>
+  <nd ref="2058774558"/>
+  <nd ref="2058774464"/>
+  <nd ref="2388183123"/>
+  <nd ref="2388183128"/>
+  <nd ref="332679431"/>
+  <nd ref="2058774460"/>
+  <nd ref="2388183139"/>
+  <nd ref="2388183142"/>
+  <nd ref="2388183143"/>
+  <nd ref="2058774488"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Curva Expo '92"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

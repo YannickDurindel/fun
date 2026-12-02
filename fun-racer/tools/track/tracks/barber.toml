@@ -1,0 +1,17 @@
+# Minimal build (shape and elevation only) for event(s) aow_barber.
+
+id = "barber"
+series = "circuit"
+name = "Barber, Birmingham"
+grand_prix = "Road course · Birmingham"
+country = "United States"
+country_code = "US"
+city = "Birmingham"
+length_m = 3701
+turns = 17
+
+[osm]
+bbox = [-86.6355, 33.5220, -86.6025, 33.5440]
+
+[elevation]
+dataset = "terrarium"

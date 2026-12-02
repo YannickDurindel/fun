@@ -1,0 +1,18 @@
+# Minimal build (shape and elevation only) for event(s) tc_croft.
+
+id = "croft"
+series = "circuit"
+name = "Croft"
+grand_prix = "Round · Croft"
+country = "United Kingdom"
+country_code = "GB"
+city = "Dalton-on-Tees"
+length_m = 3423
+turns = 10
+
+[osm]
+length_tolerance = 0.040
+bbox = [-1.5710, 54.4450, -1.5410, 54.4650]
+
+[elevation]
+dataset = "terrarium"
