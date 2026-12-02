@@ -1,0 +1,368 @@
+{
+ "id": "adelaide",
+ "recipe": "tools/track/tracks/adelaide.toml",
+ "osm": {
+  "relation": 3121459,
+  "loop_ways": [
+   965172249,
+   80332886,
+   196416596,
+   7817706,
+   821075072,
+   786258694,
+   232447330,
+   119406549,
+   821075074,
+   767664444,
+   786258692,
+   173773531,
+   174859108,
+   4681740,
+   232447345,
+   1545678434,
+   821075070,
+   965172244,
+   965172247,
+   405395973
+  ],
+  "raw_length_m": 3180.0,
+  "length_m": 3165.7,
+  "official_length_m": 3219.0,
+  "length_error": -0.01655,
+  "candidates": [
+   {
+    "length_m": 3179.9,
+    "ways": [
+     965172249,
+     80332886,
+     196416596,
+     7817706,
+     821075072,
+     786258694,
+     232447330,
+     119406549,
+     821075074,
+     767664444,
+     786258692,
+     173773531,
+     174859108,
+     4681740,
+     232447345,
+     1545678434,
+     821075070,
+     965172244,
+     965172247,
+     405395973
+    ]
+   },
+   {
+    "length_m": 3087.1,
+    "ways": [
+     965172249,
+     80332886,
+     196416596,
+     7817706,
+     821075072,
+     786258694,
+     232447330,
+     119406549,
+     821075074,
+     767664444,
+     786258692,
+     4681740,
+     232447345,
+     1545678434,
+     821075070,
+     965172244,
+     965172247,
+     405395973
+    ]
+   },
+   {
+    "length_m": 262.3,
+    "ways": [
+     173773531,
+     4681740,
+     174859108
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 11.02,
+  "max_grade": 0.0302,
+  "min_grade": -0.025,
+  "origin_m": 41.34
+ },
+ "turns": {
+  "official": 14,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Bartels Road",
+    "direction": "left",
+    "s_apex": 323.3,
+    "min_radius": 11.6
+   },
+   {
+    "id": "T2",
+    "name": "Cleo Lane",
+    "direction": "left",
+    "s_apex": 410.8,
+    "min_radius": 12.3
+   },
+   {
+    "id": "T3",
+    "name": "Cleo Lane",
+    "direction": "right",
+    "s_apex": 453.5,
+    "min_radius": 11.4
+   },
+   {
+    "id": "T4",
+    "name": "East Terrace",
+    "direction": "left",
+    "s_apex": 526.7,
+    "min_radius": 11.9
+   },
+   {
+    "id": "T5",
+    "name": "East Terrace",
+    "direction": "right",
+    "s_apex": 587.7,
+    "min_radius": 16.7
+   },
+   {
+    "id": "T6",
+    "name": "East Terrace",
+    "direction": "left",
+    "s_apex": 752.4,
+    "min_radius": 12.7
+   },
+   {
+    "id": "T7",
+    "name": "Adelaide Parklands Circuit",
+    "direction": "right",
+    "s_apex": 1079.8,
+    "min_radius": 75.1
+   },
+   {
+    "id": "T8",
+    "name": "Adelaide Parklands Circuit",
+    "direction": "left",
+    "s_apex": 1183.5,
+    "min_radius": 35.4
+   },
+   {
+    "id": "T9",
+    "name": "Adelaide Parklands Circuit",
+    "direction": "right",
+    "s_apex": 1216.0,
+    "min_radius": 26.0
+   },
+   {
+    "id": "T10",
+    "name": "Adelaide Parklands Circuit",
+    "direction": "left",
+    "s_apex": 1738.6,
+    "min_radius": 18.8
+   },
+   {
+    "id": "T11",
+    "name": "Adelaide Parklands Circuit",
+    "direction": "left",
+    "s_apex": 1937.9,
+    "min_radius": 87.9
+   },
+   {
+    "id": "T12",
+    "name": "Adelaide Parklands Circuit",
+    "direction": "right",
+    "s_apex": 2118.9,
+    "min_radius": 94.0
+   },
+   {
+    "id": "T13",
+    "name": "Adelaide Parklands Circuit",
+    "direction": "right",
+    "s_apex": 2255.1,
+    "min_radius": 19.5
+   },
+   {
+    "id": "T14",
+    "name": "Adelaide Parklands Circuit",
+    "direction": "right",
+    "s_apex": 2362.9,
+    "min_radius": 28.6
+   },
+   {
+    "id": "T15",
+    "name": "Wakefield Road",
+    "direction": "left",
+    "s_apex": 2499.1,
+    "min_radius": 11.0
+   },
+   {
+    "id": "T16",
+    "name": "Dequetteville Terrace",
+    "direction": "left",
+    "s_apex": 2887.5,
+    "min_radius": 81.4
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 252.2,
+    "direction": "left",
+    "angle_deg": 4.7,
+    "kind": "kink",
+    "min_radius": 269.9,
+    "used": false
+   },
+   {
+    "s_apex": 323.3,
+    "direction": "left",
+    "angle_deg": 92.8,
+    "kind": "corner",
+    "min_radius": 11.6,
+    "used": true
+   },
+   {
+    "s_apex": 382.3,
+    "direction": "left",
+    "angle_deg": 12.0,
+    "kind": "kink",
+    "min_radius": 79.0,
+    "used": false
+   },
+   {
+    "s_apex": 410.8,
+    "direction": "left",
+    "angle_deg": 83.7,
+    "kind": "corner",
+    "min_radius": 12.3,
+    "used": true
+   },
+   {
+    "s_apex": 453.5,
+    "direction": "right",
+    "angle_deg": 97.3,
+    "kind": "corner",
+    "min_radius": 11.4,
+    "used": true
+   },
+   {
+    "s_apex": 526.7,
+    "direction": "left",
+    "angle_deg": 97.8,
+    "kind": "corner",
+    "min_radius": 11.9,
+    "used": true
+   },
+   {
+    "s_apex": 587.7,
+    "direction": "right",
+    "angle_deg": 94.0,
+    "kind": "corner",
+    "min_radius": 16.7,
+    "used": true
+   },
+   {
+    "s_apex": 752.4,
+    "direction": "left",
+    "angle_deg": 96.0,
+    "kind": "corner",
+    "min_radius": 12.7,
+    "used": true
+   },
+   {
+    "s_apex": 1079.8,
+    "direction": "right",
+    "angle_deg": 37.2,
+    "kind": "corner",
+    "min_radius": 75.1,
+    "used": true
+   },
+   {
+    "s_apex": 1183.5,
+    "direction": "left",
+    "angle_deg": 35.2,
+    "kind": "corner",
+    "min_radius": 35.4,
+    "used": true
+   },
+   {
+    "s_apex": 1216.0,
+    "direction": "right",
+    "angle_deg": 54.2,
+    "kind": "corner",
+    "min_radius": 26.0,
+    "used": true
+   },
+   {
+    "s_apex": 1738.6,
+    "direction": "left",
+    "angle_deg": 146.7,
+    "kind": "corner",
+    "min_radius": 18.8,
+    "used": true
+   },
+   {
+    "s_apex": 1937.9,
+    "direction": "left",
+    "angle_deg": 45.7,
+    "kind": "corner",
+    "min_radius": 87.9,
+    "used": true
+   },
+   {
+    "s_apex": 2118.9,
+    "direction": "right",
+    "angle_deg": 25.6,
+    "kind": "corner",
+    "min_radius": 94.0,
+    "used": true
+   },
+   {
+    "s_apex": 2255.1,
+    "direction": "right",
+    "angle_deg": 81.4,
+    "kind": "corner",
+    "min_radius": 19.5,
+    "used": true
+   },
+   {
+    "s_apex": 2362.9,
+    "direction": "right",
+    "angle_deg": 40.7,
+    "kind": "corner",
+    "min_radius": 28.6,
+    "used": true
+   },
+   {
+    "s_apex": 2499.1,
+    "direction": "left",
+    "angle_deg": 147.2,
+    "kind": "corner",
+    "min_radius": 11.0,
+    "used": true
+   },
+   {
+    "s_apex": 2887.5,
+    "direction": "left",
+    "angle_deg": 41.2,
+    "kind": "corner",
+    "min_radius": 81.4,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "the loop's ways carry no oneway tags, so the driving direction is a guess; set [layout] direction in the recipe",
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (-34.925101, 138.615831). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "turn detection found 16 turns (16 corners, 2 kinks) but the official count is 14: check the plot and, if needed, pin the turns with [[turn]] entries (id, name, direction, s) in the recipe"
+ ]
+}

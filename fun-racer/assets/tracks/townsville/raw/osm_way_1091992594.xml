@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2260537 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1500834383" visible="true" version="4" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2706843" lon="146.8062457"/>
+ <node id="1500834384" visible="true" version="4" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2708384" lon="146.8056615"/>
+ <node id="1500834386" visible="true" version="4" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2709187" lon="146.8058466"/>
+ <node id="1818913954" visible="true" version="2" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2708373" lon="146.8062054"/>
+ <node id="1818913958" visible="true" version="2" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2709588" lon="146.8060142"/>
+ <node id="10001011517" visible="true" version="1" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2709434" lon="146.8059124"/>
+ <node id="10001011518" visible="true" version="1" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2709530" lon="146.8059466"/>
+ <node id="10001011519" visible="true" version="1" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2709586" lon="146.8059881"/>
+ <node id="10001011520" visible="true" version="1" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2709546" lon="146.8060455"/>
+ <node id="10001011521" visible="true" version="1" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2709469" lon="146.8060712"/>
+ <node id="10001011522" visible="true" version="1" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2709000" lon="146.8061525"/>
+ <node id="10001011523" visible="true" version="1" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2709349" lon="146.8060992"/>
+ <node id="10001011524" visible="true" version="1" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2709196" lon="146.8061258"/>
+ <node id="10001011525" visible="true" version="1" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2708697" lon="146.8061837"/>
+ <node id="10001011526" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2707814" lon="146.8062298"/>
+ <node id="10001011566" visible="true" version="1" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2708588" lon="146.8057037"/>
+ <way id="1091992594" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126">
+  <nd ref="1500834383"/>
+  <nd ref="10001011526"/>
+  <nd ref="1818913954"/>
+  <nd ref="10001011525"/>
+  <nd ref="10001011522"/>
+  <nd ref="10001011524"/>
+  <nd ref="10001011523"/>
+  <nd ref="10001011521"/>
+  <nd ref="10001011520"/>
+  <nd ref="1818913958"/>
+  <nd ref="10001011519"/>
+  <nd ref="10001011518"/>
+  <nd ref="10001011517"/>
+  <nd ref="1500834386"/>
+  <nd ref="10001011566"/>
+  <nd ref="1500834384"/>
+  <tag k="highway" v="service"/>
+  <tag k="name" v="rail station access"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+</osm>

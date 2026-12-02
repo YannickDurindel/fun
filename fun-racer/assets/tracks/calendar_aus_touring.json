@@ -80,6 +80,7 @@
   },
   {
    "id": "atc_townsville",
+   "track": "townsville",
    "name": "Townsville streets",
    "grand_prix": "Street race · Townsville",
    "country": "Australia",
@@ -134,6 +135,7 @@
   },
   {
    "id": "atc_gold_coast",
+   "track": "surfers_paradise",
    "name": "Surfers Paradise streets",
    "grand_prix": "Street race · Gold Coast",
    "country": "Australia",
@@ -144,6 +146,7 @@
   },
   {
    "id": "atc_adelaide",
+   "track": "adelaide",
    "name": "Adelaide streets",
    "grand_prix": "Season finale · Adelaide",
    "country": "Australia",

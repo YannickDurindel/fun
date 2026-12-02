@@ -1,0 +1,15 @@
+{
+  "id": "adelaide",
+  "name": "Adelaide streets",
+  "grand_prix": "Season finale · Adelaide",
+  "country": "Australia",
+  "country_code": "AU",
+  "city": "Adelaide",
+  "length_m": 3219,
+  "turns": 14,
+  "scene": "res://scenes/tracks/adelaide.tscn",
+  "track_json": "res://assets/tracks/adelaide/track.json",
+  "osm_relation": 3121459,
+  "available": true,
+  "series": "circuit"
+}

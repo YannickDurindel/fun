@@ -1,0 +1,26 @@
+# Minimal build (shape and elevation only) for event atc_gold_coast.
+
+id = "surfers_paradise"
+series = "circuit"
+name = "Surfers Paradise streets"
+grand_prix = "Street race · Gold Coast"
+country = "Australia"
+country_code = "AU"
+city = "Gold Coast"
+length_m = 2960
+turns = 14
+
+[osm]
+extra_ways = [737489998, 737489999]
+relation = 9325885
+ignore_oneway = true
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+plan_sigma_m = 8.0
+
+[road]
+base_width = 10.0
+grid_width = 10.0

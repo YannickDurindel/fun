@@ -1,0 +1,356 @@
+{
+ "id": "long_beach",
+ "recipe": "tools/track/tracks/long_beach.toml",
+ "osm": {
+  "relation": 18052024,
+  "loop_ways": [
+   144928364,
+   382627475,
+   382627473,
+   607819368,
+   397980026,
+   397980021,
+   397980014,
+   27248456,
+   1315971771,
+   1054964326,
+   27248467,
+   1054964329,
+   551063704,
+   397977607,
+   125415817,
+   397977606,
+   397980025,
+   397980024,
+   397980017,
+   967780507,
+   607819369,
+   375502671,
+   398028511,
+   398028513,
+   398028512,
+   398028505,
+   398028509,
+   398031760,
+   398031751,
+   398031769,
+   398031755,
+   13352560,
+   398031742,
+   351202547,
+   398031747,
+   561149109,
+   561149111,
+   561149112,
+   561149114,
+   398031764,
+   398031781,
+   398031774,
+   1315971767,
+   561149115,
+   1315971769,
+   983179937,
+   659566229,
+   1315971772
+  ],
+  "raw_length_m": 3262.1,
+  "length_m": 3225.6,
+  "official_length_m": 3167.0,
+  "length_error": 0.0185,
+  "candidates": [
+   {
+    "length_m": 3262.1,
+    "ways": [
+     144928364,
+     382627475,
+     382627473,
+     607819368,
+     397980026,
+     397980021,
+     397980014,
+     27248456,
+     1315971771,
+     1054964326,
+     27248467,
+     1054964329,
+     551063704,
+     397977607,
+     125415817,
+     397977606,
+     397980025,
+     397980024,
+     397980017,
+     967780507,
+     607819369,
+     375502671,
+     398028511,
+     398028513,
+     398028512,
+     398028505,
+     398028509,
+     398031760,
+     398031751,
+     398031769,
+     398031755,
+     13352560,
+     398031742,
+     351202547,
+     398031747,
+     561149109,
+     561149111,
+     561149112,
+     561149114,
+     398031764,
+     398031781,
+     398031774,
+     1315971767,
+     561149115,
+     1315971769,
+     983179937,
+     659566229,
+     1315971772
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 4.2,
+  "max_grade": 0.0334,
+  "min_grade": -0.0233,
+  "origin_m": 2.44
+ },
+ "turns": {
+  "official": 11,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Shoreline Drive",
+    "direction": "left",
+    "s_apex": 172.8,
+    "min_radius": 12.6
+   },
+   {
+    "id": "T2",
+    "name": "South Pine Avenue",
+    "direction": "right",
+    "s_apex": 479.1,
+    "min_radius": 12.2
+   },
+   {
+    "id": "T3",
+    "name": "Grand Prix of Long Beach Infield Section",
+    "direction": "right",
+    "s_apex": 1097.6,
+    "min_radius": 42.1
+   },
+   {
+    "id": "T4",
+    "name": "Grand Prix of Long Beach Infield Section",
+    "direction": "left",
+    "s_apex": 1327.3,
+    "min_radius": 45.4
+   },
+   {
+    "id": "T5",
+    "name": "Grand Prix of Long Beach Hairpin",
+    "direction": "right",
+    "s_apex": 1360.7,
+    "min_radius": 8.3
+   },
+   {
+    "id": "T6",
+    "name": "Shoreline Drive",
+    "direction": "right",
+    "s_apex": 1739.6,
+    "min_radius": 199.5
+   },
+   {
+    "id": "T7",
+    "name": "Shoreline Drive",
+    "direction": "left",
+    "s_apex": 2452.3,
+    "min_radius": 12.2
+   },
+   {
+    "id": "T8",
+    "name": "Aquarium Way",
+    "direction": "right",
+    "s_apex": 2511.2,
+    "min_radius": 71.5
+   },
+   {
+    "id": "T9",
+    "name": "Aquarium Way",
+    "direction": "left",
+    "s_apex": 2589.8,
+    "min_radius": 17.8
+   },
+   {
+    "id": "T10",
+    "name": "Aquarium Way",
+    "direction": "right",
+    "s_apex": 2629.0,
+    "min_radius": 18.6
+   },
+   {
+    "id": "T11",
+    "name": "Aquarium Way",
+    "direction": "left",
+    "s_apex": 2664.4,
+    "min_radius": 21.9
+   },
+   {
+    "id": "T12",
+    "name": "Turn 12",
+    "direction": "right",
+    "s_apex": 2776.3,
+    "min_radius": 28.3
+   },
+   {
+    "id": "T13",
+    "name": "South Chestnut Place",
+    "direction": "right",
+    "s_apex": 2929.4,
+    "min_radius": 12.2
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 172.8,
+    "direction": "left",
+    "angle_deg": 120.6,
+    "kind": "corner",
+    "min_radius": 12.6,
+    "used": true
+   },
+   {
+    "s_apex": 265.1,
+    "direction": "right",
+    "angle_deg": 6.5,
+    "kind": "kink",
+    "min_radius": 120.3,
+    "used": false
+   },
+   {
+    "s_apex": 479.1,
+    "direction": "right",
+    "angle_deg": 89.3,
+    "kind": "corner",
+    "min_radius": 12.2,
+    "used": true
+   },
+   {
+    "s_apex": 1097.6,
+    "direction": "right",
+    "angle_deg": 88.0,
+    "kind": "corner",
+    "min_radius": 42.1,
+    "used": true
+   },
+   {
+    "s_apex": 1327.3,
+    "direction": "left",
+    "angle_deg": 133.3,
+    "kind": "corner",
+    "min_radius": 45.4,
+    "used": true
+   },
+   {
+    "s_apex": 1360.7,
+    "direction": "right",
+    "angle_deg": 184.5,
+    "kind": "corner",
+    "min_radius": 8.3,
+    "used": true
+   },
+   {
+    "s_apex": 1739.6,
+    "direction": "right",
+    "angle_deg": 56.0,
+    "kind": "corner",
+    "min_radius": 199.5,
+    "used": true
+   },
+   {
+    "s_apex": 2452.3,
+    "direction": "left",
+    "angle_deg": 88.3,
+    "kind": "corner",
+    "min_radius": 12.2,
+    "used": true
+   },
+   {
+    "s_apex": 2511.2,
+    "direction": "right",
+    "angle_deg": 51.2,
+    "kind": "corner",
+    "min_radius": 71.5,
+    "used": true
+   },
+   {
+    "s_apex": 2589.8,
+    "direction": "left",
+    "angle_deg": 47.7,
+    "kind": "corner",
+    "min_radius": 17.8,
+    "used": true
+   },
+   {
+    "s_apex": 2629.0,
+    "direction": "right",
+    "angle_deg": 127.4,
+    "kind": "corner",
+    "min_radius": 18.6,
+    "used": true
+   },
+   {
+    "s_apex": 2664.4,
+    "direction": "left",
+    "angle_deg": 41.8,
+    "kind": "corner",
+    "min_radius": 21.9,
+    "used": true
+   },
+   {
+    "s_apex": 2697.7,
+    "direction": "right",
+    "angle_deg": 11.3,
+    "kind": "kink",
+    "min_radius": 89.6,
+    "used": false
+   },
+   {
+    "s_apex": 2719.3,
+    "direction": "left",
+    "angle_deg": 9.3,
+    "kind": "kink",
+    "min_radius": 131.6,
+    "used": false
+   },
+   {
+    "s_apex": 2776.3,
+    "direction": "right",
+    "angle_deg": 93.7,
+    "kind": "corner",
+    "min_radius": 28.3,
+    "used": true
+   },
+   {
+    "s_apex": 2929.4,
+    "direction": "right",
+    "angle_deg": 89.6,
+    "kind": "corner",
+    "min_radius": 12.2,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "the loop's ways carry no oneway tags, so the driving direction is a guess; set [layout] direction in the recipe",
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (33.763812, -118.194343). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "turn detection found 13 turns (13 corners, 3 kinks) but the official count is 11: check the plot and, if needed, pin the turns with [[turn]] entries (id, name, direction, s) in the recipe"
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "id": "townsville",
+ "recipe": "tools/track/tracks/townsville.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   204370861,
+   1091992617,
+   170745936,
+   1091992616,
+   170745935,
+   170745937,
+   903067959,
+   308753777,
+   186238469,
+   308753778,
+   135744264
+  ],
+  "raw_length_m": 2916.7,
+  "length_m": 2908.0,
+  "official_length_m": 2860.0,
+  "length_error": 0.01679,
+  "candidates": [
+   {
+    "length_m": 2916.7,
+    "ways": [
+     204370861,
+     1091992617,
+     170745936,
+     1091992616,
+     170745935,
+     170745937,
+     903067959,
+     308753777,
+     186238469,
+     308753778,
+     135744264
+    ]
+   },
+   {
+    "length_m": 2896.5,
+    "ways": [
+     1091992594,
+     1091992600,
+     170745936,
+     1091992616,
+     170745935,
+     170745937,
+     903067959,
+     308753777,
+     186238469,
+     308753778,
+     135744264,
+     204370861,
+     1091992596
+    ]
+   },
+   {
+    "length_m": 2909.6,
+    "ways": [
+     1091992594,
+     1091992600,
+     170745936,
+     1091992616,
+     170745935,
+     170745937,
+     903067959,
+     308753777,
+     186238469,
+     308753778,
+     135744264,
+     204370861
+    ]
+   },
+   {
+    "length_m": 2961.3,
+    "ways": [
+     1091992594,
+     204370861,
+     1091992617,
+     170745936,
+     1091992616,
+     170745935,
+     170745937,
+     903067959,
+     308753777,
+     186238469,
+     308753778,
+     135744264,
+     204370861,
+     1091992596
+    ]
+   },
+   {
+    "length_m": 406.0,
+    "ways": [
+     1091992594,
+     1091992600,
+     1091992617,
+     204370861,
+     1091992596
+    ]
+   },
+   {
+    "length_m": 379.2,
+    "ways": [
+     1091992594,
+     1091992600,
+     1091992617,
+     204370861
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 5.62,
+  "max_grade": 0.0358,
+  "min_grade": -0.0343,
+  "origin_m": 5.78
+ },
+ "turns": {
+  "official": 13,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Reid Park Street Circuit",
+    "direction": "right",
+    "s_apex": 139.7,
+    "min_radius": 15.5
+   },
+   {
+    "id": "T2",
+    "name": "Reid Park Street Circuit",
+    "direction": "right",
+    "s_apex": 240.0,
+    "min_radius": 48.0
+   },
+   {
+    "id": "T3",
+    "name": "Reid Park Street Circuit",
+    "direction": "right",
+    "s_apex": 308.8,
+    "min_radius": 42.2
+   },
+   {
+    "id": "T4",
+    "name": "Pit Lane",
+    "direction": "left",
+    "s_apex": 332.4,
+    "min_radius": 44.4
+   },
+   {
+    "id": "T5",
+    "name": "Pit Lane",
+    "direction": "left",
+    "s_apex": 479.9,
+    "min_radius": 15.9
+   },
+   {
+    "id": "T6",
+    "name": "Boundary Street",
+    "direction": "right",
+    "s_apex": 1142.8,
+    "min_radius": 160.6
+   },
+   {
+    "id": "T7",
+    "name": "Turn 7",
+    "direction": "right",
+    "s_apex": 1447.7,
+    "min_radius": 22.0
+   },
+   {
+    "id": "T8",
+    "name": "Charters Towers Road",
+    "direction": "left",
+    "s_apex": 1612.9,
+    "min_radius": 190.8
+   },
+   {
+    "id": "T9",
+    "name": "Charters Towers Road",
+    "direction": "right",
+    "s_apex": 1748.7,
+    "min_radius": 12.8
+   },
+   {
+    "id": "T10",
+    "name": "Turn 10",
+    "direction": "right",
+    "s_apex": 1896.2,
+    "min_radius": 93.7
+   },
+   {
+    "id": "T11",
+    "name": "Reid Park Street Circuit",
+    "direction": "left",
+    "s_apex": 2059.4,
+    "min_radius": 44.8
+   },
+   {
+    "id": "T12",
+    "name": "Reid Park Street Circuit",
+    "direction": "right",
+    "s_apex": 2175.5,
+    "min_radius": 29.1
+   },
+   {
+    "id": "T13",
+    "name": "Reid Park Street Circuit",
+    "direction": "left",
+    "s_apex": 2443.0,
+    "min_radius": 22.3
+   },
+   {
+    "id": "T14",
+    "name": "Reid Park Street Circuit",
+    "direction": "right",
+    "s_apex": 2490.2,
+    "min_radius": 19.5
+   },
+   {
+    "id": "T15",
+    "name": "Reid Park Street Circuit",
+    "direction": "right",
+    "s_apex": 2557.1,
+    "min_radius": 35.7
+   },
+   {
+    "id": "T16",
+    "name": "Reid Park Street Circuit",
+    "direction": "right",
+    "s_apex": 2659.4,
+    "min_radius": 87.4
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 139.7,
+    "direction": "right",
+    "angle_deg": 126.3,
+    "kind": "corner",
+    "min_radius": 15.5,
+    "used": true
+   },
+   {
+    "s_apex": 240.0,
+    "direction": "right",
+    "angle_deg": 59.9,
+    "kind": "corner",
+    "min_radius": 48.0,
+    "used": true
+   },
+   {
+    "s_apex": 308.8,
+    "direction": "right",
+    "angle_deg": 26.0,
+    "kind": "corner",
+    "min_radius": 42.2,
+    "used": true
+   },
+   {
+    "s_apex": 332.4,
+    "direction": "left",
+    "angle_deg": 22.3,
+    "kind": "corner",
+    "min_radius": 44.4,
+    "used": true
+   },
+   {
+    "s_apex": 479.9,
+    "direction": "left",
+    "angle_deg": 142.4,
+    "kind": "corner",
+    "min_radius": 15.9,
+    "used": true
+   },
+   {
+    "s_apex": 755.3,
+    "direction": "left",
+    "angle_deg": 6.0,
+    "kind": "kink",
+    "min_radius": 351.5,
+    "used": false
+   },
+   {
+    "s_apex": 896.9,
+    "direction": "left",
+    "angle_deg": 7.7,
+    "kind": "kink",
+    "min_radius": 214.9,
+    "used": false
+   },
+   {
+    "s_apex": 1018.9,
+    "direction": "right",
+    "angle_deg": 13.3,
+    "kind": "kink",
+    "min_radius": 196.3,
+    "used": false
+   },
+   {
+    "s_apex": 1142.8,
+    "direction": "right",
+    "angle_deg": 15.6,
+    "kind": "corner",
+    "min_radius": 160.6,
+    "used": true
+   },
+   {
+    "s_apex": 1359.2,
+    "direction": "right",
+    "angle_deg": 10.1,
+    "kind": "kink",
+    "min_radius": 109.3,
+    "used": false
+   },
+   {
+    "s_apex": 1384.8,
+    "direction": "left",
+    "angle_deg": 5.0,
+    "kind": "kink",
+    "min_radius": 150.0,
+    "used": false
+   },
+   {
+    "s_apex": 1447.7,
+    "direction": "right",
+    "angle_deg": 124.1,
+    "kind": "corner",
+    "min_radius": 22.0,
+    "used": true
+   },
+   {
+    "s_apex": 1612.9,
+    "direction": "left",
+    "angle_deg": 26.8,
+    "kind": "corner",
+    "min_radius": 190.8,
+    "used": true
+   },
+   {
+    "s_apex": 1748.7,
+    "direction": "right",
+    "angle_deg": 93.1,
+    "kind": "corner",
+    "min_radius": 12.8,
+    "used": true
+   },
+   {
+    "s_apex": 1799.8,
+    "direction": "left",
+    "angle_deg": 14.7,
+    "kind": "kink",
+    "min_radius": 139.0,
+    "used": false
+   },
+   {
+    "s_apex": 1896.2,
+    "direction": "right",
+    "angle_deg": 19.4,
+    "kind": "corner",
+    "min_radius": 93.7,
+    "used": true
+   },
+   {
+    "s_apex": 2059.4,
+    "direction": "left",
+    "angle_deg": 52.5,
+    "kind": "corner",
+    "min_radius": 44.8,
+    "used": true
+   },
+   {
+    "s_apex": 2175.5,
+    "direction": "right",
+    "angle_deg": 52.1,
+    "kind": "corner",
+    "min_radius": 29.1,
+    "used": true
+   },
+   {
+    "s_apex": 2319.1,
+    "direction": "left",
+    "angle_deg": 8.1,
+    "kind": "kink",
+    "min_radius": 357.3,
+    "used": false
+   },
+   {
+    "s_apex": 2443.0,
+    "direction": "left",
+    "angle_deg": 65.4,
+    "kind": "corner",
+    "min_radius": 22.3,
+    "used": true
+   },
+   {
+    "s_apex": 2490.2,
+    "direction": "right",
+    "angle_deg": 77.6,
+    "kind": "corner",
+    "min_radius": 19.5,
+    "used": true
+   },
+   {
+    "s_apex": 2557.1,
+    "direction": "right",
+    "angle_deg": 39.3,
+    "kind": "corner",
+    "min_radius": 35.7,
+    "used": true
+   },
+   {
+    "s_apex": 2659.4,
+    "direction": "right",
+    "angle_deg": 51.2,
+    "kind": "corner",
+    "min_radius": 87.4,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "the loop's ways carry no oneway tags, so the driving direction is a guess; set [layout] direction in the recipe",
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (-19.273021, 146.813199). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "turn detection found 16 turns (16 corners, 7 kinks) but the official count is 13: check the plot and, if needed, pin the turns with [[turn]] entries (id, name, direction, s) in the recipe"
+ ]
+}

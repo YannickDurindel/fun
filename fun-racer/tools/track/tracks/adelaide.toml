@@ -1,0 +1,27 @@
+# Minimal build (shape and elevation only) for event atc_adelaide.
+
+id = "adelaide"
+series = "circuit"
+name = "Adelaide streets"
+grand_prix = "Season finale · Adelaide"
+country = "Australia"
+country_code = "AU"
+city = "Adelaide"
+# The 3.219 km layout the map relation draws (calendar says 3780).
+length_m = 3219
+turns = 14
+
+[osm]
+extra_ways = [173773531, 174859108, 182071420, 293388353, 4681740]
+relation = 3121459
+ignore_oneway = true
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+plan_sigma_m = 6.0
+
+[road]
+base_width = 11.0
+grid_width = 11.0

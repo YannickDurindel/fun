@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2261153 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="29748639" visible="true" version="8" changeset="62472348" timestamp="2018-09-11T03:09:04Z" user="Johnanime" uid="5009429" lat="-34.9265019" lon="138.6129582"/>
+ <node id="29748640" visible="true" version="8" changeset="145250393" timestamp="2023-12-18T12:54:56Z" user="slice0" uid="435139" lat="-34.9250963" lon="138.6128553"/>
+ <node id="5021095006" visible="true" version="1" changeset="50930726" timestamp="2017-08-08T00:03:06Z" user="nickbarker" uid="288568" lat="-34.9258568" lon="138.6129056"/>
+ <node id="6310286569" visible="true" version="6" changeset="145367622" timestamp="2023-12-21T11:40:37Z" user="slice0" uid="435139" lat="-34.9252307" lon="138.6128642">
+  <tag k="crossing" v="unmarked"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="14069223058" visible="true" version="1" changeset="186839157" timestamp="2026-08-02T22:33:16Z" user="Carpool1017" uid="22094363" lat="-34.9263631" lon="138.6129469"/>
+ <way id="4681740" visible="true" version="26" changeset="190811799" timestamp="2026-10-20T22:57:32Z" user="LYSL" uid="24636355">
+  <nd ref="29748640"/>
+  <nd ref="6310286569"/>
+  <nd ref="5021095006"/>
+  <nd ref="14069223058"/>
+  <nd ref="29748639"/>
+  <tag k="highway" v="residential"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="yes"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="East Terrace"/>
+  <tag k="name:zh" v="東邊臺"/>
+  <tag k="sidewalk" v="right"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

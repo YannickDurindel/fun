@@ -1,0 +1,1288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2253596 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="122672015" visible="true" version="7" changeset="105649386" timestamp="2021-06-01T01:53:36Z" user="Clarke22" uid="703694" lat="33.7658417" lon="-118.1909878"/>
+ <node id="122792275" visible="true" version="17" changeset="171170223" timestamp="2025-08-29T08:13:59Z" user="PedestrianMapping_TraceHop" uid="23064812" lat="33.7658397" lon="-118.1923575">
+  <tag k="direction" v="both"/>
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+ </node>
+ <node id="122976043" visible="true" version="6" changeset="89532852" timestamp="2020-08-17T18:14:17Z" user="Clarke22" uid="703694" lat="33.7632826" lon="-118.1966383"/>
+ <node id="122976049" visible="true" version="4" changeset="3503851" timestamp="2009-12-31T20:31:40Z" user="woodpeck_fixbot" uid="147510" lat="33.7631638" lon="-118.1963965"/>
+ <node id="122976052" visible="true" version="8" changeset="171113132" timestamp="2025-08-28T05:09:56Z" user="PedestrianMapping_StealthGrid" uid="23065616" lat="33.7630504" lon="-118.1956585">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="lines"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="123001360" visible="true" version="12" changeset="147005102" timestamp="2024-02-03T00:30:27Z" user="Clarke22" uid="703694" lat="33.7658801" lon="-118.1900580"/>
+ <node id="123001363" visible="true" version="9" changeset="105649386" timestamp="2021-06-01T01:53:36Z" user="Clarke22" uid="703694" lat="33.7658663" lon="-118.1886726">
+  <tag k="highway" v="stop"/>
+  <tag k="stop" v="all"/>
+ </node>
+ <node id="123188810" visible="true" version="10" changeset="181561790" timestamp="2026-04-20T03:19:01Z" user="PedestrianMapping_TerraMask" uid="23830421" lat="33.7645155" lon="-118.1923730">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="kerb" v="lowered"/>
+  <tag k="tactile_paving" v="yes"/>
+ </node>
+ <node id="299054122" visible="true" version="3" changeset="44436741" timestamp="2016-12-16T01:54:35Z" user="Howpper" uid="1240864" lat="33.7644281" lon="-118.1970226"/>
+ <node id="299055577" visible="true" version="4" changeset="113102544" timestamp="2021-10-29T01:49:00Z" user="Fluffy89502" uid="10165657" lat="33.7630887" lon="-118.1962430"/>
+ <node id="299055583" visible="true" version="6" changeset="113131233" timestamp="2021-10-29T16:09:48Z" user="btwhite92" uid="730573" lat="33.7630448" lon="-118.1958276"/>
+ <node id="299055904" visible="true" version="3" changeset="58386314" timestamp="2018-04-24T19:48:00Z" user="Unhallowed" uid="5183235" lat="33.7630763" lon="-118.1954615"/>
+ <node id="299055906" visible="true" version="3" changeset="58386314" timestamp="2018-04-24T19:48:00Z" user="Unhallowed" uid="5183235" lat="33.7632000" lon="-118.1950986"/>
+ <node id="299055911" visible="true" version="5" changeset="89532852" timestamp="2020-08-17T18:14:17Z" user="Clarke22" uid="703694" lat="33.7633691" lon="-118.1948603"/>
+ <node id="299056032" visible="true" version="5" changeset="113131233" timestamp="2021-10-29T16:09:48Z" user="btwhite92" uid="730573" lat="33.7628323" lon="-118.1961094"/>
+ <node id="299056034" visible="true" version="5" changeset="113131233" timestamp="2021-10-29T16:09:48Z" user="btwhite92" uid="730573" lat="33.7629649" lon="-118.1962593"/>
+ <node id="299056036" visible="true" version="5" changeset="113131233" timestamp="2021-10-29T16:09:48Z" user="btwhite92" uid="730573" lat="33.7630280" lon="-118.1962641"/>
+ <node id="299056176" visible="true" version="5" changeset="113131233" timestamp="2021-10-29T16:09:48Z" user="btwhite92" uid="730573" lat="33.7628610" lon="-118.1961771"/>
+ <node id="299056177" visible="true" version="5" changeset="113131233" timestamp="2021-10-29T16:09:48Z" user="btwhite92" uid="730573" lat="33.7628380" lon="-118.1959598"/>
+ <node id="299056184" visible="true" version="3" changeset="58386314" timestamp="2018-04-24T19:48:00Z" user="Unhallowed" uid="5183235" lat="33.7632740" lon="-118.1949626"/>
+ <node id="299056290" visible="true" version="2" changeset="89532852" timestamp="2020-08-17T18:14:17Z" user="Clarke22" uid="703694" lat="33.7633719" lon="-118.1967294"/>
+ <node id="299056293" visible="true" version="9" changeset="171115632" timestamp="2025-08-28T06:30:40Z" user="PedestrianMapping_StealthGrid" uid="23065616" lat="33.7636597" lon="-118.1972472">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="lines"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="299056317" visible="true" version="6" changeset="105117142" timestamp="2021-05-22T03:36:24Z" user="Clarke22" uid="703694" lat="33.7638415" lon="-118.1973238"/>
+ <node id="299056365" visible="true" version="5" changeset="89532852" timestamp="2020-08-17T18:14:17Z" user="Clarke22" uid="703694" lat="33.7635237" lon="-118.1969949"/>
+ <node id="299070893" visible="true" version="3" changeset="48260079" timestamp="2017-04-29T16:28:30Z" user="woodpeck_repair" uid="145231" lat="33.7621656" lon="-118.1909900"/>
+ <node id="299070896" visible="true" version="3" changeset="48260079" timestamp="2017-04-29T16:27:24Z" user="woodpeck_repair" uid="145231" lat="33.7618016" lon="-118.1897111"/>
+ <node id="299070902" visible="true" version="4" changeset="48260079" timestamp="2017-04-29T16:28:16Z" user="woodpeck_repair" uid="145231" lat="33.7621973" lon="-118.1873491"/>
+ <node id="299070906" visible="true" version="4" changeset="56342727" timestamp="2018-02-14T05:30:11Z" user="luked2000" uid="7128658" lat="33.7642170" lon="-118.1841098"/>
+ <node id="299071171" visible="true" version="3" changeset="48260079" timestamp="2017-04-29T16:28:31Z" user="woodpeck_repair" uid="145231" lat="33.7619872" lon="-118.1904836"/>
+ <node id="299071174" visible="true" version="4" changeset="48260079" timestamp="2017-04-29T16:28:16Z" user="woodpeck_repair" uid="145231" lat="33.7617894" lon="-118.1888691"/>
+ <node id="299071179" visible="true" version="4" changeset="56342727" timestamp="2018-02-14T05:30:11Z" user="luked2000" uid="7128658" lat="33.7639107" lon="-118.1844602"/>
+ <node id="299073103" visible="true" version="3" changeset="48260079" timestamp="2017-04-29T16:27:24Z" user="woodpeck_repair" uid="145231" lat="33.7618730" lon="-118.1901145"/>
+ <node id="299073104" visible="true" version="4" changeset="48260079" timestamp="2017-04-29T16:28:16Z" user="woodpeck_repair" uid="145231" lat="33.7618320" lon="-118.1885271"/>
+ <node id="299073106" visible="true" version="3" changeset="48260079" timestamp="2017-04-29T16:28:16Z" user="woodpeck_repair" uid="145231" lat="33.7637282" lon="-118.1847158"/>
+ <node id="299073868" visible="true" version="5" changeset="170591461" timestamp="2025-08-18T01:33:37Z" user="KelsonV" uid="13990595" lat="33.7643588" lon="-118.1954523"/>
+ <node id="299073923" visible="true" version="4" changeset="48260079" timestamp="2017-04-29T16:28:16Z" user="woodpeck_repair" uid="145231" lat="33.7619970" lon="-118.1878269"/>
+ <node id="299073954" visible="true" version="3" changeset="105117142" timestamp="2021-05-22T03:36:24Z" user="Clarke22" uid="703694" lat="33.7645759" lon="-118.1959044"/>
+ <node id="299076634" visible="true" version="4" changeset="187312123" timestamp="2026-08-11T23:29:11Z" user="Clarke22" uid="703694" lat="33.7638273" lon="-118.1923875"/>
+ <node id="299076664" visible="true" version="7" changeset="187313232" timestamp="2026-08-12T00:40:49Z" user="Clarke22" uid="703694" lat="33.7643713" lon="-118.1923723">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="kerb" v="lowered"/>
+  <tag k="tactile_paving" v="yes"/>
+ </node>
+ <node id="299076675" visible="true" version="2" changeset="105649451" timestamp="2021-06-01T01:58:42Z" user="Clarke22" uid="703694" lat="33.7639712" lon="-118.1923764"/>
+ <node id="299400954" visible="true" version="4" changeset="181561790" timestamp="2026-04-20T03:19:01Z" user="PedestrianMapping_TerraMask" uid="23830421" lat="33.7644430" lon="-118.1923727">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+ </node>
+ <node id="299401304" visible="true" version="4" changeset="120193160" timestamp="2022-04-26T05:27:54Z" user="VerticiesBird" uid="15196009" lat="33.7653277" lon="-118.1923660"/>
+ <node id="663564002" visible="true" version="5" changeset="105649386" timestamp="2021-06-01T01:53:36Z" user="Clarke22" uid="703694" lat="33.7657091" lon="-118.1863680">
+  <tag k="highway" v="stop"/>
+  <tag k="stop" v="all"/>
+ </node>
+ <node id="663564003" visible="true" version="3" changeset="56342200" timestamp="2018-02-14T04:51:09Z" user="luked2000" uid="7128658" lat="33.7657203" lon="-118.1865217"/>
+ <node id="664158278" visible="true" version="4" changeset="113131233" timestamp="2021-10-29T16:09:48Z" user="btwhite92" uid="730573" lat="33.7628243" lon="-118.1960340"/>
+ <node id="664158279" visible="true" version="4" changeset="113131233" timestamp="2021-10-29T16:09:48Z" user="btwhite92" uid="730573" lat="33.7629070" lon="-118.1962291"/>
+ <node id="664158283" visible="true" version="2" changeset="58386314" timestamp="2018-04-24T19:48:00Z" user="Unhallowed" uid="5183235" lat="33.7631320" lon="-118.1952652"/>
+ <node id="703583776" visible="true" version="8" changeset="171113828" timestamp="2025-08-28T05:36:25Z" user="PedestrianMapping_StealthGrid" uid="23065616" lat="33.7648932" lon="-118.1964775">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="lines"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="703583790" visible="true" version="4" changeset="105117142" timestamp="2021-05-22T03:36:24Z" user="Clarke22" uid="703694" lat="33.7642359" lon="-118.1971431"/>
+ <node id="1348851747" visible="true" version="4" changeset="49512308" timestamp="2017-06-13T21:16:44Z" user="Unhallowed" uid="5183235" lat="33.7625751" lon="-118.1919742"/>
+ <node id="1348851915" visible="true" version="8" changeset="171294046" timestamp="2025-09-01T03:40:37Z" user="PedestrianMapping_RouteCloak" uid="23064779" lat="33.7631782" lon="-118.1964273">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="lines"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="kerb" v="lowered"/>
+ </node>
+ <node id="1348855755" visible="true" version="9" changeset="181561790" timestamp="2026-04-20T03:19:01Z" user="PedestrianMapping_TerraMask" uid="23830421" lat="33.7631468" lon="-118.1925821">
+  <tag k="button_operated" v="no"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="no"/>
+ </node>
+ <node id="1584765903" visible="true" version="7" changeset="166623993" timestamp="2025-05-22T17:46:37Z" user="VLD295" uid="22210739" lat="33.7617731" lon="-118.1892099">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:markings" v="lines"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="1584765904" visible="true" version="11" changeset="183229428" timestamp="2026-05-26T21:20:41Z" user="VLD319" uid="23213281" lat="33.7617845" lon="-118.1894761">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="lines"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+ </node>
+ <node id="2101071226" visible="true" version="5" changeset="89532852" timestamp="2020-08-17T18:14:17Z" user="Clarke22" uid="703694" lat="33.7634934" lon="-118.1947461"/>
+ <node id="3788661534" visible="true" version="3" changeset="105649451" timestamp="2021-06-01T01:58:42Z" user="Clarke22" uid="703694" lat="33.7632828" lon="-118.1925032"/>
+ <node id="3788661536" visible="true" version="3" changeset="105649451" timestamp="2021-06-01T01:58:42Z" user="Clarke22" uid="703694" lat="33.7634315" lon="-118.1924271"/>
+ <node id="3788661539" visible="true" version="3" changeset="105649451" timestamp="2021-06-01T01:58:42Z" user="Clarke22" uid="703694" lat="33.7635496" lon="-118.1923822"/>
+ <node id="3788661544" visible="true" version="3" changeset="187312123" timestamp="2026-08-11T23:29:11Z" user="Clarke22" uid="703694" lat="33.7637025" lon="-118.1923552"/>
+ <node id="4007506684" visible="true" version="1" changeset="37225658" timestamp="2016-02-15T14:21:34Z" user="RichRico" uid="2219338" lat="33.7631391" lon="-118.1933196"/>
+ <node id="4007506685" visible="true" version="1" changeset="37225658" timestamp="2016-02-15T14:21:34Z" user="RichRico" uid="2219338" lat="33.7632667" lon="-118.1935838"/>
+ <node id="4007506686" visible="true" version="2" changeset="105117142" timestamp="2021-05-22T03:36:24Z" user="Clarke22" uid="703694" lat="33.7634919" lon="-118.1936650"/>
+ <node id="4008055940" visible="true" version="1" changeset="37232318" timestamp="2016-02-15T19:41:18Z" user="RichRico" uid="2219338" lat="33.7641554" lon="-118.1923710"/>
+ <node id="4008055942" visible="true" version="2" changeset="187313232" timestamp="2026-08-12T00:40:49Z" user="Clarke22" uid="703694" lat="33.7650058" lon="-118.1923685"/>
+ <node id="4008081536" visible="true" version="2" changeset="56342200" timestamp="2018-02-14T04:51:09Z" user="luked2000" uid="7128658" lat="33.7657404" lon="-118.1867955"/>
+ <node id="4008081537" visible="true" version="5" changeset="171235605" timestamp="2025-08-30T16:10:30Z" user="KelsonV" uid="13990595" lat="33.7658406" lon="-118.1917540"/>
+ <node id="4008081538" visible="true" version="5" changeset="171235605" timestamp="2025-08-30T16:10:30Z" user="KelsonV" uid="13990595" lat="33.7658408" lon="-118.1916248"/>
+ <node id="4008081539" visible="true" version="2" changeset="56342200" timestamp="2018-02-14T04:51:09Z" user="luked2000" uid="7128658" lat="33.7658317" lon="-118.1881665"/>
+ <node id="4008081540" visible="true" version="6" changeset="147005102" timestamp="2024-02-03T00:30:27Z" user="Clarke22" uid="703694" lat="33.7658747" lon="-118.1902350"/>
+ <node id="4556374814" visible="true" version="1" changeset="44436741" timestamp="2016-12-16T01:54:35Z" user="Howpper" uid="1240864" lat="33.7644904" lon="-118.1969834"/>
+ <node id="4556374815" visible="true" version="1" changeset="44436741" timestamp="2016-12-16T01:54:35Z" user="Howpper" uid="1240864" lat="33.7645594" lon="-118.1969308"/>
+ <node id="4556374816" visible="true" version="2" changeset="179060514" timestamp="2026-02-25T22:42:17Z" user="beddy" uid="3207726" lat="33.7646831" lon="-118.1968227">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="4556374817" visible="true" version="1" changeset="44436741" timestamp="2016-12-16T01:54:35Z" user="Howpper" uid="1240864" lat="33.7643349" lon="-118.1970811"/>
+ <node id="4556374818" visible="true" version="2" changeset="105117142" timestamp="2021-05-22T03:36:24Z" user="Clarke22" uid="703694" lat="33.7640356" lon="-118.1972436"/>
+ <node id="4792395266" visible="true" version="3" changeset="48260079" timestamp="2017-04-29T16:28:16Z" user="woodpeck_repair" uid="145231" lat="33.7620855" lon="-118.1875966"/>
+ <node id="4792395276" visible="true" version="3" changeset="48260079" timestamp="2017-04-29T16:28:16Z" user="woodpeck_repair" uid="145231" lat="33.7619072" lon="-118.1881449"/>
+ <node id="4913669176" visible="true" version="7" changeset="187311835" timestamp="2026-08-11T23:09:04Z" user="Clarke22" uid="703694" lat="33.7628329" lon="-118.1926132">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="no"/>
+  <tag k="traffic_signals:vibration" v="no"/>
+ </node>
+ <node id="4913669182" visible="true" version="6" changeset="187312123" timestamp="2026-08-11T23:29:11Z" user="Clarke22" uid="703694" lat="33.7629935" lon="-118.1929910">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="4913669184" visible="true" version="6" changeset="187312123" timestamp="2026-08-11T23:29:11Z" user="Clarke22" uid="703694" lat="33.7631495" lon="-118.1928903">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="5411291714" visible="true" version="3" changeset="105117142" timestamp="2021-05-22T03:36:24Z" user="Clarke22" uid="703694" lat="33.7637303" lon="-118.1972952"/>
+ <node id="5411291715" visible="true" version="3" changeset="105117142" timestamp="2021-05-22T03:36:24Z" user="Clarke22" uid="703694" lat="33.7636964" lon="-118.1972835"/>
+ <node id="5411470821" visible="true" version="4" changeset="171113264" timestamp="2025-08-28T05:16:07Z" user="KelsonV" uid="13990595" lat="33.7658826" lon="-118.1898430"/>
+ <node id="5411470822" visible="true" version="4" changeset="171113264" timestamp="2025-08-28T05:16:07Z" user="KelsonV" uid="13990595" lat="33.7658857" lon="-118.1897328"/>
+ <node id="5411470823" visible="true" version="2" changeset="171113264" timestamp="2025-08-28T05:16:07Z" user="KelsonV" uid="13990595" lat="33.7658822" lon="-118.1889496"/>
+ <node id="5411470824" visible="true" version="4" changeset="171113264" timestamp="2025-08-28T05:16:07Z" user="KelsonV" uid="13990595" lat="33.7658870" lon="-118.1896291"/>
+ <node id="5411470825" visible="true" version="1" changeset="56342200" timestamp="2018-02-14T04:51:07Z" user="luked2000" uid="7128658" lat="33.7658844" lon="-118.1890543"/>
+ <node id="5411470826" visible="true" version="1" changeset="56342200" timestamp="2018-02-14T04:51:07Z" user="luked2000" uid="7128658" lat="33.7658855" lon="-118.1891568"/>
+ <node id="5411470830" visible="true" version="1" changeset="56342200" timestamp="2018-02-14T04:51:07Z" user="luked2000" uid="7128658" lat="33.7656636" lon="-118.1858883"/>
+ <node id="5411470831" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7656198" lon="-118.1857721"/>
+ <node id="5411470832" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7655726" lon="-118.1856899"/>
+ <node id="5411470833" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7655142" lon="-118.1856264"/>
+ <node id="5411470834" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7654321" lon="-118.1855680"/>
+ <node id="5411470835" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7653593" lon="-118.1855446"/>
+ <node id="5411470836" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7652255" lon="-118.1855300"/>
+ <node id="5411470837" visible="true" version="3" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7649709" lon="-118.1855533"/>
+ <node id="5411470838" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7647313" lon="-118.1855625"/>
+ <node id="5411470839" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7645503" lon="-118.1855390"/>
+ <node id="5411470840" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7643796" lon="-118.1854739"/>
+ <node id="5411470841" visible="true" version="3" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7642946" lon="-118.1854117"/>
+ <node id="5411470842" visible="true" version="1" changeset="56342200" timestamp="2018-02-14T04:51:07Z" user="luked2000" uid="7128658" lat="33.7642131" lon="-118.1853116"/>
+ <node id="5411470843" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7641648" lon="-118.1852062"/>
+ <node id="5411470844" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7641186" lon="-118.1850594"/>
+ <node id="5411470845" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7640990" lon="-118.1849254"/>
+ <node id="5411470846" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7640947" lon="-118.1848115"/>
+ <node id="5411470847" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7641018" lon="-118.1846905"/>
+ <node id="5411470848" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7641236" lon="-118.1845559"/>
+ <node id="5411470849" visible="true" version="3" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7641875" lon="-118.1843852"/>
+ <node id="5411470851" visible="true" version="2" changeset="56342727" timestamp="2018-02-14T05:30:11Z" user="luked2000" uid="7128658" lat="33.7643197" lon="-118.1842557"/>
+ <node id="5411470853" visible="true" version="1" changeset="56342200" timestamp="2018-02-14T04:51:08Z" user="luked2000" uid="7128658" lat="33.7643375" lon="-118.1842126"/>
+ <node id="5411470854" visible="true" version="1" changeset="56342200" timestamp="2018-02-14T04:51:08Z" user="luked2000" uid="7128658" lat="33.7643344" lon="-118.1841676"/>
+ <node id="5411470855" visible="true" version="1" changeset="56342200" timestamp="2018-02-14T04:51:08Z" user="luked2000" uid="7128658" lat="33.7643010" lon="-118.1841146"/>
+ <node id="5411470856" visible="true" version="1" changeset="56342200" timestamp="2018-02-14T04:51:08Z" user="luked2000" uid="7128658" lat="33.7642638" lon="-118.1840972"/>
+ <node id="5411470861" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7648781" lon="-118.1855629"/>
+ <node id="5447577657" visible="true" version="3" changeset="113131233" timestamp="2021-10-29T16:09:48Z" user="btwhite92" uid="730573" lat="33.7628718" lon="-118.1958956"/>
+ <node id="5447577658" visible="true" version="3" changeset="113131233" timestamp="2021-10-29T16:09:48Z" user="btwhite92" uid="730573" lat="33.7629217" lon="-118.1958490"/>
+ <node id="5447577659" visible="true" version="3" changeset="113131233" timestamp="2021-10-29T16:09:48Z" user="btwhite92" uid="730573" lat="33.7629817" lon="-118.1958254"/>
+ <node id="5577112679" visible="true" version="6" changeset="171294046" timestamp="2025-09-01T03:40:37Z" user="PedestrianMapping_RouteCloak" uid="23064779" lat="33.7636201" lon="-118.1946578">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="lines"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="5577112681" visible="true" version="6" changeset="171294046" timestamp="2025-09-01T03:40:37Z" user="PedestrianMapping_RouteCloak" uid="23064779" lat="33.7636574" lon="-118.1944294">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="lines"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="5577112682" visible="true" version="6" changeset="171294046" timestamp="2025-09-01T03:40:37Z" user="PedestrianMapping_RouteCloak" uid="23064779" lat="33.7638046" lon="-118.1943278">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="lines"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="6611577174" visible="true" version="4" changeset="171235605" timestamp="2025-08-30T16:10:30Z" user="KelsonV" uid="13990595" lat="33.7658405" lon="-118.1918020"/>
+ <node id="7200146773" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7646411" lon="-118.1855572"/>
+ <node id="7200146776" visible="true" version="1" changeset="80793384" timestamp="2020-02-10T11:43:15Z" user="vogelfreier" uid="74746" lat="33.7644711" lon="-118.1855207"/>
+ <node id="7200208709" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7648029" lon="-118.1855656"/>
+ <node id="7200208719" visible="true" version="3" changeset="149337821" timestamp="2024-03-30T05:05:27Z" user="NicoleBreanna34" uid="21257154" lat="33.7651382" lon="-118.1855453"/>
+ <node id="7200208724" visible="true" version="2" changeset="105649654" timestamp="2021-06-01T02:12:31Z" user="Clarke22" uid="703694" lat="33.7653013" lon="-118.1855339"/>
+ <node id="7200208747" visible="true" version="1" changeset="80793384" timestamp="2020-02-10T11:43:15Z" user="vogelfreier" uid="74746" lat="33.7654787" lon="-118.1855987"/>
+ <node id="7512367113" visible="true" version="1" changeset="85105596" timestamp="2020-05-12T20:49:56Z" user="Clarke22" uid="703694" lat="33.7632618" lon="-118.1855168"/>
+ <node id="8754587798" visible="true" version="1" changeset="105117142" timestamp="2021-05-22T03:36:24Z" user="Clarke22" uid="703694" lat="33.7633187" lon="-118.1932885"/>
+ <node id="8754587844" visible="true" version="1" changeset="105117142" timestamp="2021-05-22T03:36:24Z" user="Clarke22" uid="703694" lat="33.7636449" lon="-118.1972369">
+  <tag k="direction" v="forward"/>
+  <tag k="highway" v="stop"/>
+ </node>
+ <node id="8787817931" visible="true" version="5" changeset="171113828" timestamp="2025-08-28T05:36:25Z" user="PedestrianMapping_StealthGrid" uid="23065616" lat="33.7647068" lon="-118.1968009">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="lines"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9789072917" visible="true" version="6" changeset="187311835" timestamp="2026-08-11T23:09:04Z" user="Clarke22" uid="703694" lat="33.7658398" lon="-118.1922263">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="kerb" v="lowered"/>
+  <tag k="tactile_paving" v="yes"/>
+ </node>
+ <node id="9789072918" visible="true" version="3" changeset="171170223" timestamp="2025-08-29T08:13:59Z" user="PedestrianMapping_TraceHop" uid="23064812" lat="33.7657190" lon="-118.1923594">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="kerb" v="lowered"/>
+  <tag k="tactile_paving" v="yes"/>
+ </node>
+ <node id="9969303002" visible="true" version="1" changeset="125211669" timestamp="2022-08-22T07:18:22Z" user="Falkons" uid="16844065" lat="33.7635376" lon="-118.1970218"/>
+ <node id="9969303005" visible="true" version="1" changeset="125211669" timestamp="2022-08-22T07:18:22Z" user="Falkons" uid="16844065" lat="33.7634975" lon="-118.1969483"/>
+ <node id="9969303009" visible="true" version="1" changeset="125211669" timestamp="2022-08-22T07:18:22Z" user="Falkons" uid="16844065" lat="33.7634153" lon="-118.1968048"/>
+ <node id="9969303011" visible="true" version="1" changeset="125211669" timestamp="2022-08-22T07:18:22Z" user="Falkons" uid="16844065" lat="33.7633870" lon="-118.1967554"/>
+ <node id="12180627226" visible="true" version="1" changeset="156697355" timestamp="2024-09-16T16:57:01Z" user="Spyder_Monkey" uid="21177877" lat="33.7617798" lon="-118.1894112"/>
+ <node id="12180627227" visible="true" version="1" changeset="156697355" timestamp="2024-09-16T16:57:01Z" user="Spyder_Monkey" uid="21177877" lat="33.7622661" lon="-118.1872307">
+  <tag k="name" v="Grand Prix of Long Beach Finish Line"/>
+  <tag k="tourism" v="attraction"/>
+ </node>
+ <node id="13229705459" visible="true" version="1" changeset="173209844" timestamp="2025-10-13T06:32:41Z" user="PedestrianMapping_MapObscura" uid="23065560" lat="33.7657174" lon="-118.1864825">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="13343477491" visible="true" version="1" changeset="175335164" timestamp="2025-11-30T23:24:48Z" user="Yushclay" uid="23131980" lat="33.7658862" lon="-118.1896925"/>
+ <node id="13578040725" visible="true" version="1" changeset="178744234" timestamp="2026-02-18T21:37:16Z" user="VLD082" uid="9191862" lat="33.7658608" lon="-118.1885919">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="13578040727" visible="true" version="1" changeset="178744234" timestamp="2026-02-18T21:37:16Z" user="VLD082" uid="9191862" lat="33.7658720" lon="-118.1887712">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="13599559093" visible="true" version="1" changeset="179060480" timestamp="2026-02-25T22:40:18Z" user="beddy" uid="3207726" lat="33.7637960" lon="-118.1943095">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="13599559095" visible="true" version="1" changeset="179060480" timestamp="2026-02-25T22:40:18Z" user="beddy" uid="3207726" lat="33.7636086" lon="-118.1946658">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="13599559096" visible="true" version="1" changeset="179060480" timestamp="2026-02-25T22:40:18Z" user="beddy" uid="3207726" lat="33.7637299" lon="-118.1945839"/>
+ <node id="13599559097" visible="true" version="1" changeset="179060480" timestamp="2026-02-25T22:40:18Z" user="beddy" uid="3207726" lat="33.7638826" lon="-118.1944884"/>
+ <node id="13599587553" visible="true" version="1" changeset="179060420" timestamp="2026-02-25T22:36:40Z" user="beddy" uid="3207726" lat="33.7617857" lon="-118.1894949">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="13599587555" visible="true" version="1" changeset="179060420" timestamp="2026-02-25T22:36:40Z" user="beddy" uid="3207726" lat="33.7617748" lon="-118.1893396"/>
+ <node id="13599598974" visible="true" version="1" changeset="179060514" timestamp="2026-02-25T22:42:17Z" user="beddy" uid="3207726" lat="33.7648799" lon="-118.1964535">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="13599598976" visible="true" version="1" changeset="179060514" timestamp="2026-02-25T22:42:17Z" user="beddy" uid="3207726" lat="33.7649585" lon="-118.1965888"/>
+ <node id="13599598978" visible="true" version="1" changeset="179060514" timestamp="2026-02-25T22:42:17Z" user="beddy" uid="3207726" lat="33.7648055" lon="-118.1967135"/>
+ <node id="13599613111" visible="true" version="1" changeset="179060358" timestamp="2026-02-25T22:34:02Z" user="beddy" uid="3207726" lat="33.7632420" lon="-118.1855508">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="13599613115" visible="true" version="1" changeset="179060358" timestamp="2026-02-25T22:34:02Z" user="beddy" uid="3207726" lat="33.7633217" lon="-118.1854136"/>
+ <node id="13599628789" visible="true" version="1" changeset="179060459" timestamp="2026-02-25T22:38:57Z" user="beddy" uid="3207726" lat="33.7630080" lon="-118.1930229">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="13599628793" visible="true" version="1" changeset="179060459" timestamp="2026-02-25T22:38:57Z" user="beddy" uid="3207726" lat="33.7630981" lon="-118.1927582"/>
+ <node id="13599628794" visible="true" version="1" changeset="179060459" timestamp="2026-02-25T22:38:57Z" user="beddy" uid="3207726" lat="33.7630503" lon="-118.1926476"/>
+ <node id="13599628795" visible="true" version="1" changeset="179060459" timestamp="2026-02-25T22:38:57Z" user="beddy" uid="3207726" lat="33.7629313" lon="-118.1928494"/>
+ <node id="13599628796" visible="true" version="1" changeset="179060459" timestamp="2026-02-25T22:38:57Z" user="beddy" uid="3207726" lat="33.7628884" lon="-118.1927503"/>
+ <way id="13352560" visible="true" version="22" changeset="178744533" timestamp="2026-02-18T21:48:00Z" user="VLD082" uid="9191862">
+  <nd ref="4008081540"/>
+  <nd ref="123001360"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="5"/>
+  <tag k="lanes:backward" v="2"/>
+  <tag k="lanes:forward" v="3"/>
+  <tag k="maxspeed" v="20 mph"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+  <tag k="turn:lanes:forward" v="left||"/>
+ </way>
+ <way id="27248456" visible="true" version="20" changeset="179060480" timestamp="2026-02-25T22:40:18Z" user="beddy" uid="3207726">
+  <nd ref="299055583"/>
+  <nd ref="122976052"/>
+  <nd ref="299055904"/>
+  <nd ref="664158283"/>
+  <nd ref="299055906"/>
+  <nd ref="299056184"/>
+  <nd ref="299055911"/>
+  <nd ref="2101071226"/>
+  <nd ref="13599559095"/>
+  <nd ref="5577112679"/>
+  <nd ref="13599559096"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="name" v="Aquarium Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Los Angeles, CA"/>
+  <tag k="tiger:name_base" v="Aquarium"/>
+  <tag k="tiger:name_type" v="Way"/>
+  <tag k="tiger:zip_left" v="90802"/>
+  <tag k="tiger:zip_right" v="90802"/>
+ </way>
+ <way id="27248467" visible="true" version="22" changeset="178967710" timestamp="2026-02-24T01:58:10Z" user="Yushclay" uid="23131980">
+  <nd ref="122976043"/>
+  <nd ref="299056290"/>
+  <nd ref="9969303011"/>
+  <nd ref="9969303009"/>
+  <nd ref="9969303005"/>
+  <nd ref="299056365"/>
+  <tag k="expressway_link" v="yes"/>
+  <tag k="highway" v="secondary_link"/>
+  <tag k="lanes" v="1"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Los Angeles, CA"/>
+  <tag k="tiger:zip_left" v="90802"/>
+  <tag k="tiger:zip_right" v="90802"/>
+ </way>
+ <way id="125415817" visible="true" version="21" changeset="179060514" timestamp="2026-02-25T22:42:17Z" user="beddy" uid="3207726">
+  <nd ref="703583790"/>
+  <nd ref="4556374817"/>
+  <nd ref="299054122"/>
+  <nd ref="4556374814"/>
+  <nd ref="4556374815"/>
+  <nd ref="4556374816"/>
+  <nd ref="8787817931"/>
+  <nd ref="13599598978"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="South Chestnut Place"/>
+  <tag k="noref" v="yes"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Los Angeles, CA"/>
+  <tag k="tiger:name_base" v="Chestnut"/>
+  <tag k="tiger:name_direction_prefix" v="S"/>
+  <tag k="tiger:name_type" v="Pl"/>
+  <tag k="tiger:zip_left" v="90802"/>
+  <tag k="tiger:zip_right" v="90802"/>
+  <tag k="turn:lanes" v="left|left;through|right"/>
+ </way>
+ <way id="144928364" visible="true" version="24" changeset="183229428" timestamp="2026-05-26T21:20:41Z" user="VLD319" uid="23213281">
+  <nd ref="13599587555"/>
+  <nd ref="1584765903"/>
+  <nd ref="299071174"/>
+  <nd ref="299073104"/>
+  <nd ref="4792395276"/>
+  <nd ref="299073923"/>
+  <nd ref="4792395266"/>
+  <nd ref="299070902"/>
+  <nd ref="12180627227"/>
+  <tag k="bicycle" v="no"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="foot" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="horse" v="no"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="motor_vehicle" v="designated"/>
+  <tag k="name" v="Shoreline Drive"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:both" v="no"/>
+  <tag k="source" v="usgs_imagery;survey;image"/>
+  <tag k="source_ref" v="AM909_DSCU1433"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="351202547" visible="true" version="11" changeset="178744533" timestamp="2026-02-18T21:48:00Z" user="VLD082" uid="9191862">
+  <nd ref="5411470821"/>
+  <nd ref="5411470822"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="covered" v="yes"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="layer" v="-1"/>
+  <tag k="maxspeed" v="20 mph"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+ <way id="375502671" visible="true" version="9" changeset="179060459" timestamp="2026-02-25T22:38:57Z" user="beddy" uid="3207726">
+  <nd ref="13599628794"/>
+  <nd ref="1348855755"/>
+  <nd ref="3788661534"/>
+  <nd ref="3788661536"/>
+  <nd ref="3788661539"/>
+  <nd ref="3788661544"/>
+  <nd ref="299076634"/>
+  <tag k="bicycle" v="no"/>
+  <tag k="foot" v="no"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="horse" v="no"/>
+  <tag k="lanes" v="2"/>
+  <tag k="motor_vehicle" v="designated"/>
+  <tag k="name" v="South Pine Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Los Angeles, CA"/>
+  <tag k="tiger:name_base" v="Pine"/>
+  <tag k="tiger:name_direction_prefix" v="S"/>
+  <tag k="tiger:name_type" v="Ave"/>
+  <tag k="tiger:zip_left" v="90802"/>
+  <tag k="tiger:zip_right" v="90802"/>
+ </way>
+ <way id="382627473" visible="true" version="15" changeset="180182843" timestamp="2026-03-21T00:57:05Z" user="Yushclay" uid="23131980">
+  <nd ref="13599628796"/>
+  <nd ref="4913669176"/>
+  <nd ref="1348851747"/>
+  <nd ref="299070893"/>
+  <nd ref="299071171"/>
+  <nd ref="299073103"/>
+  <tag k="bicycle" v="no"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="foot" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="horse" v="no"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="motor_vehicle" v="designated"/>
+  <tag k="name" v="Shoreline Drive"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source" v="usgs_imagery;survey;image"/>
+  <tag k="source_ref" v="AM909_DSCU1433"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="382627475" visible="true" version="14" changeset="180380838" timestamp="2026-03-25T00:07:47Z" user="snappyapple632" uid="20561120">
+  <nd ref="299073103"/>
+  <nd ref="299070896"/>
+  <nd ref="13599587553"/>
+  <nd ref="1584765904"/>
+  <nd ref="12180627226"/>
+  <nd ref="13599587555"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="Shoreline Drive"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source" v="usgs_imagery;survey;image"/>
+  <tag k="source_ref" v="AM909_DSCU1433"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="turn:lanes" v="|||right"/>
+ </way>
+ <way id="397977606" visible="true" version="16" changeset="179060514" timestamp="2026-02-25T22:42:17Z" user="beddy" uid="3207726">
+  <nd ref="13599598978"/>
+  <nd ref="13599598976"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="South Chestnut Place"/>
+  <tag k="noref" v="yes"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Los Angeles, CA"/>
+  <tag k="tiger:name_base" v="Chestnut"/>
+  <tag k="tiger:name_direction_prefix" v="S"/>
+  <tag k="tiger:name_type" v="Pl"/>
+  <tag k="tiger:zip_left" v="90802"/>
+  <tag k="tiger:zip_right" v="90802"/>
+ </way>
+ <way id="397977607" visible="true" version="17" changeset="178967710" timestamp="2026-02-24T01:58:10Z" user="Yushclay" uid="23131980">
+  <nd ref="299056317"/>
+  <nd ref="4556374818"/>
+  <nd ref="703583790"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="South Chestnut Place"/>
+  <tag k="noref" v="yes"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Los Angeles, CA"/>
+  <tag k="tiger:name_base" v="Chestnut"/>
+  <tag k="tiger:name_direction_prefix" v="S"/>
+  <tag k="tiger:name_type" v="Pl"/>
+  <tag k="tiger:zip_left" v="90802"/>
+  <tag k="tiger:zip_right" v="90802"/>
+ </way>
+ <way id="397980014" visible="true" version="10" changeset="180182843" timestamp="2026-03-21T00:57:05Z" user="Yushclay" uid="23131980">
+  <nd ref="13599559096"/>
+  <nd ref="5577112681"/>
+  <nd ref="4007506685"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="Shoreline Drive"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source" v="usgs_imagery;survey;image"/>
+  <tag k="source_ref" v="AM909_DSCU1433"/>
+ </way>
+ <way id="397980017" visible="true" version="11" changeset="180182843" timestamp="2026-03-21T00:57:05Z" user="Yushclay" uid="23131980">
+  <nd ref="4007506686"/>
+  <nd ref="13599559093"/>
+  <nd ref="5577112682"/>
+  <nd ref="13599559097"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="Shoreline Drive"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source" v="usgs_imagery;survey;image"/>
+  <tag k="source_ref" v="AM909_DSCU1433"/>
+  <tag k="turn:lanes" v="reverse;left|none|none"/>
+ </way>
+ <way id="397980021" visible="true" version="9" changeset="180182843" timestamp="2026-03-21T00:57:05Z" user="Yushclay" uid="23131980">
+  <nd ref="4007506685"/>
+  <nd ref="4007506684"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="Shoreline Drive"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source" v="usgs_imagery;survey;image"/>
+  <tag k="source_ref" v="AM909_DSCU1433"/>
+  <tag k="surface" v="concrete"/>
+  <tag k="turn:lanes" v="left|left||"/>
+ </way>
+ <way id="397980024" visible="true" version="10" changeset="180182843" timestamp="2026-03-21T00:57:05Z" user="Yushclay" uid="23131980">
+  <nd ref="13599559097"/>
+  <nd ref="299073868"/>
+  <nd ref="299073954"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="Shoreline Drive"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source" v="usgs_imagery;survey;image"/>
+  <tag k="source_ref" v="AM909_DSCU1433"/>
+  <tag k="surface" v="concrete"/>
+ </way>
+ <way id="397980025" visible="true" version="11" changeset="180182843" timestamp="2026-03-21T00:57:05Z" user="Yushclay" uid="23131980">
+  <nd ref="299073954"/>
+  <nd ref="13599598974"/>
+  <nd ref="703583776"/>
+  <nd ref="13599598976"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="5"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="Shoreline Drive"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source" v="usgs_imagery;survey;image"/>
+  <tag k="source_ref" v="AM909_DSCU1433"/>
+  <tag k="turn:lanes" v="reverse;left|left|||right"/>
+ </way>
+ <way id="397980026" visible="true" version="13" changeset="180182843" timestamp="2026-03-21T00:57:05Z" user="Yushclay" uid="23131980">
+  <nd ref="4007506684"/>
+  <nd ref="13599628789"/>
+  <nd ref="4913669182"/>
+  <nd ref="13599628795"/>
+  <tag k="bicycle" v="no"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="foot" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="horse" v="no"/>
+  <tag k="lanes" v="5"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="motor_vehicle" v="designated"/>
+  <tag k="name" v="Shoreline Drive"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source" v="usgs_imagery;survey;image"/>
+  <tag k="source_ref" v="AM909_DSCU1433"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="turn:lanes" v="reverse;left|left|||right"/>
+ </way>
+ <way id="398028505" visible="true" version="6" changeset="181561790" timestamp="2026-04-20T03:19:01Z" user="PedestrianMapping_TerraMask" uid="23830421">
+  <nd ref="299401304"/>
+  <nd ref="4008055942"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="lanes:backward" v="2"/>
+  <tag k="lanes:forward" v="2"/>
+  <tag k="name" v="South Pine Avenue"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Los Angeles, CA"/>
+  <tag k="tiger:name_base" v="Pine"/>
+  <tag k="tiger:name_direction_prefix" v="S"/>
+  <tag k="tiger:name_type" v="Ave"/>
+  <tag k="tiger:zip_left" v="90802"/>
+  <tag k="tiger:zip_right" v="90802"/>
+  <tag k="turn:lanes:backward" v="none|none"/>
+  <tag k="turn:lanes:forward" v="left|none"/>
+ </way>
+ <way id="398028509" visible="true" version="5" changeset="177861039" timestamp="2026-01-29T18:28:21Z" user="Yushclay" uid="23131980">
+  <nd ref="122792275"/>
+  <nd ref="9789072918"/>
+  <nd ref="299401304"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="6"/>
+  <tag k="lanes:backward" v="4"/>
+  <tag k="lanes:forward" v="2"/>
+  <tag k="name" v="South Pine Avenue"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Los Angeles, CA"/>
+  <tag k="tiger:name_base" v="Pine"/>
+  <tag k="tiger:name_direction_prefix" v="S"/>
+  <tag k="tiger:name_type" v="Ave"/>
+  <tag k="tiger:zip_left" v="90802"/>
+  <tag k="tiger:zip_right" v="90802"/>
+  <tag k="turn:lanes:backward" v="left|||right"/>
+ </way>
+ <way id="398028511" visible="true" version="5" changeset="177861039" timestamp="2026-01-29T18:28:21Z" user="Yushclay" uid="23131980">
+  <nd ref="4008055940"/>
+  <nd ref="299076675"/>
+  <nd ref="299076634"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="5"/>
+  <tag k="lanes:backward" v="2"/>
+  <tag k="lanes:forward" v="3"/>
+  <tag k="name" v="South Pine Avenue"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Los Angeles, CA"/>
+  <tag k="tiger:name_base" v="Pine"/>
+  <tag k="tiger:name_direction_prefix" v="S"/>
+  <tag k="tiger:name_type" v="Ave"/>
+  <tag k="tiger:zip_left" v="90802"/>
+  <tag k="tiger:zip_right" v="90802"/>
+  <tag k="turn:lanes:forward" v="left||"/>
+ </way>
+ <way id="398028512" visible="true" version="4" changeset="181561790" timestamp="2026-04-20T03:19:01Z" user="PedestrianMapping_TerraMask" uid="23830421">
+  <nd ref="4008055942"/>
+  <nd ref="123188810"/>
+  <nd ref="299400954"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="South Pine Avenue"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Los Angeles, CA"/>
+  <tag k="tiger:name_base" v="Pine"/>
+  <tag k="tiger:name_direction_prefix" v="S"/>
+  <tag k="tiger:name_type" v="Ave"/>
+  <tag k="tiger:zip_left" v="90802"/>
+  <tag k="tiger:zip_right" v="90802"/>
+ </way>
+ <way id="398028513" visible="true" version="4" changeset="177861039" timestamp="2026-01-29T18:28:21Z" user="Yushclay" uid="23131980">
+  <nd ref="299400954"/>
+  <nd ref="299076664"/>
+  <nd ref="4008055940"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="5"/>
+  <tag k="lanes:backward" v="3"/>
+  <tag k="lanes:forward" v="2"/>
+  <tag k="name" v="South Pine Avenue"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Los Angeles, CA"/>
+  <tag k="tiger:name_base" v="Pine"/>
+  <tag k="tiger:name_direction_prefix" v="S"/>
+  <tag k="tiger:name_type" v="Ave"/>
+  <tag k="tiger:zip_left" v="90802"/>
+  <tag k="tiger:zip_right" v="90802"/>
+  <tag k="turn:lanes:backward" v="left||"/>
+ </way>
+ <way id="398031742" visible="true" version="10" changeset="178744533" timestamp="2026-02-18T21:48:00Z" user="VLD082" uid="9191862">
+  <nd ref="123001360"/>
+  <nd ref="5411470821"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+ </way>
+ <way id="398031747" visible="true" version="10" changeset="178744533" timestamp="2026-02-18T21:48:00Z" user="VLD082" uid="9191862">
+  <nd ref="5411470822"/>
+  <nd ref="13343477491"/>
+  <nd ref="5411470824"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="20 mph"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+ </way>
+ <way id="398031751" visible="true" version="10" changeset="187618756" timestamp="2026-08-18T05:04:55Z" user="Lumikeiju" uid="20996589">
+  <nd ref="4008081537"/>
+  <nd ref="4008081538"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="layer" v="-1"/>
+  <tag k="maxspeed" v="20 mph"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+ <way id="398031755" visible="true" version="11" changeset="180380838" timestamp="2026-03-25T00:12:17Z" user="snappyapple632" uid="20561120">
+  <nd ref="122672015"/>
+  <nd ref="4008081540"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="20 mph"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+ </way>
+ <way id="398031760" visible="true" version="13" changeset="187618756" timestamp="2026-08-18T05:04:54Z" user="Lumikeiju" uid="20996589">
+  <nd ref="122792275"/>
+  <nd ref="9789072917"/>
+  <nd ref="6611577174"/>
+  <nd ref="4008081537"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="5"/>
+  <tag k="lanes:backward" v="3"/>
+  <tag k="lanes:forward" v="2"/>
+  <tag k="maxspeed" v="20 mph"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+  <tag k="turn:lanes:backward" v="left||right"/>
+ </way>
+ <way id="398031764" visible="true" version="10" changeset="180380838" timestamp="2026-03-25T00:06:50Z" user="snappyapple632" uid="20561120">
+  <nd ref="123001363"/>
+  <nd ref="13578040725"/>
+  <nd ref="4008081539"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes:backward" v="3"/>
+  <tag k="lanes:forward" v="2"/>
+  <tag k="maxspeed" v="20 mph"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+  <tag k="turn:lanes:backward" v="left||"/>
+ </way>
+ <way id="398031769" visible="true" version="11" changeset="187618756" timestamp="2026-08-18T05:04:55Z" user="Lumikeiju" uid="20996589">
+  <nd ref="4008081538"/>
+  <nd ref="122672015"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="5"/>
+  <tag k="lanes:backward" v="2"/>
+  <tag k="lanes:forward" v="3"/>
+  <tag k="maxspeed" v="20 mph"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+  <tag k="turn:lanes:forward" v="left||"/>
+ </way>
+ <way id="398031774" visible="true" version="10" changeset="175335164" timestamp="2025-11-30T23:24:48Z" user="Yushclay" uid="23131980">
+  <nd ref="4008081536"/>
+  <nd ref="663564003"/>
+  <nd ref="13229705459"/>
+  <nd ref="663564002"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="5"/>
+  <tag k="lanes:backward" v="2"/>
+  <tag k="lanes:forward" v="3"/>
+  <tag k="maxspeed" v="20 mph"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+  <tag k="turn:lanes:forward" v="left||"/>
+ </way>
+ <way id="398031781" visible="true" version="9" changeset="180380838" timestamp="2026-03-25T00:06:51Z" user="snappyapple632" uid="20561120">
+  <nd ref="4008081539"/>
+  <nd ref="4008081536"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="20 mph"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+ </way>
+ <way id="551063704" visible="true" version="15" changeset="178967710" timestamp="2026-02-24T01:58:10Z" user="Yushclay" uid="23131980">
+  <nd ref="299056293"/>
+  <nd ref="5411291715"/>
+  <nd ref="5411291714"/>
+  <nd ref="299056317"/>
+  <tag k="expressway_link" v="yes"/>
+  <tag k="highway" v="secondary_link"/>
+  <tag k="lane_markings" v="no"/>
+  <tag k="lanes" v="1"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="561149109" visible="true" version="9" changeset="178744533" timestamp="2026-02-18T21:48:00Z" user="VLD082" uid="9191862">
+  <nd ref="5411470824"/>
+  <nd ref="5411470826"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="layer" v="-1"/>
+  <tag k="maxspeed" v="20 mph"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+ <way id="561149111" visible="true" version="9" changeset="178744533" timestamp="2026-02-18T21:48:00Z" user="VLD082" uid="9191862">
+  <nd ref="5411470826"/>
+  <nd ref="5411470825"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="20 mph"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+ </way>
+ <way id="561149112" visible="true" version="9" changeset="178744533" timestamp="2026-02-18T21:48:00Z" user="VLD082" uid="9191862">
+  <nd ref="5411470825"/>
+  <nd ref="5411470823"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="lanes" v="2"/>
+  <tag k="layer" v="-1"/>
+  <tag k="maxheight" v="13'8&quot;"/>
+  <tag k="maxspeed" v="20 mph"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+ <way id="561149114" visible="true" version="10" changeset="178744533" timestamp="2026-02-18T21:48:00Z" user="VLD082" uid="9191862">
+  <nd ref="5411470823"/>
+  <nd ref="13578040727"/>
+  <nd ref="123001363"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="20 mph"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+ </way>
+ <way id="561149115" visible="true" version="9" changeset="120809983" timestamp="2022-05-10T20:19:40Z" user="luked2000" uid="7128658">
+  <nd ref="5411470830"/>
+  <nd ref="5411470831"/>
+  <nd ref="5411470832"/>
+  <nd ref="5411470833"/>
+  <nd ref="7200208747"/>
+  <nd ref="5411470834"/>
+  <nd ref="5411470835"/>
+  <nd ref="7200208724"/>
+  <nd ref="5411470836"/>
+  <nd ref="7200208719"/>
+  <nd ref="5411470837"/>
+  <nd ref="5411470861"/>
+  <nd ref="7200208709"/>
+  <nd ref="5411470838"/>
+  <nd ref="7200146773"/>
+  <nd ref="5411470839"/>
+  <nd ref="7200146776"/>
+  <nd ref="5411470840"/>
+  <nd ref="5411470841"/>
+  <nd ref="5411470842"/>
+  <nd ref="5411470843"/>
+  <nd ref="5411470844"/>
+  <nd ref="5411470845"/>
+  <nd ref="5411470846"/>
+  <nd ref="5411470847"/>
+  <nd ref="5411470848"/>
+  <nd ref="5411470849"/>
+  <tag k="access" v="no"/>
+  <tag k="access:conditional" v="private @ (Apr 6 - Apr 21)"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Grand Prix of Long Beach Infield Section"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="temporary:highway" v="raceway @ (2021 Sep 23 2021 Sep 27)"/>
+ </way>
+ <way id="607819368" visible="true" version="8" changeset="188390124" timestamp="2026-09-01T21:25:16Z" user="Euclid71" uid="18889822">
+  <nd ref="13599628795"/>
+  <nd ref="13599628796"/>
+  <tag k="bicycle" v="no"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="foot" v="no"/>
+  <tag k="highway" v="primary"/>
+  <tag k="horse" v="no"/>
+  <tag k="lanes" v="5"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="motor_vehicle" v="designated"/>
+  <tag k="name" v="Shoreline Drive"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="usgs_imagery;survey;image"/>
+  <tag k="source_ref" v="AM909_DSCU1433"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="turn:lanes" v="left|left|||right"/>
+ </way>
+ <way id="607819369" visible="true" version="9" changeset="188390116" timestamp="2026-09-01T21:25:00Z" user="Euclid71" uid="18889822">
+  <nd ref="13599628794"/>
+  <nd ref="13599628793"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="Shoreline Drive"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="usgs_imagery;survey;image"/>
+  <tag k="source_ref" v="AM909_DSCU1433"/>
+ </way>
+ <way id="659566229" visible="true" version="11" changeset="180380838" timestamp="2026-03-25T00:07:13Z" user="snappyapple632" uid="20561120">
+  <nd ref="13599613115"/>
+  <nd ref="299073106"/>
+  <nd ref="299071179"/>
+  <nd ref="299070906"/>
+  <tag k="bicycle" v="designated"/>
+  <tag k="cycleway" v="lane"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="Shoreline Drive"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="usgs_imagery;survey;image"/>
+  <tag k="source_ref" v="AM909_DSCU1433"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="967780507" visible="true" version="6" changeset="180182843" timestamp="2026-03-21T00:57:05Z" user="Yushclay" uid="23131980">
+  <nd ref="13599628793"/>
+  <nd ref="4913669184"/>
+  <nd ref="8754587798"/>
+  <nd ref="4007506686"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="Shoreline Drive"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source" v="usgs_imagery;survey;image"/>
+  <tag k="source_ref" v="AM909_DSCU1433"/>
+  <tag k="surface" v="concrete"/>
+ </way>
+ <way id="983179937" visible="true" version="2" changeset="120809983" timestamp="2022-05-10T20:19:40Z" user="luked2000" uid="7128658">
+  <nd ref="5411470851"/>
+  <nd ref="5411470853"/>
+  <nd ref="5411470854"/>
+  <nd ref="5411470855"/>
+  <nd ref="5411470856"/>
+  <nd ref="299070906"/>
+  <tag k="access" v="no"/>
+  <tag k="access:conditional" v="private @ (Apr 6 - Apr 21)"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Grand Prix of Long Beach Hairpin"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="temporary:highway" v="raceway @ (2021 Sep 23 2021 Sep 27)"/>
+ </way>
+ <way id="1054964326" visible="true" version="4" changeset="171110891" timestamp="2025-08-28T03:06:11Z" user="seama" uid="23212722">
+  <nd ref="122976043"/>
+  <nd ref="1348851915"/>
+  <nd ref="122976049"/>
+  <nd ref="299055577"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="name" v="Aquarium Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Los Angeles, CA"/>
+  <tag k="tiger:name_base" v="Aquarium"/>
+  <tag k="tiger:name_type" v="Way"/>
+  <tag k="tiger:zip_left" v="90802"/>
+  <tag k="tiger:zip_right" v="90802"/>
+ </way>
+ <way id="1054964329" visible="true" version="7" changeset="178967710" timestamp="2026-02-24T01:58:10Z" user="Yushclay" uid="23131980">
+  <nd ref="299056365"/>
+  <nd ref="9969303002"/>
+  <nd ref="8754587844"/>
+  <nd ref="299056293"/>
+  <tag k="expressway_link" v="yes"/>
+  <tag k="highway" v="secondary_link"/>
+  <tag k="lanes" v="1"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Los Angeles, CA"/>
+  <tag k="tiger:zip_left" v="90802"/>
+  <tag k="tiger:zip_right" v="90802"/>
+ </way>
+ <way id="1315971767" visible="true" version="3" changeset="180380838" timestamp="2026-03-25T00:13:12Z" user="snappyapple632" uid="20561120">
+  <nd ref="663564002"/>
+  <nd ref="5411470830"/>
+  <tag k="alt_name" v="Long Beach Grand Prix Circuit"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="East Seaside Way"/>
+  <tag k="sidewalk:both" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:name_base" v="Seaside"/>
+  <tag k="tiger:name_base_1" v="Long Beach Grand Prix Circuit"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Way"/>
+ </way>
+ <way id="1315971769" visible="true" version="3" changeset="180380838" timestamp="2026-03-25T00:07:16Z" user="snappyapple632" uid="20561120">
+  <nd ref="5411470851"/>
+  <nd ref="5411470849"/>
+  <tag k="bicycle" v="designated"/>
+  <tag k="cycleway" v="lane"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="Shoreline Drive"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="usgs_imagery;survey;image"/>
+  <tag k="source_ref" v="AM909_DSCU1433"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1315971771" visible="true" version="2" changeset="171112500" timestamp="2025-08-28T04:39:20Z" user="KelsonV" uid="13990595">
+  <nd ref="299055577"/>
+  <nd ref="299056036"/>
+  <nd ref="299056034"/>
+  <nd ref="664158279"/>
+  <nd ref="299056176"/>
+  <nd ref="299056032"/>
+  <nd ref="664158278"/>
+  <nd ref="299056177"/>
+  <nd ref="5447577657"/>
+  <nd ref="5447577658"/>
+  <nd ref="5447577659"/>
+  <nd ref="299055583"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="junction" v="roundabout"/>
+  <tag k="name" v="Aquarium Way"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Los Angeles, CA"/>
+  <tag k="tiger:name_base" v="Aquarium"/>
+  <tag k="tiger:name_type" v="Way"/>
+  <tag k="tiger:zip_left" v="90802"/>
+  <tag k="tiger:zip_right" v="90802"/>
+ </way>
+ <way id="1315971772" visible="true" version="4" changeset="180380838" timestamp="2026-03-25T00:07:01Z" user="snappyapple632" uid="20561120">
+  <nd ref="12180627227"/>
+  <nd ref="13599613111"/>
+  <nd ref="7512367113"/>
+  <nd ref="13599613115"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="Shoreline Drive"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="usgs_imagery;survey;image"/>
+  <tag k="source_ref" v="AM909_DSCU1433"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <relation id="18052024" visible="true" version="1" changeset="156697355" timestamp="2024-09-16T16:57:01Z" user="Spyder_Monkey" uid="21177877">
+  <member type="way" ref="144928364" role="backward"/>
+  <member type="way" ref="397980014" role="backward"/>
+  <member type="way" ref="27248456" role="backward"/>
+  <member type="way" ref="1315971771" role="backward"/>
+  <member type="way" ref="1054964326" role="backward"/>
+  <member type="way" ref="27248467" role="forward"/>
+  <member type="way" ref="1054964329" role="forward"/>
+  <member type="way" ref="551063704" role="forward"/>
+  <member type="way" ref="397977607" role="forward"/>
+  <member type="way" ref="125415817" role="forward"/>
+  <member type="way" ref="397977606" role="forward"/>
+  <member type="way" ref="397980025" role="backward"/>
+  <member type="way" ref="397980024" role="backward"/>
+  <member type="way" ref="397980017" role="backward"/>
+  <member type="way" ref="967780507" role="backward"/>
+  <member type="way" ref="607819369" role="backward"/>
+  <member type="way" ref="375502671" role="forward"/>
+  <member type="way" ref="398028511" role="backward"/>
+  <member type="way" ref="398028513" role="backward"/>
+  <member type="way" ref="398028512" role="backward"/>
+  <member type="way" ref="398028505" role="backward"/>
+  <member type="way" ref="398028509" role="backward"/>
+  <member type="way" ref="398031760" role="forward"/>
+  <member type="way" ref="398031751" role="forward"/>
+  <member type="way" ref="398031769" role="forward"/>
+  <member type="way" ref="398031755" role="forward"/>
+  <member type="way" ref="13352560" role="forward"/>
+  <member type="way" ref="398031742" role="forward"/>
+  <member type="way" ref="351202547" role="forward"/>
+  <member type="way" ref="398031747" role="forward"/>
+  <member type="way" ref="561149109" role="forward"/>
+  <member type="way" ref="561149111" role="forward"/>
+  <member type="way" ref="561149112" role="forward"/>
+  <member type="way" ref="561149114" role="forward"/>
+  <member type="way" ref="398031764" role="forward"/>
+  <member type="way" ref="398031781" role="forward"/>
+  <member type="way" ref="398031774" role="forward"/>
+  <member type="way" ref="1315971767" role="forward"/>
+  <member type="way" ref="561149115" role="forward"/>
+  <member type="way" ref="1315971769" role="backward"/>
+  <member type="way" ref="983179937" role="forward"/>
+  <member type="way" ref="659566229" role="backward"/>
+  <member type="way" ref="1315971772" role="backward"/>
+  <member type="way" ref="382627475" role="backward"/>
+  <member type="way" ref="382627473" role="backward"/>
+  <member type="way" ref="607819368" role="backward"/>
+  <member type="way" ref="397980026" role="backward"/>
+  <member type="way" ref="397980021" role="backward"/>
+  <tag k="name" v="Long Beach Grand Prix Course"/>
+  <tag k="route" v="road"/>
+  <tag k="sport" v="motor"/>
+  <tag k="tourism" v="yes"/>
+  <tag k="type" v="route"/>
+ </relation>
+</osm>

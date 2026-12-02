@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2236395 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="182811168" visible="true" version="14" changeset="128621376" timestamp="2022-11-08T04:10:15Z" user="John Bek" uid="3800987" lat="-27.9812631" lon="153.4245696"/>
+ <node id="4452891951" visible="true" version="1" changeset="42975908" timestamp="2016-10-18T06:35:35Z" user="WhateverWhatever" uid="2781991" lat="-27.9816478" lon="153.4271616"/>
+ <node id="6904777903" visible="true" version="1" changeset="76030970" timestamp="2019-10-22T07:02:12Z" user="ozdjh" uid="10401335" lat="-27.9816381" lon="153.4270961"/>
+ <node id="10168056624" visible="true" version="1" changeset="128621376" timestamp="2022-11-08T04:10:15Z" user="John Bek" uid="3800987" lat="-27.9813526" lon="153.4251725"/>
+ <node id="10168056627" visible="true" version="1" changeset="128621376" timestamp="2022-11-08T04:10:15Z" user="John Bek" uid="3800987" lat="-27.9813840" lon="153.4253839"/>
+ <node id="10168056639" visible="true" version="1" changeset="128621376" timestamp="2022-11-08T04:10:15Z" user="John Bek" uid="3800987" lat="-27.9813160" lon="153.4249258"/>
+ <node id="10168056665" visible="true" version="1" changeset="128621376" timestamp="2022-11-08T04:10:15Z" user="John Bek" uid="3800987" lat="-27.9814208" lon="153.4256323"/>
+ <node id="10168056686" visible="true" version="1" changeset="128621376" timestamp="2022-11-08T04:10:15Z" user="John Bek" uid="3800987" lat="-27.9814694" lon="153.4259593"/>
+ <node id="10168056754" visible="true" version="1" changeset="128621376" timestamp="2022-11-08T04:10:15Z" user="John Bek" uid="3800987" lat="-27.9815191" lon="153.4262741"/>
+ <node id="10168056760" visible="true" version="1" changeset="128621376" timestamp="2022-11-08T04:10:15Z" user="John Bek" uid="3800987" lat="-27.9815695" lon="153.4266340"/>
+ <node id="10168178299" visible="true" version="1" changeset="128623599" timestamp="2022-11-08T05:51:56Z" user="John Bek" uid="3800987" lat="-27.9815992" lon="153.4268338"/>
+ <way id="737489999" visible="true" version="3" changeset="128623599" timestamp="2022-11-08T05:51:56Z" user="John Bek" uid="3800987">
+  <nd ref="182811168"/>
+  <nd ref="10168056639"/>
+  <nd ref="10168056624"/>
+  <nd ref="10168056627"/>
+  <nd ref="10168056665"/>
+  <nd ref="10168056686"/>
+  <nd ref="10168056754"/>
+  <nd ref="10168056760"/>
+  <nd ref="10168178299"/>
+  <nd ref="6904777903"/>
+  <nd ref="4452891951"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Breaker Street"/>
+ </way>
+</osm>

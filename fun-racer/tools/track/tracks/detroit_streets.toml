@@ -1,0 +1,26 @@
+# Minimal build (shape and elevation only) for event aow_detroit.
+
+id = "detroit_streets"
+series = "circuit"
+name = "Detroit streets"
+grand_prix = "Street race · Detroit"
+country = "United States"
+country_code = "US"
+city = "Detroit"
+length_m = 2647
+turns = 9
+
+[osm]
+extra_ways = [46380295]
+relation = 17665938
+ignore_oneway = true
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+plan_sigma_m = 8.0
+
+[road]
+base_width = 10.0
+grid_width = 10.0

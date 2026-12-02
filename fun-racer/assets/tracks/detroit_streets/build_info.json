@@ -1,0 +1,304 @@
+{
+ "id": "detroit_streets",
+ "recipe": "tools/track/tracks/detroit_streets.toml",
+ "osm": {
+  "relation": 17665938,
+  "loop_ways": [
+   1446468573,
+   1446468572,
+   1324281406,
+   782534926,
+   782534927,
+   107561927,
+   68304728,
+   507295710,
+   8734150,
+   270520094,
+   44667419,
+   46380295,
+   119410886,
+   219846872,
+   90546623,
+   637351951,
+   672409594,
+   68309429,
+   742989462,
+   188307569,
+   552920202,
+   118727224,
+   8732681,
+   118727178,
+   119410892,
+   59511849,
+   8752315,
+   120432126,
+   8734148,
+   475334648,
+   8740420,
+   107606556,
+   107606558
+  ],
+  "raw_length_m": 2687.8,
+  "length_m": 2648.3,
+  "official_length_m": 2647.0,
+  "length_error": 0.00051,
+  "candidates": [
+   {
+    "length_m": 2687.8,
+    "ways": [
+     1446468573,
+     1446468572,
+     1324281406,
+     782534926,
+     782534927,
+     107561927,
+     68304728,
+     507295710,
+     8734150,
+     270520094,
+     44667419,
+     46380295,
+     119410886,
+     219846872,
+     90546623,
+     637351951,
+     672409594,
+     68309429,
+     742989462,
+     188307569,
+     552920202,
+     118727224,
+     8732681,
+     118727178,
+     119410892,
+     59511849,
+     8752315,
+     120432126,
+     8734148,
+     475334648,
+     8740420,
+     107606556,
+     107606558
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 7.81,
+  "max_grade": 0.0449,
+  "min_grade": -0.0469,
+  "origin_m": 182.91
+ },
+ "turns": {
+  "official": 9,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "West Jefferson Avenue",
+    "direction": "left",
+    "s_apex": 339.9,
+    "min_radius": 10.4
+   },
+   {
+    "id": "T2",
+    "name": "East Jefferson Avenue",
+    "direction": "right",
+    "s_apex": 525.8,
+    "min_radius": 12.8
+   },
+   {
+    "id": "T3",
+    "name": "Bates Street",
+    "direction": "left",
+    "s_apex": 727.7,
+    "min_radius": 12.8
+   },
+   {
+    "id": "T4",
+    "name": "Atwater Street",
+    "direction": "right",
+    "s_apex": 839.7,
+    "min_radius": 16.4
+   },
+   {
+    "id": "T5",
+    "name": "Atwater Street",
+    "direction": "left",
+    "s_apex": 879.7,
+    "min_radius": 32.0
+   },
+   {
+    "id": "T6",
+    "name": "Atwater Street",
+    "direction": "left",
+    "s_apex": 1245.5,
+    "min_radius": 13.7
+   },
+   {
+    "id": "T7",
+    "name": "Saint Antoine Street",
+    "direction": "right",
+    "s_apex": 1357.5,
+    "min_radius": 11.8
+   },
+   {
+    "id": "T8",
+    "name": "Franklin Street",
+    "direction": "left",
+    "s_apex": 1739.3,
+    "min_radius": 13.3
+   },
+   {
+    "id": "T9",
+    "name": "Rivard Street",
+    "direction": "left",
+    "s_apex": 1903.3,
+    "min_radius": 10.8
+   },
+   {
+    "id": "T10",
+    "name": "East Jefferson Avenue",
+    "direction": "right",
+    "s_apex": 1963.3,
+    "min_radius": 57.6
+   },
+   {
+    "id": "T11",
+    "name": "East Jefferson Avenue",
+    "direction": "left",
+    "s_apex": 1985.2,
+    "min_radius": 59.4
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 263.9,
+    "direction": "left",
+    "angle_deg": 14.0,
+    "kind": "kink",
+    "min_radius": 70.5,
+    "used": false
+   },
+   {
+    "s_apex": 283.9,
+    "direction": "right",
+    "angle_deg": 10.8,
+    "kind": "kink",
+    "min_radius": 90.3,
+    "used": false
+   },
+   {
+    "s_apex": 339.9,
+    "direction": "left",
+    "angle_deg": 171.3,
+    "kind": "corner",
+    "min_radius": 10.4,
+    "used": true
+   },
+   {
+    "s_apex": 525.8,
+    "direction": "right",
+    "angle_deg": 89.5,
+    "kind": "corner",
+    "min_radius": 12.8,
+    "used": true
+   },
+   {
+    "s_apex": 727.7,
+    "direction": "left",
+    "angle_deg": 89.8,
+    "kind": "corner",
+    "min_radius": 12.8,
+    "used": true
+   },
+   {
+    "s_apex": 839.7,
+    "direction": "right",
+    "angle_deg": 68.2,
+    "kind": "corner",
+    "min_radius": 16.4,
+    "used": true
+   },
+   {
+    "s_apex": 879.7,
+    "direction": "left",
+    "angle_deg": 66.2,
+    "kind": "corner",
+    "min_radius": 32.0,
+    "used": true
+   },
+   {
+    "s_apex": 1245.5,
+    "direction": "left",
+    "angle_deg": 86.4,
+    "kind": "corner",
+    "min_radius": 13.7,
+    "used": true
+   },
+   {
+    "s_apex": 1357.5,
+    "direction": "right",
+    "angle_deg": 87.1,
+    "kind": "corner",
+    "min_radius": 11.8,
+    "used": true
+   },
+   {
+    "s_apex": 1739.3,
+    "direction": "left",
+    "angle_deg": 84.7,
+    "kind": "corner",
+    "min_radius": 13.3,
+    "used": true
+   },
+   {
+    "s_apex": 1903.3,
+    "direction": "left",
+    "angle_deg": 95.8,
+    "kind": "corner",
+    "min_radius": 10.8,
+    "used": true
+   },
+   {
+    "s_apex": 1963.3,
+    "direction": "right",
+    "angle_deg": 16.8,
+    "kind": "corner",
+    "min_radius": 57.6,
+    "used": true
+   },
+   {
+    "s_apex": 1985.2,
+    "direction": "left",
+    "angle_deg": 18.1,
+    "kind": "corner",
+    "min_radius": 59.4,
+    "used": true
+   },
+   {
+    "s_apex": 2353.1,
+    "direction": "left",
+    "angle_deg": 4.7,
+    "kind": "kink",
+    "min_radius": 256.1,
+    "used": false
+   },
+   {
+    "s_apex": 2381.1,
+    "direction": "right",
+    "angle_deg": 5.2,
+    "kind": "kink",
+    "min_radius": 244.3,
+    "used": false
+   }
+  ]
+ },
+ "warnings": [
+  "the loop's ways carry no oneway tags, so the driving direction is a guess; set [layout] direction in the recipe",
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (42.329934, -83.042006). Check it and set [layout] finish = [lat, lon] in the recipe",
+  "turn detection found 11 turns (11 corners, 4 kinks) but the official count is 9: check the plot and, if needed, pin the turns with [[turn]] entries (id, name, direction, s) in the recipe"
+ ]
+}

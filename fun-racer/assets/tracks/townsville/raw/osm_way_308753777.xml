@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2222406 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="60450280" visible="true" version="5" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2726268" lon="146.8080181"/>
+ <node id="1969229118" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2720601" lon="146.8109659"/>
+ <node id="1969229181" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2722932" lon="146.8097593"/>
+ <node id="1969229252" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2724302" lon="146.8090489"/>
+ <node id="1969229335" visible="true" version="4" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2726611" lon="146.8077679"/>
+ <node id="10556344625" visible="true" version="1" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2725298" lon="146.8085409"/>
+ <node id="12849953362" visible="true" version="1" changeset="166502141" timestamp="2025-05-20T02:07:57Z" user="Luen Warneke" uid="8780315" lat="-19.2721720" lon="146.8103866"/>
+ <node id="13315512663" visible="true" version="1" changeset="174839108" timestamp="2025-11-19T01:05:00Z" user="lil hike" uid="20389148" lat="-19.2725875" lon="146.8082302"/>
+ <way id="308753777" visible="true" version="10" changeset="174839108" timestamp="2025-11-19T01:05:00Z" user="lil hike" uid="20389148">
+  <nd ref="1969229118"/>
+  <nd ref="12849953362"/>
+  <nd ref="1969229181"/>
+  <nd ref="1969229252"/>
+  <nd ref="10556344625"/>
+  <nd ref="13315512663"/>
+  <nd ref="60450280"/>
+  <nd ref="1969229335"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="1"/>
+  <tag k="name" v="Boundary Street"/>
+  <tag k="network" v="AU:QLD:S"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="14"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

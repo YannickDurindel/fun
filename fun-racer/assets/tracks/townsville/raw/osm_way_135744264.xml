@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2253596 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1490280776" visible="true" version="3" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2722940" lon="146.8047837"/>
+ <node id="1490280787" visible="true" version="4" changeset="153969456" timestamp="2024-07-15T12:15:54Z" user="BlumleinPear" uid="21446756" lat="-19.2722306" lon="146.8047418">
+  <tag k="crossing" v="unmarked"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="1490280790" visible="true" version="3" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2721882" lon="146.8047319"/>
+ <node id="1490280793" visible="true" version="2" changeset="125793153" timestamp="2022-09-05T03:20:08Z" user="Supt_of_Printing" uid="206929" lat="-19.2722525" lon="146.8047512"/>
+ <node id="1490280799" visible="true" version="3" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2721600" lon="146.8047321"/>
+ <node id="1490280809" visible="true" version="3" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2720690" lon="146.8047262"/>
+ <node id="1490280811" visible="true" version="4" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2723673" lon="146.8048441"/>
+ <way id="135744264" visible="true" version="8" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126">
+  <nd ref="1490280809"/>
+  <nd ref="1490280799"/>
+  <nd ref="1490280790"/>
+  <nd ref="1490280787"/>
+  <nd ref="1490280793"/>
+  <nd ref="1490280776"/>
+  <nd ref="1490280811"/>
+  <tag k="highway" v="secondary_link"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="paved"/>
+ </way>
+</osm>

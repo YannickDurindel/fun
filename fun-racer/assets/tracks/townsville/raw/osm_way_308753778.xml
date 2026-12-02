@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2236398 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="60450277" visible="true" version="6" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2724927" lon="146.8053418"/>
+ <node id="1490280811" visible="true" version="4" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2723673" lon="146.8048441"/>
+ <node id="10556344668" visible="true" version="1" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2724214" lon="146.8051024"/>
+ <way id="308753778" visible="true" version="7" changeset="174839108" timestamp="2025-11-19T01:05:00Z" user="lil hike" uid="20389148">
+  <nd ref="1490280811"/>
+  <nd ref="10556344668"/>
+  <nd ref="60450277"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="Boundary Street"/>
+  <tag k="network" v="AU:QLD:S"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="14"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

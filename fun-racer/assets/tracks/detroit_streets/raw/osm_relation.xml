@@ -1,0 +1,1040 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2173975 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="62600624" visible="true" version="9" changeset="120367899" timestamp="2022-04-29T23:32:54Z" user="matteditmsts" uid="207857" lat="42.3281934" lon="-83.0453732">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="both"/>
+ </node>
+ <node id="62600628" visible="true" version="7" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3283989" lon="-83.0447631"/>
+ <node id="62601106" visible="true" version="10" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3283447" lon="-83.0454927">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="both"/>
+ </node>
+ <node id="62601111" visible="true" version="11" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3288672" lon="-83.0445010">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="62605526" visible="true" version="12" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3292415" lon="-83.0366886"/>
+ <node id="62618538" visible="true" version="9" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3285724" lon="-83.0443100">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="62618540" visible="true" version="11" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3287972" lon="-83.0437818"/>
+ <node id="62618542" visible="true" version="8" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3289408" lon="-83.0434502"/>
+ <node id="62618599" visible="true" version="9" changeset="82366025" timestamp="2020-03-18T22:53:48Z" user="PupInGear" uid="6656962" lat="42.3329760" lon="-83.0348511"/>
+ <node id="62619008" visible="true" version="7" changeset="120367899" timestamp="2022-04-29T23:32:54Z" user="matteditmsts" uid="207857" lat="42.3328144" lon="-83.0354024">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="62619013" visible="true" version="11" changeset="120367899" timestamp="2022-04-29T23:32:54Z" user="matteditmsts" uid="207857" lat="42.3324386" lon="-83.0362822">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="62619017" visible="true" version="4" changeset="7794751" timestamp="2011-04-07T13:39:37Z" user="MichaelGSmith" uid="381253" lat="42.3315767" lon="-83.0382812"/>
+ <node id="62619020" visible="true" version="4" changeset="93211305" timestamp="2020-10-29T04:52:53Z" user="ssange" uid="10208970" lat="42.3311389" lon="-83.0391949"/>
+ <node id="62619021" visible="true" version="9" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3309014" lon="-83.0397342">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="62619027" visible="true" version="7" changeset="106636398" timestamp="2021-06-19T15:18:36Z" user="matteditmsts" uid="207857" lat="42.3303502" lon="-83.0410255">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="both"/>
+ </node>
+ <node id="62619029" visible="true" version="8" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3299402" lon="-83.0419905">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="62619031" visible="true" version="9" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3298683" lon="-83.0421612">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="62625515" visible="true" version="11" changeset="180139248" timestamp="2026-03-20T04:59:08Z" user="PedestrianMapping_ObscurePaths" uid="23065633" lat="42.3277091" lon="-83.0402194">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+ </node>
+ <node id="62700854" visible="true" version="4" changeset="82366025" timestamp="2020-03-18T22:53:48Z" user="PupInGear" uid="6656962" lat="42.3310171" lon="-83.0353591"/>
+ <node id="62800714" visible="true" version="8" changeset="87309007" timestamp="2020-06-29T18:29:33Z" user="lmum" uid="1084189" lat="42.3319296" lon="-83.0332866">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="62844965" visible="true" version="10" changeset="120367899" timestamp="2022-04-29T23:32:54Z" user="matteditmsts" uid="207857" lat="42.3284630" lon="-83.0445802">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="63022461" visible="true" version="8" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3325718" lon="-83.0337188"/>
+ <node id="63027105" visible="true" version="9" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3276387" lon="-83.0404336"/>
+ <node id="63027106" visible="true" version="8" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3276346" lon="-83.0405949"/>
+ <node id="63027107" visible="true" version="8" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3276709" lon="-83.0407229"/>
+ <node id="63027109" visible="true" version="6" changeset="46171493" timestamp="2017-02-17T17:40:26Z" user="markscalf" uid="2772907" lat="42.3277583" lon="-83.0408692"/>
+ <node id="63027111" visible="true" version="6" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3278505" lon="-83.0409665"/>
+ <node id="63027115" visible="true" version="6" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3277929" lon="-83.0411208"/>
+ <node id="63027117" visible="true" version="5" changeset="46171493" timestamp="2017-02-17T17:40:26Z" user="markscalf" uid="2772907" lat="42.3276710" lon="-83.0414027"/>
+ <node id="566882634" visible="true" version="3" changeset="82366025" timestamp="2020-03-18T22:53:48Z" user="PupInGear" uid="6656962" lat="42.3326452" lon="-83.0357927"/>
+ <node id="591032842" visible="true" version="9" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3286636" lon="-83.0380030">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="633088971" visible="true" version="11" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3301673" lon="-83.0373489">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="blink_mode"/>
+  <tag k="traffic_signals:direction" v="both"/>
+ </node>
+ <node id="668439140" visible="true" version="6" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3273308" lon="-83.0421891"/>
+ <node id="775883802" visible="true" version="3" changeset="82366025" timestamp="2020-03-18T22:53:48Z" user="PupInGear" uid="6656962" lat="42.3324631" lon="-83.0362198"/>
+ <node id="822360216" visible="true" version="2" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3307097" lon="-83.0401824"/>
+ <node id="828205800" visible="true" version="7" changeset="180149770" timestamp="2026-03-20T09:46:32Z" user="PedestrianMapping_ObscuraNet" uid="23830317" lat="42.3303848" lon="-83.0409439">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+ </node>
+ <node id="1215315655" visible="true" version="7" changeset="171246030" timestamp="2025-08-30T21:11:57Z" user="ZMYaro" uid="10244515" lat="42.3286720" lon="-83.0432397">
+  <tag k="crossing" v="informal"/>
+ </node>
+ <node id="1224328996" visible="true" version="7" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3298253" lon="-83.0370921"/>
+ <node id="1236010372" visible="true" version="2" changeset="7794982" timestamp="2011-04-07T14:12:31Z" user="MichaelGSmith" uid="381253" lat="42.3322866" lon="-83.0366261"/>
+ <node id="1236010385" visible="true" version="3" changeset="82366025" timestamp="2020-03-18T22:53:48Z" user="PupInGear" uid="6656962" lat="42.3329665" lon="-83.0350451"/>
+ <node id="1236047763" visible="true" version="1" changeset="7794982" timestamp="2011-04-07T14:12:29Z" user="MichaelGSmith" uid="381253" lat="42.3318065" lon="-83.0377348"/>
+ <node id="1236047790" visible="true" version="1" changeset="7794982" timestamp="2011-04-07T14:12:30Z" user="MichaelGSmith" uid="381253" lat="42.3312745" lon="-83.0389507"/>
+ <node id="1236403464" visible="true" version="4" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3276300" lon="-83.0405234"/>
+ <node id="1236403492" visible="true" version="4" changeset="185001838" timestamp="2026-07-02T21:46:16Z" user="Casteo" uid="23604826" lat="42.3277099" lon="-83.0407882"/>
+ <node id="1236403494" visible="true" version="4" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3276485" lon="-83.0406627"/>
+ <node id="1236421874" visible="true" version="3" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3276725" lon="-83.0403195"/>
+ <node id="1254758150" visible="true" version="5" changeset="180149770" timestamp="2026-03-20T09:46:32Z" user="PedestrianMapping_ObscuraNet" uid="23830317" lat="42.3284260" lon="-83.0446864">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="1254758152" visible="true" version="11" changeset="180149770" timestamp="2026-03-20T09:46:32Z" user="PedestrianMapping_ObscuraNet" uid="23830317" lat="42.3289117" lon="-83.0443981">
+  <tag k="button_operated" v="no"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="no"/>
+ </node>
+ <node id="1254758157" visible="true" version="11" changeset="180149770" timestamp="2026-03-20T09:46:32Z" user="PedestrianMapping_ObscuraNet" uid="23830317" lat="42.3286261" lon="-83.0441837">
+  <tag k="button_operated" v="no"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="no"/>
+  <tag k="traffic_signals:vibration" v="no"/>
+ </node>
+ <node id="1254758160" visible="true" version="7" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3287320" lon="-83.0448136">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="1334677198" visible="true" version="1" changeset="8516244" timestamp="2011-06-22T17:40:48Z" user="NE3" uid="473471" lat="42.3296243" lon="-83.0427337"/>
+ <node id="1334677207" visible="true" version="1" changeset="8516244" timestamp="2011-06-22T17:40:49Z" user="NE3" uid="473471" lat="42.3294417" lon="-83.0431648"/>
+ <node id="1334677211" visible="true" version="3" changeset="63849044" timestamp="2018-10-24T22:46:41Z" user="ShadowFoxNixill" uid="1401376" lat="42.3290377" lon="-83.0440976">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="1927106760" visible="true" version="2" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3310234" lon="-83.0394491"/>
+ <node id="3324183831" visible="true" version="6" changeset="184737301" timestamp="2026-06-28T11:05:59Z" user="mapper175" uid="1796825" lat="42.3331332" lon="-83.0340840">
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="4525060342" visible="true" version="2" changeset="82366025" timestamp="2020-03-18T22:53:48Z" user="PupInGear" uid="6656962" lat="42.3309764" lon="-83.0354547"/>
+ <node id="4525060347" visible="true" version="2" changeset="82366025" timestamp="2020-03-18T22:53:48Z" user="PupInGear" uid="6656962" lat="42.3310558" lon="-83.0352703"/>
+ <node id="4525060355" visible="true" version="5" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3300858" lon="-83.0372711"/>
+ <node id="4636811653" visible="true" version="5" changeset="180149770" timestamp="2026-03-20T09:46:32Z" user="PedestrianMapping_ObscuraNet" uid="23830317" lat="42.3283980" lon="-83.0453778">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="4636811696" visible="true" version="4" changeset="180149770" timestamp="2026-03-20T09:46:32Z" user="PedestrianMapping_ObscuraNet" uid="23830317" lat="42.3282329" lon="-83.0452448">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="4636811770" visible="true" version="3" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3277498" lon="-83.0401080"/>
+ <node id="4664507332" visible="true" version="1" changeset="45817523" timestamp="2017-02-04T23:09:05Z" user="jmcbroom" uid="1482360" lat="42.3324056" lon="-83.0363658"/>
+ <node id="4664507363" visible="true" version="1" changeset="45817523" timestamp="2017-02-04T23:09:06Z" user="jmcbroom" uid="1482360" lat="42.3293182" lon="-83.0367393"/>
+ <node id="4664507365" visible="true" version="2" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3291882" lon="-83.0368008"/>
+ <node id="4664507385" visible="true" version="2" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3273829" lon="-83.0420677"/>
+ <node id="4664507388" visible="true" version="3" changeset="180139248" timestamp="2026-03-20T04:59:08Z" user="PedestrianMapping_ObscurePaths" uid="23065633" lat="42.3273614" lon="-83.0421178">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="4664507402" visible="true" version="4" changeset="180149770" timestamp="2026-03-20T09:46:32Z" user="PedestrianMapping_ObscuraNet" uid="23830317" lat="42.3298347" lon="-83.0422408">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="4664507413" visible="true" version="3" changeset="162949474" timestamp="2025-02-25T21:07:43Z" user="VLD292" uid="21941706" lat="42.3308076" lon="-83.0399533">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="4664507421" visible="true" version="3" changeset="162949474" timestamp="2025-02-25T21:07:43Z" user="VLD292" uid="21941706" lat="42.3309461" lon="-83.0396296">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="4664507439" visible="true" version="12" changeset="180152489" timestamp="2026-03-20T10:48:19Z" user="PedestrianMapping_ObscuraNet" uid="23830317" lat="42.3288438" lon="-83.0433743">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+ </node>
+ <node id="4861336837" visible="true" version="2" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3286858" lon="-83.0379523"/>
+ <node id="4861336838" visible="true" version="2" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3286326" lon="-83.0380739"/>
+ <node id="4968273168" visible="true" version="7" changeset="184737301" timestamp="2026-06-28T11:05:52Z" user="mapper175" uid="1796825" lat="42.3332311" lon="-83.0342637">
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="4968275121" visible="true" version="4" changeset="142279889" timestamp="2023-10-07T18:22:24Z" user="rotortyp" uid="19989961" lat="42.3332805" lon="-83.0341651">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="5376510052" visible="true" version="3" changeset="82366025" timestamp="2020-03-18T22:53:48Z" user="PupInGear" uid="6656962" lat="42.3308409" lon="-83.0357688"/>
+ <node id="5552751492" visible="true" version="1" changeset="58092034" timestamp="2018-04-14T16:15:27Z" user="smlyons77" uid="953610" lat="42.3286322" lon="-83.0449128"/>
+ <node id="5552762753" visible="true" version="2" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3287437" lon="-83.0439093"/>
+ <node id="5552783237" visible="true" version="4" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3308485" lon="-83.0398579">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="6222244487" visible="true" version="2" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3300623" lon="-83.0417009">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="6222244488" visible="true" version="2" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3307668" lon="-83.0400490">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="6222244489" visible="true" version="1" changeset="66467645" timestamp="2019-01-20T03:53:13Z" user="ShadowFoxNixill" uid="1401376" lat="42.3323089" lon="-83.0365773">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="6938387821" visible="true" version="3" changeset="180139248" timestamp="2026-03-20T04:59:08Z" user="PedestrianMapping_ObscurePaths" uid="23065633" lat="42.3277381" lon="-83.0401400">
+  <tag k="crossing" v="unmarked"/>
+  <tag k="crossing:markings" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="6938387984" visible="true" version="4" changeset="180149770" timestamp="2026-03-20T09:46:32Z" user="PedestrianMapping_ObscuraNet" uid="23830317" lat="42.3286575" lon="-83.0448834">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="zebra"/>
+  <tag k="crossing:signals" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="6938840835" visible="true" version="2" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3286459" lon="-83.0441373"/>
+ <node id="7221506553" visible="true" version="2" changeset="82366025" timestamp="2020-03-18T22:53:48Z" user="PupInGear" uid="6656962" lat="42.3330167" lon="-83.0347574"/>
+ <node id="7221506560" visible="true" version="2" changeset="82366025" timestamp="2020-03-18T22:53:48Z" user="PupInGear" uid="6656962" lat="42.3330847" lon="-83.0346024"/>
+ <node id="7248574330" visible="true" version="1" changeset="81564077" timestamp="2020-02-27T21:07:09Z" user="PupInGear" uid="6656962" lat="42.3324878" lon="-83.0336624"/>
+ <node id="7307281164" visible="true" version="1" changeset="82366025" timestamp="2020-03-18T22:53:48Z" user="PupInGear" uid="6656962" lat="42.3302072" lon="-83.0372375">
+  <tag k="crossing" v="marked"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="7307281165" visible="true" version="1" changeset="82366025" timestamp="2020-03-18T22:53:48Z" user="PupInGear" uid="6656962" lat="42.3315817" lon="-83.0340457"/>
+ <node id="7307287683" visible="true" version="1" changeset="82366025" timestamp="2020-03-18T22:53:48Z" user="PupInGear" uid="6656962" lat="42.3330545" lon="-83.0340317"/>
+ <node id="7667353634" visible="true" version="1" changeset="87309007" timestamp="2020-06-29T18:29:33Z" user="lmum" uid="1084189" lat="42.3318888" lon="-83.0333689"/>
+ <node id="8161633504" visible="true" version="2" changeset="184737301" timestamp="2026-06-28T11:05:53Z" user="mapper175" uid="1796825" lat="42.3326197" lon="-83.0337497">
+  <tag k="crossing" v="unmarked"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="8161633506" visible="true" version="2" changeset="184737301" timestamp="2026-06-28T11:05:54Z" user="mapper175" uid="1796825" lat="42.3325155" lon="-83.0336810">
+  <tag k="crossing" v="unmarked"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="8377127788" visible="true" version="1" changeset="98396217" timestamp="2021-01-30T01:03:05Z" user="alisonc42" uid="7643132" lat="42.3314779" lon="-83.0385002">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="9415671550" visible="true" version="2" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3281569" lon="-83.0391149">
+  <tag k="crossing" v="marked"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9495439604" visible="true" version="1" changeset="117246796" timestamp="2022-02-10T13:40:10Z" user="di5order" uid="9902286" lat="42.3323681" lon="-83.0364479"/>
+ <node id="9495439615" visible="true" version="1" changeset="117246796" timestamp="2022-02-10T13:40:10Z" user="di5order" uid="9902286" lat="42.3322808" lon="-83.0366395"/>
+ <node id="11367479499" visible="true" version="1" changeset="144305276" timestamp="2023-11-21T22:44:16Z" user="Baconcrisp" uid="3778777" lat="42.3314314" lon="-83.0386033"/>
+ <node id="11951019765" visible="true" version="2" changeset="152141767" timestamp="2024-06-02T00:09:50Z" user="nickvet419" uid="18480" lat="42.3309459" lon="-83.0355240">
+  <tag k="raceway" v="start-finish"/>
+ </node>
+ <node id="11951019766" visible="true" version="1" changeset="152141752" timestamp="2024-06-02T00:08:29Z" user="nickvet419" uid="18480" lat="42.3308384" lon="-83.0346763"/>
+ <node id="11951019767" visible="true" version="1" changeset="152141752" timestamp="2024-06-02T00:08:29Z" user="nickvet419" uid="18480" lat="42.3314014" lon="-83.0344656"/>
+ <node id="12254425013" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3298796" lon="-83.0369627"/>
+ <node id="12254425014" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3312700" lon="-83.0345148"/>
+ <node id="12254425015" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3311430" lon="-83.0345623"/>
+ <node id="12254425016" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3309255" lon="-83.0346437"/>
+ <node id="12254425017" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3307358" lon="-83.0349209"/>
+ <node id="12254425018" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3305690" lon="-83.0353188"/>
+ <node id="12254425019" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3299304" lon="-83.0368415"/>
+ <node id="12254425023" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3306566" lon="-83.0351099"/>
+ <node id="12254425035" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3276315" lon="-83.0405593"/>
+ <node id="12254425036" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3276403" lon="-83.0406292"/>
+ <node id="12254425037" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3276588" lon="-83.0406939"/>
+ <node id="12254425042" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3291707" lon="-83.0368375"/>
+ <node id="12254425043" visible="true" version="2" changeset="174011186" timestamp="2025-10-31T09:24:27Z" user="tkotnala_lyft" uid="21672285" lat="42.3285151" lon="-83.0383356"/>
+ <node id="12254425044" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3287040" lon="-83.0379106"/>
+ <node id="12254425045" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3283223" lon="-83.0387339"/>
+ <node id="12254425046" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3278214" lon="-83.0399399"/>
+ <node id="12254425047" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3279042" lon="-83.0397145"/>
+ <node id="12254425048" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3276321" lon="-83.0404786"/>
+ <node id="12254425049" visible="true" version="1" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057" lat="42.3276542" lon="-83.0403768"/>
+ <node id="13826678639" visible="true" version="1" changeset="182631628" timestamp="2026-05-14T06:39:05Z" user="PedestrianMapping_TraceHop" uid="23064812" lat="42.3273808" lon="-83.0422283">
+  <tag k="crossing" v="unmarked"/>
+  <tag k="crossing:markings" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="13860611990" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3304144" lon="-83.0408746"/>
+ <node id="13860611991" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3295336" lon="-83.0429478"/>
+ <node id="13860611992" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3287845" lon="-83.0446923"/>
+ <node id="13860631406" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3282252" lon="-83.0452699"/>
+ <node id="13860631407" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3282381" lon="-83.0452298"/>
+ <node id="13860631408" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3283864" lon="-83.0447994"/>
+ <node id="13860631409" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3284909" lon="-83.0445112"/>
+ <node id="13860631410" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3286676" lon="-83.0440868"/>
+ <node id="13860631411" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3288797" lon="-83.0435912"/>
+ <node id="13860631412" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3289065" lon="-83.0435293"/>
+ <node id="13860631413" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3289215" lon="-83.0434948"/>
+ <node id="13860631416" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3289186" lon="-83.0434328"/>
+ <node id="13860631417" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3288753" lon="-83.0433990"/>
+ <node id="13860631418" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3274620" lon="-83.0422919"/>
+ <node id="13860631419" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3274041" lon="-83.0422465"/>
+ <node id="13860631420" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3273632" lon="-83.0422145"/>
+ <node id="13860631431" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3273937" lon="-83.0420429"/>
+ <node id="13860631432" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3278234" lon="-83.0410390"/>
+ <node id="13860631433" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3278361" lon="-83.0410050"/>
+ <node id="13860631437" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3278285" lon="-83.0409433"/>
+ <node id="13860631438" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3277525" lon="-83.0408597"/>
+ <node id="13860631439" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3284243" lon="-83.0385233"/>
+ <node id="13860631440" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3289592" lon="-83.0373239"/>
+ <node id="13860631441" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3292077" lon="-83.0367597"/>
+ <node id="13860631444" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3292901" lon="-83.0367207"/>
+ <node id="13860631445" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3299776" lon="-83.0371968"/>
+ <node id="13860631454" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3302366" lon="-83.0371693"/>
+ <node id="13860631458" visible="true" version="1" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961" lat="42.3320367" lon="-83.0333587"/>
+ <way id="8732681" visible="true" version="28" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961">
+  <nd ref="62601111"/>
+  <nd ref="13860611992"/>
+  <nd ref="1254758160"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="hgv:national_network" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="West Jefferson Avenue"/>
+  <tag k="old_ref" v="US 10"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="M 10"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source:hgv:national_network" v="https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map/explore"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="W"/>
+  <tag k="tiger:name_type" v="Ave"/>
+ </way>
+ <way id="8734148" visible="true" version="38" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961">
+  <nd ref="62618538"/>
+  <nd ref="1254758157"/>
+  <nd ref="6938840835"/>
+  <nd ref="13860631410"/>
+  <nd ref="5552762753"/>
+  <nd ref="62618540"/>
+  <nd ref="13860631411"/>
+  <nd ref="13860631412"/>
+  <nd ref="13860631413"/>
+  <nd ref="62618542"/>
+  <tag k="cycleway:right" v="no"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="hgv:national_network" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="30 mph"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="M 10"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source:hgv:national_network" v="https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map/explore"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+ </way>
+ <way id="8734150" visible="true" version="21" changeset="178315903" timestamp="2026-02-09T14:51:05Z" user="fenyovariz" uid="23792236">
+  <nd ref="62618599"/>
+  <nd ref="1236010385"/>
+  <nd ref="62619008"/>
+  <tag k="cycleway:left" v="no"/>
+  <tag k="cycleway:right" v="track"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+ </way>
+ <way id="8740420" visible="true" version="23" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961">
+  <nd ref="668439140"/>
+  <nd ref="4664507388"/>
+  <nd ref="4664507385"/>
+  <nd ref="13860631431"/>
+  <nd ref="63027117"/>
+  <nd ref="63027115"/>
+  <nd ref="13860631432"/>
+  <nd ref="13860631433"/>
+  <nd ref="63027111"/>
+  <nd ref="13860631437"/>
+  <nd ref="63027109"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="maxspeed" v="25 mph"/>
+  <tag k="name" v="Atwater Street"/>
+  <tag k="sidewalk:left" v="separate"/>
+  <tag k="sidewalk:right" v="no"/>
+  <tag k="surface" v="concrete"/>
+ </way>
+ <way id="8752315" visible="true" version="23" changeset="180148522" timestamp="2026-03-20T09:10:18Z" user="PedestrianMapping_ObscuraNet" uid="23830317">
+  <nd ref="62600628"/>
+  <nd ref="1254758150"/>
+  <nd ref="62844965"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="hgv:national_network" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="30 mph"/>
+  <tag k="name" v="West Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="M 10"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source:hgv:national_network" v="https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map/explore"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Hart"/>
+  <tag k="tiger:name_type" v="Plz"/>
+ </way>
+ <way id="44667419" visible="true" version="12" changeset="178315968" timestamp="2026-02-09T14:52:20Z" user="fenyovariz" uid="23792236">
+  <nd ref="566882634"/>
+  <nd ref="775883802"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="layer" v="1"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="maxweight:signed" v="no"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+ </way>
+ <way id="59511849" visible="true" version="25" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961">
+  <nd ref="62600624"/>
+  <nd ref="13860631406"/>
+  <nd ref="4636811696"/>
+  <nd ref="13860631407"/>
+  <nd ref="13860631408"/>
+  <nd ref="62600628"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="hgv:national_network" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="30 mph"/>
+  <tag k="name" v="West Jefferson Avenue"/>
+  <tag k="old_ref" v="US 10"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="M 10"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source:hgv:national_network" v="https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map/explore"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A35:A45"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson:John C Lodge"/>
+  <tag k="tiger:name_base_1" v="State Highway 10"/>
+  <tag k="tiger:name_direction_prefix" v="W"/>
+  <tag k="tiger:name_type" v="Ave:Fwy"/>
+  <tag k="turn:lanes" v="|||through"/>
+ </way>
+ <way id="68304728" visible="true" version="13" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961">
+  <nd ref="62800714"/>
+  <nd ref="13860631458"/>
+  <nd ref="7248574330"/>
+  <nd ref="8161633506"/>
+  <nd ref="63022461"/>
+  <nd ref="8161633504"/>
+  <nd ref="7307287683"/>
+  <nd ref="3324183831"/>
+  <nd ref="4968275121"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lanes:backward" v="1"/>
+  <tag k="lanes:forward" v="1"/>
+  <tag k="maxspeed" v="25 mph"/>
+  <tag k="name" v="Rivard Street"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Rivard"/>
+  <tag k="tiger:name_type" v="St"/>
+  <tag k="tiger:zip_left" v="48207"/>
+  <tag k="tiger:zip_right" v="48207"/>
+ </way>
+ <way id="68309429" visible="true" version="30" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961">
+  <nd ref="6222244488"/>
+  <nd ref="822360216"/>
+  <nd ref="13860611990"/>
+  <nd ref="828205800"/>
+  <nd ref="62619027"/>
+  <tag k="alt_name" v="Business Spur I-375"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="5"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+  <tag k="unsigned_ref" v="I 375 Business Spur"/>
+ </way>
+ <way id="90546623" visible="true" version="15" changeset="172483649" timestamp="2025-09-26T12:35:54Z" user="TinPetreković" uid="22257225">
+  <nd ref="62619020"/>
+  <nd ref="1927106760"/>
+  <nd ref="4664507421"/>
+  <nd ref="62619021"/>
+  <tag k="alt_name" v="Business Spur I-375"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="5"/>
+  <tag k="maxspeed" v="30 mph"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+  <tag k="unsigned_ref" v="I 375 Business Spur"/>
+ </way>
+ <way id="107561927" visible="true" version="12" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961">
+  <nd ref="633088971"/>
+  <nd ref="7307281164"/>
+  <nd ref="13860631454"/>
+  <nd ref="5376510052"/>
+  <nd ref="11951019765"/>
+  <nd ref="4525060342"/>
+  <nd ref="62700854"/>
+  <nd ref="4525060347"/>
+  <nd ref="11951019767"/>
+  <nd ref="7307281165"/>
+  <nd ref="7667353634"/>
+  <nd ref="62800714"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lanes:backward" v="1"/>
+  <tag k="lanes:forward" v="1"/>
+  <tag k="maxspeed" v="25 mph"/>
+  <tag k="name" v="Franklin Street"/>
+  <tag k="turn:lanes:forward" v="through;right"/>
+ </way>
+ <way id="107606556" visible="true" version="6" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961">
+  <nd ref="63027109"/>
+  <nd ref="13860631438"/>
+  <nd ref="1236403492"/>
+  <nd ref="63027107"/>
+  <nd ref="12254425037"/>
+  <nd ref="1236403494"/>
+  <nd ref="12254425036"/>
+  <nd ref="63027106"/>
+  <nd ref="12254425035"/>
+  <nd ref="1236403464"/>
+  <nd ref="12254425048"/>
+  <nd ref="63027105"/>
+  <nd ref="12254425049"/>
+  <nd ref="1236421874"/>
+  <nd ref="62625515"/>
+  <tag k="cycleway" v="lane"/>
+  <tag k="embankment" v="right"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lcn" v="yes"/>
+  <tag k="maxspeed" v="25 mph"/>
+  <tag k="name" v="Atwater Street"/>
+  <tag k="surface" v="concrete"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Atwater"/>
+  <tag k="tiger:name_type" v="Dr:St"/>
+  <tag k="tiger:zip_left" v="48207"/>
+  <tag k="tiger:zip_right" v="48207"/>
+ </way>
+ <way id="107606558" visible="true" version="13" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961">
+  <nd ref="62625515"/>
+  <nd ref="6938387821"/>
+  <nd ref="4636811770"/>
+  <nd ref="12254425046"/>
+  <nd ref="12254425047"/>
+  <nd ref="9415671550"/>
+  <nd ref="12254425045"/>
+  <nd ref="13860631439"/>
+  <nd ref="12254425043"/>
+  <tag k="cycleway" v="lane"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lcn" v="yes"/>
+  <tag k="maxspeed" v="25 mph"/>
+  <tag k="name" v="Atwater Street"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="118727178" visible="true" version="19" changeset="178316558" timestamp="2026-02-09T15:07:00Z" user="fenyovariz" uid="23792236">
+  <nd ref="1254758160"/>
+  <nd ref="6938387984"/>
+  <nd ref="5552751492"/>
+  <nd ref="4636811653"/>
+  <nd ref="62601106"/>
+  <tag k="bicycle" v="no"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="foot" v="no"/>
+  <tag k="hgv:national_network" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="horse" v="no"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="West Jefferson Avenue"/>
+  <tag k="old_ref" v="US 10"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="M 10"/>
+  <tag k="source:hgv:national_network" v="https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map/explore"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A45"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="W"/>
+  <tag k="tiger:name_type" v="Ave"/>
+ </way>
+ <way id="118727224" visible="true" version="16" changeset="180148522" timestamp="2026-03-20T09:10:18Z" user="PedestrianMapping_ObscuraNet" uid="23830317">
+  <nd ref="1334677211"/>
+  <nd ref="1254758152"/>
+  <nd ref="62601111"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="hgv:national_network" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="M 10"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source:hgv:national_network" v="https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map/explore"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+ </way>
+ <way id="119410886" visible="true" version="12" changeset="180147499" timestamp="2026-03-20T08:45:58Z" user="PedestrianMapping_ObscurePaths" uid="23065633">
+  <nd ref="62619013"/>
+  <nd ref="4664507332"/>
+  <nd ref="9495439604"/>
+  <nd ref="6222244489"/>
+  <nd ref="1236010372"/>
+  <nd ref="9495439615"/>
+  <nd ref="1236047763"/>
+  <nd ref="62619017"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+ </way>
+ <way id="119410892" visible="true" version="8" changeset="152141752" timestamp="2024-06-02T00:08:29Z" user="nickvet419" uid="18480">
+  <nd ref="62601106"/>
+  <nd ref="62600624"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lane_markings" v="no"/>
+  <tag k="name" v="Griswold Street"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Griswold"/>
+  <tag k="tiger:name_type" v="St"/>
+  <tag k="tiger:reviewed" v="no"/>
+  <tag k="tiger:zip_left" v="48226"/>
+  <tag k="tiger:zip_right" v="48226"/>
+ </way>
+ <way id="120432126" visible="true" version="18" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961">
+  <nd ref="62844965"/>
+  <nd ref="13860631409"/>
+  <nd ref="62618538"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="hgv:national_network" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="30 mph"/>
+  <tag k="name" v="West Jefferson Avenue"/>
+  <tag k="old_ref" v="US 10"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="M 10"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source:hgv:national_network" v="https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map/explore"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Hart"/>
+  <tag k="tiger:name_type" v="Plz"/>
+ </way>
+ <way id="188307569" visible="true" version="14" changeset="180148522" timestamp="2026-03-20T09:10:18Z" user="PedestrianMapping_ObscuraNet" uid="23830317">
+  <nd ref="62619029"/>
+  <nd ref="62619031"/>
+  <tag k="alt_name" v="Business Spur I-375"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="hgv:national_network" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="5"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="M 10"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source:hgv:national_network" v="https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map/explore"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+ </way>
+ <way id="219846872" visible="true" version="12" changeset="180147499" timestamp="2026-03-20T08:45:58Z" user="PedestrianMapping_ObscurePaths" uid="23065633">
+  <nd ref="62619017"/>
+  <nd ref="8377127788"/>
+  <nd ref="11367479499"/>
+  <nd ref="1236047790"/>
+  <nd ref="62619020"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+ </way>
+ <way id="270520094" visible="true" version="6" changeset="178315947" timestamp="2026-02-09T14:51:44Z" user="fenyovariz" uid="23792236">
+  <nd ref="62619008"/>
+  <nd ref="566882634"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+ </way>
+ <way id="475334648" visible="true" version="12" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961">
+  <nd ref="62618542"/>
+  <nd ref="13860631416"/>
+  <nd ref="13860631417"/>
+  <nd ref="4664507439"/>
+  <nd ref="1215315655"/>
+  <nd ref="13860631418"/>
+  <nd ref="13860631419"/>
+  <nd ref="13826678639"/>
+  <nd ref="13860631420"/>
+  <nd ref="668439140"/>
+  <tag k="cycleway:both" v="no"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="name" v="Bates Street"/>
+  <tag k="sidewalk:left" v="separate"/>
+  <tag k="sidewalk:right" v="no"/>
+  <tag k="surface" v="concrete"/>
+ </way>
+ <way id="507295710" visible="true" version="10" changeset="172483649" timestamp="2025-09-26T12:35:54Z" user="TinPetreković" uid="22257225">
+  <nd ref="4968275121"/>
+  <nd ref="4968273168"/>
+  <nd ref="7221506560"/>
+  <nd ref="7221506553"/>
+  <nd ref="62618599"/>
+  <tag k="cycleway:left" v="lane"/>
+  <tag k="cycleway:right" v="track"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="7"/>
+  <tag k="lanes:backward" v="4"/>
+  <tag k="lanes:forward" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+  <tag k="turn:lanes:backward" v="left||through|right"/>
+ </way>
+ <way id="552920202" visible="true" version="11" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961">
+  <nd ref="62619031"/>
+  <nd ref="4664507402"/>
+  <nd ref="1334677198"/>
+  <nd ref="13860611991"/>
+  <nd ref="1334677207"/>
+  <nd ref="1334677211"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="hgv:national_network" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="5"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="M 10"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="source:hgv:national_network" v="https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map/explore"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+  <tag k="turn:lanes" v="left||||"/>
+ </way>
+ <way id="637351951" visible="true" version="8" changeset="172483649" timestamp="2025-09-26T12:35:54Z" user="TinPetreković" uid="22257225">
+  <nd ref="62619021"/>
+  <nd ref="5552783237"/>
+  <tag k="alt_name" v="Business Spur I-375"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="5"/>
+  <tag k="maxspeed" v="30 mph"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+  <tag k="unsigned_ref" v="I 375 Business Spur"/>
+ </way>
+ <way id="672409594" visible="true" version="11" changeset="180148522" timestamp="2026-03-20T09:10:18Z" user="PedestrianMapping_ObscuraNet" uid="23830317">
+  <nd ref="5552783237"/>
+  <nd ref="4664507413"/>
+  <nd ref="6222244488"/>
+  <tag k="alt_name" v="Business Spur I-375"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+  <tag k="unsigned_ref" v="I 375 Business Spur"/>
+ </way>
+ <way id="742989462" visible="true" version="11" changeset="180148522" timestamp="2026-03-20T09:10:18Z" user="PedestrianMapping_ObscuraNet" uid="23830317">
+  <nd ref="62619027"/>
+  <nd ref="6222244487"/>
+  <nd ref="62619029"/>
+  <tag k="alt_name" v="Business Spur I-375"/>
+  <tag k="expressway" v="yes"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="5"/>
+  <tag k="maxheight" v="default"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sidewalk:left" v="no"/>
+  <tag k="sidewalk:right" v="separate"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+  <tag k="unsigned_ref" v="I 375 Business Spur"/>
+ </way>
+ <way id="782534926" visible="true" version="6" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961">
+  <nd ref="4525060355"/>
+  <nd ref="13860631445"/>
+  <nd ref="1224328996"/>
+  <nd ref="4664507363"/>
+  <nd ref="13860631444"/>
+  <nd ref="62605526"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="maxspeed" v="25 mph"/>
+  <tag k="name" v="Saint Antoine Street"/>
+  <tag k="surface" v="concrete"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Saint Antoine"/>
+  <tag k="tiger:name_type" v="St"/>
+ </way>
+ <way id="782534927" visible="true" version="3" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057">
+  <nd ref="4525060355"/>
+  <nd ref="633088971"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="maxspeed" v="25 mph"/>
+  <tag k="name" v="Saint Antoine Street"/>
+  <tag k="surface" v="concrete"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Saint Antoine"/>
+  <tag k="tiger:name_type" v="St"/>
+ </way>
+ <way id="1288811774" visible="true" version="2" changeset="157946052" timestamp="2024-10-16T04:06:32Z" user="TMoney79" uid="17814057">
+  <nd ref="1224328996"/>
+  <nd ref="12254425013"/>
+  <nd ref="12254425019"/>
+  <nd ref="12254425018"/>
+  <nd ref="12254425023"/>
+  <nd ref="12254425017"/>
+  <nd ref="11951019766"/>
+  <nd ref="12254425016"/>
+  <nd ref="12254425015"/>
+  <nd ref="12254425014"/>
+  <nd ref="11951019767"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Detroit Grand Prix Pit Lane"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+ </way>
+ <way id="1324281406" visible="true" version="2" changeset="183027124" timestamp="2026-05-22T14:42:39Z" user="trackmap" uid="13790961">
+  <nd ref="12254425044"/>
+  <nd ref="13860631440"/>
+  <nd ref="12254425042"/>
+  <nd ref="4664507365"/>
+  <nd ref="13860631441"/>
+  <nd ref="62605526"/>
+  <tag k="cycleway" v="lane"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lcn" v="yes"/>
+  <tag k="maxspeed" v="25 mph"/>
+  <tag k="name" v="Atwater Street"/>
+  <tag k="surface" v="concrete"/>
+ </way>
+ <way id="1446468572" visible="true" version="1" changeset="174011186" timestamp="2025-10-31T09:24:27Z" user="tkotnala_lyft" uid="21672285">
+  <nd ref="591032842"/>
+  <nd ref="4861336837"/>
+  <nd ref="12254425044"/>
+  <tag k="cycleway" v="lane"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lcn" v="yes"/>
+  <tag k="maxspeed" v="25 mph"/>
+  <tag k="name" v="Atwater Street"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1446468573" visible="true" version="1" changeset="174011186" timestamp="2025-10-31T09:24:27Z" user="tkotnala_lyft" uid="21672285">
+  <nd ref="12254425043"/>
+  <nd ref="4861336838"/>
+  <nd ref="591032842"/>
+  <tag k="cycleway" v="lane"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="lanes:backward" v="1"/>
+  <tag k="lanes:forward" v="2"/>
+  <tag k="lcn" v="yes"/>
+  <tag k="maxspeed" v="25 mph"/>
+  <tag k="name" v="Atwater Street"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="turn:lanes:forward" v="left|"/>
+ </way>
+ <relation id="17665938" visible="true" version="3" changeset="174011186" timestamp="2025-10-31T09:24:27Z" user="tkotnala_lyft" uid="21672285">
+  <member type="node" ref="11951019765" role="start-finish"/>
+  <member type="way" ref="44667419" role="forward"/>
+  <member type="way" ref="270520094" role="forward"/>
+  <member type="way" ref="8734150" role="forward"/>
+  <member type="way" ref="507295710" role="forward"/>
+  <member type="way" ref="68304728" role="forward"/>
+  <member type="way" ref="107561927" role="forward"/>
+  <member type="way" ref="782534927" role="forward"/>
+  <member type="way" ref="782534926" role=""/>
+  <member type="way" ref="1324281406" role="forward"/>
+  <member type="way" ref="1446468572" role="forward"/>
+  <member type="way" ref="1446468573" role="forward"/>
+  <member type="way" ref="107606558" role="forward"/>
+  <member type="way" ref="107606556" role="forward"/>
+  <member type="way" ref="8740420" role="forward"/>
+  <member type="way" ref="475334648" role="forward"/>
+  <member type="way" ref="8734148" role="forward"/>
+  <member type="way" ref="120432126" role="forward"/>
+  <member type="way" ref="8752315" role="forward"/>
+  <member type="way" ref="59511849" role="forward"/>
+  <member type="way" ref="119410892" role="forward"/>
+  <member type="way" ref="118727178" role="forward"/>
+  <member type="way" ref="8732681" role="forward"/>
+  <member type="way" ref="118727224" role="forward"/>
+  <member type="way" ref="552920202" role="forward"/>
+  <member type="way" ref="188307569" role="forward"/>
+  <member type="way" ref="742989462" role="forward"/>
+  <member type="way" ref="68309429" role="forward"/>
+  <member type="way" ref="672409594" role="forward"/>
+  <member type="way" ref="637351951" role="forward"/>
+  <member type="way" ref="90546623" role="forward"/>
+  <member type="way" ref="219846872" role="forward"/>
+  <member type="way" ref="119410886" role="forward"/>
+  <member type="way" ref="1288811774" role="pit_lane"/>
+  <tag k="name" v="Detroit Grand Prix"/>
+  <tag k="type" v="circuit"/>
+  <tag k="wikidata" v="Q9214"/>
+  <tag k="wikipedia" v="en:Detroit Grand Prix"/>
+ </relation>
+</osm>

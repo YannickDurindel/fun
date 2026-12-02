@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2217187 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="60450277" visible="true" version="6" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2724927" lon="146.8053418"/>
+ <node id="429692584" visible="true" version="8" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2726493" lon="146.8067420"/>
+ <node id="1969229335" visible="true" version="4" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2726611" lon="146.8077679"/>
+ <node id="2142462525" visible="true" version="3" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2725170" lon="146.8055436"/>
+ <node id="5699882584" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2725963" lon="146.8062578"/>
+ <node id="7855911516" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2726870" lon="146.8076105"/>
+ <node id="7855911518" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2726891" lon="146.8070925"/>
+ <node id="10556344664" visible="true" version="1" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2727012" lon="146.8074720"/>
+ <node id="10556344665" visible="true" version="1" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2727044" lon="146.8073548"/>
+ <node id="10556344666" visible="true" version="1" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2726991" lon="146.8072457"/>
+ <way id="186238469" visible="true" version="12" changeset="174839108" timestamp="2025-11-19T01:05:00Z" user="lil hike" uid="20389148">
+  <nd ref="1969229335"/>
+  <nd ref="7855911516"/>
+  <nd ref="10556344664"/>
+  <nd ref="10556344665"/>
+  <nd ref="10556344666"/>
+  <nd ref="7855911518"/>
+  <nd ref="429692584"/>
+  <nd ref="5699882584"/>
+  <nd ref="2142462525"/>
+  <nd ref="60450277"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="1"/>
+  <tag k="layer" v="1"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="Boundary Street"/>
+  <tag k="network" v="AU:QLD:S"/>
+  <tag k="ref" v="14"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

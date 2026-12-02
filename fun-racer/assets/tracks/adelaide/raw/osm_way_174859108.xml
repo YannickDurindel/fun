@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2196670 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1855093859" visible="true" version="2" changeset="62441967" timestamp="2018-09-10T06:42:13Z" user="Johnanime" uid="5009429" lat="-34.9251182" lon="138.6123368"/>
+ <node id="1855093860" visible="true" version="1" changeset="12640270" timestamp="2012-08-07T00:10:08Z" user="Softgrow" uid="7898" lat="-34.9257007" lon="138.6123769"/>
+ <node id="1855093861" visible="true" version="1" changeset="12640270" timestamp="2012-08-07T00:10:08Z" user="Softgrow" uid="7898" lat="-34.9257460" lon="138.6124146"/>
+ <node id="1855093863" visible="true" version="1" changeset="12640270" timestamp="2012-08-07T00:10:08Z" user="Softgrow" uid="7898" lat="-34.9258817" lon="138.6124246"/>
+ <node id="5021095006" visible="true" version="1" changeset="50930726" timestamp="2017-08-08T00:03:06Z" user="nickbarker" uid="288568" lat="-34.9258568" lon="138.6129056"/>
+ <node id="6310286568" visible="true" version="1" changeset="67677269" timestamp="2019-03-01T08:34:01Z" user="miroslavuzice87" uid="4611642" lat="-34.9258615" lon="138.6128152"/>
+ <node id="6310286570" visible="true" version="1" changeset="67677269" timestamp="2019-03-01T08:34:01Z" user="miroslavuzice87" uid="4611642" lat="-34.9252188" lon="138.6123437"/>
+ <way id="174859108" visible="true" version="3" changeset="67677269" timestamp="2019-03-01T08:34:02Z" user="miroslavuzice87" uid="4611642">
+  <nd ref="1855093859"/>
+  <nd ref="6310286570"/>
+  <nd ref="1855093860"/>
+  <nd ref="1855093861"/>
+  <nd ref="1855093863"/>
+  <nd ref="6310286568"/>
+  <nd ref="5021095006"/>
+  <tag k="highway" v="service"/>
+  <tag k="name" v="Cleo Lane"/>
+  <tag k="service" v="alley"/>
+ </way>
+</osm>

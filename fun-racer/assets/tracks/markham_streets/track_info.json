@@ -1,0 +1,15 @@
+{
+  "id": "markham_streets",
+  "name": "Markham streets",
+  "grand_prix": "Street race · Markham",
+  "country": "Canada",
+  "country_code": "CA",
+  "city": "Markham",
+  "length_m": 3438,
+  "turns": 20,
+  "scene": "res://scenes/tracks/markham_streets.tscn",
+  "track_json": "res://assets/tracks/markham_streets/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

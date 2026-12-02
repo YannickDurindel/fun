@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2260563 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="62619013" visible="true" version="11" changeset="120367899" timestamp="2022-04-29T23:32:54Z" user="matteditmsts" uid="207857" lat="42.3324386" lon="-83.0362822">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="775883802" visible="true" version="3" changeset="82366025" timestamp="2020-03-18T22:53:48Z" user="PupInGear" uid="6656962" lat="42.3324631" lon="-83.0362198"/>
+ <way id="46380295" visible="true" version="18" changeset="178315986" timestamp="2026-02-09T14:52:50Z" user="fenyovariz" uid="23792236">
+  <nd ref="775883802"/>
+  <nd ref="62619013"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="maxspeed" v="35 mph"/>
+  <tag k="name" v="East Jefferson Avenue"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="tiger:cfcc" v="A41"/>
+  <tag k="tiger:county" v="Wayne, MI"/>
+  <tag k="tiger:name_base" v="Jefferson"/>
+  <tag k="tiger:name_direction_prefix" v="E"/>
+  <tag k="tiger:name_type" v="Ave"/>
+ </way>
+</osm>

@@ -1,0 +1,15 @@
+{
+  "id": "surfers_paradise",
+  "name": "Surfers Paradise streets",
+  "grand_prix": "Street race · Gold Coast",
+  "country": "Australia",
+  "country_code": "AU",
+  "city": "Gold Coast",
+  "length_m": 2960,
+  "turns": 14,
+  "scene": "res://scenes/tracks/surfers_paradise.tscn",
+  "track_json": "res://assets/tracks/surfers_paradise/track.json",
+  "osm_relation": 9325885,
+  "available": true,
+  "series": "circuit"
+}

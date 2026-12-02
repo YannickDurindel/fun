@@ -3,6 +3,7 @@
  "tracks": [
   {
    "id": "aow_st_petersburg",
+   "track": "st_petersburg",
    "name": "St. Petersburg streets",
    "grand_prix": "Street race · St. Petersburg",
    "country": "United States",
@@ -45,6 +46,7 @@
   },
   {
    "id": "aow_long_beach",
+   "track": "long_beach",
    "name": "Long Beach streets",
    "grand_prix": "Street race · Long Beach",
    "country": "United States",
@@ -77,6 +79,7 @@
   },
   {
    "id": "aow_detroit",
+   "track": "detroit_streets",
    "name": "Detroit streets",
    "grand_prix": "Street race · Detroit",
    "country": "United States",
@@ -142,6 +145,7 @@
   },
   {
    "id": "aow_markham",
+   "track": "markham_streets",
    "name": "Markham streets",
    "grand_prix": "Street race · Markham",
    "country": "Canada",

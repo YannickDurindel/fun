@@ -1,0 +1,334 @@
+{
+ "id": "markham_streets",
+ "recipe": "tools/track/tracks/markham_streets.toml",
+ "osm": {
+  "relation": null,
+  "loop_ways": [
+   1548558439
+  ],
+  "raw_length_m": 3442.5,
+  "length_m": 3417.0,
+  "official_length_m": 3438.0,
+  "length_error": -0.00611,
+  "candidates": []
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 8.67,
+  "max_grade": 0.0327,
+  "min_grade": -0.0488,
+  "origin_m": 175.72
+ },
+ "turns": {
+  "official": null,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Streets of Markham",
+    "direction": "right",
+    "s_apex": 350.0,
+    "min_radius": 22.2
+   },
+   {
+    "id": "T2",
+    "name": "Streets of Markham",
+    "direction": "right",
+    "s_apex": 690.0,
+    "min_radius": 27.5
+   },
+   {
+    "id": "T3",
+    "name": "Streets of Markham",
+    "direction": "left",
+    "s_apex": 802.7,
+    "min_radius": 22.7
+   },
+   {
+    "id": "T4",
+    "name": "Streets of Markham",
+    "direction": "right",
+    "s_apex": 925.4,
+    "min_radius": 83.0
+   },
+   {
+    "id": "T5",
+    "name": "Streets of Markham",
+    "direction": "right",
+    "s_apex": 1066.2,
+    "min_radius": 58.5
+   },
+   {
+    "id": "T6",
+    "name": "Streets of Markham",
+    "direction": "right",
+    "s_apex": 1295.5,
+    "min_radius": 88.8
+   },
+   {
+    "id": "T7",
+    "name": "Streets of Markham",
+    "direction": "left",
+    "s_apex": 1398.1,
+    "min_radius": 24.6
+   },
+   {
+    "id": "T8",
+    "name": "Streets of Markham",
+    "direction": "right",
+    "s_apex": 1440.4,
+    "min_radius": 27.4
+   },
+   {
+    "id": "T9",
+    "name": "Streets of Markham",
+    "direction": "right",
+    "s_apex": 1532.9,
+    "min_radius": 21.2
+   },
+   {
+    "id": "T10",
+    "name": "Streets of Markham",
+    "direction": "right",
+    "s_apex": 1732.1,
+    "min_radius": 21.2
+   },
+   {
+    "id": "T11",
+    "name": "Streets of Markham",
+    "direction": "left",
+    "s_apex": 1776.3,
+    "min_radius": 32.9
+   },
+   {
+    "id": "T12",
+    "name": "Streets of Markham",
+    "direction": "right",
+    "s_apex": 1818.6,
+    "min_radius": 46.2
+   },
+   {
+    "id": "T13",
+    "name": "Streets of Markham",
+    "direction": "left",
+    "s_apex": 1989.6,
+    "min_radius": 24.9
+   },
+   {
+    "id": "T14",
+    "name": "Streets of Markham",
+    "direction": "left",
+    "s_apex": 2194.8,
+    "min_radius": 18.1
+   },
+   {
+    "id": "T15",
+    "name": "Streets of Markham",
+    "direction": "right",
+    "s_apex": 2432.1,
+    "min_radius": 219.5
+   },
+   {
+    "id": "T16",
+    "name": "Streets of Markham",
+    "direction": "left",
+    "s_apex": 2619.2,
+    "min_radius": 144.4
+   },
+   {
+    "id": "T17",
+    "name": "Streets of Markham",
+    "direction": "right",
+    "s_apex": 2675.6,
+    "min_radius": 7.8
+   },
+   {
+    "id": "T18",
+    "name": "Streets of Markham",
+    "direction": "right",
+    "s_apex": 2739.9,
+    "min_radius": 219.4
+   },
+   {
+    "id": "T19",
+    "name": "Streets of Markham",
+    "direction": "left",
+    "s_apex": 2977.3,
+    "min_radius": 209.3
+   },
+   {
+    "id": "T20",
+    "name": "Streets of Markham",
+    "direction": "right",
+    "s_apex": 3291.1,
+    "min_radius": 165.5
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 350.0,
+    "direction": "right",
+    "angle_deg": 144.0,
+    "kind": "corner",
+    "min_radius": 22.2,
+    "used": true
+   },
+   {
+    "s_apex": 690.0,
+    "direction": "right",
+    "angle_deg": 66.5,
+    "kind": "corner",
+    "min_radius": 27.5,
+    "used": true
+   },
+   {
+    "s_apex": 802.7,
+    "direction": "left",
+    "angle_deg": 113.9,
+    "kind": "corner",
+    "min_radius": 22.7,
+    "used": true
+   },
+   {
+    "s_apex": 925.4,
+    "direction": "right",
+    "angle_deg": 27.3,
+    "kind": "corner",
+    "min_radius": 83.0,
+    "used": true
+   },
+   {
+    "s_apex": 1066.2,
+    "direction": "right",
+    "angle_deg": 60.1,
+    "kind": "corner",
+    "min_radius": 58.5,
+    "used": true
+   },
+   {
+    "s_apex": 1295.5,
+    "direction": "right",
+    "angle_deg": 21.6,
+    "kind": "corner",
+    "min_radius": 88.8,
+    "used": true
+   },
+   {
+    "s_apex": 1398.1,
+    "direction": "left",
+    "angle_deg": 77.9,
+    "kind": "corner",
+    "min_radius": 24.6,
+    "used": true
+   },
+   {
+    "s_apex": 1440.4,
+    "direction": "right",
+    "angle_deg": 54.1,
+    "kind": "corner",
+    "min_radius": 27.4,
+    "used": true
+   },
+   {
+    "s_apex": 1532.9,
+    "direction": "right",
+    "angle_deg": 113.1,
+    "kind": "corner",
+    "min_radius": 21.2,
+    "used": true
+   },
+   {
+    "s_apex": 1732.1,
+    "direction": "right",
+    "angle_deg": 55.5,
+    "kind": "corner",
+    "min_radius": 21.2,
+    "used": true
+   },
+   {
+    "s_apex": 1776.3,
+    "direction": "left",
+    "angle_deg": 49.3,
+    "kind": "corner",
+    "min_radius": 32.9,
+    "used": true
+   },
+   {
+    "s_apex": 1818.6,
+    "direction": "right",
+    "angle_deg": 57.2,
+    "kind": "corner",
+    "min_radius": 46.2,
+    "used": true
+   },
+   {
+    "s_apex": 1989.6,
+    "direction": "left",
+    "angle_deg": 89.3,
+    "kind": "corner",
+    "min_radius": 24.9,
+    "used": true
+   },
+   {
+    "s_apex": 2194.8,
+    "direction": "left",
+    "angle_deg": 132.0,
+    "kind": "corner",
+    "min_radius": 18.1,
+    "used": true
+   },
+   {
+    "s_apex": 2432.1,
+    "direction": "right",
+    "angle_deg": 41.1,
+    "kind": "corner",
+    "min_radius": 219.5,
+    "used": true
+   },
+   {
+    "s_apex": 2619.2,
+    "direction": "left",
+    "angle_deg": 16.8,
+    "kind": "corner",
+    "min_radius": 144.4,
+    "used": true
+   },
+   {
+    "s_apex": 2675.6,
+    "direction": "right",
+    "angle_deg": 187.4,
+    "kind": "corner",
+    "min_radius": 7.8,
+    "used": true
+   },
+   {
+    "s_apex": 2739.9,
+    "direction": "right",
+    "angle_deg": 11.7,
+    "kind": "kink",
+    "min_radius": 219.4,
+    "used": true
+   },
+   {
+    "s_apex": 2977.3,
+    "direction": "left",
+    "angle_deg": 40.5,
+    "kind": "corner",
+    "min_radius": 209.3,
+    "used": true
+   },
+   {
+    "s_apex": 3291.1,
+    "direction": "right",
+    "angle_deg": 41.7,
+    "kind": "corner",
+    "min_radius": 165.5,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (43.855786, -79.309335). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

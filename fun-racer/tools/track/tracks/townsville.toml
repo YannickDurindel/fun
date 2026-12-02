@@ -1,0 +1,26 @@
+# Minimal build (shape and elevation only) for event atc_townsville.
+
+id = "townsville"
+series = "circuit"
+name = "Townsville streets"
+grand_prix = "Street race · Townsville"
+country = "Australia"
+country_code = "AU"
+city = "Townsville"
+length_m = 2860
+turns = 13
+
+[osm]
+extra_ways = [1091992594, 1091992596, 1091992600, 1091992617, 135744264, 170745936, 186238469, 204370861, 308753777, 308753778]
+bbox = [146.8040, -19.2800, 146.8400, -19.2500]
+ignore_oneway = true
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+plan_sigma_m = 6.0
+
+[road]
+base_width = 11.0
+grid_width = 11.0

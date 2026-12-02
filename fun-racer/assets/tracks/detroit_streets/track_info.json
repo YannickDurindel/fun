@@ -1,0 +1,15 @@
+{
+  "id": "detroit_streets",
+  "name": "Detroit streets",
+  "grand_prix": "Street race · Detroit",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Detroit",
+  "length_m": 2647,
+  "turns": 9,
+  "scene": "res://scenes/tracks/detroit_streets.tscn",
+  "track_json": "res://assets/tracks/detroit_streets/track.json",
+  "osm_relation": 17665938,
+  "available": true,
+  "series": "circuit"
+}

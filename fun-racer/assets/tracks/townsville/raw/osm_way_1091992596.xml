@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2260554 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="10001011517" visible="true" version="1" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2709434" lon="146.8059124"/>
+ <node id="10001011546" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2709682" lon="146.8058257"/>
+ <node id="10001011551" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2709732" lon="146.8056894"/>
+ <node id="10001011552" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2709810" lon="146.8056517"/>
+ <node id="10001011555" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2710004" lon="146.8055813"/>
+ <node id="10556353615" visible="true" version="1" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2709675" lon="146.8057265"/>
+ <way id="1091992596" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126">
+  <nd ref="10001011517"/>
+  <nd ref="10001011546"/>
+  <nd ref="10556353615"/>
+  <nd ref="10001011551"/>
+  <nd ref="10001011552"/>
+  <nd ref="10001011555"/>
+  <tag k="highway" v="service"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+</osm>

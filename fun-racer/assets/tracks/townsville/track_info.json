@@ -1,0 +1,15 @@
+{
+  "id": "townsville",
+  "name": "Townsville streets",
+  "grand_prix": "Street race · Townsville",
+  "country": "Australia",
+  "country_code": "AU",
+  "city": "Townsville",
+  "length_m": 2860,
+  "turns": 13,
+  "scene": "res://scenes/tracks/townsville.tscn",
+  "track_json": "res://assets/tracks/townsville/track.json",
+  "osm_relation": null,
+  "available": true,
+  "series": "circuit"
+}

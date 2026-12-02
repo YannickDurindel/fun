@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2248696 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="429807627" visible="true" version="4" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2696810" lon="146.8060837"/>
+ <node id="1490280809" visible="true" version="3" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2720690" lon="146.8047262"/>
+ <node id="1500834384" visible="true" version="4" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2708384" lon="146.8056615"/>
+ <node id="2113534901" visible="true" version="2" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2711734" lon="146.8054865"/>
+ <node id="2113534909" visible="true" version="3" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2715211" lon="146.8052525"/>
+ <node id="10001011555" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2710004" lon="146.8055813"/>
+ <node id="10001011562" visible="true" version="1" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2709343" lon="146.8056166"/>
+ <node id="10001011565" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2707980" lon="146.8056771"/>
+ <node id="10001011582" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2704967" lon="146.8057862"/>
+ <node id="10001011587" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2716858" lon="146.8051095"/>
+ <node id="10001011588" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2713931" lon="146.8053442"/>
+ <node id="10556344670" visible="true" version="1" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2718628" lon="146.8049365"/>
+ <way id="204370861" visible="true" version="5" changeset="132197133" timestamp="2023-02-07T11:44:03Z" user="mrpulley" uid="67896">
+  <nd ref="429807627"/>
+  <nd ref="10001011582"/>
+  <nd ref="10001011565"/>
+  <nd ref="1500834384"/>
+  <nd ref="10001011562"/>
+  <nd ref="10001011555"/>
+  <nd ref="2113534901"/>
+  <nd ref="10001011588"/>
+  <nd ref="2113534909"/>
+  <nd ref="10001011587"/>
+  <nd ref="10556344670"/>
+  <nd ref="1490280809"/>
+  <tag k="bicycle" v="designated"/>
+  <tag k="cycleway" v="lane"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Charters Towers Road"/>
+  <tag k="network" v="AU:QLD:S"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="17"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

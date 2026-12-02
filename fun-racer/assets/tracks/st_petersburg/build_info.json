@@ -1,0 +1,270 @@
+{
+ "id": "st_petersburg",
+ "recipe": "tools/track/tracks/st_petersburg.toml",
+ "osm": {
+  "relation": 8668325,
+  "loop_ways": [
+   512696306,
+   480523720
+  ],
+  "raw_length_m": 2906.0,
+  "length_m": 2897.2,
+  "official_length_m": 2897.0,
+  "length_error": 8e-05,
+  "candidates": [
+   {
+    "length_m": 2905.9,
+    "ways": [
+     512696306,
+     480523720
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 1.64,
+  "max_grade": 0.0073,
+  "min_grade": -0.0075,
+  "origin_m": 1.38
+ },
+ "turns": {
+  "official": 14,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Grand Prix of Saint Petersburg Raceway",
+    "direction": "right",
+    "s_apex": 339.9,
+    "min_radius": 27.1
+   },
+   {
+    "id": "T2",
+    "name": "Grand Prix of Saint Petersburg Raceway",
+    "direction": "left",
+    "s_apex": 479.8,
+    "min_radius": 29.3
+   },
+   {
+    "id": "T3",
+    "name": "Grand Prix of Saint Petersburg Raceway",
+    "direction": "right",
+    "s_apex": 559.8,
+    "min_radius": 76.1
+   },
+   {
+    "id": "T4",
+    "name": "Grand Prix of Saint Petersburg Raceway",
+    "direction": "right",
+    "s_apex": 641.8,
+    "min_radius": 45.9
+   },
+   {
+    "id": "T5",
+    "name": "Grand Prix of Saint Petersburg Raceway",
+    "direction": "right",
+    "s_apex": 1041.6,
+    "min_radius": 26.5
+   },
+   {
+    "id": "T6",
+    "name": "Grand Prix of Saint Petersburg Raceway",
+    "direction": "left",
+    "s_apex": 1125.6,
+    "min_radius": 27.2
+   },
+   {
+    "id": "T7",
+    "name": "Grand Prix of Saint Petersburg Raceway",
+    "direction": "right",
+    "s_apex": 1231.6,
+    "min_radius": 26.6
+   },
+   {
+    "id": "T8",
+    "name": "Grand Prix of Saint Petersburg Raceway",
+    "direction": "right",
+    "s_apex": 1311.5,
+    "min_radius": 12.0
+   },
+   {
+    "id": "T9",
+    "name": "Grand Prix of Saint Petersburg Raceway",
+    "direction": "right",
+    "s_apex": 1407.5,
+    "min_radius": 33.9
+   },
+   {
+    "id": "T10",
+    "name": "Grand Prix of Saint Petersburg Raceway",
+    "direction": "left",
+    "s_apex": 1707.4,
+    "min_radius": 49.7
+   },
+   {
+    "id": "T11",
+    "name": "Grand Prix of Saint Petersburg Raceway",
+    "direction": "left",
+    "s_apex": 1995.3,
+    "min_radius": 17.6
+   },
+   {
+    "id": "T12",
+    "name": "Grand Prix of Saint Petersburg Raceway",
+    "direction": "right",
+    "s_apex": 2253.2,
+    "min_radius": 58.6
+   },
+   {
+    "id": "T13",
+    "name": "Grand Prix of Saint Petersburg Raceway",
+    "direction": "left",
+    "s_apex": 2313.2,
+    "min_radius": 38.4
+   },
+   {
+    "id": "T14",
+    "name": "Grand Prix of Saint Petersburg Raceway",
+    "direction": "right",
+    "s_apex": 2475.1,
+    "min_radius": 30.4
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 339.9,
+    "direction": "right",
+    "angle_deg": 121.1,
+    "kind": "corner",
+    "min_radius": 27.1,
+    "used": true
+   },
+   {
+    "s_apex": 479.8,
+    "direction": "left",
+    "angle_deg": 64.7,
+    "kind": "corner",
+    "min_radius": 29.3,
+    "used": true
+   },
+   {
+    "s_apex": 559.8,
+    "direction": "right",
+    "angle_deg": 21.9,
+    "kind": "corner",
+    "min_radius": 76.1,
+    "used": true
+   },
+   {
+    "s_apex": 609.8,
+    "direction": "left",
+    "angle_deg": 8.7,
+    "kind": "kink",
+    "min_radius": 118.7,
+    "used": false
+   },
+   {
+    "s_apex": 641.8,
+    "direction": "right",
+    "angle_deg": 48.6,
+    "kind": "corner",
+    "min_radius": 45.9,
+    "used": true
+   },
+   {
+    "s_apex": 1041.6,
+    "direction": "right",
+    "angle_deg": 80.4,
+    "kind": "corner",
+    "min_radius": 26.5,
+    "used": true
+   },
+   {
+    "s_apex": 1125.6,
+    "direction": "left",
+    "angle_deg": 118.0,
+    "kind": "corner",
+    "min_radius": 27.2,
+    "used": true
+   },
+   {
+    "s_apex": 1231.6,
+    "direction": "right",
+    "angle_deg": 44.4,
+    "kind": "corner",
+    "min_radius": 26.6,
+    "used": true
+   },
+   {
+    "s_apex": 1311.5,
+    "direction": "right",
+    "angle_deg": 86.6,
+    "kind": "corner",
+    "min_radius": 12.0,
+    "used": true
+   },
+   {
+    "s_apex": 1407.5,
+    "direction": "right",
+    "angle_deg": 101.1,
+    "kind": "corner",
+    "min_radius": 33.9,
+    "used": true
+   },
+   {
+    "s_apex": 1483.5,
+    "direction": "left",
+    "angle_deg": 5.7,
+    "kind": "kink",
+    "min_radius": 203.4,
+    "used": false
+   },
+   {
+    "s_apex": 1707.4,
+    "direction": "left",
+    "angle_deg": 34.0,
+    "kind": "corner",
+    "min_radius": 49.7,
+    "used": true
+   },
+   {
+    "s_apex": 1995.3,
+    "direction": "left",
+    "angle_deg": 78.1,
+    "kind": "corner",
+    "min_radius": 17.6,
+    "used": true
+   },
+   {
+    "s_apex": 2253.2,
+    "direction": "right",
+    "angle_deg": 31.8,
+    "kind": "corner",
+    "min_radius": 58.6,
+    "used": true
+   },
+   {
+    "s_apex": 2313.2,
+    "direction": "left",
+    "angle_deg": 43.9,
+    "kind": "corner",
+    "min_radius": 38.4,
+    "used": true
+   },
+   {
+    "s_apex": 2475.1,
+    "direction": "right",
+    "angle_deg": 179.1,
+    "kind": "corner",
+    "min_radius": 30.4,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "the loop's ways carry no oneway tags, so the driving direction is a guess; set [layout] direction in the recipe",
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (27.765337, -82.629066). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

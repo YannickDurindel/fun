@@ -1,0 +1,338 @@
+{
+ "id": "surfers_paradise",
+ "recipe": "tools/track/tracks/surfers_paradise.toml",
+ "osm": {
+  "relation": 9325885,
+  "loop_ways": [
+   1452193841,
+   520180668,
+   1452178843,
+   1452178842,
+   1452178841,
+   27768096,
+   24314788,
+   737489999,
+   737489998,
+   24314826,
+   670483895,
+   258848231,
+   670483887,
+   22915201,
+   22915200,
+   22915022,
+   22915040,
+   22915039,
+   670483883,
+   670483885,
+   22915126,
+   252989001,
+   1452193831,
+   1452193842
+  ],
+  "raw_length_m": 2994.5,
+  "length_m": 2972.6,
+  "official_length_m": 2960.0,
+  "length_error": 0.00426,
+  "candidates": [
+   {
+    "length_m": 2994.5,
+    "ways": [
+     1452193841,
+     520180668,
+     1452178843,
+     1452178842,
+     1452178841,
+     27768096,
+     24314788,
+     737489999,
+     737489998,
+     24314826,
+     670483895,
+     258848231,
+     670483887,
+     22915201,
+     22915200,
+     22915022,
+     22915040,
+     22915039,
+     670483883,
+     670483885,
+     22915126,
+     252989001,
+     1452193831,
+     1452193842
+    ]
+   }
+  ]
+ },
+ "start_finish_source": "middle of the longest straight",
+ "dem_dataset": "terrarium",
+ "elevation": {
+  "range_m": 17.18,
+  "max_grade": 0.1073,
+  "min_grade": -0.1633,
+  "origin_m": 4.5
+ },
+ "turns": {
+  "official": 14,
+  "mode": "auto",
+  "auto": [
+   {
+    "id": "T1",
+    "name": "Gold Coast Highway",
+    "direction": "right",
+    "s_apex": 595.6,
+    "min_radius": 243.4
+   },
+   {
+    "id": "T2",
+    "name": "Ferny Avenue",
+    "direction": "left",
+    "s_apex": 695.2,
+    "min_radius": 31.4
+   },
+   {
+    "id": "T3",
+    "name": "Turn 3",
+    "direction": "right",
+    "s_apex": 727.1,
+    "min_radius": 25.9
+   },
+   {
+    "id": "T4",
+    "name": "Ferny Avenue",
+    "direction": "left",
+    "s_apex": 776.9,
+    "min_radius": 48.1
+   },
+   {
+    "id": "T5",
+    "name": "Surfers Paradise Boulevard",
+    "direction": "left",
+    "s_apex": 934.2,
+    "min_radius": 10.2
+   },
+   {
+    "id": "T6",
+    "name": "Main Beach Parade",
+    "direction": "left",
+    "s_apex": 1023.8,
+    "min_radius": 97.5
+   },
+   {
+    "id": "T7",
+    "name": "Main Beach Parade",
+    "direction": "right",
+    "s_apex": 1308.7,
+    "min_radius": 130.0
+   },
+   {
+    "id": "T8",
+    "name": "Main Beach Parade",
+    "direction": "left",
+    "s_apex": 1633.4,
+    "min_radius": 174.7
+   },
+   {
+    "id": "T9",
+    "name": "Main Beach Parade",
+    "direction": "right",
+    "s_apex": 1954.1,
+    "min_radius": 113.0
+   },
+   {
+    "id": "T10",
+    "name": "Main Beach Parade",
+    "direction": "left",
+    "s_apex": 2083.6,
+    "min_radius": 12.2
+   },
+   {
+    "id": "T11",
+    "name": "Breaker Street",
+    "direction": "left",
+    "s_apex": 2278.8,
+    "min_radius": 14.0
+   },
+   {
+    "id": "T12",
+    "name": "Hill Parade",
+    "direction": "right",
+    "s_apex": 2362.4,
+    "min_radius": 18.6
+   },
+   {
+    "id": "T13",
+    "name": "Hill Parade",
+    "direction": "right",
+    "s_apex": 2571.6,
+    "min_radius": 56.3
+   },
+   {
+    "id": "T14",
+    "name": "Hill Parade",
+    "direction": "left",
+    "s_apex": 2607.4,
+    "min_radius": 11.8
+   }
+  ],
+  "auto_candidates": [
+   {
+    "s_apex": 314.7,
+    "direction": "right",
+    "angle_deg": 6.9,
+    "kind": "kink",
+    "min_radius": 344.2,
+    "used": false
+   },
+   {
+    "s_apex": 595.6,
+    "direction": "right",
+    "angle_deg": 16.1,
+    "kind": "corner",
+    "min_radius": 243.4,
+    "used": true
+   },
+   {
+    "s_apex": 695.2,
+    "direction": "left",
+    "angle_deg": 45.4,
+    "kind": "corner",
+    "min_radius": 31.4,
+    "used": true
+   },
+   {
+    "s_apex": 727.1,
+    "direction": "right",
+    "angle_deg": 53.7,
+    "kind": "corner",
+    "min_radius": 25.9,
+    "used": true
+   },
+   {
+    "s_apex": 776.9,
+    "direction": "left",
+    "angle_deg": 43.1,
+    "kind": "corner",
+    "min_radius": 48.1,
+    "used": true
+   },
+   {
+    "s_apex": 856.5,
+    "direction": "right",
+    "angle_deg": 10.1,
+    "kind": "kink",
+    "min_radius": 159.5,
+    "used": false
+   },
+   {
+    "s_apex": 934.2,
+    "direction": "left",
+    "angle_deg": 137.8,
+    "kind": "corner",
+    "min_radius": 10.2,
+    "used": true
+   },
+   {
+    "s_apex": 1023.8,
+    "direction": "left",
+    "angle_deg": 20.4,
+    "kind": "corner",
+    "min_radius": 97.5,
+    "used": true
+   },
+   {
+    "s_apex": 1308.7,
+    "direction": "right",
+    "angle_deg": 11.0,
+    "kind": "kink",
+    "min_radius": 130.0,
+    "used": true
+   },
+   {
+    "s_apex": 1390.4,
+    "direction": "left",
+    "angle_deg": 9.4,
+    "kind": "kink",
+    "min_radius": 288.7,
+    "used": false
+   },
+   {
+    "s_apex": 1633.4,
+    "direction": "left",
+    "angle_deg": 14.4,
+    "kind": "kink",
+    "min_radius": 174.7,
+    "used": true
+   },
+   {
+    "s_apex": 1954.1,
+    "direction": "right",
+    "angle_deg": 12.0,
+    "kind": "kink",
+    "min_radius": 113.0,
+    "used": true
+   },
+   {
+    "s_apex": 2083.6,
+    "direction": "left",
+    "angle_deg": 92.3,
+    "kind": "corner",
+    "min_radius": 12.2,
+    "used": true
+   },
+   {
+    "s_apex": 2195.1,
+    "direction": "right",
+    "angle_deg": 10.9,
+    "kind": "kink",
+    "min_radius": 123.3,
+    "used": false
+   },
+   {
+    "s_apex": 2278.8,
+    "direction": "left",
+    "angle_deg": 80.2,
+    "kind": "corner",
+    "min_radius": 14.0,
+    "used": true
+   },
+   {
+    "s_apex": 2362.4,
+    "direction": "right",
+    "angle_deg": 80.6,
+    "kind": "corner",
+    "min_radius": 18.6,
+    "used": true
+   },
+   {
+    "s_apex": 2454.1,
+    "direction": "right",
+    "angle_deg": 6.2,
+    "kind": "kink",
+    "min_radius": 181.7,
+    "used": false
+   },
+   {
+    "s_apex": 2571.6,
+    "direction": "right",
+    "angle_deg": 35.5,
+    "kind": "corner",
+    "min_radius": 56.3,
+    "used": true
+   },
+   {
+    "s_apex": 2607.4,
+    "direction": "left",
+    "angle_deg": 179.9,
+    "kind": "corner",
+    "min_radius": 11.8,
+    "used": true
+   }
+  ]
+ },
+ "warnings": [
+  "the loop's ways carry no oneway tags, so the driving direction is a guess; set [layout] direction in the recipe",
+  "no start / finish line in the OSM data: the finish line was put in the middle of the longest straight (-27.984255, 153.425751). Check it and set [layout] finish = [lat, lon] in the recipe"
+ ]
+}

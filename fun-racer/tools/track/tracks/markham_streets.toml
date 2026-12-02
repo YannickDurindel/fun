@@ -1,0 +1,26 @@
+# Minimal build (shape and elevation only) for event aow_markham.
+
+id = "markham_streets"
+series = "circuit"
+name = "Markham streets"
+grand_prix = "Street race · Markham"
+country = "Canada"
+country_code = "CA"
+city = "Markham"
+# OSM loop length (calendar figure unknown).
+length_m = 3438
+
+[osm]
+bbox = [-79.3450, 43.8380, -79.2950, 43.8620]
+ways = [1548558439]
+ignore_oneway = true
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+plan_sigma_m = 8.0
+
+[road]
+base_width = 10.0
+grid_width = 10.0

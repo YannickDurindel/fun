@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2248690 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="429807627" visible="true" version="4" changeset="125794306" timestamp="2022-09-05T04:25:25Z" user="Supt_of_Printing" uid="206929" lat="-19.2696810" lon="146.8060837"/>
+ <node id="1818913937" visible="true" version="3" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2698197" lon="146.8066041"/>
+ <node id="10001011596" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2698058" lon="146.8065234"/>
+ <node id="10556353521" visible="true" version="1" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2697177" lon="146.8062178">
+  <tag k="barrier" v="gate"/>
+ </node>
+ <node id="10556353530" visible="true" version="1" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126" lat="-19.2697791" lon="146.8064181"/>
+ <way id="1091992617" visible="true" version="2" changeset="131289186" timestamp="2023-01-15T08:18:29Z" user="Scottie0001" uid="12732126">
+  <nd ref="429807627"/>
+  <nd ref="10556353521"/>
+  <nd ref="10556353530"/>
+  <nd ref="10001011596"/>
+  <nd ref="1818913937"/>
+  <tag k="highway" v="raceway"/>
+  <tag k="name" v="Reid Park Street Circuit"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="sport" v="motor"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>

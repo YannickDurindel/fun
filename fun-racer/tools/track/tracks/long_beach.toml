@@ -1,0 +1,26 @@
+# Minimal build (shape and elevation only) for event aow_long_beach.
+
+id = "long_beach"
+series = "circuit"
+name = "Long Beach streets"
+grand_prix = "Street race · Long Beach"
+country = "United States"
+country_code = "US"
+city = "Long Beach"
+length_m = 3167
+turns = 11
+
+[osm]
+length_tolerance = 0.035
+relation = 18052024
+ignore_oneway = true
+
+[elevation]
+dataset = "terrarium"
+
+[layout]
+plan_sigma_m = 8.0
+
+[road]
+base_width = 10.0
+grid_width = 10.0

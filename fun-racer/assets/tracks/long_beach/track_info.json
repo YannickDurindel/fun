@@ -1,0 +1,15 @@
+{
+  "id": "long_beach",
+  "name": "Long Beach streets",
+  "grand_prix": "Street race · Long Beach",
+  "country": "United States",
+  "country_code": "US",
+  "city": "Long Beach",
+  "length_m": 3167,
+  "turns": 11,
+  "scene": "res://scenes/tracks/long_beach.tscn",
+  "track_json": "res://assets/tracks/long_beach/track.json",
+  "osm_relation": 18052024,
+  "available": true,
+  "series": "circuit"
+}
