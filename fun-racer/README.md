@@ -6,7 +6,12 @@ against your own ghost, or races against bots.
 
 ## Play
 
-Run everything from this folder (`fun-racer/`):
+**In the browser:** <https://yannickdurindel.github.io/fun/fun-racer/> (desktop, keyboard or
+gamepad). The first visit downloads about 130 MB; each track then downloads when you first race
+on it. Loading takes longer than on the desktop, and phone control is not available.
+To update that page: `tools/web/build_web.sh && tools/web/publish.sh`.
+
+**On Linux:** run everything from this folder (`fun-racer/`):
 
 ```bash
 tools/get_godot.sh        # once: downloads Godot 4.7.2 (cached in ~/.cache/fun-racer)
