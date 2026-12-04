@@ -22,7 +22,9 @@ func _init() -> void:
 		manifest[id] = {"file": file, "size": f.get_length(), "deps": plan["deps"].get(id, [])}
 	var list := files.path_join("../web_packs.json")
 	FileAccess.open(list, FileAccess.WRITE).store_string(JSON.stringify(manifest))
-	_pack(out.path_join("index.pck"), files, plan["packs"]["base"], {"web_packs.json": list})
+	var extra: Dictionary = plan["thinned"].duplicate()
+	extra["web_packs.json"] = list
+	_pack(out.path_join("index.pck"), files, plan["packs"]["base"], extra)
 	print("packed ", manifest.size(), " tracks")
 	quit()
 

@@ -13,7 +13,9 @@ import struct
 import sys
 from pathlib import Path
 
-BASE_TRACK_FILES = {"track_info.json", "track.json"}   # the menus read these for every track
+BASE_TRACK_FILES = {"track_info.json"}                 # the menus read it for every track
+THIN = 8   # the first download carries every 8th centreline point, enough for the menu maps
+LIMIT = 100_000_000                                    # GitHub rejects larger files
 RAW = ("landcover.png", "landcover_far.png")           # read as raw PNG by terrain.gd
 
 
@@ -95,10 +97,28 @@ def main(full, project, work):
         if t.endswith("_survey") and t[:-7] in tracks:
             deps[t].add(t[:-7])
     assert sum(map(len, packs.values())) == len(files)
+    # The menus draw every track's map: a thinned centreline goes in the first download, and
+    # the track's pack replaces it with the full one.
+    thinned = {}
+    for t in tracks:
+        name = f"assets/tracks/{t}/track.json"
+        if name not in files:
+            continue
+        d = json.loads(files[name])
+        d["step"] *= THIN
+        d["points"] = [{"p": [round(v, 1) for v in p["p"]]} for p in d["points"][::THIN]]
+        out = work / "thin" / name
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(d, separators=(",", ":")))
+        thinned[name] = str(out.resolve())
     plan = {"files_dir": str((work / "files").resolve()),
-            "packs": packs, "deps": {t: sorted(v) for t, v in deps.items() if t in packs}}
+            "packs": packs, "thinned": thinned, "deps": {t: sorted(v) for t, v in deps.items() if t in packs}}
     (work / "plan.json").write_text(json.dumps(plan))
     print(f"{len(files)} files verified: {len(packs['base'])} in the first download, {len(packs) - 1} track packs")
+    base = sum(len(files[n]) for n in packs["base"]) + sum(Path(p).stat().st_size for p in thinned.values())
+    print(f"first download about {base / 1e6:.0f} MB")
+    if base > LIMIT:
+        sys.exit("the first download is too large to host")
     print("tracks borrowing from others:", {t: v for t, v in plan["deps"].items() if v})
 
 

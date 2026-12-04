@@ -1,7 +1,7 @@
 class_name TrackPacks
 extends RefCounted
-## Track files in the browser version. The web build ships the game, the cars and every track's
-## centreline in the first download; the rest of each track (road, scenery, textures) is a
+## Track files in the browser version. The web build ships the game, the cars and a thinned
+## centreline of every track (for the menu maps) in the first download; the rest of each track (road, scenery, textures) is a
 ## pack of its own, fetched when a race on it starts (tools/web/build_web.sh makes them).
 ## Outside that build there is no manifest, so needed() is always false.
 ## Packs are kept in the browser's memory for the session; reloading the page fetches them
@@ -60,7 +60,7 @@ static func fetch(host: Node, info: TrackInfo, progress: Callable) -> bool:
 			await host.get_tree().process_frame
 		request.queue_free()
 		if result[0] != HTTPRequest.RESULT_SUCCESS or result[1] != 200 \
-				or not ProjectSettings.load_resource_pack(path, false):
+				or not ProjectSettings.load_resource_pack(path, true):
 			push_error("TrackPacks: cannot get %s (result %d, status %d)" % [entry["file"], result[0], result[1]])
 			DirAccess.remove_absolute(path)
 			return false

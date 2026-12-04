@@ -32,5 +32,5 @@ find "$WORK/full" -maxdepth 1 -type f ! -name index.pck -exec cp {} "$OUT/" \;
 # The page shows download progress from the size of the pack it expects.
 sed -i "s/\"index.pck\":[0-9]*/\"index.pck\":$(stat -c %s "$OUT/index.pck")/" "$OUT/index.html"
 git -C "$REPO" worktree remove --force "$WORK/repo"
-rm -rf "$WORK/files"
+rm -rf "$WORK/files" "$WORK/thin"
 du -sh "$OUT"; ls -l "$OUT"
