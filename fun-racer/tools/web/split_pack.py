@@ -20,11 +20,11 @@ RAW = ("landcover.png", "landcover_far.png")           # read as raw PNG by terr
 def read_pck(path):
     with open(path, "rb") as f:
         magic, version = struct.unpack("<4sI", f.read(8))
-        if magic != b"GDPC" or version not in (2, 3):
+        if magic != b"GDPC" or version not in (2, 3, 4):
             sys.exit(f"unsupported pack: {magic} v{version}")
         f.read(12)
         flags, file_base = struct.unpack("<IQ", f.read(12))
-        dir_offset = struct.unpack("<Q", f.read(8))[0] if version == 3 else None
+        dir_offset = struct.unpack("<Q", f.read(8))[0] if version >= 3 else None
         f.read(64)
         if dir_offset is not None:
             f.seek(dir_offset)
