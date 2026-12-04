@@ -188,7 +188,9 @@ func _build() -> void:
 	sections.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	sections.add_theme_constant_override(&"separation", 10)
 	_scroll.add_child(sections)
-	sections.add_child(_build_phone())
+	var phone := _build_phone()
+	phone.visible = not OS.has_feature("web")   # a browser cannot listen for a phone
+	sections.add_child(phone)
 	sections.add_child(_build_bindings())
 	sections.add_child(_build_feel())
 

@@ -188,7 +188,8 @@ func _build_buttons() -> void:
 	play_button = _button("Play", "PLAY", _on_play)
 	records_button = _button("Records", "RECORDS", _on_records)
 	options_button = _button("Options", "OPTIONS", _on_options)
-	quit_button = _button("Quit", "QUIT", _on_quit)
+	if not OS.has_feature("web"):   # a page cannot close itself
+		quit_button = _button("Quit", "QUIT", _on_quit)
 	var total := -BUTTON_GAP
 	for b in buttons:
 		total += b.size.y + BUTTON_GAP

@@ -6,6 +6,9 @@ config/name="Fun Racer"
 run/main_scene="res://scenes/menu/menu.tscn"
 config/features=PackedStringArray("4.7", "Mobile")
 
+[audio]
+general/default_playback_type.web=0
+
 [autoload]
 Bootstrap="*res://scripts/bootstrap.gd"
 Settings="*res://scripts/settings.gd"
@@ -19,6 +22,9 @@ PhoneController="*res://scripts/phone/phone_controller.gd"
 window/size/viewport_width=1600
 window/size/viewport_height=900
 window/vsync/vsync_mode=1
+
+[editor]
+export/convert_text_resources_to_binary=false
 
 [physics]
 common/physics_ticks_per_second=240

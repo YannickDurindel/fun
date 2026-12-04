@@ -146,6 +146,8 @@ func apply_window(startup: bool = false) -> void:
 	_apply_window_size.call_deferred()
 
 func _apply_window_size() -> void:
+	if OS.has_feature("web"):
+		return   # the canvas fills the browser window
 	if value("graphics", "fullscreen") or DisplayServer.window_get_mode() != DisplayServer.WINDOW_MODE_WINDOWED:
 		return
 	var size := parse_resolution(value("graphics", "resolution"))

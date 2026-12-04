@@ -138,6 +138,16 @@ func _change_animated(path: String, info: TrackInfo) -> void:
 	await tree.process_frame
 	if info != null:
 		await _fade_to(0.0, cross_time)
+	if info != null and not TrackPacks.missing(info).is_empty():
+		# Browser version: the track's files come over the network first.
+		loading.set_phase("DOWNLOADING TRACK")
+		var got := await TrackPacks.fetch(self, info, func(f: float) -> void: loading.set_progress(f * LOAD_SHARE))
+		if not got:
+			loading.set_phase("DOWNLOAD FAILED: CHECK THE CONNECTION AND TRY AGAIN")
+			await tree.create_timer(3.0, true).timeout
+			await _finish(path, t0)
+			return
+		loading.set_phase("LOADING TRACK")
 	var packed := await _load_threaded(paths)
 	_log("loaded", t0)
 	if packed == null:
