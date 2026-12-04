@@ -1,0 +1,140 @@
+{
+ "version": 1,
+ "frame": "Godot metres: x=east, y=up (relative to finish line), z=-north; origin at finish line",
+ "attribution": "Surroundings (c) OpenStreetMap contributors (ODbL 1.0), via the Overpass API. Ground cover (c) ESA WorldCover 2021 (CC BY 4.0), contains modified Copernicus Sentinel data.",
+ "osm_base": "2026-12-03T23:10:30Z",
+ "landcover": {
+  "classes": [
+   "grass",
+   "forest",
+   "water",
+   "sand",
+   "paved",
+   "farmland",
+   "rock",
+   "gravel",
+   "scrub",
+   "beach"
+  ],
+  "near": {
+   "file": "landcover.png",
+   "x0": -600.0,
+   "z0": -600.0,
+   "step": 2.5,
+   "nx": 480,
+   "nz": 560
+  },
+  "far": {
+   "file": "landcover_far.png",
+   "x0": -6000.0,
+   "z0": -5800.0,
+   "step": 50.0,
+   "nx": 240,
+   "nz": 240
+  },
+  "near_share": {
+   "grass": 0.2276,
+   "forest": 0.1591,
+   "water": 0.0001,
+   "sand": 0.0,
+   "paved": 0.1201,
+   "farmland": 0.4814,
+   "rock": 0.0039,
+   "gravel": 0.0078,
+   "scrub": 0.0,
+   "beach": 0.0
+  }
+ },
+ "mesh": {
+  "file": "scenery.glb",
+  "chunk_m": 400.0,
+  "chunk_x0": -6000.0,
+  "chunk_z0": -6000.0,
+  "node": "chunk_<i>_<j>, i = floor((x - chunk_x0) / chunk_m), j = floor((z - chunk_z0) / chunk_m)",
+  "materials": [
+   "building_wall",
+   "building_roof",
+   "building_glass",
+   "stand_seats",
+   "stand_structure",
+   "concrete",
+   "metal",
+   "emissive_window",
+   "emissive_light"
+  ],
+  "triangles": {
+   "building_wall": 224,
+   "building_roof": 72,
+   "building_glass": 0,
+   "stand_seats": 0,
+   "stand_structure": 0,
+   "concrete": 252,
+   "metal": 216,
+   "emissive_window": 0,
+   "emissive_light": 0
+  },
+  "vertices": 1532,
+  "chunks": 13
+ },
+ "trees": {
+  "file": "scenery_points.bin",
+  "dtype": "float32",
+  "record": [
+   "x",
+   "y",
+   "z",
+   "height",
+   "species"
+  ],
+  "record_bytes": 20,
+  "count": 1213,
+  "species": [
+   "broadleaved",
+   "needleleaved",
+   "palm",
+   "bush"
+  ],
+  "species_counts": {
+   "broadleaved": 790,
+   "needleleaved": 423,
+   "palm": 0,
+   "bush": 0
+  },
+  "chunk_m": 400.0,
+  "chunks": [[13,13,0,5],[13,14,5,137],[13,15,142,20],[13,16,162,68],[14,13,230,133],[14,14,363,264],[14,15,627,300],[14,16,927,202],[15,13,1129,14],[15,16,1143,25],[16,14,1168,27],[16,15,1195,4],[16,16,1199,14]]
+ },
+ "water": [],
+ "roofs": [],
+ "counts": {
+  "buildings": 20,
+  "grandstands": 0,
+  "canopies": 3,
+  "bridges": 1,
+  "masts": 9,
+  "lamps": 0,
+  "skyline": 0,
+  "cut_by_road": 0
+ },
+ "default_heights": [
+  {"osm":"way/312629418","type":"yes","height":6.0,"from":"type default","dist":17},
+  {"osm":"way/312629417","type":"yes","height":6.0,"from":"type default","dist":24},
+  {"osm":"way/312629416","type":"yes","height":6.0,"from":"type default","dist":42},
+  {"osm":"way/1155282710","type":"yes","height":6.0,"from":"type default","dist":67,"name":"Multisala King"},
+  {"osm":"way/1136521480","type":"yes","height":6.0,"from":"type default","dist":178},
+  {"osm":"way/1136521479","type":"yes","height":6.0,"from":"type default","dist":340},
+  {"osm":"way/312616624","type":"yes","height":6.0,"from":"type default","dist":463},
+  {"osm":"way/92263436","type":"yes","height":6.0,"from":"type default","dist":472},
+  {"osm":"way/312616625","type":"yes","height":6.0,"from":"type default","dist":496},
+  {"osm":"way/1136546066","type":"yes","height":6.0,"from":"type default","dist":523},
+  {"osm":"way/661026780","type":"yes","height":6.0,"from":"type default","dist":544},
+  {"osm":"way/1136546069","type":"yes","height":6.0,"from":"type default","dist":560},
+  {"osm":"way/1136546134","type":"yes","height":6.0,"from":"type default","dist":568},
+  {"osm":"way/1136546135","type":"yes","height":6.0,"from":"type default","dist":580},
+  {"osm":"way/1136546136","type":"yes","height":6.0,"from":"type default","dist":599},
+  {"osm":"way/1136546137","type":"yes","height":6.0,"from":"type default","dist":599},
+  {"osm":"way/1136546133","type":"yes","height":6.0,"from":"type default","dist":602},
+  {"osm":"way/92263438","type":"yes","height":6.0,"from":"type default","dist":628},
+  {"osm":"way/1392684850","type":"retail","height":6.0,"from":"type default","dist":636},
+  {"osm":"way/1136546156","type":"yes","height":6.0,"from":"type default","dist":795}
+ ]
+}

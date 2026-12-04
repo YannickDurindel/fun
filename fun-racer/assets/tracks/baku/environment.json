@@ -1,4 +1,5 @@
 {
+ "look": "detailed",
  "preset": "temperate_day",
  "time": "day",
  "sun": {"azimuth_deg": 228, "elevation_deg": 40, "color": [1.0, 0.94, 0.82], "energy": 1.55},

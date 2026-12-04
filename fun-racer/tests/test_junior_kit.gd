@@ -15,7 +15,7 @@ func test_calendar_is_playable_on_f1_circuits() -> void:
 			assert_true(not t.available, "%s without a circuit is coming soon" % t.id)
 			continue
 		var circuit := TrackCatalog.find(t.circuit)
-		assert_true(circuit != null and circuit.series == "f1", "%s is raced on an F1 circuit (%s)" % [t.id, t.circuit])
+		assert_true(circuit != null and circuit.series in ["f1", "circuit"], "%s is raced on an F1 or shared circuit (%s)" % [t.id, t.circuit])
 		assert_true(t.available == circuit.available and t.dir() == circuit.dir(), "%s uses the %s folder" % [t.id, t.circuit])
 		assert_true(t.best_path() != circuit.best_path(), "%s keeps its own best laps" % t.id)
 		assert_true(CarKit.for_track(t.id) == CarKit.JUNIOR, "%s is a junior event" % t.id)

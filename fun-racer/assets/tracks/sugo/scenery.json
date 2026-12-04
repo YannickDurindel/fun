@@ -1,0 +1,173 @@
+{
+ "version": 1,
+ "frame": "Godot metres: x=east, y=up (relative to finish line), z=-north; origin at finish line",
+ "attribution": "Surroundings (c) OpenStreetMap contributors (ODbL 1.0), via the Overpass API. Ground cover (c) ESA WorldCover 2021 (CC BY 4.0), contains modified Copernicus Sentinel data.",
+ "osm_base": "2026-12-03T23:20:45Z",
+ "landcover": {
+  "classes": [
+   "grass",
+   "forest",
+   "water",
+   "sand",
+   "paved",
+   "farmland",
+   "rock",
+   "gravel",
+   "scrub",
+   "beach"
+  ],
+  "near": {
+   "file": "landcover.png",
+   "x0": -1000.0,
+   "z0": -600.0,
+   "step": 2.5,
+   "nx": 880,
+   "nz": 640
+  },
+  "far": {
+   "file": "landcover_far.png",
+   "x0": -5800.0,
+   "z0": -5800.0,
+   "step": 50.0,
+   "nx": 240,
+   "nz": 240
+  },
+  "near_share": {
+   "grass": 0.0777,
+   "forest": 0.8565,
+   "water": 0.0034,
+   "sand": 0.0003,
+   "paved": 0.0597,
+   "farmland": 0.001,
+   "rock": 0.0,
+   "gravel": 0.0014,
+   "scrub": 0.0,
+   "beach": 0.0
+  }
+ },
+ "mesh": {
+  "file": "scenery.glb",
+  "chunk_m": 400.0,
+  "chunk_x0": -6000.0,
+  "chunk_z0": -6000.0,
+  "node": "chunk_<i>_<j>, i = floor((x - chunk_x0) / chunk_m), j = floor((z - chunk_z0) / chunk_m)",
+  "materials": [
+   "building_wall",
+   "building_roof",
+   "building_glass",
+   "stand_seats",
+   "stand_structure",
+   "concrete",
+   "metal",
+   "emissive_window",
+   "emissive_light"
+  ],
+  "triangles": {
+   "building_wall": 394,
+   "building_roof": 107,
+   "building_glass": 0,
+   "stand_seats": 236,
+   "stand_structure": 308,
+   "concrete": 28,
+   "metal": 12,
+   "emissive_window": 0,
+   "emissive_light": 0
+  },
+  "vertices": 2111,
+  "chunks": 13
+ },
+ "trees": {
+  "file": "scenery_points.bin",
+  "dtype": "float32",
+  "record": [
+   "x",
+   "y",
+   "z",
+   "height",
+   "species"
+  ],
+  "record_bytes": 20,
+  "count": 13908,
+  "species": [
+   "broadleaved",
+   "needleleaved",
+   "palm",
+   "bush"
+  ],
+  "species_counts": {
+   "broadleaved": 8917,
+   "needleleaved": 4991,
+   "palm": 0,
+   "bush": 0
+  },
+  "chunk_m": 400.0,
+  "chunks": [[12,13,0,109],[12,14,109,146],[12,15,255,306],[12,16,561,356],[12,17,917,171],[13,13,1088,306],[13,14,1394,450],[13,15,1844,595],[13,16,2439,640],[13,17,3079,319],[14,13,3398,333],[14,14,3731,670],[14,15,4401,538],[14,16,4939,737],[14,17,5676,326],[15,13,6002,385],[15,14,6387,762],[15,15,7149,182],[15,16,7331,783],[15,17,8114,287],[16,13,8401,310],[16,14,8711,702],[16,15,9413,790],[16,16,10203,741],[16,17,10944,332],[17,13,11276,349],[17,14,11625,660],[17,15,12285,637],[17,16,12922,662],[17,17,13584,324]]
+ },
+ "water": [
+  {"level":-53.81,"kind":"river","polygon":[[-350.99,266.44],[-300.0,272.26],[-300.0,300.0],[-304.86,300.0],[-348.53,294.86]],"triangles":[4,0,1,3,4,1,2,3,1]},
+  {"level":-52.62,"kind":"river","polygon":[[-300.0,272.26],[-298.23,272.46],[-291.2,300.0],[-300.0,300.0]],"triangles":[3,0,1,2,3,1]},
+  {"level":-50.87,"kind":"river","polygon":[[-291.2,300.0],[-290.78,301.66],[-300.0,300.57],[-300.0,300.0]],"triangles":[3,0,1,2,3,1]},
+  {"level":-49.37,"kind":"river","polygon":[[441.47,-484.68],[446.74,-501.74],[445.62,-519.05],[443.23,-537.57],[439.7,-556.23],[454.44,-559.01],[458.05,-539.92],[460.55,-520.45],[461.63,-499.97],[455.83,-480.34]],"triangles":[9,0,1,8,9,1,7,8,1,6,7,1,5,6,1,5,1,2,5,2,3,4,5,3]},
+  {"level":-60.1,"kind":"river","polygon":[[-591.79,-339.95],[-595.52,-363.99],[-598.19,-389.03],[-594.77,-414.25],[-587.56,-437.37],[-572.95,-433.99],[-580.14,-410.99],[-583.19,-388.83],[-580.64,-365.96],[-576.96,-342.25]],"triangles":[9,0,1,8,9,1,7,8,1,6,7,1,5,6,1,4,5,1,3,4,1,2,3,1]},
+  {"level":-63.78,"kind":"river","polygon":[[-587.56,-437.37],[-584.11,-458.41],[-591.97,-477.34],[-607.56,-493.23],[-625.8,-508.48],[-616.17,-519.98],[-597.35,-504.22],[-579.42,-485.55],[-569.22,-460.18],[-572.95,-433.99]],"triangles":[9,0,1,8,9,1,7,8,1,6,7,1,6,1,2,5,6,2,5,2,3,4,5,3]},
+  {"level":-64.4,"kind":"river","polygon":[[-625.8,-508.48],[-644.22,-523.89],[-663.27,-538.65],[-682.41,-554.17],[-700.89,-573.35],[-687.55,-580.22],[-672.34,-565.29],[-653.95,-550.4],[-634.81,-535.58],[-616.17,-519.98]],"triangles":[9,0,1,8,9,1,7,8,1,6,7,1,5,6,1,4,5,1,3,4,1,2,3,1]}
+ ],
+ "roofs": [],
+ "counts": {
+  "buildings": 45,
+  "grandstands": 3,
+  "canopies": 0,
+  "bridges": 1,
+  "masts": 3,
+  "lamps": 0,
+  "skyline": 0,
+  "cut_by_road": 0
+ },
+ "default_heights": [
+  {"osm":"way/823440752","type":"yes","height":6.0,"from":"type default","dist":22,"name":"ゲストルーム"},
+  {"osm":"way/823440754","type":"yes","height":6.0,"from":"type default","dist":23,"name":"ピット"},
+  {"osm":"way/823440753","type":"yes","height":6.0,"from":"type default","dist":27,"name":"コントロールタワー"},
+  {"osm":"way/823826453","type":"yes","height":6.0,"from":"type default","dist":45},
+  {"osm":"way/823440747","type":"yes","height":6.0,"from":"type default","dist":47},
+  {"osm":"way/823440748","type":"yes","height":6.0,"from":"type default","dist":48},
+  {"osm":"way/823440746","type":"yes","height":6.0,"from":"type default","dist":51},
+  {"osm":"way/823440768","type":"yes","height":6.0,"from":"type default","dist":52},
+  {"osm":"way/823440776","type":"yes","height":6.0,"from":"type default","dist":54},
+  {"osm":"way/823440749","type":"yes","height":6.0,"from":"type default","dist":55},
+  {"osm":"way/823440760","type":"yes","height":6.0,"from":"type default","dist":55},
+  {"osm":"way/823440774","type":"yes","height":6.0,"from":"type default","dist":56,"name":"ピット"},
+  {"osm":"way/823440755","type":"yes","height":6.0,"from":"type default","dist":57,"name":"メディカルルーム"},
+  {"osm":"way/823440766","type":"yes","height":6.0,"from":"type default","dist":58},
+  {"osm":"way/823821153","type":"yes","height":6.0,"from":"type default","dist":59},
+  {"osm":"way/823440764","type":"yes","height":6.0,"from":"type default","dist":60},
+  {"osm":"way/823826452","type":"yes","height":6.0,"from":"type default","dist":63},
+  {"osm":"way/823440757","type":"yes","height":6.0,"from":"type default","dist":85,"name":"レストランKUNUGI"},
+  {"osm":"way/823440758","type":"yes","height":6.0,"from":"type default","dist":85,"name":"レセプションホール"},
+  {"osm":"way/823440767","type":"yes","height":6.0,"from":"type default","dist":85},
+  {"osm":"way/1099462332","type":"yes","height":6.0,"from":"type default","dist":93},
+  {"osm":"way/823821175","type":"yes","height":6.0,"from":"type default","dist":96},
+  {"osm":"way/823440759","type":"yes","height":6.0,"from":"type default","dist":101},
+  {"osm":"way/823826460","type":"yes","height":6.0,"from":"type default","dist":101},
+  {"osm":"way/823440756","type":"yes","height":6.0,"from":"type default","dist":102,"name":"タイヤガレージ"},
+  {"osm":"way/823826457","type":"yes","height":6.0,"from":"type default","dist":110},
+  {"osm":"way/823826459","type":"yes","height":6.0,"from":"type default","dist":110},
+  {"osm":"way/823821172","type":"yes","height":6.0,"from":"type default","dist":117},
+  {"osm":"way/823826458","type":"yes","height":6.0,"from":"type default","dist":125},
+  {"osm":"way/823454801","type":"yes","height":6.0,"from":"type default","dist":131},
+  {"osm":"way/823821174","type":"yes","height":6.0,"from":"type default","dist":132},
+  {"osm":"way/823454802","type":"yes","height":6.0,"from":"type default","dist":133},
+  {"osm":"way/823821173","type":"yes","height":6.0,"from":"type default","dist":140},
+  {"osm":"way/823826454","type":"yes","height":6.0,"from":"type default","dist":165},
+  {"osm":"way/823821176","type":"yes","height":6.0,"from":"type default","dist":181},
+  {"osm":"way/823454797","type":"yes","height":6.0,"from":"type default","dist":245,"name":"メインゲート"},
+  {"osm":"way/823821177","type":"yes","height":6.0,"from":"type default","dist":276},
+  {"osm":"way/823454798","type":"yes","height":6.0,"from":"type default","dist":284},
+  {"osm":"way/823454799","type":"yes","height":6.0,"from":"type default","dist":305},
+  {"osm":"way/1099462331","type":"yes","height":6.0,"from":"type default","dist":554},
+  {"osm":"way/1099462330","type":"yes","height":6.0,"from":"type default","dist":635},
+  {"osm":"way/1099462329","type":"yes","height":6.0,"from":"type default","dist":636},
+  {"osm":"way/1099462328","type":"yes","height":6.0,"from":"type default","dist":661},
+  {"osm":"way/1099462327","type":"yes","height":6.0,"from":"type default","dist":730},
+  {"osm":"way/1099462325","type":"yes","height":6.0,"from":"type default","dist":733}
+ ]
+}

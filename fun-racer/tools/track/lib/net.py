@@ -17,9 +17,11 @@ USER_AGENT = "fun-racer/0.1 (track builder)"
 OSM_API = "https://api.openstreetmap.org/api/0.6"
 TOPO_API = "https://api.opentopodata.org/v1"
 # Overpass (the surroundings step): public instances, tried in turn. Their usage policy asks
-# for an identifying user agent and no parallel requests.
-OVERPASS_APIS = ("https://overpass-api.de/api/interpreter",
-                 "https://maps.mail.ru/osm/tools/overpass/api/interpreter")
+# for an identifying user agent and no parallel requests. The official interpreter is often
+# at capacity, so the mirror that still answers a small query goes first; later attempts
+# alternate.
+OVERPASS_APIS = ("https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+                 "https://overpass-api.de/api/interpreter")
 OVERPASS_USER_AGENT = "fun-racer/0.1 (track builder; https://github.com/YannickDurindel/fun)"
 OVERPASS_LOCK = "~/.cache/fun-racer/overpass.lock"
 OVERPASS_PAUSE = 2.0      # s between two requests, whichever build makes them
@@ -155,15 +157,18 @@ def _overpass_wait(lock_path, now=time.time, sleep=time.sleep):
         sleep(wait)
 
 
-def _overpass_request(fetcher, query, opener=None, sleep=time.sleep):
+def _overpass_request(fetcher, query, opener=None, sleep=time.sleep, retries=None):
     """One Overpass answer as parsed JSON, trying the mirrors in turn. The public servers
     answer 429 (too many requests) and 504 (busy) routinely: those are retried with a growing
-    pause, and so is the "remark" a server sends with HTTP 200 when it ran out of time."""
+    pause, and so is the "remark" a server sends with HTTP 200 when it ran out of time.
+    ``retries`` overrides OVERPASS_RETRIES (a caller that will split the box on failure asks
+    for fewer)."""
     import urllib.parse
+    ntry = OVERPASS_RETRIES if retries is None else retries
     opener = opener or (lambda req: urllib.request.urlopen(req, timeout=OVERPASS_TIMEOUT + 30).read())
     data = urllib.parse.urlencode({"data": query}).encode()
     err = None
-    for attempt in range(OVERPASS_RETRIES):
+    for attempt in range(ntry):
         url = OVERPASS_APIS[attempt % len(OVERPASS_APIS)]
         try:
             req = urllib.request.Request(url, data=data, headers={
@@ -182,26 +187,19 @@ def _overpass_request(fetcher, query, opener=None, sleep=time.sleep):
                 raise BuildError(f"Overpass rejected the query (HTTP 400): {query[:200]}") from e
         except Exception as e:  # timeouts, connection resets, a truncated JSON body
             err = e
-        if attempt + 1 < OVERPASS_RETRIES:
+        if attempt + 1 < ntry:
             pause = min(120.0, 8.0 * 2 ** attempt)
-            fetcher.log(f"  Overpass retry {attempt + 1}/{OVERPASS_RETRIES - 1} in {pause:.0f} s: {err}")
+            fetcher.log(f"  Overpass retry {attempt + 1}/{ntry - 1} in {pause:.0f} s: {err}")
             sleep(pause)
     raise BuildError(f"Overpass download failed: {err} (the public servers are often busy; "
                      "run the step again later)")
 
 
-def fetch_overpass(fetcher, query, name, reduce=None):
-    """Cached answer to an Overpass QL ``query`` as bytes. ``reduce`` (parsed JSON -> bytes)
-    turns the answer into what is kept in the cache file ``name``; default: the answer as is.
-
-    Overpass asks for one request at a time per user. Builds of several tracks may run side by
-    side, so the request is made under a machine-wide file lock, at least OVERPASS_PAUSE
-    seconds after the previous one."""
-    if fetcher.cached(name):
-        return fetcher.read(name)
+def overpass_json(fetcher, query, retries=None):
+    """One Overpass answer as parsed JSON, under the same machine-wide lock as
+    ``fetch_overpass``. Not cached: a caller that merges several tiles writes one file."""
     if fetcher.offline:
-        raise BuildError(f"--offline given but the Overpass answer {name} is not in the cache "
-                         f"({fetcher.cache_dir})")
+        raise BuildError("--offline given but an Overpass answer was requested")
     import fcntl
     lock_path = os.path.expanduser(OVERPASS_LOCK)
     os.makedirs(os.path.dirname(lock_path), exist_ok=True)
@@ -209,10 +207,25 @@ def fetch_overpass(fetcher, query, name, reduce=None):
         fcntl.flock(lock, fcntl.LOCK_EX)
         try:
             _overpass_wait(lock_path)
-            res = _overpass_request(fetcher, query)
+            return _overpass_request(fetcher, query, retries=retries)
         finally:
             os.utime(lock_path)
             fcntl.flock(lock, fcntl.LOCK_UN)
+
+
+def fetch_overpass(fetcher, query, name, reduce=None, retries=None):
+    """Cached answer to an Overpass QL ``query`` as bytes. ``reduce`` (parsed JSON -> bytes)
+    turns the answer into what is kept in the cache file ``name``; default: the answer as is.
+
+    Overpass asks for one request at a time per user. Builds of several tracks may run side by
+    side, so the request is made under a machine-wide file lock, at least OVERPASS_PAUSE
+    seconds after the previous one. ``retries`` overrides OVERPASS_RETRIES."""
+    if fetcher.cached(name):
+        return fetcher.read(name)
+    if fetcher.offline:
+        raise BuildError(f"--offline given but the Overpass answer {name} is not in the cache "
+                         f"({fetcher.cache_dir})")
+    res = overpass_json(fetcher, query, retries=retries)
     body = reduce(res) if reduce else json.dumps(res, separators=(",", ":")).encode()
     fetcher.write(name, body)
     return body

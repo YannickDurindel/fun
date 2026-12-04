@@ -1,7 +1,7 @@
 {
  "version": 1,
  "frame": "Godot metres: x=east, y=up (relative to finish line), z=-north; origin at finish line",
- "attribution": "Surroundings (c) OpenStreetMap contributors (ODbL 1.0), via the Overpass API.",
+ "attribution": "Surroundings (c) OpenStreetMap contributors (ODbL 1.0), via the Overpass API. Ground cover (c) ESA WorldCover 2021 (CC BY 4.0), contains modified Copernicus Sentinel data.",
  "osm_base": "2026-10-31T12:57:02Z",
  "landcover": {
   "classes": [
@@ -33,14 +33,14 @@
    "nz": 240
   },
   "near_share": {
-   "grass": 0.4199,
-   "forest": 0.0,
-   "water": 0.0,
+   "grass": 0.2038,
+   "forest": 0.2155,
+   "water": 0.0002,
    "sand": 0.0,
    "paved": 0.5791,
-   "farmland": 0.0,
+   "farmland": 0.0003,
    "rock": 0.0,
-   "gravel": 0.001,
+   "gravel": 0.0011,
    "scrub": 0.0,
    "beach": 0.0
   }
@@ -87,7 +87,7 @@
    "species"
   ],
   "record_bytes": 20,
-  "count": 1,
+  "count": 2012,
   "species": [
    "broadleaved",
    "needleleaved",
@@ -95,13 +95,13 @@
    "bush"
   ],
   "species_counts": {
-   "broadleaved": 0,
-   "needleleaved": 1,
+   "broadleaved": 1327,
+   "needleleaved": 685,
    "palm": 0,
    "bush": 0
   },
   "chunk_m": 400.0,
-  "chunks": [[15,15,0,1]]
+  "chunks": [[13,13,0,548],[13,14,548,453],[13,15,1001,238],[13,16,1239,2],[14,13,1241,352],[14,14,1593,157],[14,15,1750,37],[14,16,1787,1],[15,13,1788,29],[15,14,1817,12],[15,15,1829,1],[15,16,1830,1],[16,13,1831,122],[16,14,1953,58],[16,15,2011,1]]
  },
  "water": [],
  "roofs": [],

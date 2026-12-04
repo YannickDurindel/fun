@@ -956,3 +956,5 @@ func _apply_verge() -> void:
 					(copy as BaseMaterial3D).albedo_color = grass
 				copies[mat] = copy
 			mi.set_surface_override_material(surf, copies[mat])
+	# Sand and snow venues have no lawn at all (this also covers the copies made above).
+	_env.loose_surface(_track)

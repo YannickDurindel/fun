@@ -1,0 +1,131 @@
+{
+ "version": 1,
+ "frame": "Godot metres: x=east, y=up (relative to finish line), z=-north; origin at finish line",
+ "attribution": "Surroundings (c) OpenStreetMap contributors (ODbL 1.0), via the Overpass API. Ground cover (c) ESA WorldCover 2021 (CC BY 4.0), contains modified Copernicus Sentinel data.",
+ "osm_base": "2026-12-03T23:00:31Z",
+ "landcover": {
+  "classes": [
+   "grass",
+   "forest",
+   "water",
+   "sand",
+   "paved",
+   "farmland",
+   "rock",
+   "gravel",
+   "scrub",
+   "beach"
+  ],
+  "near": {
+   "file": "landcover.png",
+   "x0": -1000.0,
+   "z0": -1000.0,
+   "step": 2.5,
+   "nx": 800,
+   "nz": 800
+  },
+  "far": {
+   "file": "landcover_far.png",
+   "x0": -6000.0,
+   "z0": -6000.0,
+   "step": 50.0,
+   "nx": 240,
+   "nz": 240
+  },
+  "near_share": {
+   "grass": 0.5271,
+   "forest": 0.1798,
+   "water": 0.0007,
+   "sand": 0.0,
+   "paved": 0.2702,
+   "farmland": 0.0164,
+   "rock": 0.0,
+   "gravel": 0.0021,
+   "scrub": 0.0037,
+   "beach": 0.0
+  }
+ },
+ "mesh": {
+  "file": "scenery.glb",
+  "chunk_m": 400.0,
+  "chunk_x0": -6000.0,
+  "chunk_z0": -6000.0,
+  "node": "chunk_<i>_<j>, i = floor((x - chunk_x0) / chunk_m), j = floor((z - chunk_z0) / chunk_m)",
+  "materials": [
+   "building_wall",
+   "building_roof",
+   "building_glass",
+   "stand_seats",
+   "stand_structure",
+   "concrete",
+   "metal",
+   "emissive_window",
+   "emissive_light"
+  ],
+  "triangles": {
+   "building_wall": 196,
+   "building_roof": 76,
+   "building_glass": 0,
+   "stand_seats": 232,
+   "stand_structure": 304,
+   "concrete": 148,
+   "metal": 0,
+   "emissive_window": 0,
+   "emissive_light": 0
+  },
+  "vertices": 1798,
+  "chunks": 6
+ },
+ "trees": {
+  "file": "scenery_points.bin",
+  "dtype": "float32",
+  "record": [
+   "x",
+   "y",
+   "z",
+   "height",
+   "species"
+  ],
+  "record_bytes": 20,
+  "count": 3160,
+  "species": [
+   "broadleaved",
+   "needleleaved",
+   "palm",
+   "bush"
+  ],
+  "species_counts": {
+   "broadleaved": 2037,
+   "needleleaved": 1101,
+   "palm": 0,
+   "bush": 22
+  },
+  "chunk_m": 400.0,
+  "chunks": [[12,13,0,8],[12,14,8,61],[12,15,69,161],[12,16,230,137],[12,17,367,16],[13,12,383,4],[13,13,387,10],[13,14,397,109],[13,15,506,625],[13,16,1131,241],[13,17,1372,27],[14,12,1399,132],[14,13,1531,91],[14,15,1622,45],[14,16,1667,352],[14,17,2019,208],[15,12,2227,158],[15,13,2385,200],[15,14,2585,20],[15,17,2605,58],[16,12,2663,28],[16,13,2691,6],[16,14,2697,11],[16,15,2708,11],[16,16,2719,14],[16,17,2733,80],[17,12,2813,152],[17,13,2965,16],[17,14,2981,17],[17,15,2998,27],[17,16,3025,42],[17,17,3067,93]]
+ },
+ "water": [],
+ "roofs": [],
+ "counts": {
+  "buildings": 11,
+  "grandstands": 3,
+  "canopies": 0,
+  "bridges": 2,
+  "masts": 1,
+  "lamps": 0,
+  "skyline": 0,
+  "cut_by_road": 0
+ },
+ "default_heights": [
+  {"osm":"way/879890747","type":"yes","height":6.0,"from":"type default","dist":26},
+  {"osm":"way/879890748","type":"yes","height":6.0,"from":"type default","dist":64},
+  {"osm":"way/288004312","type":"tribune","height":6.0,"from":"type default","dist":66},
+  {"osm":"way/256796526","type":"yes","height":6.0,"from":"type default","dist":449,"name":"Alpha Mall"},
+  {"osm":"way/256796527","type":"yes","height":6.0,"from":"type default","dist":500},
+  {"osm":"way/296993121","type":"yes","height":6.0,"from":"type default","dist":547},
+  {"osm":"way/296993152","type":"yes","height":6.0,"from":"type default","dist":584},
+  {"osm":"way/296993117","type":"yes","height":6.0,"from":"type default","dist":601},
+  {"osm":"way/296993140","type":"yes","height":6.0,"from":"type default","dist":617},
+  {"osm":"way/296993131","type":"yes","height":6.0,"from":"type default","dist":631},
+  {"osm":"way/296993142","type":"yes","height":6.0,"from":"type default","dist":660}
+ ]
+}

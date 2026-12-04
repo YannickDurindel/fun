@@ -290,6 +290,98 @@ class ReduceTest(unittest.TestCase):
         self.assertNotEqual(a["near"][2].split("_")[2], a["far"][2].split("_")[2])
         self.assertIn("[bbox:", a["near"][0])
         self.assertIn('"natural"="coastline"', a["far"][0])
+        self.assertEqual(len(a["far"]), 4)   # query, land-cover box, cache name, sky box
+
+    def test_quarters_cover_the_box_and_meet_on_the_mid_lines(self):
+        box = (36.0, 140.0, 36.2, 140.4)
+        tiles = sur.quarters(box)
+        self.assertEqual(len(tiles), 4)
+        s, w, n, e = box
+        self.assertEqual({t[0] for t in tiles} | {t[2] for t in tiles}, {s, (s + n) / 2, n})
+        self.assertEqual({t[1] for t in tiles} | {t[3] for t in tiles}, {w, (w + e) / 2, e})
+        for ts, tw, tn, te in tiles:
+            self.assertLessEqual(s, ts)
+            self.assertLessEqual(w, tw)
+            self.assertGreaterEqual(n, tn)
+            self.assertGreaterEqual(e, te)
+            self.assertLess(ts, tn)
+            self.assertLess(tw, te)
+        merged = sur._merge_overpass([
+            {"osm3s": {"timestamp_osm_base": "t"}, "elements": [
+                {"type": "way", "id": 1}, {"type": "way", "id": 2}]},
+            {"elements": [{"type": "way", "id": 2}, {"type": "way", "id": 3}]},
+        ])
+        self.assertEqual(sorted(el["id"] for el in merged["elements"]), [1, 2, 3])
+        self.assertEqual(merged["osm3s"]["timestamp_osm_base"], "t")
+
+    def test_a_failed_box_is_split_and_only_a_complete_answer_is_cached(self):
+        import re
+        from unittest.mock import patch
+        box = (36.0, 140.0, 36.2, 140.4)
+        name = "surroundings_near_test.json"
+
+        def reduce(res):
+            return json.dumps([el["id"] for el in res["elements"]]).encode()
+
+        def bbox_of(query):
+            m = re.search(r"\[bbox:([0-9.]+),([0-9.]+),([0-9.]+),([0-9.]+)\]", query)
+            return tuple(float(x) for x in m.groups())
+
+        def run(answer, empty_ok=False, offline=False):
+            with tempfile.TemporaryDirectory() as d:
+                f = net.Fetcher(d, offline=offline, log=helpers.silent)
+                with patch.object(sur.net, "fetch_overpass", side_effect=BuildError("full box failed")), \
+                     patch.object(sur.net, "overpass_json", side_effect=answer):
+                    body = sur._fetch_boxed(
+                        f, "whole", box, None, name, lambda b, sky: sur.near_query(b),
+                        reduce, helpers.silent, "near", empty_ok)
+                return body, f.cached(name)
+
+        n = {"i": 0}
+
+        def ok(fetcher, query, retries=None):
+            n["i"] += 1
+            return {"elements": [{"type": "node", "id": n["i"]}], "osm3s": {}}
+
+        body, cached = run(ok)
+        self.assertTrue(cached)
+        self.assertEqual(json.loads(body), [1, 2, 3, 4])   # four quarters, no further split
+
+        def ne_gone(fetcher, query, retries=None):
+            s, w, _, _ = bbox_of(query)
+            if s >= 36.1 - 1e-6 and w >= 140.2 - 1e-6:
+                raise BuildError("ne down")
+            n["i"] += 1
+            return {"elements": [{"type": "node", "id": n["i"]}], "osm3s": {}}
+
+        n["i"] = 0
+        body, cached = run(ne_gone)
+        self.assertFalse(cached)                            # a partial answer is not cached
+        self.assertEqual(len(json.loads(body)), 3)          # the other three quarters
+
+        def parent_only(fetcher, query, retries=None):
+            s, w, north, e = bbox_of(query)
+            if (abs(s - 36.1) < 1e-6 and abs(north - 36.2) < 1e-6
+                    and abs(w - 140.2) < 1e-6 and abs(e - 140.4) < 1e-6):
+                raise BuildError("parent down")
+            n["i"] += 1
+            return {"elements": [{"type": "node", "id": n["i"]}], "osm3s": {}}
+
+        n["i"] = 0
+        body, cached = run(parent_only)
+        self.assertTrue(cached)                             # the four children completed the box
+        self.assertEqual(len(json.loads(body)), 7)
+
+        with self.assertRaises(BuildError):
+            run(lambda fetcher, query, retries=None: (_ for _ in ()).throw(BuildError("down")))
+        body, cached = run(lambda fetcher, query, retries=None: (_ for _ in ()).throw(BuildError("down")),
+                           empty_ok=True)
+        self.assertEqual(json.loads(body), [])
+        self.assertFalse(cached)
+
+        with patch.object(sur.net, "overpass_json", side_effect=AssertionError("offline must not tile")):
+            with self.assertRaises(BuildError):
+                run(lambda fetcher, query, retries=None: None, offline=True)
 
 
 @unittest.skipUnless(HAVE_NUMPY, "the surroundings step needs numpy, scipy and pillow")

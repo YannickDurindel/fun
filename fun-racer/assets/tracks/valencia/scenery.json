@@ -1,0 +1,171 @@
+{
+ "version": 1,
+ "frame": "Godot metres: x=east, y=up (relative to finish line), z=-north; origin at finish line",
+ "attribution": "Surroundings (c) OpenStreetMap contributors (ODbL 1.0), via the Overpass API. Ground cover (c) ESA WorldCover 2021 (CC BY 4.0), contains modified Copernicus Sentinel data.",
+ "osm_base": "2026-12-03T23:23:22Z",
+ "landcover": {
+  "classes": [
+   "grass",
+   "forest",
+   "water",
+   "sand",
+   "paved",
+   "farmland",
+   "rock",
+   "gravel",
+   "scrub",
+   "beach"
+  ],
+  "near": {
+   "file": "landcover.png",
+   "x0": -1000.0,
+   "z0": -1200.0,
+   "step": 2.5,
+   "nx": 720,
+   "nz": 800
+  },
+  "far": {
+   "file": "landcover_far.png",
+   "x0": -6000.0,
+   "z0": -6200.0,
+   "step": 50.0,
+   "nx": 240,
+   "nz": 240
+  },
+  "near_share": {
+   "grass": 0.2741,
+   "forest": 0.1171,
+   "water": 0.0041,
+   "sand": 0.0005,
+   "paved": 0.3375,
+   "farmland": 0.0318,
+   "rock": 0.0377,
+   "gravel": 0.0166,
+   "scrub": 0.1805,
+   "beach": 0.0
+  }
+ },
+ "mesh": {
+  "file": "scenery.glb",
+  "chunk_m": 400.0,
+  "chunk_x0": -6000.0,
+  "chunk_z0": -6400.0,
+  "node": "chunk_<i>_<j>, i = floor((x - chunk_x0) / chunk_m), j = floor((z - chunk_z0) / chunk_m)",
+  "materials": [
+   "building_wall",
+   "building_roof",
+   "building_glass",
+   "stand_seats",
+   "stand_structure",
+   "concrete",
+   "metal",
+   "emissive_window",
+   "emissive_light"
+  ],
+  "triangles": {
+   "building_wall": 470,
+   "building_roof": 143,
+   "building_glass": 0,
+   "stand_seats": 232,
+   "stand_structure": 304,
+   "concrete": 160,
+   "metal": 0,
+   "emissive_window": 0,
+   "emissive_light": 0
+  },
+  "vertices": 2501,
+  "chunks": 15
+ },
+ "trees": {
+  "file": "scenery_points.bin",
+  "dtype": "float32",
+  "record": [
+   "x",
+   "y",
+   "z",
+   "height",
+   "species"
+  ],
+  "record_bytes": 20,
+  "count": 3041,
+  "species": [
+   "broadleaved",
+   "needleleaved",
+   "palm",
+   "bush"
+  ],
+  "species_counts": {
+   "broadleaved": 1181,
+   "needleleaved": 664,
+   "palm": 0,
+   "bush": 1196
+  },
+  "chunk_m": 400.0,
+  "chunks": [[12,13,0,183],[12,14,183,215],[12,15,398,162],[12,16,560,178],[12,17,738,278],[13,13,1016,339],[13,14,1355,338],[13,15,1693,252],[13,16,1945,125],[13,17,2070,96],[14,13,2166,122],[14,14,2288,237],[14,15,2525,63],[14,16,2588,67],[15,13,2655,26],[15,14,2681,13],[15,15,2694,11],[15,16,2705,33],[15,17,2738,44],[16,13,2782,164],[16,14,2946,17],[16,15,2963,24],[16,16,2987,4],[16,17,2991,50]]
+ },
+ "water": [
+  {"level":23.35,"kind":"lake","polygon":[[-993.71,509.49],[-1000.0,516.99],[-1000.0,504.39]],"triangles":[2,0,1]},
+  {"level":25.27,"kind":"lake","polygon":[[-991.91,491.01],[-993.97,494.57],[-997.84,497.24],[-1000.0,497.34],[-1000.0,480.78],[-998.01,480.87],[-994.06,483.32],[-992.43,487.11]],"triangles":[7,0,1,6,7,1,5,6,1,4,5,1,3,4,1,2,3,1]},
+  {"level":14.22,"kind":"river","polygon":[[-427.08,150.0],[-419.23,123.85],[-405.57,96.56],[-400.58,88.32],[-394.31,80.86],[-387.77,76.18],[-379.09,73.29],[-370.24,76.85],[-366.63,84.54],[-367.83,100.13],[-372.22,110.15],[-380.38,123.18],[-380.02,150.0]],"triangles":[12,0,1,11,12,1,10,11,1,9,10,1,8,9,1,7,8,1,6,7,1,5,6,1,4,5,1,3,4,1,2,3,1]},
+  {"level":11.61,"kind":"river","polygon":[[-427.66,151.91],[-427.08,150.0],[-380.02,150.0],[-379.87,160.82],[-389.15,161.93],[-391.13,165.16],[-389.49,169.17],[-381.5,171.62],[-385.11,181.2],[-397.57,192.11],[-407.2,197.68],[-418.46,196.12],[-425.68,190.11],[-426.8,183.2]],"triangles":[13,0,1,12,13,1,11,12,1,10,11,1,9,10,1,8,9,1,1,2,3,1,3,4,1,4,5,8,1,5,8,5,6,7,8,6]}
+ ],
+ "roofs": [],
+ "counts": {
+  "buildings": 46,
+  "grandstands": 3,
+  "canopies": 0,
+  "bridges": 2,
+  "masts": 2,
+  "lamps": 0,
+  "skyline": 0,
+  "cut_by_road": 0
+ },
+ "default_heights": [
+  {"osm":"way/556948357","type":"yes","height":6.0,"from":"type default","dist":42},
+  {"osm":"way/556948363","type":"yes","height":6.0,"from":"type default","dist":46,"name":"Pit - Lane Circuit Ricardo Tormo"},
+  {"osm":"way/1331674079","type":"yes","height":6.0,"from":"type default","dist":46},
+  {"osm":"way/1331674095","type":"yes","height":2.8,"from":"type default","dist":53},
+  {"osm":"way/1331674094","type":"yes","height":6.0,"from":"type default","dist":86},
+  {"osm":"way/1331674076","type":"yes","height":6.0,"from":"type default","dist":87},
+  {"osm":"way/1331674075","type":"yes","height":6.0,"from":"type default","dist":98},
+  {"osm":"way/1331674074","type":"yes","height":6.0,"from":"type default","dist":109},
+  {"osm":"way/1331674080","type":"yes","height":6.0,"from":"type default","dist":109},
+  {"osm":"way/1331674086","type":"yes","height":2.8,"from":"type default","dist":113},
+  {"osm":"way/564076284","type":"yes","height":6.0,"from":"type default","dist":114},
+  {"osm":"way/1331674071","type":"hangar","height":12.0,"from":"type default","dist":114},
+  {"osm":"way/1331674077","type":"yes","height":6.0,"from":"type default","dist":115},
+  {"osm":"way/1331674085","type":"yes","height":6.0,"from":"type default","dist":115},
+  {"osm":"way/556948382","type":"yes","height":6.0,"from":"type default","dist":116},
+  {"osm":"way/1331674087","type":"yes","height":2.8,"from":"type default","dist":117},
+  {"osm":"way/556948380","type":"yes","height":6.0,"from":"type default","dist":120},
+  {"osm":"way/564076283","type":"yes","height":6.0,"from":"type default","dist":121},
+  {"osm":"way/1331674088","type":"yes","height":6.0,"from":"type default","dist":123},
+  {"osm":"way/1331674070","type":"yes","height":6.0,"from":"type default","dist":124},
+  {"osm":"way/1331674089","type":"yes","height":6.0,"from":"type default","dist":124},
+  {"osm":"way/1331674078","type":"yes","height":6.0,"from":"type default","dist":130},
+  {"osm":"way/1331674097","type":"yes","height":6.0,"from":"type default","dist":130},
+  {"osm":"way/564076285","type":"yes","height":6.0,"from":"type default","dist":136},
+  {"osm":"way/564076286","type":"yes","height":6.0,"from":"type default","dist":145},
+  {"osm":"way/1331674073","type":"yes","height":6.0,"from":"type default","dist":146},
+  {"osm":"way/1331674099","type":"yes","height":6.0,"from":"type default","dist":154},
+  {"osm":"way/1331674098","type":"yes","height":6.0,"from":"type default","dist":159},
+  {"osm":"way/1331674082","type":"yes","height":6.0,"from":"type default","dist":194},
+  {"osm":"way/1331674083","type":"yes","height":6.0,"from":"type default","dist":200},
+  {"osm":"way/1331674081","type":"yes","height":6.0,"from":"type default","dist":204},
+  {"osm":"way/1331674084","type":"yes","height":2.8,"from":"type default","dist":205},
+  {"osm":"way/1331599092","type":"yes","height":6.0,"from":"type default","dist":206},
+  {"osm":"way/1331674093","type":"yes","height":6.0,"from":"type default","dist":239},
+  {"osm":"way/1331674090","type":"yes","height":6.0,"from":"type default","dist":356},
+  {"osm":"way/1331674091","type":"yes","height":6.0,"from":"type default","dist":373},
+  {"osm":"way/1331674092","type":"yes","height":6.0,"from":"type default","dist":393},
+  {"osm":"way/1331674072","type":"yes","height":6.0,"from":"type default","dist":477},
+  {"osm":"way/787127312","type":"yes","height":2.8,"from":"type default","dist":481},
+  {"osm":"way/819428391","type":"warehouse","height":9.0,"from":"type default","dist":481,"name":"Centro logístico Lidl"},
+  {"osm":"way/787127311","type":"yes","height":2.8,"from":"type default","dist":486},
+  {"osm":"way/1331599070","type":"yes","height":6.0,"from":"type default","dist":544},
+  {"osm":"way/787127299","type":"yes","height":6.0,"from":"type default","dist":560},
+  {"osm":"way/1331599065","type":"industrial","height":9.0,"from":"type default","dist":594},
+  {"osm":"way/1331599069","type":"industrial","height":9.0,"from":"type default","dist":607},
+  {"osm":"way/1331599059","type":"yes","height":6.0,"from":"type default","dist":618}
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "version": 1,
+ "frame": "Godot metres: x=east, y=up (relative to finish line), z=-north; origin at finish line",
+ "attribution": "Surroundings (c) OpenStreetMap contributors (ODbL 1.0), via the Overpass API. Ground cover (c) ESA WorldCover 2021 (CC BY 4.0), contains modified Copernicus Sentinel data.",
+ "osm_base": "2026-12-03T23:12:51Z",
+ "landcover": {
+  "classes": [
+   "grass",
+   "forest",
+   "water",
+   "sand",
+   "paved",
+   "farmland",
+   "rock",
+   "gravel",
+   "scrub",
+   "beach"
+  ],
+  "near": {
+   "file": "landcover.png",
+   "x0": -800.0,
+   "z0": -800.0,
+   "step": 2.5,
+   "nx": 560,
+   "nz": 560
+  },
+  "far": {
+   "file": "landcover_far.png",
+   "x0": -6000.0,
+   "z0": -6000.0,
+   "step": 50.0,
+   "nx": 240,
+   "nz": 240
+  },
+  "near_share": {
+   "grass": 0.7609,
+   "forest": 0.1044,
+   "water": 0.0009,
+   "sand": 0.0,
+   "paved": 0.0241,
+   "farmland": 0.0114,
+   "rock": 0.0003,
+   "gravel": 0.03,
+   "scrub": 0.0681,
+   "beach": 0.0
+  }
+ },
+ "mesh": {
+  "file": "scenery.glb",
+  "chunk_m": 400.0,
+  "chunk_x0": -6000.0,
+  "chunk_z0": -6000.0,
+  "node": "chunk_<i>_<j>, i = floor((x - chunk_x0) / chunk_m), j = floor((z - chunk_z0) / chunk_m)",
+  "materials": [
+   "building_wall",
+   "building_roof",
+   "building_glass",
+   "stand_seats",
+   "stand_structure",
+   "concrete",
+   "metal",
+   "emissive_window",
+   "emissive_light"
+  ],
+  "triangles": {
+   "building_wall": 56,
+   "building_roof": 14,
+   "building_glass": 0,
+   "stand_seats": 113,
+   "stand_structure": 126,
+   "concrete": 0,
+   "metal": 0,
+   "emissive_window": 0,
+   "emissive_light": 0
+  },
+  "vertices": 617,
+  "chunks": 3
+ },
+ "trees": {
+  "file": "scenery_points.bin",
+  "dtype": "float32",
+  "record": [
+   "x",
+   "y",
+   "z",
+   "height",
+   "species"
+  ],
+  "record_bytes": 20,
+  "count": 1350,
+  "species": [
+   "broadleaved",
+   "needleleaved",
+   "palm",
+   "bush"
+  ],
+  "species_counts": {
+   "broadleaved": 761,
+   "needleleaved": 336,
+   "palm": 0,
+   "bush": 253
+  },
+  "chunk_m": 400.0,
+  "chunks": [[13,13,0,34],[13,14,34,132],[13,15,166,46],[13,16,212,67],[14,13,279,133],[14,14,412,162],[14,15,574,121],[14,16,695,58],[15,13,753,246],[15,14,999,121],[15,15,1120,48],[15,16,1168,9],[16,13,1177,104],[16,14,1281,10],[16,15,1291,39],[16,16,1330,20]]
+ },
+ "water": [],
+ "roofs": [],
+ "counts": {
+  "buildings": 7,
+  "grandstands": 2,
+  "canopies": 0,
+  "bridges": 0,
+  "masts": 0,
+  "lamps": 0,
+  "skyline": 0,
+  "cut_by_road": 0
+ },
+ "default_heights": [
+  {"osm":"way/532046950","type":"yes","height":6.0,"from":"type default","dist":29},
+  {"osm":"way/532046952","type":"yes","height":6.0,"from":"type default","dist":32,"name":"Race control"},
+  {"osm":"way/532046951","type":"yes","height":6.0,"from":"type default","dist":41},
+  {"osm":"way/532046949","type":"yes","height":6.0,"from":"type default","dist":67},
+  {"osm":"way/532046947","type":"yes","height":2.8,"from":"type default","dist":99},
+  {"osm":"way/532046948","type":"yes","height":2.8,"from":"type default","dist":101},
+  {"osm":"way/1096301173","type":"yes","height":6.0,"from":"type default","dist":377}
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "version": 1,
+ "frame": "Godot metres: x=east, y=up (relative to finish line), z=-north; origin at finish line",
+ "attribution": "Surroundings (c) OpenStreetMap contributors (ODbL 1.0), via the Overpass API. Ground cover (c) ESA WorldCover 2021 (CC BY 4.0), contains modified Copernicus Sentinel data.",
+ "osm_base": "2026-12-03T22:54:28Z",
+ "landcover": {
+  "classes": [
+   "grass",
+   "forest",
+   "water",
+   "sand",
+   "paved",
+   "farmland",
+   "rock",
+   "gravel",
+   "scrub",
+   "beach"
+  ],
+  "near": {
+   "file": "landcover.png",
+   "x0": -600.0,
+   "z0": -800.0,
+   "step": 2.5,
+   "nx": 480,
+   "nz": 560
+  },
+  "far": {
+   "file": "landcover_far.png",
+   "x0": -6000.0,
+   "z0": -6000.0,
+   "step": 50.0,
+   "nx": 240,
+   "nz": 240
+  },
+  "near_share": {
+   "grass": 0.2316,
+   "forest": 0.325,
+   "water": 0.0037,
+   "sand": 0.0,
+   "paved": 0.0443,
+   "farmland": 0.1874,
+   "rock": 0.0,
+   "gravel": 0.0165,
+   "scrub": 0.1915,
+   "beach": 0.0
+  }
+ },
+ "mesh": {
+  "file": "scenery.glb",
+  "chunk_m": 400.0,
+  "chunk_x0": -6000.0,
+  "chunk_z0": -6000.0,
+  "node": "chunk_<i>_<j>, i = floor((x - chunk_x0) / chunk_m), j = floor((z - chunk_z0) / chunk_m)",
+  "materials": [
+   "building_wall",
+   "building_roof",
+   "building_glass",
+   "stand_seats",
+   "stand_structure",
+   "concrete",
+   "metal",
+   "emissive_window",
+   "emissive_light"
+  ],
+  "triangles": {
+   "building_wall": 120,
+   "building_roof": 30,
+   "building_glass": 0,
+   "stand_seats": 0,
+   "stand_structure": 0,
+   "concrete": 76,
+   "metal": 0,
+   "emissive_window": 0,
+   "emissive_light": 0
+  },
+  "vertices": 452,
+  "chunks": 3
+ },
+ "trees": {
+  "file": "scenery_points.bin",
+  "dtype": "float32",
+  "record": [
+   "x",
+   "y",
+   "z",
+   "height",
+   "species"
+  ],
+  "record_bytes": 20,
+  "count": 2886,
+  "species": [
+   "broadleaved",
+   "needleleaved",
+   "palm",
+   "bush"
+  ],
+  "species_counts": {
+   "broadleaved": 1458,
+   "needleleaved": 829,
+   "palm": 0,
+   "bush": 599
+  },
+  "chunk_m": 400.0,
+  "chunks": [[13,13,0,268],[13,14,268,107],[13,15,375,202],[13,16,577,80],[14,13,657,243],[14,14,900,167],[14,15,1067,196],[14,16,1263,181],[15,13,1444,264],[15,14,1708,185],[15,15,1893,245],[15,16,2138,142],[16,13,2280,87],[16,14,2367,243],[16,15,2610,211],[16,16,2821,65]]
+ },
+ "water": [
+  {"level":-4.28,"kind":"lake","polygon":[[153.03,-55.23],[154.23,-41.28],[146.37,-40.73],[145.18,-54.57]],"triangles":[3,0,1,2,3,1]},
+  {"level":11.65,"kind":"lake","polygon":[[-540.18,-410.61],[-532.83,-402.2],[-540.69,-394.12],[-548.63,-403.09]],"triangles":[3,0,1,2,3,1]}
+ ],
+ "roofs": [],
+ "counts": {
+  "buildings": 15,
+  "grandstands": 0,
+  "canopies": 0,
+  "bridges": 1,
+  "masts": 0,
+  "lamps": 0,
+  "skyline": 0,
+  "cut_by_road": 0
+ },
+ "default_heights": [
+  {"osm":"way/753915408","type":"yes","height":6.0,"from":"type default","dist":24},
+  {"osm":"way/753915399","type":"garage","height":3.0,"from":"type default","dist":25},
+  {"osm":"way/753915398","type":"yes","height":6.0,"from":"type default","dist":26,"name":"Restaurante Kartódromo Valencia"},
+  {"osm":"way/753915400","type":"garage","height":3.0,"from":"type default","dist":27},
+  {"osm":"way/753915411","type":"yes","height":6.0,"from":"type default","dist":36},
+  {"osm":"way/753915409","type":"yes","height":6.0,"from":"type default","dist":37},
+  {"osm":"way/753915410","type":"yes","height":6.0,"from":"type default","dist":38},
+  {"osm":"way/753915401","type":"garage","height":3.0,"from":"type default","dist":44},
+  {"osm":"way/753915412","type":"yes","height":6.0,"from":"type default","dist":63},
+  {"osm":"way/753915402","type":"garage","height":3.0,"from":"type default","dist":77},
+  {"osm":"way/753915403","type":"garage","height":3.0,"from":"type default","dist":78},
+  {"osm":"way/753915404","type":"garage","height":3.0,"from":"type default","dist":88},
+  {"osm":"way/753915405","type":"yes","height":6.0,"from":"type default","dist":109},
+  {"osm":"way/753915406","type":"yes","height":6.0,"from":"type default","dist":117},
+  {"osm":"way/1332737833","type":"yes","height":2.8,"from":"type default","dist":578}
+ ]
+}

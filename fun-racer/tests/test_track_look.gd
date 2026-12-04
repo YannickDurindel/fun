@@ -5,7 +5,7 @@ extends TestCase
 const SCREEN := "res://scenes/menu/settings.tscn"
 const LE_MANS := "res://assets/tracks/wec_le_mans/environment.json"
 const SURVEY := "res://assets/tracks/wec_le_mans_survey/environment.json"
-const PLAIN := "res://assets/tracks/baku/environment.json"   # has a file, without "look"
+const PLAIN := "res://assets/tracks/las_vegas/environment.json"   # has a file, without "look"
 
 func _restore() -> void:
 	Settings.set_value("graphics", "track_look", Settings.default_value("graphics", "track_look"))

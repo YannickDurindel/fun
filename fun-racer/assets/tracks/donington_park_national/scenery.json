@@ -1,7 +1,7 @@
 {
  "version": 1,
  "frame": "Godot metres: x=east, y=up (relative to finish line), z=-north; origin at finish line",
- "attribution": "Surroundings (c) OpenStreetMap contributors (ODbL 1.0), via the Overpass API.",
+ "attribution": "Surroundings (c) OpenStreetMap contributors (ODbL 1.0), via the Overpass API. Ground cover (c) ESA WorldCover 2021 (CC BY 4.0), contains modified Copernicus Sentinel data.",
  "osm_base": "2026-10-18T14:51:05Z",
  "landcover": {
   "classes": [
@@ -33,12 +33,12 @@
    "nz": 240
   },
   "near_share": {
-   "grass": 0.774,
-   "forest": 0.1037,
+   "grass": 0.6907,
+   "forest": 0.1524,
    "water": 0.0013,
    "sand": 0.0,
    "paved": 0.0998,
-   "farmland": 0.0,
+   "farmland": 0.0347,
    "rock": 0.0,
    "gravel": 0.0189,
    "scrub": 0.0023,
@@ -66,14 +66,14 @@
    "building_wall": 954,
    "building_roof": 328,
    "building_glass": 22,
-   "stand_seats": 0,
-   "stand_structure": 0,
+   "stand_seats": 228,
+   "stand_structure": 300,
    "concrete": 0,
    "metal": 28,
    "emissive_window": 0,
    "emissive_light": 0
   },
-  "vertices": 2468,
+  "vertices": 3470,
   "chunks": 14
  },
  "trees": {
@@ -87,7 +87,7 @@
    "species"
   ],
   "record_bytes": 20,
-  "count": 2222,
+  "count": 3109,
   "species": [
    "broadleaved",
    "needleleaved",
@@ -95,13 +95,13 @@
    "bush"
   ],
   "species_counts": {
-   "broadleaved": 1703,
-   "needleleaved": 499,
+   "broadleaved": 2273,
+   "needleleaved": 816,
    "palm": 0,
    "bush": 20
   },
   "chunk_m": 400.0,
-  "chunks": [[12,13,0,144],[12,14,144,473],[12,15,617,54],[13,13,671,108],[13,14,779,145],[13,15,924,20],[13,16,944,5],[14,13,949,110],[14,14,1059,130],[14,15,1189,115],[14,16,1304,16],[15,13,1320,107],[15,14,1427,146],[15,15,1573,15],[15,16,1588,70],[16,13,1658,137],[16,15,1795,79],[16,16,1874,50],[17,13,1924,159],[17,14,2083,15],[17,15,2098,91],[17,16,2189,33]]
+  "chunks": [[12,13,0,237],[12,14,237,552],[12,15,789,97],[12,16,886,23],[13,13,909,121],[13,14,1030,175],[13,15,1205,40],[13,16,1245,116],[14,13,1361,138],[14,14,1499,195],[14,15,1694,138],[14,16,1832,57],[15,13,1889,168],[15,14,2057,230],[15,15,2287,15],[15,16,2302,98],[16,13,2400,159],[16,14,2559,35],[16,15,2594,82],[16,16,2676,101],[17,13,2777,185],[17,14,2962,18],[17,15,2980,94],[17,16,3074,35]]
  },
  "water": [
   {"level":-14.67,"kind":"river","polygon":[[-2.98,-150.0],[-1.82,-151.53],[0.0,-152.99],[0.0,-150.0]],"triangles":[3,0,1,2,3,1]},
@@ -114,7 +114,7 @@
  "roofs": [],
  "counts": {
   "buildings": 74,
-  "grandstands": 0,
+  "grandstands": 3,
   "canopies": 0,
   "bridges": 1,
   "masts": 0,

@@ -1,0 +1,72 @@
+{
+ "preset": "temperate_day",
+ "look": "detailed",
+ "sun": {
+  "azimuth_deg": 189,
+  "elevation_deg": 36,
+  "color": [
+   1.0,
+   0.95,
+   0.87
+  ],
+  "energy": 1.55
+ },
+ "realistic": {
+  "sky": {
+   "hdri": "kloofendal_48d_partly_cloudy_puresky",
+   "hdri_energy": 1.0
+  },
+  "verge": {
+   "grass_color": [
+    0.16,
+    0.3,
+    0.09
+   ],
+   "dry_color": [
+    0.32,
+    0.34,
+    0.15
+   ]
+  },
+  "terrain_palette": {
+   "grass": [
+    [
+     0.16,
+     0.28,
+     0.09
+    ],
+    [
+     0.24,
+     0.36,
+     0.13
+    ]
+   ]
+  }
+ },
+ "verge": {
+  "grass_color": [
+   0.16,
+   0.3,
+   0.09
+  ],
+  "dry_color": [
+   0.32,
+   0.34,
+   0.15
+  ]
+ },
+ "terrain_palette": {
+  "grass": [
+   [
+    0.16,
+    0.28,
+    0.09
+   ],
+   [
+    0.24,
+    0.36,
+    0.13
+   ]
+  ]
+ }
+}

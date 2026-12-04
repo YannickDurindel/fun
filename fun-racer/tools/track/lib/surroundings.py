@@ -656,20 +656,105 @@ def _cache_name(kind, boxes):
     return f"surroundings_{kind}_{hashlib.sha1(key.encode()).hexdigest()[:10]}.json"
 
 
+def quarters(box):
+    """Four (s, w, n, e) tiles that cover ``box`` and meet on its mid lines."""
+    s, w, n, e = box
+    ml, mw = (s + n) / 2.0, (w + e) / 2.0
+    return [(s, w, ml, mw), (s, mw, ml, e), (ml, w, n, mw), (ml, mw, n, e)]
+
+
+def _merge_overpass(parts):
+    """One Overpass JSON document from several tile answers. A feature on a tile edge is
+    returned twice; the id keeps one copy. ``out geom`` returns the whole way, not a clip."""
+    seen = set()
+    elements = []
+    osm3s = None
+    for res in parts:
+        if osm3s is None and res.get("osm3s"):
+            osm3s = res["osm3s"]
+        for el in res.get("elements", []):
+            key = (el.get("type"), el.get("id"))
+            if key in seen:
+                continue
+            seen.add(key)
+            elements.append(el)
+    return {"elements": elements, "osm3s": osm3s or {}}
+
+
 def queries(proj, near_rect, far_rect, far_margin):
-    """{"near": (query, bbox, cache file), "far": ...} for a track's rectangles."""
+    """{"near": (query, bbox, cache file), "far": (query, bbox, cache file, sky box)}."""
     nb = _latlon_box(proj, near_rect, NEAR_QUERY_SNAP)
     fb = _latlon_box(proj, far_rect, FAR_QUERY_SNAP)
     sky = _latlon_box(proj, [near_rect[0] - far_margin, near_rect[1] + far_margin,
                              near_rect[2] - far_margin, near_rect[3] + far_margin], FAR_QUERY_SNAP)
     return {"near": (near_query(nb), nb, _cache_name("near", [nb])),
-            "far": (far_query(fb, sky), fb, _cache_name("far", [fb, sky]))}
+            "far": (far_query(fb, sky), fb, _cache_name("far", [fb, sky]), sky)}
+
+
+def _boxes(bbox, sky):
+    """(box, sky box) pairs covering ``bbox``. ``sky`` None is the near query, which has no
+    separate skyline box."""
+    if sky is None:
+        return [(b, None) for b in quarters(bbox)]
+    return list(zip(quarters(bbox), quarters(sky)))
+
+
+def _fetch_boxed(fetcher, whole_query, bbox, sky, name, query_of, reduce, log, label, empty_ok):
+    """Cache bytes for one surroundings query.
+
+    Both mirrors are tried once. A box they still refuse (a few kilometres of buildings, or
+    the 12 km land-cover box) is split into four, and a quarter that fails is split once
+    more. A complete answer is cached under ``name``. A partial answer is returned and left
+    uncached, so the next run tries the servers again. No answer at all is an empty document
+    when ``empty_ok`` (far land cover) and an error otherwise (near buildings and trees)."""
+    try:
+        # retries=2 is one attempt on each mirror, then an 8 s pause. The default of 8
+        # retries spends minutes on a box neither server will answer.
+        return net.fetch_overpass(fetcher, whole_query, name, reduce, retries=2)
+    except BuildError as err:
+        if fetcher.offline:
+            raise
+        log(f"  {label} query failed ({err}); splitting the box")
+
+    def ask(box, sky_box, what):
+        log(f"  Overpass: {what} ...")
+        try:
+            return net.overpass_json(fetcher, query_of(box, sky_box), retries=2)
+        except BuildError as err:
+            log(f"  {what} failed ({err})")
+            return err
+
+    parts = []
+    missed = 0
+    for i, (tile, tile_sky) in enumerate(_boxes(bbox, sky), start=1):
+        got = ask(tile, tile_sky, f"{label} tile {i}/4")
+        if not isinstance(got, BuildError):
+            parts.append(got)
+            continue
+        for j, (child, child_sky) in enumerate(_boxes(tile, tile_sky), start=1):
+            got = ask(child, child_sky, f"{label} tile {i}.{j}")
+            if isinstance(got, BuildError):
+                missed += 1
+            else:
+                parts.append(got)
+    if not parts:
+        if empty_ok:
+            log(f"  no {label} data; the other layer is built on its own")
+            return reduce({"elements": [], "osm3s": {}})
+        raise BuildError(f"{label} surroundings query failed on every tile")
+    body = reduce(_merge_overpass(parts))
+    if missed:
+        log(f"  {label} is missing {missed} tile(s) and was not cached")
+        return body
+    fetcher.write(name, body)
+    return body
 
 
 def fetch(fetcher, proj, near_rect, far_rect, far_margin, log=print):
     """(near features, far features, OSM timestamp), from the cache or the Overpass API."""
     out, stamp = {}, ""
-    for kind, (query, bbox, name) in queries(proj, near_rect, far_rect, far_margin).items():
+    for kind, spec in queries(proj, near_rect, far_rect, far_margin).items():
+        query, bbox, name = spec[:3]
         fresh = not fetcher.cached(name)
         if fresh and not fetcher.offline:
             log(f"  Overpass: {kind} features ...")
@@ -687,7 +772,14 @@ def fetch(fetcher, proj, near_rect, far_rect, far_margin, log=print):
                 a = json.loads(reduce_overpass(fine, bbox, tol=1.0, building_tol=0.5, query=query))
                 b = json.loads(reduce_overpass(rest, bbox, tol=10.0, min_area=4000.0, digits=5))
                 return _cache_bytes({k: v for k, v in a.items() if k != "elements"}, a["elements"] + b["elements"])
-        body = net.fetch_overpass(fetcher, query, name, reduce)
+        if fresh and not fetcher.offline:
+            sky = spec[3] if kind == "far" else None
+            query_of = (lambda box, sky_box, q=far_query: q(box, sky_box)) if kind == "far" \
+                else (lambda box, sky_box, q=near_query: q(box))
+            body = _fetch_boxed(fetcher, query, bbox, sky, name, query_of, reduce, log,
+                                kind, empty_ok=(kind == "far"))
+        else:
+            body = net.fetch_overpass(fetcher, query, name, reduce)
         if fresh:
             gd = fetcher.path(".gdignore")
             if not os.path.exists(gd):
@@ -1639,7 +1731,7 @@ def have_cache(recipe, out_dir, fetcher):
     except (OSError, BuildError):
         return False
     q = queries(proj, ground.near_rect, ground.far_rect, settings(recipe)["far_margin_m"])
-    return all(fetcher.cached(name) for _, _, name in q.values())
+    return all(fetcher.cached(item[2]) for item in q.values())
 
 
 def build(recipe, out_dir, fetcher, log=print):
@@ -1731,6 +1823,12 @@ def build(recipe, out_dir, fetcher, log=print):
             if f.tags.get("man_made") in ("pier", "breakwater", "groyne"):
                 raster.paint(f.rings, cls)
 
+    from . import open_data
+    satellite = fetcher.path(open_data.FILE)
+    satellite = satellite if os.path.exists(satellite) else None
+    if satellite:
+        open_data.paint_worldcover(near, proj, satellite, "near")
+        open_data.paint_worldcover(far, proj, satellite, "far")
     paint_all(near, near_feats, True)
     paint_all(far, far_feats, False)
 
@@ -1788,6 +1886,14 @@ def build(recipe, out_dir, fetcher, log=print):
             classify_solid(s)
             solids.append(s)
     solids = drop_outlines_with_parts(solids)
+    # A circuit known only from satellite and a plain map: stand some seats on its start straight.
+    if (satellite and track.get("closed", True) and recipe.series == "circuit"
+            and not any("grandstand" in (s.tags.get("building"), s.type) for s in solids)):
+        for k, ring in enumerate(open_data.grandstands(corridor, log)):
+            s = Solid(f"auto/{k + 1}", {"building": "grandstand"}, sg.oriented(ring, True), [])
+            classify_solid(s)
+            s.height, s.min_height, s.source = 8.0, 0.0, "recipe"
+            added_solids.append((s, "grandstand"))
     resolve_heights(solids, cfg)
     # Survey tracks (raw/ign_manifest.json): measured heights from IGN BD TOPO, and the
     # buildings OpenStreetMap does not have (lib/landscape.py; nothing happens without them).
@@ -1956,7 +2062,7 @@ def build(recipe, out_dir, fetcher, log=print):
     meta = {
         "version": 1,
         "frame": track["frame"],
-        "attribution": ATTRIBUTION,
+        "attribution": ATTRIBUTION + (open_data.ATTRIBUTION if satellite else ""),
         "osm_base": stamp,
         "landcover": {
             "classes": list(CLASSES),

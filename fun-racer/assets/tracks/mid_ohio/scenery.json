@@ -1,0 +1,142 @@
+{
+ "version": 1,
+ "frame": "Godot metres: x=east, y=up (relative to finish line), z=-north; origin at finish line",
+ "attribution": "Surroundings (c) OpenStreetMap contributors (ODbL 1.0), via the Overpass API. Ground cover (c) ESA WorldCover 2021 (CC BY 4.0), contains modified Copernicus Sentinel data.",
+ "osm_base": "2026-12-03T23:12:45Z",
+ "landcover": {
+  "classes": [
+   "grass",
+   "forest",
+   "water",
+   "sand",
+   "paved",
+   "farmland",
+   "rock",
+   "gravel",
+   "scrub",
+   "beach"
+  ],
+  "near": {
+   "file": "landcover.png",
+   "x0": -600.0,
+   "z0": -1400.0,
+   "step": 2.5,
+   "nx": 720,
+   "nz": 880
+  },
+  "far": {
+   "file": "landcover_far.png",
+   "x0": -5600.0,
+   "z0": -6200.0,
+   "step": 50.0,
+   "nx": 240,
+   "nz": 240
+  },
+  "near_share": {
+   "grass": 0.3797,
+   "forest": 0.4082,
+   "water": 0.0004,
+   "sand": 0.0049,
+   "paved": 0.0309,
+   "farmland": 0.176,
+   "rock": 0.0,
+   "gravel": 0.0,
+   "scrub": 0.0,
+   "beach": 0.0
+  }
+ },
+ "mesh": {
+  "file": "scenery.glb",
+  "chunk_m": 400.0,
+  "chunk_x0": -5600.0,
+  "chunk_z0": -6400.0,
+  "node": "chunk_<i>_<j>, i = floor((x - chunk_x0) / chunk_m), j = floor((z - chunk_z0) / chunk_m)",
+  "materials": [
+   "building_wall",
+   "building_roof",
+   "building_glass",
+   "stand_seats",
+   "stand_structure",
+   "concrete",
+   "metal",
+   "emissive_window",
+   "emissive_light"
+  ],
+  "triangles": {
+   "building_wall": 236,
+   "building_roof": 74,
+   "building_glass": 0,
+   "stand_seats": 148,
+   "stand_structure": 188,
+   "concrete": 148,
+   "metal": 134,
+   "emissive_window": 0,
+   "emissive_light": 0
+  },
+  "vertices": 1798,
+  "chunks": 10
+ },
+ "trees": {
+  "file": "scenery_points.bin",
+  "dtype": "float32",
+  "record": [
+   "x",
+   "y",
+   "z",
+   "height",
+   "species"
+  ],
+  "record_bytes": 20,
+  "count": 7482,
+  "species": [
+   "broadleaved",
+   "needleleaved",
+   "palm",
+   "bush"
+  ],
+  "species_counts": {
+   "broadleaved": 4904,
+   "needleleaved": 2578,
+   "palm": 0,
+   "bush": 0
+  },
+  "chunk_m": 400.0,
+  "chunks": [[12,12,0,100],[12,13,100,157],[12,14,257,290],[12,15,547,274],[12,16,821,63],[12,17,884,54],[13,12,938,277],[13,13,1215,610],[13,14,1825,472],[13,15,2297,607],[13,16,2904,43],[13,17,2947,287],[14,12,3234,328],[14,13,3562,673],[14,14,4235,371],[14,15,4606,4],[14,17,4610,158],[15,12,4768,202],[15,13,4970,528],[15,14,5498,210],[15,15,5708,344],[15,16,6052,200],[16,12,6252,220],[16,13,6472,127],[16,14,6599,144],[16,15,6743,562],[16,16,7305,164],[16,17,7469,13]]
+ },
+ "water": [],
+ "roofs": [],
+ "counts": {
+  "buildings": 22,
+  "grandstands": 2,
+  "canopies": 1,
+  "bridges": 2,
+  "masts": 3,
+  "lamps": 0,
+  "skyline": 0,
+  "cut_by_road": 0
+ },
+ "default_heights": [
+  {"osm":"way/1315208916","type":"yes","height":6.0,"from":"type default","dist":33},
+  {"osm":"way/1315208901","type":"garages","height":3.0,"from":"type default","dist":39},
+  {"osm":"way/1315208900","type":"garages","height":3.0,"from":"type default","dist":40},
+  {"osm":"way/1315208899","type":"tower","height":20.0,"from":"type default","dist":43},
+  {"osm":"way/1315208907","type":"yes","height":6.0,"from":"type default","dist":48},
+  {"osm":"way/1315208919","type":"yes","height":6.0,"from":"type default","dist":50},
+  {"osm":"way/1315208917","type":"yes","height":6.0,"from":"type default","dist":53},
+  {"osm":"way/1315208920","type":"yes","height":6.0,"from":"type default","dist":53},
+  {"osm":"way/1315208902","type":"garages","height":3.0,"from":"type default","dist":63},
+  {"osm":"way/1315208918","type":"yes","height":6.0,"from":"type default","dist":92},
+  {"osm":"way/1315208904","type":"yes","height":6.0,"from":"type default","dist":117},
+  {"osm":"way/1315208903","type":"yes","height":6.0,"from":"type default","dist":120},
+  {"osm":"way/1315208909","type":"yes","height":6.0,"from":"type default","dist":120},
+  {"osm":"way/1315208976","type":"yes","height":6.0,"from":"type default","dist":134},
+  {"osm":"way/1315208905","type":"yes","height":6.0,"from":"type default","dist":146},
+  {"osm":"way/1315208906","type":"yes","height":6.0,"from":"type default","dist":177},
+  {"osm":"way/1315208912","type":"yes","height":6.0,"from":"type default","dist":241},
+  {"osm":"way/1315208910","type":"yes","height":6.0,"from":"type default","dist":249},
+  {"osm":"way/1315208915","type":"yes","height":6.0,"from":"type default","dist":249},
+  {"osm":"way/1315208911","type":"yes","height":6.0,"from":"type default","dist":263},
+  {"osm":"way/1315208914","type":"yes","height":6.0,"from":"type default","dist":291},
+  {"osm":"way/1315208913","type":"yes","height":6.0,"from":"type default","dist":346}
+ ]
+}

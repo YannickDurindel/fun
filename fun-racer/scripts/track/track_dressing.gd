@@ -94,9 +94,15 @@ func _build(track: Node3D) -> Node3D:
 	var id := str(track.get("track_id"))
 	var path := table_path(id)
 	if _ts == null or _data == null or not _ts.has_method(&"barrier_offset") \
-			or not FileAccess.file_exists(path) or track.get_node_or_null(NodePath(NODE_NAME)) != null:
+			or track.get_node_or_null(NodePath(NODE_NAME)) != null:
 		return null
-	var table: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
+	var table: Variant = null
+	if FileAccess.file_exists(path):
+		table = JSON.parse_string(FileAccess.get_file_as_string(path))
+	elif _data.closed and _ts.has_method(&"roadside") and str(_ts.call(&"roadside")) == "circuit":
+		table = default_table(_data.length)
+	else:
+		return null
 	if not table is Dictionary:
 		push_warning("TrackDressing: %s is not a JSON object" % path)
 		return null
@@ -118,6 +124,24 @@ func _build(track: Node3D) -> Node3D:
 	_commit()
 	track.add_child(_root)
 	return _root
+
+## The dressing of a circuit without a table of its own: catch fence and boards along the
+## start straight, a short run of boards every 700 m, nothing else of the lap fenced. (Fences,
+## tyre walls, distance boards and marshal posts follow the layout; woods come from the
+## scenery data.)
+static func default_table(length: float) -> Dictionary:
+	var home := minf(320.0, length * 0.18)
+	var sections := [{"s": [0.0, home], "side": 0, "boards": true},
+			{"s": [length - home, length], "side": 0, "boards": true}]
+	var s := home
+	while s < length - home - 1.0:
+		var end := minf(s + 700.0, length - home)
+		var board_end := minf(s + 110.0, end)
+		sections.append({"s": [s, board_end], "side": 0, "boards": true, "fence": false})
+		if end > board_end:
+			sections.append({"s": [board_end, end], "side": 0, "boards": false, "fence": false})
+		s = end
+	return {"length": length, "sections": sections}
 
 # ------------------------------------------------------------------ geometry helpers
 func _chunk(s: float) -> int:

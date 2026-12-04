@@ -1,0 +1,147 @@
+{
+ "version": 1,
+ "frame": "Godot metres: x=east, y=up (relative to finish line), z=-north; origin at finish line",
+ "attribution": "Surroundings (c) OpenStreetMap contributors (ODbL 1.0), via the Overpass API. Ground cover (c) ESA WorldCover 2021 (CC BY 4.0), contains modified Copernicus Sentinel data.",
+ "osm_base": "2026-12-03T23:21:11Z",
+ "landcover": {
+  "classes": [
+   "grass",
+   "forest",
+   "water",
+   "sand",
+   "paved",
+   "farmland",
+   "rock",
+   "gravel",
+   "scrub",
+   "beach"
+  ],
+  "near": {
+   "file": "landcover.png",
+   "x0": -1800.0,
+   "z0": -1000.0,
+   "step": 2.5,
+   "nx": 960,
+   "nz": 800
+  },
+  "far": {
+   "file": "landcover_far.png",
+   "x0": -6600.0,
+   "z0": -6000.0,
+   "step": 50.0,
+   "nx": 240,
+   "nz": 240
+  },
+  "near_share": {
+   "grass": 0.5138,
+   "forest": 0.0766,
+   "water": 0.0013,
+   "sand": 0.0,
+   "paved": 0.0947,
+   "farmland": 0.2944,
+   "rock": 0.0068,
+   "gravel": 0.0022,
+   "scrub": 0.0101,
+   "beach": 0.0
+  }
+ },
+ "mesh": {
+  "file": "scenery.glb",
+  "chunk_m": 400.0,
+  "chunk_x0": -6800.0,
+  "chunk_z0": -6000.0,
+  "node": "chunk_<i>_<j>, i = floor((x - chunk_x0) / chunk_m), j = floor((z - chunk_z0) / chunk_m)",
+  "materials": [
+   "building_wall",
+   "building_roof",
+   "building_glass",
+   "stand_seats",
+   "stand_structure",
+   "concrete",
+   "metal",
+   "emissive_window",
+   "emissive_light"
+  ],
+  "triangles": {
+   "building_wall": 296,
+   "building_roof": 94,
+   "building_glass": 0,
+   "stand_seats": 180,
+   "stand_structure": 216,
+   "concrete": 152,
+   "metal": 0,
+   "emissive_window": 0,
+   "emissive_light": 0
+  },
+  "vertices": 1818,
+  "chunks": 12
+ },
+ "trees": {
+  "file": "scenery_points.bin",
+  "dtype": "float32",
+  "record": [
+   "x",
+   "y",
+   "z",
+   "height",
+   "species"
+  ],
+  "record_bytes": 20,
+  "count": 1949,
+  "species": [
+   "broadleaved",
+   "needleleaved",
+   "palm",
+   "bush"
+  ],
+  "species_counts": {
+   "broadleaved": 1246,
+   "needleleaved": 558,
+   "palm": 0,
+   "bush": 145
+  },
+  "chunk_m": 400.0,
+  "chunks": [[12,12,0,5],[12,14,5,34],[12,15,39,14],[12,17,53,1],[13,12,54,37],[13,13,91,39],[13,14,130,14],[13,15,144,38],[13,16,182,57],[13,17,239,187],[14,12,426,5],[14,13,431,3],[14,16,434,85],[14,17,519,17],[15,12,536,64],[15,13,600,240],[15,15,840,38],[15,16,878,90],[16,13,968,181],[16,15,1149,8],[16,16,1157,38],[17,12,1195,19],[17,13,1214,65],[17,14,1279,166],[17,15,1445,277],[17,16,1722,69],[17,17,1791,2],[18,12,1793,24],[18,13,1817,33],[18,15,1850,68],[18,17,1918,31]]
+ },
+ "water": [],
+ "roofs": [],
+ "counts": {
+  "buildings": 27,
+  "grandstands": 3,
+  "canopies": 0,
+  "bridges": 4,
+  "masts": 0,
+  "lamps": 0,
+  "skyline": 0,
+  "cut_by_road": 0
+ },
+ "default_heights": [
+  {"osm":"way/168913428","type":"yes","height":6.0,"from":"type default","dist":29,"name":"Pits"},
+  {"osm":"way/124905301","type":"yes","height":6.0,"from":"type default","dist":31},
+  {"osm":"way/168913496","type":"Pits","height":6.0,"from":"type default","dist":40},
+  {"osm":"way/1301954014","type":"yes","height":6.0,"from":"type default","dist":42,"name":"Cafe"},
+  {"osm":"way/878028422","type":"yes","height":6.0,"from":"type default","dist":43},
+  {"osm":"way/1301954015","type":"yes","height":6.0,"from":"type default","dist":45,"name":"Control Tower"},
+  {"osm":"way/125125539","type":"yes","height":6.0,"from":"type default","dist":62},
+  {"osm":"way/878028419","type":"yes","height":6.0,"from":"type default","dist":67},
+  {"osm":"way/168899565","type":"yes","height":6.0,"from":"type default","dist":74},
+  {"osm":"way/878028423","type":"yes","height":6.0,"from":"type default","dist":89},
+  {"osm":"way/168913497","type":"Pits","height":6.0,"from":"type default","dist":94},
+  {"osm":"way/124904258","type":"yes","height":6.0,"from":"type default","dist":95},
+  {"osm":"way/124904257","type":"yes","height":6.0,"from":"type default","dist":105},
+  {"osm":"way/508412173","type":"school","height":9.0,"from":"type default","dist":113},
+  {"osm":"way/124904263","type":"yes","height":6.0,"from":"type default","dist":118,"name":"Aerofab Restorations"},
+  {"osm":"way/878028420","type":"yes","height":6.0,"from":"type default","dist":118},
+  {"osm":"way/124904265","type":"yes","height":6.0,"from":"type default","dist":133},
+  {"osm":"way/1300083153","type":"yes","height":6.0,"from":"type default","dist":133},
+  {"osm":"way/878028414","type":"yes","height":6.0,"from":"type default","dist":135,"name":"Air Ambulance"},
+  {"osm":"way/124904264","type":"yes","height":6.0,"from":"type default","dist":142},
+  {"osm":"way/124904266","type":"yes","height":6.0,"from":"type default","dist":167},
+  {"osm":"way/506921111","type":"church","height":14.0,"from":"type default","dist":247,"name":"St Peter and St Paul"},
+  {"osm":"way/878028421","type":"yes","height":6.0,"from":"type default","dist":391,"name":"Thruxton Kart Centre"},
+  {"osm":"way/918651321","type":"stable","height":5.0,"from":"type default","dist":396},
+  {"osm":"way/868062516","type":"church","height":14.0,"from":"type default","dist":458,"name":"St Peter and St Paul"},
+  {"osm":"way/878028424","type":"yes","height":6.0,"from":"type default","dist":483},
+  {"osm":"way/904589619","type":"public","height":9.0,"from":"type default","dist":533,"name":"Thruxton Village Hall"}
+ ]
+}

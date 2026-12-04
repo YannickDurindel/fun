@@ -1,0 +1,169 @@
+{
+ "version": 1,
+ "frame": "Godot metres: x=east, y=up (relative to finish line), z=-north; origin at finish line",
+ "attribution": "Surroundings (c) OpenStreetMap contributors (ODbL 1.0), via the Overpass API. Ground cover (c) ESA WorldCover 2021 (CC BY 4.0), contains modified Copernicus Sentinel data.",
+ "osm_base": "2026-12-03T23:01:18Z",
+ "landcover": {
+  "classes": [
+   "grass",
+   "forest",
+   "water",
+   "sand",
+   "paved",
+   "farmland",
+   "rock",
+   "gravel",
+   "scrub",
+   "beach"
+  ],
+  "near": {
+   "file": "landcover.png",
+   "x0": -1000.0,
+   "z0": -800.0,
+   "step": 2.5,
+   "nx": 800,
+   "nz": 640
+  },
+  "far": {
+   "file": "landcover_far.png",
+   "x0": -6000.0,
+   "z0": -6000.0,
+   "step": 50.0,
+   "nx": 240,
+   "nz": 240
+  },
+  "near_share": {
+   "grass": 0.3948,
+   "forest": 0.4066,
+   "water": 0.0125,
+   "sand": 0.0,
+   "paved": 0.0498,
+   "farmland": 0.0,
+   "rock": 0.0,
+   "gravel": 0.0903,
+   "scrub": 0.046,
+   "beach": 0.0
+  }
+ },
+ "mesh": {
+  "file": "scenery.glb",
+  "chunk_m": 400.0,
+  "chunk_x0": -6000.0,
+  "chunk_z0": -6000.0,
+  "node": "chunk_<i>_<j>, i = floor((x - chunk_x0) / chunk_m), j = floor((z - chunk_z0) / chunk_m)",
+  "materials": [
+   "building_wall",
+   "building_roof",
+   "building_glass",
+   "stand_seats",
+   "stand_structure",
+   "concrete",
+   "metal",
+   "emissive_window",
+   "emissive_light"
+  ],
+  "triangles": {
+   "building_wall": 420,
+   "building_roof": 120,
+   "building_glass": 0,
+   "stand_seats": 228,
+   "stand_structure": 300,
+   "concrete": 40,
+   "metal": 36,
+   "emissive_window": 0,
+   "emissive_light": 0
+  },
+  "vertices": 2230,
+  "chunks": 13
+ },
+ "trees": {
+  "file": "scenery_points.bin",
+  "dtype": "float32",
+  "record": [
+   "x",
+   "y",
+   "z",
+   "height",
+   "species"
+  ],
+  "record_bytes": 20,
+  "count": 6176,
+  "species": [
+   "broadleaved",
+   "needleleaved",
+   "palm",
+   "bush"
+  ],
+  "species_counts": {
+   "broadleaved": 3859,
+   "needleleaved": 2035,
+   "palm": 0,
+   "bush": 282
+  },
+  "chunk_m": 400.0,
+  "chunks": [[12,13,0,197],[12,14,197,233],[12,15,430,309],[12,16,739,98],[13,13,837,321],[13,14,1158,458],[13,15,1616,415],[13,16,2031,584],[14,13,2615,103],[14,14,2718,262],[14,15,2980,201],[14,16,3181,96],[15,13,3277,197],[15,14,3474,211],[15,15,3685,421],[15,16,4106,29],[16,13,4135,232],[16,14,4367,367],[16,15,4734,447],[16,16,5181,298],[17,13,5479,17],[17,14,5496,122],[17,15,5618,247],[17,16,5865,311]]
+ },
+ "water": [
+  {"level":-4.28,"kind":"lake","polygon":[[490.93,503.08],[445.46,635.88],[356.91,605.8],[389.87,508.76]],"triangles":[3,0,1,2,3,1]},
+  {"level":-4.88,"kind":"lake","polygon":[[248.55,610.37],[280.86,516.67],[383.01,510.43],[337.65,643.35]],"triangles":[3,0,1,2,3,1]},
+  {"level":-5.65,"kind":"lake","polygon":[[355.27,610.37],[442.63,642.12],[394.44,784.61],[304.69,751.19]],"triangles":[3,0,1,2,3,1]}
+ ],
+ "roofs": [],
+ "counts": {
+  "buildings": 45,
+  "grandstands": 3,
+  "canopies": 0,
+  "bridges": 0,
+  "masts": 10,
+  "lamps": 0,
+  "skyline": 0,
+  "cut_by_road": 0
+ },
+ "default_heights": [
+  {"osm":"way/1408830240","type":"yes","height":6.0,"from":"type default","dist":12,"name":"Racer's Perch"},
+  {"osm":"way/1511192718","type":"yes","height":6.0,"from":"type default","dist":28,"name":"Triple Crown Club"},
+  {"osm":"way/383559069","type":"yes","height":6.0,"from":"type default","dist":29,"name":"Pit Garage Platform"},
+  {"osm":"way/1408830235","type":"yes","height":6.0,"from":"type default","dist":32,"name":"Trackside 10"},
+  {"osm":"way/909089828","type":"yes","height":6.0,"from":"type default","dist":39,"name":"Motorsport House"},
+  {"osm":"way/909089860","type":"yes","height":6.0,"from":"type default","dist":41},
+  {"osm":"way/1408830242","type":"yes","height":6.0,"from":"type default","dist":48},
+  {"osm":"way/909089838","type":"yes","height":6.0,"from":"type default","dist":53,"name":"Deck 8"},
+  {"osm":"way/909089842","type":"yes","height":6.0,"from":"type default","dist":55},
+  {"osm":"way/1408830227","type":"yes","height":6.0,"from":"type default","dist":58},
+  {"osm":"way/1408830241","type":"yes","height":6.0,"from":"type default","dist":63},
+  {"osm":"way/909089848","type":"yes","height":6.0,"from":"type default","dist":69,"name":"Monster Platform"},
+  {"osm":"way/909089836","type":"yes","height":6.0,"from":"type default","dist":71},
+  {"osm":"way/909089847","type":"yes","height":6.0,"from":"type default","dist":72},
+  {"osm":"way/909089861","type":"yes","height":6.0,"from":"type default","dist":72},
+  {"osm":"way/1408815260","type":"yes","height":6.0,"from":"type default","dist":72},
+  {"osm":"way/909089845","type":"yes","height":6.0,"from":"type default","dist":73},
+  {"osm":"way/909089854","type":"yes","height":6.0,"from":"type default","dist":78},
+  {"osm":"way/909089843","type":"yes","height":6.0,"from":"type default","dist":81},
+  {"osm":"way/909089846","type":"yes","height":6.0,"from":"type default","dist":83},
+  {"osm":"way/909089831","type":"yes","height":6.0,"from":"type default","dist":84},
+  {"osm":"way/909089852","type":"yes","height":6.0,"from":"type default","dist":86},
+  {"osm":"way/909089849","type":"yes","height":6.0,"from":"type default","dist":111},
+  {"osm":"way/909089857","type":"yes","height":6.0,"from":"type default","dist":111},
+  {"osm":"way/909089862","type":"yes","height":6.0,"from":"type default","dist":112},
+  {"osm":"way/909089856","type":"yes","height":6.0,"from":"type default","dist":122},
+  {"osm":"way/909093133","type":"yes","height":6.0,"from":"type default","dist":123},
+  {"osm":"way/909089832","type":"yes","height":6.0,"from":"type default","dist":124},
+  {"osm":"way/909089839","type":"yes","height":6.0,"from":"type default","dist":130},
+  {"osm":"way/909089830","type":"yes","height":6.0,"from":"type default","dist":159},
+  {"osm":"way/909093152","type":"yes","height":6.0,"from":"type default","dist":159},
+  {"osm":"way/909088585","type":"yes","height":6.0,"from":"type default","dist":169},
+  {"osm":"way/909089850","type":"yes","height":6.0,"from":"type default","dist":169},
+  {"osm":"way/909093145","type":"yes","height":6.0,"from":"type default","dist":170},
+  {"osm":"way/1511192716","type":"storage_tank","height":12.0,"from":"type default","dist":240},
+  {"osm":"way/909093134","type":"yes","height":6.0,"from":"type default","dist":252},
+  {"osm":"way/909093148","type":"yes","height":6.0,"from":"type default","dist":279},
+  {"osm":"way/909093136","type":"yes","height":6.0,"from":"type default","dist":282},
+  {"osm":"way/909093143","type":"yes","height":6.0,"from":"type default","dist":284},
+  {"osm":"way/909093137","type":"yes","height":6.0,"from":"type default","dist":296},
+  {"osm":"way/909093147","type":"yes","height":6.0,"from":"type default","dist":312},
+  {"osm":"way/909093138","type":"yes","height":6.0,"from":"type default","dist":323},
+  {"osm":"way/1481043226","type":"yes","height":6.0,"from":"type default","dist":728},
+  {"osm":"way/1481043227","type":"yes","height":6.0,"from":"type default","dist":733},
+  {"osm":"way/1481043225","type":"yes","height":6.0,"from":"type default","dist":744}
+ ]
+}

@@ -80,6 +80,11 @@ const DEFAULTS: Dictionary = {
 	"preset": "",
 	"look": "",
 	"realistic": {},
+	# What the road is made of ("tarmac", "gravel", "red_gravel", "sand", "snow": looks only)
+	# and what lines it: "circuit" (kerbs, run-off, boards), "road" (a public road: no kerbs or
+	# run-off) or "stage" (a rally stage: also no paint and no guard rail, only its posts).
+	"surface": "tarmac",
+	"roadside": "circuit",
 	"time": "day",
 	"sun": {"azimuth_deg": 60.0, "elevation_deg": 45.0, "color": [1.0, 0.95, 0.86], "energy": 1.5},
 	"sky": {"top": [0.24, 0.45, 0.78], "horizon": [0.74, 0.81, 0.88], "stars": 0.0,
@@ -440,6 +445,62 @@ func _apply_detailed(track: Node) -> void:
 			TrackLook.scenery_trees.call_deferred(track)
 			if not TrackLook.day_sky(self).is_empty():
 				TrackLook.sun_flare(track, _sun, _sun.light_color if _sun != null else Color.WHITE)
+		loose_surface(track)
+
+## Colours (road, ruts, loose edges, roughness) of the loose surfaces.
+const LOOSE_SURFACES := {
+	"gravel": [Color(0.50, 0.41, 0.30), Color(0.39, 0.31, 0.23), Color(0.62, 0.53, 0.40), 0.97],
+	"red_gravel": [Color(0.55, 0.30, 0.18), Color(0.42, 0.22, 0.13), Color(0.66, 0.40, 0.25), 0.97],
+	"sand": [Color(0.74, 0.57, 0.37), Color(0.60, 0.44, 0.28), Color(0.84, 0.68, 0.47), 1.0],
+	"snow": [Color(0.80, 0.83, 0.88), Color(0.58, 0.57, 0.56), Color(0.94, 0.95, 0.98), 0.75],
+}
+const DIRT_SHADER_PATH := "res://shaders/road_dirt.gdshader"
+
+## environment.json "surface": the tarmac of the road mesh is drawn as gravel, sand or snow.
+func loose_surface(track: Node) -> void:
+	var key := str(values.get("surface", "tarmac"))
+	var road_node := track.get_node_or_null(^"Road")
+	if road_node == null or not LOOSE_SURFACES.has(key):
+		return
+	var look: Array = LOOSE_SURFACES[key]
+	var made := {}
+	for node: Node in road_node.find_children("*", "MeshInstance3D", true, false):
+		var mi := node as MeshInstance3D
+		if mi.mesh == null:
+			continue
+		for surf in mi.mesh.get_surface_count():
+			var old := mi.get_active_material(surf) as ShaderMaterial
+			if old == null or old.shader == null or old.shader.resource_path == DIRT_SHADER_PATH:
+				continue
+			if key != "gravel" and key != "red_gravel" and Scenery.surface_name(mi.mesh, surf) == "grass":
+				# No lawn beside a track through sand or snow: the verge is the same stuff, untrodden.
+				if not made.has(old):
+					var v := ShaderMaterial.new()
+					v.shader = load(DIRT_SHADER_PATH) as Shader
+					var ground: Color = look[2]
+					for p: StringName in [&"base_color", &"rut_color", &"loose_color"]:
+						v.set_shader_parameter(p, ground.darkened(0.06))
+					v.set_shader_parameter(&"roughness_value", look[3])
+					v.set_shader_parameter(&"track_length", -100.0)
+					v.set_shader_parameter(&"aggregate", load(TrackLook.MACRO_TEX))
+					made[old] = v
+				mi.set_surface_override_material(surf, made[old])
+				continue
+			if not old.shader.resource_path.ends_with("road_tarmac.gdshader"):
+				continue
+			if not made.has(old):
+				var m := ShaderMaterial.new()
+				m.shader = load(DIRT_SHADER_PATH) as Shader
+				m.set_shader_parameter(&"base_color", look[0])
+				m.set_shader_parameter(&"rut_color", look[1])
+				m.set_shader_parameter(&"loose_color", look[2])
+				m.set_shader_parameter(&"roughness_value", look[3])
+				for p: StringName in [&"aggregate", &"track_length"]:
+					var v: Variant = old.get_shader_parameter(p)
+					if v != null:
+						m.set_shader_parameter(p, v)
+				made[old] = m
+			mi.set_surface_override_material(surf, made[old])
 
 ## Undoes apply(): the sky scene gets its own Environment and sun values back.
 func restore() -> void:

@@ -1,0 +1,54 @@
+{
+ "preset": "desert",
+ "look": "detailed",
+ "sun": {
+  "azimuth_deg": 201,
+  "elevation_deg": 33,
+  "color": [
+   1.0,
+   0.95,
+   0.87
+  ],
+  "energy": 1.55
+ },
+ "realistic": {
+  "sky": {
+   "hdri": "kloofendal_48d_partly_cloudy_puresky",
+   "hdri_energy": 1.0
+  },
+  "verge": {
+   "grass_color": [
+    0.7,
+    0.56,
+    0.36
+   ],
+   "dry_color": [
+    0.8,
+    0.67,
+    0.45
+   ]
+  }
+ },
+ "verge": {
+  "grass_color": [
+   0.7,
+   0.56,
+   0.36
+  ],
+  "dry_color": [
+   0.8,
+   0.67,
+   0.45
+  ]
+ },
+ "trees": {
+  "mix": {
+   "bush": 4,
+   "palm": 1
+  },
+  "density": 0.25
+ },
+ "mowing_stripes": false,
+ "surface": "sand",
+ "roadside": "stage"
+}

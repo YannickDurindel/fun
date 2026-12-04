@@ -1,0 +1,133 @@
+{
+ "version": 1,
+ "frame": "Godot metres: x=east, y=up (relative to finish line), z=-north; origin at finish line",
+ "attribution": "Surroundings (c) OpenStreetMap contributors (ODbL 1.0), via the Overpass API. Ground cover (c) ESA WorldCover 2021 (CC BY 4.0), contains modified Copernicus Sentinel data.",
+ "osm_base": "2026-12-03T23:20:40Z",
+ "landcover": {
+  "classes": [
+   "grass",
+   "forest",
+   "water",
+   "sand",
+   "paved",
+   "farmland",
+   "rock",
+   "gravel",
+   "scrub",
+   "beach"
+  ],
+  "near": {
+   "file": "landcover.png",
+   "x0": -1000.0,
+   "z0": -600.0,
+   "step": 2.5,
+   "nx": 640,
+   "nz": 800
+  },
+  "far": {
+   "file": "landcover_far.png",
+   "x0": -6200.0,
+   "z0": -5600.0,
+   "step": 50.0,
+   "nx": 240,
+   "nz": 240
+  },
+  "near_share": {
+   "grass": 0.225,
+   "forest": 0.3877,
+   "water": 0.0039,
+   "sand": 0.0,
+   "paved": 0.0299,
+   "farmland": 0.3512,
+   "rock": 0.0,
+   "gravel": 0.0008,
+   "scrub": 0.0015,
+   "beach": 0.0
+  }
+ },
+ "mesh": {
+  "file": "scenery.glb",
+  "chunk_m": 400.0,
+  "chunk_x0": -6400.0,
+  "chunk_z0": -5600.0,
+  "node": "chunk_<i>_<j>, i = floor((x - chunk_x0) / chunk_m), j = floor((z - chunk_z0) / chunk_m)",
+  "materials": [
+   "building_wall",
+   "building_roof",
+   "building_glass",
+   "stand_seats",
+   "stand_structure",
+   "concrete",
+   "metal",
+   "emissive_window",
+   "emissive_light"
+  ],
+  "triangles": {
+   "building_wall": 86,
+   "building_roof": 25,
+   "building_glass": 0,
+   "stand_seats": 0,
+   "stand_structure": 0,
+   "concrete": 0,
+   "metal": 0,
+   "emissive_window": 0,
+   "emissive_light": 0
+  },
+  "vertices": 215,
+  "chunks": 3
+ },
+ "trees": {
+  "file": "scenery_points.bin",
+  "dtype": "float32",
+  "record": [
+   "x",
+   "y",
+   "z",
+   "height",
+   "species"
+  ],
+  "record_bytes": 20,
+  "count": 5611,
+  "species": [
+   "broadleaved",
+   "needleleaved",
+   "palm",
+   "bush"
+  ],
+  "species_counts": {
+   "broadleaved": 3635,
+   "needleleaved": 1973,
+   "palm": 0,
+   "bush": 3
+  },
+  "chunk_m": 400.0,
+  "chunks": [[13,12,0,92],[13,13,92,183],[13,14,275,73],[13,15,348,32],[13,16,380,10],[13,17,390,9],[14,12,399,239],[14,13,638,641],[14,14,1279,612],[14,15,1891,119],[14,16,2010,41],[14,17,2051,34],[15,13,2085,78],[15,14,2163,566],[15,15,2729,316],[15,16,3045,207],[15,17,3252,65],[16,13,3317,73],[16,14,3390,81],[16,15,3471,618],[16,16,4089,581],[16,17,4670,228],[17,12,4898,46],[17,13,4944,21],[17,15,4965,158],[17,16,5123,358],[17,17,5481,130]]
+ },
+ "water": [
+  {"level":-8.82,"kind":"river","polygon":[[449.45,-551.36],[462.02,-530.49],[473.92,-509.25],[485.87,-487.99],[497.18,-465.2],[482.88,-460.68],[472.62,-480.96],[460.84,-501.9],[449.05,-522.95],[436.6,-543.63]],"triangles":[9,0,1,8,9,1,7,8,1,6,7,1,5,6,1,4,5,1,4,1,2,3,4,2]},
+  {"level":-8.95,"kind":"river","polygon":[[497.18,-465.2],[500.99,-440.28],[505.59,-416.86],[511.45,-393.86],[519.04,-371.49],[505.06,-366.06],[497.07,-389.6],[490.95,-413.56],[486.21,-437.73],[482.88,-460.68]],"triangles":[9,0,1,8,9,1,7,8,1,6,7,1,5,6,1,5,1,2,5,2,3,4,5,3]},
+  {"level":-8.89,"kind":"river","polygon":[[519.04,-371.49],[528.41,-350.07],[540.8,-330.16],[554.55,-310.42],[568.33,-290.62],[556.17,-281.84],[542.24,-301.85],[528.27,-321.91],[515.14,-343.08],[505.06,-366.06]],"triangles":[9,0,1,8,9,1,7,8,1,6,7,1,5,6,1,5,1,2,4,5,2,3,4,2]}
+ ],
+ "roofs": [],
+ "counts": {
+  "buildings": 9,
+  "grandstands": 0,
+  "canopies": 0,
+  "bridges": 0,
+  "masts": 0,
+  "lamps": 0,
+  "skyline": 0,
+  "cut_by_road": 0
+ },
+ "default_heights": [
+  {"osm":"way/306501328","type":"yes","height":6.0,"from":"type default","dist":16},
+  {"osm":"way/306397972","type":"yes","height":6.0,"from":"type default","dist":22},
+  {"osm":"way/306501321","type":"yes","height":6.0,"from":"type default","dist":25},
+  {"osm":"way/306501329","type":"yes","height":6.0,"from":"type default","dist":29},
+  {"osm":"way/306501320","type":"yes","height":6.0,"from":"type default","dist":39},
+  {"osm":"way/306397973","type":"yes","height":6.0,"from":"type default","dist":47},
+  {"osm":"way/306501323","type":"residential","height":9.0,"from":"type default","dist":90},
+  {"osm":"way/306397974","type":"church","height":14.0,"from":"type default","dist":93,"name":"St Andrew"},
+  {"osm":"way/499045639","type":"yes","height":6.0,"from":"type default","dist":735,"name":"The Village Stores"}
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "preset": "temperate_day",
+ "look": "detailed",
+ "sun": {
+  "azimuth_deg": 186,
+  "elevation_deg": 37,
+  "color": [
+   1.0,
+   0.95,
+   0.87
+  ],
+  "energy": 1.55
+ },
+ "realistic": {
+  "sky": {
+   "hdri": "kloofendal_48d_partly_cloudy_puresky",
+   "hdri_energy": 1.0
+  },
+  "verge": {
+   "grass_color": [
+    0.14,
+    0.31,
+    0.08
+   ],
+   "dry_color": [
+    0.28,
+    0.37,
+    0.12
+   ]
+  },
+  "terrain_palette": {
+   "grass": [
+    [
+     0.14,
+     0.3,
+     0.08
+    ],
+    [
+     0.24,
+     0.4,
+     0.12
+    ]
+   ],
+   "sand": [
+    [
+     0.62,
+     0.34,
+     0.2
+    ],
+    [
+     0.72,
+     0.44,
+     0.28
+    ]
+   ]
+  }
+ },
+ "verge": {
+  "grass_color": [
+   0.14,
+   0.31,
+   0.08
+  ],
+  "dry_color": [
+   0.28,
+   0.37,
+   0.12
+  ]
+ },
+ "terrain_palette": {
+  "grass": [
+   [
+    0.14,
+    0.3,
+    0.08
+   ],
+   [
+    0.24,
+    0.4,
+    0.12
+   ]
+  ],
+  "sand": [
+   [
+    0.62,
+    0.34,
+    0.2
+   ],
+   [
+    0.72,
+    0.44,
+    0.28
+   ]
+  ]
+ },
+ "trees": {
+  "mix": {
+   "palm": 3,
+   "broadleaf": 3,
+   "bush": 2
+  },
+  "density": 1.0
+ }
+}

@@ -83,6 +83,10 @@ func _ready() -> void:
 	layout = TracksideLayout.for_track(track.track_id, _data, forced)
 	if forced and TracksideLayout.has_table(track.track_id):
 		print("Trackside: automatic layout forced, ignoring the hand-made table of '%s'" % track.track_id)
+	if roadside() != "circuit":
+		# A public road or a rally stage: no race-track kerbs, no run-off areas.
+		layout.kerbs.clear()
+		layout.runoff.clear()
 	kerbs = layout.kerbs
 	runoff = layout.runoff
 	_compute_barrier_offsets()
@@ -94,7 +98,8 @@ func _ready() -> void:
 		_space = get_world_3d().direct_space_state
 	_make_materials()
 	_build_kerbs()
-	_build_edge_lines()
+	if roadside() != "stage":
+		_build_edge_lines()
 	_build_runoff()
 	_build_barriers()
 	_commit_chunks()
@@ -103,6 +108,13 @@ func _ready() -> void:
 	_bodies.clear()
 	is_built = true
 	built.emit()
+
+## environment.json "roadside" of the parent track: "circuit", "road" or "stage".
+func roadside() -> String:
+	var track := get_parent() as Track
+	if track == null or track.environment == null:
+		return "circuit"
+	return str(track.environment.values.get("roadside", "circuit"))
 
 ## Profiles of the track folder, else the shared default. Empty (and an error) if neither
 ## can be read.
@@ -519,6 +531,10 @@ func _make_materials() -> void:
 	var beam := _std(Color(0.70, 0.72, 0.74), 0.35)
 	beam.metallic = 0.75
 	beam.cull_mode = BaseMaterial3D.CULL_DISABLED
+	if env.values.get("roadside", "circuit") == "stage":
+		beam.albedo_color = Color(0.36, 0.24, 0.13)   # wooden marker posts
+		beam.metallic = 0.0
+		beam.roughness = 0.9
 	_mats[Mat.BEAM] = beam
 	_mats[Mat.CONCRETE] = _std(Color(0.74, 0.73, 0.70), 0.9)
 	var fence := _std(Color(0.55, 0.57, 0.58), 0.6)
@@ -779,8 +795,9 @@ func _build_barriers() -> void:
 				fence_next = _place_posts(fpost_xf, ch, a, b, oa, float(fence["post_spacing"]), fence_next,
 						Vector3(fu, fy, 0.0))
 			else:
-				var st := _st(ch, Mat.BEAM)
-				for q in beam.size() - 1:
+				# A rally stage shows only the posts (the wall behind them still holds the car).
+				var st: SurfaceTool = null if roadside() == "stage" else _st(ch, Mat.BEAM)
+				for q in (beam.size() - 1 if st != null else 0):
 					var p0: Array = beam[q]
 					var p1: Array = beam[q + 1]
 					_quad(st, _wp(a, oa, p0), _wp(a, oa, p1), _wp(b, ob, p1), _wp(b, ob, p0),

@@ -27,7 +27,7 @@ func test_series_takes_the_bike() -> void:
 				"%s is playable on %s" % [id, LINKED[id]])
 	assert_true(SeriesCatalog.is_playable(KIT), "the series can be raced")
 	var other := TrackCatalog.find("mgp_mugello")
-	assert_true(other != null and not other.available, "events on unbuilt circuits stay coming soon")
+	assert_true(other != null and other.available, "the other events are built too")
 
 func test_spec_is_a_gp_bike() -> void:
 	var s := load(SPEC) as CarSpec

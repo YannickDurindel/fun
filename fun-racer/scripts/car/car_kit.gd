@@ -607,6 +607,7 @@ const KITS := {
 }
 
 const BODY_MOTION := preload("res://scripts/car/body_motion.gd")
+const LiveryText := preload("res://scripts/car/livery_text.gd")
 
 ## CarKit "sound" profile of an electric drivetrain (engine_audio.gd -> electric_synth.gd).
 const SOUND_ELECTRIC := "electric"
@@ -706,6 +707,7 @@ static func dress(root: Node3D, kit: String, head_motion: bool) -> void:
 	else:
 		body.name = "BodyVisual"
 		car.add_child(body)
+	LiveryText.add_to(body, kit)
 	for wheel_name: String in ["WheelFL", "WheelFR", "WheelRL", "WheelRR"]:
 		var w := car.get_node_or_null(wheel_name) as Node3D
 		if w == null:

@@ -588,6 +588,17 @@ stand steps along its chord; temporary grandstands and anything else missing fro
 OpenStreetMap need `[[surroundings.add]]`. Map data: (c) OpenStreetMap contributors, ODbL
 1.0, via the Overpass API (the attribution is in `scenery.json`).
 
+### When the Overpass servers do not answer
+
+`prefetch_open.py <id>` fills the same cache from other open sources: nearby features from the
+main OpenStreetMap API, and ground cover and woods from the ESA WorldCover 2021 satellite
+classification (10 m, CC BY 4.0), which also stands in for the "far" query. Then run
+`build_track.py <id> --steps surroundings --offline`. A circuit built this way whose map has no
+grandstand gets up to three on its start straight.
+
+`make_environments.py` writes an `environment.json` (detailed look, climate colours, loose
+`surface` and `roadside` for rallies and hill climbs) for every track folder that has none.
+
 ## Files
 
 ```
