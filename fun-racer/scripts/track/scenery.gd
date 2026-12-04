@@ -74,6 +74,7 @@ const POINTS_FILE := "scenery_points.bin"
 const LANDMARKS_FILE := "landmarks.json"
 const LANDMARKS_DIR := "landmarks"
 const FACADE_SHADER := preload("res://shaders/scenery_facade.gdshader")
+const ROOF_SHADER := preload("res://shaders/scenery_roof.gdshader")
 const SEATS_SHADER := preload("res://shaders/scenery_seats.gdshader")
 const TREE_SHADER := preload("res://shaders/scenery_tree.gdshader")
 const WATER_SHADER := preload("res://shaders/water.gdshader")
@@ -327,8 +328,10 @@ func _make_materials() -> void:
 		m.set_shader_parameter("window_light", window)
 	materials["building_wall"] = wall
 	materials["building_glass"] = glass
-	# Roofs, structure, concrete and metal take the baked tint as their colour.
-	materials["building_roof"] = _std(Color.WHITE, 0.9, true)
+	var roof := ShaderMaterial.new()
+	roof.shader = ROOF_SHADER
+	materials["building_roof"] = roof
+	# Structure, concrete and metal take the baked tint as their colour.
 	var seats := ShaderMaterial.new()
 	seats.shader = SEATS_SHADER
 	var seat_colors := _env.seat_colors()
@@ -958,3 +961,5 @@ func _apply_verge() -> void:
 			mi.set_surface_override_material(surf, copies[mat])
 	# Sand and snow venues have no lawn at all (this also covers the copies made above).
 	_env.loose_surface(_track)
+	if _env.rough_roadside() and _env.values.get("look", "") == "detailed":
+		_env.rough_verge(_track)

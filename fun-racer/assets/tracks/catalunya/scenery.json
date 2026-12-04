@@ -63,17 +63,17 @@
    "emissive_light"
   ],
   "triangles": {
-   "building_wall": 4343,
-   "building_roof": 1452,
+   "building_wall": 4877,
+   "building_roof": 1594,
    "building_glass": 0,
    "stand_seats": 2220,
-   "stand_structure": 2392,
+   "stand_structure": 2836,
    "concrete": 1240,
-   "metal": 1074,
+   "metal": 1470,
    "emissive_window": 0,
    "emissive_light": 0
   },
-  "vertices": 24655,
+  "vertices": 27819,
   "chunks": 50
  },
  "trees": {

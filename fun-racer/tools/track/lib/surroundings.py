@@ -1374,15 +1374,41 @@ def roof_shape(s):
     rise = parse_length(t["roof:height"]) if "roof:height" in t else None
     if shape in POINTED_SHAPES:
         return "pointed", rise or min(0.5 * math.sqrt(s.area), 12.0)
-    if len(s.outer) != 4 or s.holes or s.min_height > 0.0:
+    if len(s.outer) > 10 or s.holes or s.min_height > 0.0:
         return "flat", 0.0
-    side = np.hypot(*(np.roll(s.outer, -1, axis=0) - s.outer).T)
+    ring = s.outer if len(s.outer) == 4 else sg.fitted_rectangle(s.outer)
+    if ring is None:
+        return "flat", 0.0
+    side = np.hypot(*(np.roll(ring, -1, axis=0) - ring).T)
     span = float(min(side[0] + side[2], side[1] + side[3])) * 0.5
-    pitched = shape in PITCHED_SHAPES or (shape == "" and s.type in PITCHED_TYPES and s.height <= 12.0
-                                           and s.area < 600.0)
+    # An untyped outline of the size of a house is most often a house.
+    house = s.type in PITCHED_TYPES and s.height <= 12.0 and s.area < 600.0
+    house = house or (s.type == "yes" and s.height <= 10.0 and 30.0 <= s.area < 260.0)
+    pitched = shape in PITCHED_SHAPES or (shape == "" and house)
     if not pitched:
         return "flat", 0.0
     return "gabled", rise or min(0.35 * span, 5.0, 0.6 * s.height)
+
+
+ROOF_DETAIL_REACH = 130.0   # m from the centreline: parapets and roof plant up to here
+
+
+def _roof_units(mesh, s, ring, y):
+    """Plant rooms, vents and air handlers on a big flat roof."""
+    if s.area < 220.0:
+        return
+    lo, hi = ring.min(axis=0), ring.max(axis=0)
+    metal = srgb_to_linear((0.62, 0.63, 0.64)) + (0.0,)
+    for k in range(min(5, 1 + int(s.area // 350.0))):
+        for attempt in range(4):
+            fx, fz = (pick(tuple(np.linspace(0.12, 0.88, 17)), s.ref, f"unit{k}{attempt}{a}") for a in "xz")
+            p = lo + (hi - lo) * (fx, fz)
+            w, d = (pick((1.2, 1.8, 2.6, 3.4), s.ref, f"size{k}{a}") for a in "wd")
+            corners = p + np.array([[-w, -d], [w, -d], [w, d], [-w, d]]) * 0.65
+            if points_in_rings(corners, [ring]).all():
+                h = pick((0.7, 1.0, 1.5, 2.4), s.ref, f"height{k}")
+                sg.box(mesh, "metal", (p[0] - w / 2, y, p[1] - d / 2), (p[0] + w / 2, y + h, p[1] + d / 2), metal)
+                break
 
 
 def build_solid(mesh, s, ground, corridor, counts):
@@ -1437,10 +1463,24 @@ def build_solid(mesh, s, ground, corridor, counts):
         hanging = s.min_height > 0.0
         base = g_lo + s.min_height if hanging else g_lo - 1.5
         shape, rise = ("flat", 0.0) if cut else roof_shape(s)
-        if shape == "gabled" and len(outer) == 4:
+        rect = None
+        if shape == "gabled":
+            # A nearly rectangular house is squared up so that a ridged roof fits it.
+            rect = outer if len(outer) == 4 else sg.fitted_rectangle(outer)
+            if rect is not None and len(outer) != 4 and corridor.on_road(rect).any():
+                rect = None
+        if rect is not None:
             eave = max(top - rise, base + 2.2)
-            sg.wall_quads(mesh, wall_mat, outer, base, eave, wall_col, g_lo)
-            sg.gabled_roof(mesh, outer, eave, top - eave, wall_mat, "building_roof", wall_col, roof_col, g_lo)
+            sg.wall_quads(mesh, wall_mat, rect, base, eave, wall_col, g_lo)
+            hipped = s.tags.get("roof:shape") == "hipped" or (
+                "roof:shape" not in s.tags and pick((True, False, False), s.ref, "hip"))
+            sg.pitched_roof(mesh, rect, eave, top - eave, wall_mat, "building_roof", wall_col, roof_col, g_lo,
+                            hipped)
+            if s.area >= 50.0 and s.type not in BLANK_TYPES and pick((True, True, False), s.ref, "chimney"):
+                p = rect.mean(axis=0) + (rect[0] - rect.mean(axis=0)) * 0.35
+                brick = srgb_to_linear((0.55, 0.34, 0.27)) + (0.0,)
+                sg.box(mesh, "stand_structure", (p[0] - 0.3, eave, p[1] - 0.3),
+                       (p[0] + 0.3, top + 0.55, p[1] + 0.3), brick)
         elif shape == "pointed":
             eave = max(top - rise, base + 2.2)
             sg.wall_quads(mesh, wall_mat, outer, base, eave, wall_col, g_lo)
@@ -1448,6 +1488,11 @@ def build_solid(mesh, s, ground, corridor, counts):
         else:
             sg.prism(mesh, outer, mine, base, top, wall_mat, "building_roof", wall_col, roof_col, g_lo,
                      floor=hanging)
+            # Roof detail only where a driver can make it out (it costs triangles and bytes).
+            near = float(corridor.nearest(c[None])[2][0]) < ROOF_DETAIL_REACH
+            if near and not hanging and top - g_lo >= 4.0 and s.area >= 60.0:
+                sg.parapet(mesh, wall_mat, outer, top, wall_col, g_lo)
+                _roof_units(mesh, s, outer, top)
         counts["buildings"] += 1
     if over is not None:
         c = s.outer.mean(axis=0)

@@ -54,6 +54,7 @@ func _enter_tree() -> void:
 func _ready() -> void:
 	if environment.active:
 		environment.apply(find_sky(), self)
+		environment.apply_grip(self)
 	if scenery == null:
 		scenery = Scenery.new()
 		scenery.name = "Scenery"

@@ -693,6 +693,15 @@ func _set_surface(i: int, collider: Object, shape_idx: int) -> void:
 		_:
 			_mu[i] = 1.0
 			_drag[i] = 0.0
+	# A loose road (gravel, sand, snow; TrackEnvironment.apply_grip) takes grip off the road
+	# and its verges and adds rolling drag.
+	if body != null and body.has_meta(&"grip"):
+		var loose := float(body.get_meta(&"grip"))
+		if surf == &"grass" or surf == &"gravel":
+			_mu[i] = minf(_mu[i], loose)
+		else:
+			_mu[i] *= loose
+			_drag[i] += float(body.get_meta(&"drag", 0.0))
 
 func _update_steer_smoothing(dt: float) -> void:
 	var target := _raw_steer

@@ -351,6 +351,7 @@ func _setup() -> void:
 	# the drivers that agree on those. The arrays are shared by reference: never write to them.
 	_sim = _car.sim != null
 	_env = CarEnvelope.for_car(_car, lateral_efficiency)
+	_env.road_grip = _track.environment.road_grip() if _track.environment != null else 1.0
 	_env_rev = CarEnvelope.revision
 	# The simulation car cannot turn as tightly as the arcade one: its line is opened up where
 	# it would ask for more than the car's lock gives (so it is a line of its own).
@@ -395,9 +396,9 @@ func _setup() -> void:
 ## Everything _speed_profile() reads besides the racing line: pace settings and Car tuning.
 func _profile_key() -> String:
 	if _sim:
-		return var_to_str([&"sim", _env.key, _env.provisional, lateral_usage, brake_usage, v_cap,
+		return var_to_str([&"sim", _env.key, _env.road_grip, _env.provisional, lateral_usage, brake_usage, v_cap,
 				sim_lateral_scale, sim_brake_scale, sim_traction_usage, sim_trail_power, sim_exit_power])
-	return var_to_str([lateral_usage, brake_usage, lateral_efficiency, v_cap, steer_gain,
+	return var_to_str([_env.road_grip, lateral_usage, brake_usage, lateral_efficiency, v_cap, steer_gain,
 			drift_guard_kmh, drift_guard_steer, _car.steer_grip_usage, _car.lateral_grip_g,
 			_car.aero_grip_g, _car.brake_decel, _car.coast_decel, _car.drag_decel_coef,
 			_car.gravity_multiplier, _car.slope_gravity_multiplier, _car.accel_curve_kmh, _car.accel_curve_ms2])

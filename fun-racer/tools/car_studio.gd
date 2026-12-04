@@ -1,6 +1,6 @@
 extends SceneTree
 ## Pictures of every vehicle kit on a plain studio floor, for judging the bodies.
-## Run: tools/bin/godot --path . -s res://tools/car_studio.gd -- --out=/abs/dir [--kits=f1,gt]
+## Run: tools/bin/godot --path . -s res://tools/car_studio.gd -- --out=/abs/dir [--kits=f1,gt] [--zoom=2]
 
 func _initialize() -> void:
 	_run.call_deferred()
@@ -8,9 +8,12 @@ func _initialize() -> void:
 func _run() -> void:
 	var out := "res://shots/studio"
 	var only := PackedStringArray()
+	var zoom := 1.0
 	for a in OS.get_cmdline_user_args():
 		if a.begins_with("--out="):
 			out = a.get_slice("=", 1)
+		elif a.begins_with("--zoom="):
+			zoom = float(a.get_slice("=", 1))
 		elif a.begins_with("--kits="):
 			only = a.get_slice("=", 1).split(",")
 	DirAccess.make_dir_recursive_absolute(out)
@@ -51,15 +54,15 @@ func _run() -> void:
 			continue
 		var car: Node3D = (load("res://scenes/car/car.tscn") as PackedScene).instantiate()
 		car.position = Vector3(0, 0.7, 0)
-		kit_script.call(&"apply", car, kit)
 		stage.add_child(car)
+		kit_script.call(&"apply", car, kit)
 		for i in 90:
 			await physics_frame
 		var views := {"front": Vector3(-5.2, 2.0, -7.0), "rear": Vector3(5.6, 2.4, 6.8), "side": Vector3(-9.4, 1.0, 0.0)}
 		for v: String in views:
 			var target := car.global_position
 			target.y = 0.55
-			cam.global_position = target + views[v]
+			cam.global_position = target + views[v] / zoom
 			cam.look_at(target)
 			cam.make_current()
 			for i in 4:

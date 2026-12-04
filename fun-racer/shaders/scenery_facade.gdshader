@@ -60,6 +60,15 @@ void fragment() {
 		vec2 aa = max(fwidth(cell), vec2(1e-4));
 		vec2 lo = window_min;
 		vec2 hi = window_max;
+		// Three kinds of house front by seed: plain windows, shutters, balconies.
+		float style = shopfront > 0.5 ? floor(fract(v_seed * 7.31) * 3.0) : 0.0;
+		if (style > 0.5 && style < 1.5) {          // tall narrow windows with shutters
+			lo = vec2(0.34, 0.24);
+			hi = vec2(0.66, 0.82);
+		} else if (style > 1.5) {                  // wide doors onto balconies
+			lo = vec2(0.18, 0.10);
+			hi = vec2(0.82, 0.78);
+		}
 		if (id.y < 0.5 && shopfront > 0.5) {
 			lo = vec2(0.08, 0.06);
 			hi = vec2(0.92, 0.84);
@@ -86,8 +95,39 @@ void fragment() {
 		float up = clamp((f.y - lo.y) / max(hi.y - lo.y, 1e-3), 0.0, 1.0);
 		vec3 glass = glass_color * (0.7 + 1.5 * up * up);
 		glass = mix(glass, glass_color * 3.2 + 0.06, step(0.72, r2) * 0.6);
-		ALBEDO = mix(wall, glass, win);
-		ROUGHNESS = mix(0.85, 0.2, win);
+		vec3 face = mix(wall, glass, win);
+		float rough = mix(0.85, 0.2, win);
+		if (shopfront > 0.5) {
+			float upper = step(0.5, id.y) * mask * fade;
+			if (style > 0.5 && style < 1.5) {
+				// A shutter each side of the window, in one colour per house.
+				vec3 paint = mix(vec3(0.08, 0.16, 0.12), vec3(0.20, 0.07, 0.04), step(0.5, fract(v_seed * 3.17)));
+				paint = mix(paint, vec3(0.07, 0.11, 0.18), step(0.75, fract(v_seed * 5.91)));
+				float tall = step(lo.y, f.y) * step(f.y, hi.y);
+				float side = step(lo.x - 0.14, f.x) * step(f.x, lo.x - 0.02) + step(hi.x + 0.02, f.x) * step(f.x, hi.x + 0.14);
+				face = mix(face, paint * (0.85 + 0.3 * step(0.5, fract(f.y * 22.0))), clamp(tall * side, 0.0, 1.0) * mask * fade);
+			} else if (style > 1.5) {
+				// A balcony: its slab, the railing in front of the door and the shade under it.
+				float across = step(0.08, f.x) * step(f.x, 0.92);
+				float slab = step(f.y, 0.10) * step(0.03, f.y) * across;
+				float rail = step(0.10, f.y) * step(f.y, 0.40) * across
+						* max(step(0.62, fract(f.x * 16.0)), step(0.36, f.y));
+				float shade = step(0.80, f.y) * across * step(id.y, 40.0);
+				face = mix(face, wall * 0.62, shade * upper);
+				face = mix(face, wall * 1.15 + 0.05, slab * upper);
+				face = mix(face, vec3(0.06, 0.065, 0.07), rail * upper);
+			}
+			// Ground floor: a darker base course, some bays are doors.
+			float ground = (1.0 - step(0.5, id.y)) * mask;
+			wall = mix(wall, wall * 0.7, ground * step(f.y, 0.06));
+			face = mix(face, wall * 0.7, ground * step(f.y, 0.06));
+			float door = ground * step(0.80, hash(id * 3.1 + v_seed * 7.0)) * step(0.30, f.x) * step(f.x, 0.70) * step(f.y, 0.72);
+			face = mix(face, vec3(0.10, 0.07, 0.05), door * fade);
+			rough = mix(rough, 0.7, door);
+			win *= 1.0 - door;
+		}
+		ALBEDO = face;
+		ROUGHNESS = rough;
 		SPECULAR = mix(0.3, 0.6, win);
 		float lit = mix(lit_avg, step(1.0 - lit_fraction, r) * night, fade);
 		EMISSION = window_light * light_energy * (0.55 + 0.9 * r2) * lit * win;

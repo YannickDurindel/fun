@@ -43,7 +43,9 @@ const TYRE_WALL_MIN_DEPTH: float = 8.0
 
 ## Tree species by impostor id (trees.json), with the kinds that use them.
 const BROADLEAF := ["island_tree_01", "island_tree_02"]
-const PINE := "tree_small_02"
+const PINE := "bl_pine"
+const SPRUCE := "bl_spruce"
+const CONIFERS := [SPRUCE, PINE]
 const BUSH := "shrub_04"
 
 ## Rows of trees behind the barrier per kind: [distance m, step along the lap m, height min,
@@ -58,7 +60,7 @@ const KINDS := {
 ## Tints of the impostors (multiplied with the photo colours): late-spring greens.
 const BROADLEAF_TINTS := [Color(0.8, 0.95, 0.66), Color(0.72, 0.88, 0.6), Color(0.86, 0.95, 0.7),
 		Color(0.68, 0.82, 0.56)]
-const PINE_TINTS := [Color(0.8, 0.9, 0.72), Color(0.72, 0.84, 0.66)]
+const PINE_TINTS := [Color(0.95, 1.0, 0.9), Color(0.82, 0.92, 0.8)]
 
 var _track: Node3D
 var _ts: Node
@@ -226,13 +228,13 @@ func _tree_row(s0: float, s1: float, side: float, dist: float, step: float, hmin
 	while s < s1:
 		var d := _barrier(s, side) + dist + _rng.randf_range(-0.35, 0.35) * minf(step, 6.0)
 		var p := _point(s + _rng.randf_range(-0.3, 0.3) * step, side, d)
-		var species: String = BUSH if bush else (PINE if _rng.randf() < pine_share else BROADLEAF[_rng.randi() % 2])
+		var species: String = BUSH if bush else (CONIFERS[_rng.randi() % 2] if _rng.randf() < pine_share else BROADLEAF[_rng.randi() % 2])
 		var info: Dictionary = _trees.get(species, {})
 		if not info.is_empty():
 			var h := _rng.randf_range(hmin, hmax)
 			var w := h * (0.38 if poplar else _rng.randf_range(0.85, 1.15))
 			var xf := Transform3D(Basis.from_scale(Vector3(w, h, 1.0)), p + Vector3.DOWN * 0.2)
-			var tints: Array = PINE_TINTS if species == PINE else BROADLEAF_TINTS
+			var tints: Array = PINE_TINTS if species in CONIFERS else BROADLEAF_TINTS
 			var tint: Color = tints[_rng.randi() % tints.size()]
 			tint = tint * _rng.randf_range(0.85, 1.1)
 			tint.a = 1.0

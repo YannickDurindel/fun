@@ -10,7 +10,9 @@ extends SceneTree
 ##   centred, height from the base), so the game draws a quad no bigger than the tree.
 ## Needs a window (rendering): tools/bin/godot --path . -s cad/track/bake_impostors.gd
 
-const MODELS := ["island_tree_01", "island_tree_02", "tree_small_02", "shrub_04"]
+## The CC0 downloads, then the trees modelled by cad/blender/trees.py (bl_*).
+const MODELS := ["island_tree_01", "island_tree_02", "tree_small_02", "shrub_04",
+		"bl_spruce", "bl_pine", "bl_cypress", "bl_palm"]
 const OUT := "res://assets/tracks/_shared/look_detailed/trees"
 const VIEW_PX := 512
 
@@ -39,13 +41,20 @@ func _run() -> void:
 	var cam := Camera3D.new()
 	cam.projection = Camera3D.PROJECTION_ORTHOGONAL
 	vp.add_child(cam)
+	# Models missing from the cache keep their committed impostor.
 	var table := {}
+	var old: Variant = JSON.parse_string(FileAccess.get_file_as_string(OUT.path_join("trees.json")))
+	if old is Dictionary:
+		table = old
 	for id: String in MODELS:
 		var path := cache.path_join(id).path_join(id + ".gltf")
+		if not FileAccess.file_exists(path):
+			print("not cached, keeping the old impostor: ", id)
+			continue
 		var doc := GLTFDocument.new()
 		var state := GLTFState.new()
 		if doc.append_from_file(path, state) != OK:
-			push_error("cannot read %s" % path)
+			push_warning("not cached, keeping the old impostor: %s" % path)
 			continue
 		var scene := doc.generate_scene(state) as Node3D
 		vp.add_child(scene)

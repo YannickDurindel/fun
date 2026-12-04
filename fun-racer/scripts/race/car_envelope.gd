@@ -98,6 +98,8 @@ var cg_to_rear: float = 1.8
 
 var _car: Car
 var _eff: float = 0.9
+## Tyre grip of the road as a share of tarmac (loose rally surfaces), set by the Autopilot.
+var road_grip: float = 1.0
 
 # ================================================================ analytic (arcade)
 ## The arcade car's envelope, straight from its tuning. `lateral_efficiency` is the measured /
@@ -112,6 +114,9 @@ static func arcade(car: Car, lateral_efficiency: float) -> CarEnvelope:
 
 # ================================================================ queries
 func lat_at(v: float) -> float:
+	return _tarmac_lat_at(v) * road_grip
+
+func _tarmac_lat_at(v: float) -> float:
 	if analytic:
 		return _eff * G * _car.steer_grip_usage * (_car.lateral_grip_g + _car.aero_grip_g * v * v)
 	var n := speeds.size()
@@ -166,7 +171,7 @@ func bank_pull(theta: float) -> float:
 func grip_at(v: float) -> float:
 	if analytic:
 		return lat_at(v)
-	return _table(grip, v)
+	return _table(grip, v) * road_grip
 
 ## Tightest curvature (1/m) the car should be asked to drive: what it turns at the fastest
 ## speed where its lock, not its grip, is the limit (tighter is possible, at a crawl).
@@ -186,8 +191,8 @@ func max_curvature() -> float:
 
 func brake_at(v: float) -> float:
 	if analytic:
-		return _car.brake_decel
-	return _table(brake, v)
+		return _car.brake_decel * road_grip
+	return _table(brake, v) * road_grip
 
 func accel_at(v: float) -> float:
 	if analytic:

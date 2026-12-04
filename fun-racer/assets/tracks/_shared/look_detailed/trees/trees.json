@@ -1,4 +1,32 @@
 {
+  "bl_cypress": {
+    "crop_h": 0.99,
+    "crop_w": 0.225,
+    "file": "res://assets/tracks/_shared/look_detailed/trees/bl_cypress.png",
+    "height": 12.2594432830811,
+    "width": 12.2594432830811
+  },
+  "bl_palm": {
+    "crop_h": 0.99,
+    "crop_w": 0.827,
+    "file": "res://assets/tracks/_shared/look_detailed/trees/bl_palm.png",
+    "height": 10.4373806190491,
+    "width": 10.4373806190491
+  },
+  "bl_pine": {
+    "crop_h": 0.99,
+    "crop_w": 0.772,
+    "file": "res://assets/tracks/_shared/look_detailed/trees/bl_pine.png",
+    "height": 13.3642853736877,
+    "width": 13.3642853736877
+  },
+  "bl_spruce": {
+    "crop_h": 0.99,
+    "crop_w": 0.467,
+    "file": "res://assets/tracks/_shared/look_detailed/trees/bl_spruce.png",
+    "height": 14.905325088501,
+    "width": 14.905325088501
+  },
   "island_tree_01": {
     "crop_h": 0.99,
     "crop_w": 0.956,

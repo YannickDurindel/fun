@@ -84,7 +84,7 @@ const DEFAULTS: Dictionary = {
 	# and what lines it: "circuit" (kerbs, run-off, boards), "road" (a public road: no kerbs or
 	# run-off) or "stage" (a rally stage: also no paint and no guard rail, only its posts).
 	"surface": "tarmac",
-	"roadside": "circuit",
+	"roadside": "circuit", "verge_style": "",
 	"time": "day",
 	"sun": {"azimuth_deg": 60.0, "elevation_deg": 45.0, "color": [1.0, 0.95, 0.86], "energy": 1.5},
 	"sky": {"top": [0.24, 0.45, 0.78], "horizon": [0.74, 0.81, 0.88], "stars": 0.0,
@@ -446,6 +446,46 @@ func _apply_detailed(track: Node) -> void:
 			if not TrackLook.day_sky(self).is_empty():
 				TrackLook.sun_flare(track, _sun, _sun.light_color if _sun != null else Color.WHITE)
 		loose_surface(track)
+		if rough_roadside():
+			rough_verge(track)
+		if str(values.get("roadside", "circuit")) == "stage":
+			if realistic_stage():
+				load("res://scripts/track/stage_roadside.gd").build(track, self)
+
+## Wild verges: every rally stage, and any track with "verge_style": "rough".
+func rough_roadside() -> bool:
+	return str(values.get("roadside", "circuit")) == "stage" or str(values.get("verge_style", "")) == "rough"
+
+## True when the stage dressing (tussocks, stones, banks) belongs to this look.
+func realistic_stage() -> bool:
+	return look_style() == TrackLook.REALISTIC
+
+## Wild ground in place of the lawn beside a gravel stage.
+func rough_verge(track: Node) -> void:
+	var key := str(values.get("surface", "tarmac"))
+	var road_node := track.get_node_or_null(^"Road")
+	if road_node == null or key == "sand" or key == "snow":
+		return
+	var shader := load(VERGE_SHADER_PATH) as Shader
+	var earth: Color = (LOOSE_SURFACES[key][1] as Color) if LOOSE_SURFACES.has(key) else Color(0.38, 0.30, 0.20)
+	var made := {}
+	for node: Node in road_node.find_children("*", "MeshInstance3D", true, false):
+		var mi := node as MeshInstance3D
+		if mi.mesh == null:
+			continue
+		for surf in mi.mesh.get_surface_count():
+			var old := mi.get_active_material(surf) as ShaderMaterial
+			if Scenery.surface_name(mi.mesh, surf) != "grass" or old == null or old.shader == shader:
+				continue
+			if not made.has(old):
+				var m := ShaderMaterial.new()
+				m.shader = shader
+				m.set_shader_parameter(&"mottle", load(TrackLook.MACRO_TEX))
+				m.set_shader_parameter(&"grass_color", color("verge", "grass_color"))
+				m.set_shader_parameter(&"dry_color", color("verge", "dry_color"))
+				m.set_shader_parameter(&"earth_color", earth)
+				made[old] = m
+			mi.set_surface_override_material(surf, made[old])
 
 ## Colours (road, ruts, loose edges, roughness) of the loose surfaces.
 const LOOSE_SURFACES := {
@@ -455,6 +495,30 @@ const LOOSE_SURFACES := {
 	"snow": [Color(0.80, 0.83, 0.88), Color(0.58, 0.57, 0.56), Color(0.94, 0.95, 0.98), 0.75],
 }
 const DIRT_SHADER_PATH := "res://shaders/road_dirt.gdshader"
+
+## Per loose surface: [tyre grip as a share of tarmac, extra rolling drag m/s^2].
+const SURFACE_PHYSICS := {
+	"gravel": [0.62, 0.25],
+	"red_gravel": [0.62, 0.25],
+	"sand": [0.55, 0.9],
+	"snow": [0.40, 0.4],
+}
+
+## Tyre grip of this track's road as a share of tarmac (environment.json "surface").
+func road_grip() -> float:
+	return float(SURFACE_PHYSICS.get(str(values.get("surface", "tarmac")), [1.0])[0])
+
+## Marks the road's collision bodies with the grip and drag of a loose surface; Car reads them
+## (visual or not, so headless runs drive the same).
+func apply_grip(track: Node) -> void:
+	var key := str(values.get("surface", "tarmac"))
+	var road_node := track.get_node_or_null(^"Road")
+	if road_node == null or not SURFACE_PHYSICS.has(key):
+		return
+	for body: Node in road_node.find_children("*", "StaticBody3D", true, false):
+		body.set_meta(&"grip", float(SURFACE_PHYSICS[key][0]))
+		body.set_meta(&"drag", float(SURFACE_PHYSICS[key][1]))
+const VERGE_SHADER_PATH := "res://shaders/verge_rough.gdshader"
 
 ## environment.json "surface": the tarmac of the road mesh is drawn as gravel, sand or snow.
 func loose_surface(track: Node) -> void:

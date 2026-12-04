@@ -64,16 +64,16 @@
   ],
   "triangles": {
    "building_wall": 118,
-   "building_roof": 36,
+   "building_roof": 44,
    "building_glass": 0,
    "stand_seats": 0,
-   "stand_structure": 0,
+   "stand_structure": 24,
    "concrete": 56,
    "metal": 0,
    "emissive_window": 0,
    "emissive_light": 0
   },
-  "vertices": 422,
+  "vertices": 490,
   "chunks": 7
  },
  "trees": {

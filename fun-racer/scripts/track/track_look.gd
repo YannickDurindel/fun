@@ -321,12 +321,12 @@ static func scenery_ao(swapped: Dictionary) -> void:
 ## The scenery's own trees (Scenery, from the map data) as photo impostors: every tree
 ## MultiMesh gets a quad and scenery_tree_card.gdshader with the impostor of its species
 ## (trees/trees.json, cad/track/bake_impostors.gd), so the landscape near the track matches
-## the trackside dressing. Only the near copies (lod0): alpha-tested cards cost overdraw, and
-## far away the low-poly copies (lod1) read the same. Call it once Scenery has built its
+## the trackside dressing. The far copies take the card too: the low-poly cones read as black
+## spikes against it. Call it once Scenery has built its
 ## trees (deferred from apply).
 const SCENERY_TREE_SHADER := DIR + "/scenery_tree_card.gdshader"
-const TREE_IMPOSTOR := {"conifer": "tree_small_02", "broadleaf": "island_tree_01", "palm": "island_tree_02",
-		"cypress": "tree_small_02", "bush": "shrub_04"}
+const TREE_IMPOSTOR := {"conifer": "bl_spruce", "broadleaf": "island_tree_01", "palm": "bl_palm",
+		"cypress": "bl_cypress", "bush": "shrub_04"}
 
 static func scenery_trees(track: Node) -> void:
 	if not is_instance_valid(track):
@@ -349,7 +349,7 @@ static func scenery_trees(track: Node) -> void:
 		for sp: String in TREE_IMPOSTOR:
 			if String(mmi.name).contains("_%s_lod" % sp):
 				species = sp
-		if species.is_empty() or mmi.multimesh == null or not String(mmi.name).ends_with("_lod0"):
+		if species.is_empty() or mmi.multimesh == null:
 			continue
 		var id: String = TREE_IMPOSTOR[species]
 		if not (trees as Dictionary).has(id):
@@ -358,7 +358,7 @@ static func scenery_trees(track: Node) -> void:
 			var m := ShaderMaterial.new()
 			m.shader = shader
 			m.set_shader_parameter(&"atlas", load(str((trees[id] as Dictionary)["file"])))
-			m.set_shader_parameter(&"aspect", 0.75 if species == "cypress" else (1.3 if species == "bush" else 1.0))
+			m.set_shader_parameter(&"aspect", 1.3 if species == "bush" else 1.0)
 			m.set_shader_parameter(&"crop_w", float((trees[id] as Dictionary).get("crop_w", 1.0)))
 			m.set_shader_parameter(&"crop_h", float((trees[id] as Dictionary).get("crop_h", 1.0)))
 			mats[species] = m

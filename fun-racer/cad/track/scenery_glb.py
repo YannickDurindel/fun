@@ -377,6 +377,69 @@ def gabled_roof(mesh, ring, y_eave, rise, wall, roof, wall_colour, roof_colour, 
     mesh.face(wall, [q[3], q[0], m3], None, blank, v_ref, away_from=centre)
 
 
+def fitted_rectangle(ring, min_fill=0.80):
+    """The smallest rectangle (4, 2; positive) along one of the ring's edges that holds it,
+    when the ring fills at least ``min_fill`` of it; else None."""
+    ring = clean_ring(ring)
+    best = None
+    for d in np.roll(ring, -1, axis=0) - ring:
+        length = float(np.hypot(*d))
+        if length < 1e-6:
+            continue
+        e = d / length
+        f = np.array([-e[1], e[0]])
+        u, v = ring @ e, ring @ f
+        area = float(np.ptp(u) * np.ptp(v))
+        if best is None or area < best[0]:
+            best = (area, e, f, u.min(), u.max(), v.min(), v.max())
+    if best is None or best[0] <= 0.0 or abs(signed_area(ring)) < min_fill * best[0]:
+        return None
+    _, e, f, u0, u1, v0, v1 = best
+    return oriented(np.array([e * u + f * v for u, v in ((u0, v0), (u1, v0), (u1, v1), (u0, v1))]), True)
+
+
+def pitched_roof(mesh, ring, y_eave, rise, wall, roof, wall_colour, roof_colour, v_ref,
+                 hipped=False, overhang=0.35):
+    """Roof with eaves that stick out, over a rectangle: gabled, or hipped (all four sides
+    slope) when ``hipped``. The ridge runs along the long side."""
+    ring = oriented(clean_ring(ring), True)
+    assert len(ring) == 4
+    side = [float(np.hypot(*(ring[(k + 1) % 4] - ring[k]))) for k in range(4)]
+    k0 = 0 if side[0] + side[2] >= side[1] + side[3] else 1
+    r = np.array([ring[(k0 + k) % 4] for k in range(4)])
+    long = 0.5 * (side[k0] + side[(k0 + 2) % 4])
+    short = 0.5 * (side[(k0 + 1) % 4] + side[(k0 + 3) % 4])
+    e = (r[1] - r[0]) / max(float(np.hypot(*(r[1] - r[0]))), 1e-9)       # along the ridge
+    f = (r[3] - r[0]) / max(float(np.hypot(*(r[3] - r[0]))), 1e-9)       # across it
+    o = r + np.array([-e - f, e - f, e + f, -e + f]) * overhang
+    drop = rise * overhang / max(0.5 * short, 0.5)
+    q = [np.array([x, y_eave - drop, z]) for x, z in o]
+    inset = min(0.5 * short, 0.4 * long) if hipped else -overhang
+    mid = [0.5 * (r[3] + r[0]) + e * inset, 0.5 * (r[1] + r[2]) - e * inset]
+    m3, m1 = (np.array([p[0], y_eave + rise, p[1]]) for p in mid)
+    centre = np.array([r[:, 0].mean(), y_eave - rise, r[:, 1].mean()])
+    mesh.face(roof, [q[0], q[1], m1, m3], UP, roof_colour)
+    mesh.face(roof, [q[2], q[3], m3, m1], UP, roof_colour)
+    if hipped:
+        mesh.face(roof, [q[1], q[2], m1], UP, roof_colour)
+        mesh.face(roof, [q[3], q[0], m3], UP, roof_colour)
+    else:
+        blank = (wall_colour[0], wall_colour[1], wall_colour[2], 0.0)
+        c = np.array([centre[0], y_eave, centre[2]])
+        for a, b, m in ((r[1], r[2], mid[1]), (r[3], r[0], mid[0])):
+            m = m - e * (overhang if m is mid[1] else -overhang)
+            mesh.face(wall, [[a[0], y_eave, a[1]], [b[0], y_eave, b[1]], [m[0], y_eave + rise, m[1]]],
+                      None, blank, v_ref, away_from=c)
+
+
+def parapet(mesh, material, ring, y_roof, colour, v_ref, height=0.55):
+    """A low wall round a flat roof: its outer face continues the facade, the inner face is
+    what is seen across the roof."""
+    blank = (colour[0], colour[1], colour[2], 0.0)
+    wall_quads(mesh, material, ring, y_roof, y_roof + height, blank, v_ref)
+    wall_quads(mesh, material, ring[::-1], y_roof, y_roof + height, blank, v_ref)
+
+
 def pyramid_roof(mesh, ring, y_eave, rise, roof, roof_colour):
     ring = oriented(clean_ring(ring), True)
     apex = np.array([ring[:, 0].mean(), y_eave + rise, ring[:, 1].mean()])
