@@ -1,8 +1,9 @@
 class_name TrackPacks
 extends RefCounted
 ## Track files in the browser version. The web build ships the game, the cars and a thinned
-## centreline of every track (for the menu maps) in the first download; the rest of each track (road, scenery, textures) is a
-## pack of its own, fetched when a race on it starts (tools/web/build_web.sh makes them).
+## centreline of every track (for the menu maps) in the first download; the rest of each track
+## (road, scenery, textures) is a pack of its own, fetched when a race on it starts
+## (tools/web/build_web.sh makes them).
 ## Outside that build there is no manifest, so needed() is always false.
 ## Packs are kept in the browser's memory for the session; reloading the page fetches them
 ## again from the browser cache.
