@@ -62,7 +62,9 @@ static func fetch(host: Node, info: TrackInfo, progress: Callable) -> bool:
 		request.queue_free()
 		if result[0] != HTTPRequest.RESULT_SUCCESS or result[1] != 200 \
 				or not ProjectSettings.load_resource_pack(path, true):
-			push_error("TrackPacks: cannot get %s (result %d, status %d)" % [entry["file"], result[0], result[1]])
+			var got := FileAccess.open(path, FileAccess.READ)
+			push_error("TrackPacks: cannot get %s (result %d, status %d, %d of %d bytes at %s)" % [entry["file"],
+					result[0], result[1], got.get_length() if got != null else -1, int(entry["size"]), path])
 			DirAccess.remove_absolute(path)
 			return false
 		_loaded[id] = true
