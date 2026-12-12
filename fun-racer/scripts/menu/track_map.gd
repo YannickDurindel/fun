@@ -4,6 +4,9 @@ extends Control
 ##   map.set_track(info)   show a TrackInfo; tracks without geometry get a "?" placeholder
 ## The lap is fitted to the control's rect with its aspect ratio preserved. Shows the
 ## start/finish line with a direction arrow, sector colours and turn numbers (each optional).
+## A point-to-point route (TrackData.closed false) is drawn open, with a start line at start_s
+## and a chequered finish line at finish_s. The static helpers are shared with the minimap and
+## the loading screen, so the three maps agree.
 ## Reusable by any screen: drop it in a container, it has a sensible minimum size.
 
 ## F1 timing-screen sector colours (sector 1, 2, 3, then repeating).
@@ -102,6 +105,42 @@ static func elevation_change(d: TrackData) -> float:
 		hi = maxf(hi, p.y)
 	return hi - lo
 
+## Indices of an `n`-point centreline decimated to about `max_points`. An open route keeps its
+## last point whatever the stride, so the drawn road reaches the end of the route.
+static func outline_indices(n: int, max_points: int, closed: bool) -> PackedInt32Array:
+	var out := PackedInt32Array()
+	var stride := maxi(1, ceili(float(n) / max_points))
+	for i in range(0, n, stride):
+		out.append(i)
+	if not closed and n > 0 and out[out.size() - 1] != n - 1:
+		out.append(n - 1)
+	return out
+
+## Lap distances of the marks on a map: the one start/finish line of a circuit, or the start
+## and then the finish line of an open route.
+static func mark_distances(d: TrackData) -> PackedFloat32Array:
+	return PackedFloat32Array([0.0]) if d.closed else PackedFloat32Array([d.start_s, d.finish_s])
+
+## A chequered line (two rows of alternating squares) centred on `p`, across the unit vector
+## `across`, so the finish of a route cannot be mistaken for its start.
+static func draw_finish(canvas: CanvasItem, p: Vector2, across: Vector2, half: float, width: float) -> void:
+	var along := Vector2(across.y, -across.x)
+	canvas.draw_line(p - across * (half + 1.5), p + across * (half + 1.5), Color.BLACK, width * 2.0 + 3.0, true)
+	var squares := maxi(2, roundi(half * 2.0 / width))
+	var sq := half * 2.0 / squares
+	for i in squares:
+		var a := p + across * (-half + i * sq)
+		var row := along * width * (0.5 if i % 2 == 0 else -0.5)
+		canvas.draw_line(a + row, a + across * sq + row, Color.WHITE, width)
+
+## The road as drawn: _poly, joined back to its first point only on a circuit.
+func outline() -> PackedVector2Array:
+	_refit()
+	var out := _poly.duplicate()
+	if has_geometry() and data.closed:
+		out.append(_poly[0])
+	return out
+
 func _on_resized() -> void:
 	_dirty = true
 	queue_redraw()
@@ -128,9 +167,7 @@ func _refit() -> void:
 	var avail := (size - Vector2(pad, pad) * 2.0).max(Vector2.ONE)
 	_scale = minf(avail.x / extent.x, avail.y / extent.y)
 	_origin = size * 0.5 - (lo + hi) * 0.5 * _scale
-	var n := data.points.size()
-	var stride := maxi(1, ceili(float(n) / MAX_POINTS))
-	for i in range(0, n, stride):
+	for i in outline_indices(data.points.size(), MAX_POINTS, data.closed):
 		_poly.append(_to_map(data.points[i]))
 		_poly_s.append(i * data.step)
 
@@ -139,16 +176,19 @@ func _draw() -> void:
 	if not has_geometry():
 		_draw_placeholder()
 		return
-	var closed := _poly.duplicate()
-	if data.closed:
-		closed.append(_poly[0])
-	draw_polyline(closed, OUTLINE_COLOR, line_width + 5.0, true)
+	var road := outline()
+	draw_polyline(road, OUTLINE_COLOR, line_width + 5.0, true)
 	if show_sectors and _sector_bounds().size() > 1:
-		_draw_sectors()
+		var strokes := sector_strokes()
+		for i in strokes.size():
+			_stroke(strokes[i], SECTOR_COLORS[i % SECTOR_COLORS.size()])
 	else:
-		draw_polyline(closed, LINE_COLOR, line_width, true)
+		draw_polyline(road, LINE_COLOR, line_width, true)
 	if show_start:
-		_draw_start()
+		var marks := mark_distances(data)
+		_draw_start(marks[0])
+		if marks.size() > 1:
+			_draw_finish_mark(marks[1])
 	if show_turns:
 		_draw_turns()
 
@@ -161,22 +201,28 @@ func _sector_bounds() -> Array[float]:
 	out.sort()
 	return out
 
-func _draw_sectors() -> void:
+## The road split into one polyline per sector, in order.
+func sector_strokes() -> Array[PackedVector2Array]:
+	var strokes: Array[PackedVector2Array] = []
+	var road := outline()
+	if road.is_empty():
+		return strokes
 	var bounds := _sector_bounds()
-	var n := _poly.size()
 	var seg := PackedVector2Array()
 	var sector := 0
-	for i in n + 1:
-		var s := _poly_s[i] if i < n else data.length
+	for i in road.size():
+		# The point past _poly_s is the closing one of a circuit.
+		var s := _poly_s[i] if i < _poly_s.size() else data.length
 		while sector + 1 < bounds.size() and s >= bounds[sector + 1]:
 			# Split exactly on the boundary so the colours meet there.
 			var cut := _to_map(data.position_at(bounds[sector + 1]))
 			seg.append(cut)
-			_stroke(seg, SECTOR_COLORS[sector % SECTOR_COLORS.size()])
+			strokes.append(seg)
 			seg = PackedVector2Array([cut])
 			sector += 1
-		seg.append(_poly[i % n])
-	_stroke(seg, SECTOR_COLORS[sector % SECTOR_COLORS.size()])
+		seg.append(road[i])
+	strokes.append(seg)
+	return strokes
 
 func _stroke(pts: PackedVector2Array, color: Color) -> void:
 	if pts.size() >= 2:
@@ -187,9 +233,13 @@ func _dir_at(s: float) -> Vector2:
 	var d := Vector2(t.x, t.z)
 	return d.normalized() if d.length_squared() > 1e-9 else Vector2.RIGHT
 
-func _draw_start() -> void:
-	var p := _to_map(data.position_at(0.0))
-	var dir := _dir_at(0.0)
+func _draw_finish_mark(s: float) -> void:
+	var dir := _dir_at(s)
+	draw_finish(self, _to_map(data.position_at(s)), Vector2(-dir.y, dir.x), line_width * 1.9 + 3.0, line_width * 0.8)
+
+func _draw_start(s: float) -> void:
+	var p := _to_map(data.position_at(s))
+	var dir := _dir_at(s)
 	var side := Vector2(-dir.y, dir.x)
 	var half := line_width * 1.9 + 3.0
 	draw_line(p - side * half, p + side * half, OUTLINE_COLOR, line_width + 3.0, true)

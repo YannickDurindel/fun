@@ -40,6 +40,13 @@ var progress: float = 0.0
 var bar_ratio: float = 0.0
 ## Map outline, one lap in race order, normalised around the origin (y down).
 var map_points: PackedVector2Array = PackedVector2Array()
+## Lap distance of each of `map_points`.
+var map_distances: PackedFloat32Array = PackedFloat32Array()
+## False on a point-to-point route: the outline's ends are not joined.
+var map_closed: bool = true
+## Lap distances the lit progress line runs between: the whole lap, or start to finish line.
+var map_from: float = 0.0
+var map_to: float = 0.0
 ## Player's best lap in seconds, -1 when there is none.
 var best_lap: float = -1.0
 ## When false the tip does not rotate (screenshots).
@@ -59,7 +66,7 @@ var map_view: Control
 var bar: Control
 var bar_fill: Control
 
-## Outlines by track.json path: the file is parsed once per run, not on every (re)start.
+## build_map() results by track.json path: the file is parsed once per run, not on every (re)start.
 static var _map_cache: Dictionary = {}
 
 var _canvas: Control
@@ -92,7 +99,12 @@ func setup(track: TrackInfo, first_tip: int = -1) -> void:
 	best_lap = read_best_lap(track.best_path())
 	best_label.text = RaceTimer.format_time(best_lap) if best_lap > 0.0 else "NO TIME"
 	best_label.modulate.a = 1.0 if best_lap > 0.0 else 0.4
-	map_points = build_map_points(track.track_json)
+	var map := build_map(track.track_json)
+	map_points = map.get("points", PackedVector2Array())
+	map_distances = map.get("distances", PackedFloat32Array())
+	map_closed = map.get("closed", true)
+	map_from = map.get("from", 0.0)
+	map_to = map.get("to", 0.0)
 	map_view.queue_redraw()
 
 func set_progress(p: float, snap: bool = false) -> void:
@@ -118,31 +130,35 @@ static func read_best_lap(path: String) -> float:
 	return float(v) if (v is float or v is int) and float(v) > 0.0 else -1.0
 
 ## Top view of the centreline (east = right, north = up), decimated and normalised so the
-## larger side spans -0.5..0.5. Empty when the track has no data.
-static func build_map_points(track_json: String) -> PackedVector2Array:
-	var out := PackedVector2Array()
+## larger side spans -0.5..0.5, with what _draw_map needs beside it. Empty when the track has
+## no data.
+static func build_map(track_json: String) -> Dictionary:
 	if _map_cache.has(track_json):
 		return _map_cache[track_json]
 	if track_json.is_empty() or not FileAccess.file_exists(track_json):
-		return out
+		return {}
 	var data := TrackData.load_track(track_json)
 	if data == null or data.points.size() < 3:
-		return out
-	var n := data.points.size()
-	var stride := maxi(1, ceili(float(n) / MAP_MAX_POINTS))
+		return {}
+	var out := PackedVector2Array()
+	var distances := PackedFloat32Array()
 	var lo := Vector2(INF, INF)
 	var hi := Vector2(-INF, -INF)
-	for i in range(0, n, stride):
+	for i in TrackMap.outline_indices(data.points.size(), MAP_MAX_POINTS, data.closed):
 		var p := Vector2(data.points[i].x, data.points[i].z)
 		out.append(p)
+		distances.append(i * data.step)
 		lo = lo.min(p)
 		hi = hi.max(p)
 	var centre := (lo + hi) * 0.5
 	var span := maxf(maxf(hi.x - lo.x, hi.y - lo.y), 1.0)
 	for i in out.size():
 		out[i] = (out[i] - centre) / span
-	_map_cache[track_json] = out
-	return out
+	var marks := TrackMap.mark_distances(data)
+	var map := {"points": out, "distances": distances, "closed": data.closed,
+		"from": marks[0], "to": data.length if data.closed else marks[1]}
+	_map_cache[track_json] = map
+	return map
 
 func _process(delta: float) -> void:
 	if not is_equal_approx(bar_ratio, progress):
@@ -302,11 +318,14 @@ func _draw() -> void:
 		Vector2(x0 + 160.0 * k, 0), Vector2(x0 + 190.0 * k, 0), Vector2(x0, s.y), Vector2(x0 - 30.0 * k, s.y)]),
 		Color(COL_ACCENT, 0.18))
 
-func _draw_map() -> void:
+## What the map draws in an `area`-sized view at loading progress `ratio`: "road" (the whole
+## outline, closed only on a circuit), "lit" (the part lit so far, empty at the very start) and
+## "marks" (position and direction of travel of the start line, then of a route's finish line).
+## Empty without geometry.
+func map_strokes(area: Vector2, ratio: float) -> Dictionary:
 	var n := map_points.size()
 	if n < 3:
-		return
-	var area := map_view.size
+		return {}
 	var lo := Vector2(INF, INF)
 	var hi := Vector2(-INF, -INF)
 	for p in map_points:
@@ -316,34 +335,59 @@ func _draw_map() -> void:
 	var margin := 30.0
 	var k := minf((area.x - margin * 2.0) / ext.x, (area.y - margin * 2.0) / ext.y)
 	var origin := area * 0.5 - (lo + hi) * 0.5 * k
-	var pts := PackedVector2Array()
-	pts.resize(n + 1)
-	for i in n:
-		pts[i] = origin + map_points[i] * k
-	pts[n] = pts[0]
+	var road := PackedVector2Array()
+	for p in map_points:
+		road.append(origin + p * k)
+	var at := map_distances.duplicate()
+	if map_closed:
+		# The closing point is one step (at most one stride) past the last one, at `map_to`.
+		road.append(road[0])
+		at.append(map_to)
+	var marks: Array[Transform2D] = [_map_mark(road, at, map_from)]
+	if not map_closed:
+		marks.append(_map_mark(road, at, map_to))
+	var lit := PackedVector2Array()
+	var u := clampf(ratio, 0.0, 1.0)
+	if u * n > 0.01:
+		var head := lerpf(map_from, map_to, u)
+		lit.append(marks[0].origin)
+		for i in road.size():
+			if at[i] > map_from and at[i] < head:
+				lit.append(road[i])
+		lit.append(_map_mark(road, at, head).origin)
+	return {"road": road, "lit": lit, "marks": marks}
+
+## The point of the outline at lap distance `s` (origin), x = the direction of travel there.
+func _map_mark(road: PackedVector2Array, at: PackedFloat32Array, s: float) -> Transform2D:
+	var i := clampi(at.bsearch(s, false) - 1, 0, road.size() - 2)
+	var t := clampf(inverse_lerp(at[i], at[i + 1], s), 0.0, 1.0)
+	var dir := (road[i + 1] - road[i]).normalized()
+	return Transform2D(dir, dir.orthogonal(), road[i].lerp(road[i + 1], t))
+
+func _draw_map() -> void:
+	var strokes := map_strokes(map_view.size, bar_ratio)
+	if strokes.is_empty():
+		return
+	var road: PackedVector2Array = strokes["road"]
+	var lit: PackedVector2Array = strokes["lit"]
+	var marks: Array[Transform2D] = strokes["marks"]
 	# Whole lap, dim.
-	map_view.draw_polyline(pts, Color(0, 0, 0, 0.45), 22.0, true)
-	map_view.draw_polyline(pts, Color(0.42, 0.48, 0.6, 0.55), 9.0, true)
+	map_view.draw_polyline(road, Color(0, 0, 0, 0.45), 22.0, true)
+	map_view.draw_polyline(road, Color(0.42, 0.48, 0.6, 0.55), 9.0, true)
 	# Lit part: from the start line, along the lap, up to the loading progress.
-	var u := clampf(bar_ratio, 0.0, 1.0) * n
-	var whole := mini(int(u), n)
-	if u > 0.01:
-		var lit := pts.slice(0, whole + 1)
-		var head := pts[whole]
-		if whole < n:
-			head = pts[whole].lerp(pts[whole + 1], u - whole)
-			lit.append(head)
-		if lit.size() >= 2:
-			map_view.draw_polyline(lit, Color(COL_ACCENT, 0.28), 26.0, true)
-			map_view.draw_polyline(lit, COL_ACCENT.lightened(0.2), 11.0, true)
-			map_view.draw_polyline(lit, Color.WHITE, 4.0, true)
+	if lit.size() >= 2:
+		map_view.draw_polyline(lit, Color(COL_ACCENT, 0.28), 26.0, true)
+		map_view.draw_polyline(lit, COL_ACCENT.lightened(0.2), 11.0, true)
+		map_view.draw_polyline(lit, Color.WHITE, 4.0, true)
+		var head := lit[lit.size() - 1]
 		map_view.draw_circle(head, 16.0, Color(COL_HILITE, 0.35), true, -1.0, true)
 		map_view.draw_circle(head, 9.0, COL_HILITE, true, -1.0, true)
 		map_view.draw_circle(head, 4.0, Color.WHITE, true, -1.0, true)
-	# Start / finish line across the track at point 0.
-	var dir := (pts[1] - pts[0]).normalized()
-	var across := Vector2(-dir.y, dir.x)
-	map_view.draw_line(pts[0] - across * 20.0, pts[0] + across * 20.0, Color.WHITE, 5.0, true)
+	# Start / finish line across the track.
+	var start := marks[0]
+	map_view.draw_line(start.origin - start.y * 20.0, start.origin + start.y * 20.0, Color.WHITE, 5.0, true)
+	if marks.size() > 1:
+		TrackMap.draw_finish(map_view, marks[1].origin, marks[1].y, 20.0, 7.0)
 
 func _draw_bar() -> void:
 	var s := bar.size
