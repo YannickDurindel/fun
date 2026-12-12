@@ -66,7 +66,7 @@ func test_looseness_table() -> void:
 	assert_between(DriftSurface.looseness(&"tarmac", 1.0), 0.2, 0.6, "wet tarmac")
 
 func test_loose_road_slides_earlier_and_on_less_lock() -> void:
-	# 90 km/h is under the F1 car's entry speed on tarmac, over it on snow.
+	# 100 km/h is under the F1 car's entry speed on tarmac, over it on snow.
 	var dry := await _brake_turn(CarKit.F1, "tarmac", 100.0)
 	var snow := await _brake_turn(CarKit.F1, "snow", 100.0)
 	assert_true(dry["start_s"] < 0.0, "no F1 slide at 100 km/h on tarmac")
@@ -101,6 +101,21 @@ func test_handbrake() -> void:
 			assert_true(r["start_s"] > 0.0 and r["start_s"] < 0.2, "%s: the handbrake starts a slide at once" % kit)
 			assert_true(r["peak"] > 20.0, "%s: and a tight one (%.1f deg)" % [kit, r["peak"]])
 		await _free(car)
+
+## A flick against a leftover slide must not switch the drift on and off every tick.
+func test_handbrake_flick_does_not_flicker() -> void:
+	var car := await _spawn_on(CarKit.RALLY, "tarmac")
+	await _launch(car, 90.0)
+	await _hold(car, 0.6, 0.0, 0.0, 1.0, 1.0)
+	car.set_input_override(0.0, 0.0, -1.0, 1.0)
+	var changes := 0
+	var was := car.is_drifting
+	for i in HZ:
+		await get_tree().physics_frame
+		changes += 1 if car.is_drifting != was else 0
+		was = car.is_drifting
+	assert_true(changes <= 2, "one exit and one entry at most (%d changes)" % changes)
+	await _free(car)
 
 func test_kit_character() -> void:
 	var f1 := await _brake_turn(CarKit.F1, "tarmac", 180.0)

@@ -258,6 +258,8 @@ var handbrake: float = 0.0
 ## Road type under each wheel: tarmac / gravel / red_gravel / sand / snow (the road), or grass /
 ## gravel_trap off it. WheelState.surface keeps the collider's own name.
 var _surface_kind: Array[StringName] = [&"tarmac", &"tarmac", &"tarmac", &"tarmac"]
+## The road type of the stage each wheel is on, also kept on its verges.
+var _road_kind: Array[StringName] = [&"tarmac", &"tarmac", &"tarmac", &"tarmac"]
 ## Velocity this car left the last tick with, to measure what a collision changed.
 var _last_velocity: Vector3 = Vector3.ZERO
 ## Smallest velocity change in one tick that counts as an impact (m/s).
@@ -633,7 +635,9 @@ func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
 			grip_n += 1
 			_surf_mu += _mu[i]
 			_surf_drag += _drag[i]
-			loose += DriftSurface.looseness(_surface_kind[i], wetness)
+			# The verge of a snow stage is no more like tarmac than its road.
+			loose += maxf(DriftSurface.looseness(_surface_kind[i], wetness),
+					DriftSurface.looseness(_road_kind[i], wetness))
 	_grip_frac = grip_n / 4.0
 	if grip_n > 0:
 		_surf_mu /= grip_n
@@ -809,6 +813,9 @@ func _set_surface(i: int, collider: Object, shape_idx: int) -> void:
 	# A loose road (gravel, sand, snow; TrackEnvironment.apply_grip) takes grip off the road
 	# and its verges and adds rolling drag.
 	_surface_kind[i] = &"tarmac"
+	_road_kind[i] = &"tarmac"
+	if body != null and body.has_meta(&"road_type"):
+		_road_kind[i] = StringName(body.get_meta(&"road_type"))
 	if surf == &"grass":
 		_surface_kind[i] = &"grass"
 	elif surf == &"gravel":
@@ -850,7 +857,10 @@ func _update_drift_state(dt: float, planar_kmh: float, kin_slip: float) -> void:
 		var clumsy := looseness * (1.0 - 0.7 * drift_loose_hold)
 		_grip_blend = minf(1.0, _grip_blend + dt * (1.0 - drift_recover_grip)
 				/ maxf(drift_recover_time * (1.0 + 1.5 * clumsy), 0.001))
-		if pulled and absf(steer) > 0.25 and planar_kmh > handbrake_min_speed_kmh and forward_speed > 0.0:
+		# Flicked against a slide that has not finished: wait for it, or the new one would end
+		# at once as reversed, over and over.
+		var opposed := signf(slip_angle) == signf(steer) and absf(slip_angle) > deg_to_rad(drift_exit_angle_deg)
+		if pulled and not opposed and absf(steer) > 0.25 and planar_kmh > handbrake_min_speed_kmh and forward_speed > 0.0:
 			_enter_drift(-signf(steer), handbrake_min_speed_kmh * 0.5)
 			return
 		var steer_min_kmh := overdrive_min_speed_kmh * (1.0 - 0.45 * looseness)
