@@ -1,23 +1,24 @@
 class_name SettingsScreen
 extends UIScreen
-## Options screen: GRAPHICS / AUDIO / GAMEPLAY tabs plus a CONTROLS... button.
+## Options screen: GRAPHICS / AUDIO / GAMEPLAY / DISPLAY tabs plus a CONTROLS... button.
 ## Every row edits one `Settings` key; `SettingsApply` makes the change real at once, so there
 ## is no "apply" step. Leaving the screen saves the file.
 ##   * Keyboard / gamepad: up/down picks a row, left/right changes it, PageUp/PageDown, Q/E or
 ##     LB/RB switch tabs, Esc / B goes back. Hovering a row with the mouse focuses it.
 ##   * Also usable without the menu router (in-race pause menu): instance the scene, listen to
 ##     `closed`. It runs while the tree is paused and fits itself to its parent's height.
-## Dev flag (after `--`): --tab=graphics|audio|gameplay opens on that tab.
+## Dev flag (after `--`): --tab=graphics|audio|gameplay|display opens on that tab.
 
 ## Emitted instead of router.back() when the screen was opened without a router.
 signal closed
 
 const REF_HEIGHT: float = 1080.0
-const TAB_NAMES: Array[String] = ["graphics", "audio", "gameplay"]
+const TAB_NAMES: Array[String] = ["graphics", "audio", "gameplay", "display"]
 const TAB_HELP: Dictionary = {
 	"graphics": "Display, image quality and performance.",
 	"audio": "Volume of the engine, effects and menu sounds.",
-	"gameplay": "Handling model, driving aids and the in-race display.",
+	"gameplay": "Handling model, assist level and driving aids.",
+	"display": "What the in-race display shows.",
 }
 const RESOLUTIONS: Array[Vector2i] = [
 	Vector2i(1280, 720), Vector2i(1366, 768), Vector2i(1600, 900), Vector2i(1920, 1080),
@@ -169,6 +170,8 @@ var current_tab: String = ""
 ## The quality preset picker (graphics tab).
 var preset_stepper: Stepper
 var back_button: Button
+## The assist level picker (gameplay tab): sets the assists and aids together.
+var assist_stepper: Stepper
 ## The "DRIVING AIDS" heading above the aid rows (gameplay tab).
 var aids_heading: Label
 var reset_button: Button
@@ -296,13 +299,13 @@ func _build() -> void:
 	tabs.add_theme_constant_override(&"separation", 10)
 	_content.add_child(tabs)
 	for tab: String in TAB_NAMES:
-		var b := _make_button(tab.to_upper(), 250)
+		var b := _make_button(tab.to_upper(), 220)
 		b.toggle_mode = true
 		b.pressed.connect(show_tab.bind(tab))
 		_describe(b, TAB_HELP[tab])
 		tabs.add_child(b)
 		_tab_buttons[tab] = b
-	controls_button = _make_button("CONTROLS...", 250)
+	controls_button = _make_button("CONTROLS...", 220)
 	controls_button.visible = router != null
 	controls_button.pressed.connect(_open_controls)
 	_describe(controls_button, "Key and gamepad bindings, steering response.")
@@ -355,6 +358,7 @@ func _build() -> void:
 	_build_graphics()
 	_build_audio()
 	_build_gameplay()
+	_build_display()
 
 	var buttons := HBoxContainer.new()
 	buttons.name = "Buttons"
@@ -424,13 +428,31 @@ func _build_audio() -> void:
 	_add_slider("audio", "audio", "fx", "EFFECTS", "Volume of tyre squeal and wind noise.", 0, 100, 5)
 	_add_slider("audio", "audio", "ui", "MENU", "Volume of menu and interface sounds.", 0, 100, 5)
 
-func _build_gameplay() -> void:
-	# Ten rows and a heading: the tightest tab, so they fit the panel.
-	(_pages["gameplay"] as VBoxContainer).add_theme_constant_override(&"separation", 1)
-	_add_choice("gameplay", "gameplay", "speed_unit", "SPEED UNIT",
+func _build_display() -> void:
+	_add_choice("display", "gameplay", "speed_unit", "SPEED UNIT",
 			"Unit of the speedometer.", [["KM/H", "kmh"], ["MPH", "mph"]])
-	_add_choice("gameplay", "gameplay", "show_input_display", "INPUT DISPLAY",
+	_add_choice("display", "gameplay", "show_input_display", "INPUT DISPLAY",
 			"Shows your throttle, brake and steering inputs in the corner of the screen.", [["OFF", false], ["ON", true]])
+
+func _build_gameplay() -> void:
+	# Eleven rows and a heading: the tightest tab, so they fit the panel.
+	(_pages["gameplay"] as VBoxContainer).add_theme_constant_override(&"separation", 1)
+	var level_options: Array = []
+	for level: String in Settings.ASSIST_PRESETS:
+		level_options.append([level.to_upper(), level])
+	var level_row := _add_choice("gameplay", "", "", "ASSIST LEVEL",
+			"Sets the driving line, the assists and the driving aids together.", level_options)
+	assist_stepper = level_row.stepper
+	assist_stepper.fallback_text = "CUSTOM"
+	assist_stepper.picked.connect(func(v: Variant) -> void:
+		Settings.apply_assist_preset(str(v))
+		Settings.set_value("gameplay", "assists_chosen", true))
+	_add_choice("gameplay", "gameplay", "driving_line", "DRIVING LINE",
+			"The racing line on the road: green on pace, yellow a bit fast, red too fast.",
+			[["OFF", 0], ["BRAKING", 1], ["FULL", 2]])
+	_add_choice("gameplay", "gameplay", "steering_assist", "STEERING ASSIST",
+			"A light pull towards the racing line. Steer firmly and it stands back.",
+			[["OFF", 0], ["LIGHT", 1]])
 	_add_choice("gameplay", "gameplay", "handling", "HANDLING",
 			"Arcade: easy and drifty. Simulation: real tyres, aero and gears. Applies from the next race.",
 			[["ARCADE", "arcade"], ["SIMULATION", "simulation"]])
@@ -456,7 +478,9 @@ func _build_gameplay() -> void:
 		var info: Array = AID_ROWS[key]
 		_add_choice("gameplay", "gameplay", key, info[0], info[1], info[2])
 	for r: Row in _rows["gameplay"]:
-		r.custom_minimum_size.y = 48   # ten rows and a heading: shorter than the other tabs' 60
+		r.custom_minimum_size.y = 43   # eleven rows and a heading: shorter than the other tabs' 60
+		if r.stepper != null:
+			r.stepper.custom_minimum_size.y = 40
 
 ## Common sizes that fit the screen, plus whatever is currently set.
 func _resolution_options() -> Array:
@@ -664,6 +688,7 @@ func _refresh() -> void:
 			r.slider.set_value_no_signal(float(v) / r.scale_to_setting)
 			r.value_label.text = "%d %%" % roundi(r.slider.value)
 	preset_stepper.select_value(SettingsApply.current_preset())
+	assist_stepper.select_value(Settings.assist_level())
 	var res := row("graphics", "resolution")
 	var fullscreen: bool = Settings.get_value("graphics", "fullscreen")
 	res.stepper.enabled = not fullscreen
@@ -675,3 +700,6 @@ func _refresh() -> void:
 		var r := row("gameplay", key)
 		r.stepper.enabled = sim
 		r.title.modulate.a = 1.0 if sim else 0.4
+	# The brake assist never locks a wheel: it forces the anti-lock on (AutoBrake).
+	var forced := int(Settings.get_value("gameplay", "auto_brake")) > 0 and int(Settings.get_value("gameplay", "aid_abs")) == 0
+	row("gameplay", "aid_abs").title.text = "ANTI-LOCK BRAKES  ·  ON WITH AUTO BRAKE" if forced else "ANTI-LOCK BRAKES"

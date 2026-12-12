@@ -1,8 +1,9 @@
 extends Control
 ## Race panel (Trackmania style), shown next to the HUD in race scenes. Reads a RaceManager:
-##   top centre: lap time, lap counter, best lap; centre: 3-2-1-GO countdown, checkpoint /
+##   top centre: lap time, lap counter, best lap; centre: five red start lights, GO, checkpoint /
 ##   lap split popups (blue = faster, red = slower); top left: S1/S2/S3 sector times
-##   (purple = all-time best, green = session best, yellow = slower); WRONG WAY banner.
+##   (purple = all-time best, green = session best, yellow = slower); WRONG WAY banner; track
+##   limits message (the lap clock turns red) and the respawn prompt.
 ## Authored at 1080p and scaled to the viewport height, like the HUD.
 
 const RaceTimer := preload("res://scripts/ui/race_timer.gd")
@@ -24,6 +25,12 @@ const COL_SHADOW := Color(0, 0, 0, 0.5)
 const COL_GO := Color(0.35, 1.0, 0.45)
 const COL_SECTOR: Array[Color] = [Color(1.0, 0.84, 0.2), Color(0.3, 0.95, 0.4), Color(0.78, 0.36, 1.0)]
 const COL_PLATE := Color(0.03, 0.035, 0.05, 0.62)
+const COL_INVALID := Color(1.0, 0.42, 0.36)
+const COL_LIGHT_ON := Color(1.0, 0.1, 0.06)
+const COL_LIGHT_OFF := Color(0.22, 0.05, 0.05)
+const LIGHT_RADIUS: float = 34.0
+const LIGHT_STEP_X: float = 92.0
+const LIMITS_SHOW_TIME: float = 3.0
 
 @export var race_path: NodePath
 @export var hud_path: NodePath = ^"../HUD"
@@ -47,6 +54,10 @@ var _split_delta: Label
 var _sectors: Control
 var _sector_labels: Array[Label] = []
 var _wrong_way: Control
+var _lights: Control
+var _lights_on: int = 0
+var _respawn_prompt: Control
+var _shown_valid: bool = true
 
 var _split_timer: float = 0.0
 var _go_timer: float = 0.0
@@ -80,6 +91,8 @@ func _ready() -> void:
 		race.lap_completed.connect(_on_lap)
 		race.lap_invalidated.connect(_on_lap_invalidated)
 		race.wrong_way_changed.connect(_on_wrong_way)
+		race.track_limits_exceeded.connect(_on_track_limits)
+		race.respawn_prompt_changed.connect(_on_respawn_prompt)
 	resized.connect(_layout)
 	_layout()
 	_refresh()
@@ -137,6 +150,23 @@ func _build() -> void:
 	_countdown.add_theme_constant_override(&"shadow_offset_y", 5)
 	_countdown.visible = false
 
+	# Centre: the start lights.
+	_lights = _group(Vector2(LIGHT_STEP_X * RaceManager.LIGHTS + 20.0, 110.0))
+	_plate(_lights, Rect2(Vector2.ZERO, _lights.size), 16.0, Color(0.02, 0.02, 0.025, 0.9))
+	var lamps := Control.new()
+	lamps.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	lamps.size = _lights.size
+	lamps.draw.connect(_draw_lights.bind(lamps))
+	lamps.name = "Lamps"
+	_lights.add_child(lamps)
+	_lights.visible = false
+
+	# Lower centre: asked for after a long while off the road.
+	_respawn_prompt = _group(Vector2(560, 64))
+	_plate(_respawn_prompt, Rect2(0, 0, 560, 64), 18.0, COL_PLATE, Color(1, 1, 1, 0.5))
+	_label(_respawn_prompt, Rect2(0, -2, 560, 66), _num_font, 38, COL_WHITE).text = "PRESS BACKSPACE TO RESPAWN"
+	_respawn_prompt.visible = false
+
 	# Centre: split popup.
 	_split = _group(Vector2(440, 112))
 	_split_title = _label(_split, Rect2(0, 0, 440, 34), _small_font, 25, COL_WHITE)
@@ -175,6 +205,10 @@ func _layout() -> void:
 	_countdown.position = Vector2((size.x - _countdown.size.x * sc) * 0.5, size.y * 0.36 - _countdown.size.y * sc * 0.5)
 	_split.scale = sv
 	_split.position = Vector2((size.x - _split.size.x * sc) * 0.5, size.y * 0.27)
+	_lights.scale = sv
+	_lights.position = Vector2((size.x - _lights.size.x * sc) * 0.5, size.y * 0.24)
+	_respawn_prompt.scale = sv
+	_respawn_prompt.position = Vector2((size.x - _respawn_prompt.size.x * sc) * 0.5, size.y * 0.68)
 	_wrong_way.scale = sv
 	_wrong_way.position = Vector2((size.x - _wrong_way.size.x * sc) * 0.5, size.y * 0.42)
 
@@ -185,15 +219,34 @@ func _on_restarted() -> void:
 	_clear_sectors()
 
 func _on_countdown(step: int) -> void:
-	_countdown.visible = true
-	if step > 0:
-		_countdown.text = str(step)
-		_countdown.add_theme_color_override(&"font_color", COL_WHITE)
-		_go_timer = 0.0
-	else:
+	_lights_on = step
+	_lights.visible = step > 0
+	_lights.get_node(^"Lamps").queue_redraw()
+	_countdown.visible = step == 0
+	if step == 0:
 		_countdown.text = "GO!"
 		_countdown.add_theme_color_override(&"font_color", COL_GO)
 		_go_timer = GO_SHOW_TIME
+	else:
+		_go_timer = 0.0
+
+func _draw_lights(lamps: Control) -> void:
+	for i in RaceManager.LIGHTS:
+		var at := Vector2(10.0 + LIGHT_STEP_X * (i + 0.5), lamps.size.y * 0.5)
+		if i < _lights_on:
+			lamps.draw_circle(at, LIGHT_RADIUS * 1.25, Color(COL_LIGHT_ON, 0.3), true, -1.0, true)
+		lamps.draw_circle(at, LIGHT_RADIUS, COL_LIGHT_ON if i < _lights_on else COL_LIGHT_OFF, true, -1.0, true)
+
+## Start lights currently lit (0 = none showing).
+func lights_shown() -> int:
+	return _lights_on if _lights.visible else 0
+
+func _on_track_limits() -> void:
+	_show_message("TRACK LIMITS - %s TIME DOES NOT COUNT" % ("LAP" if race.data.closed else "RUN"))
+	_split_timer = LIMITS_SHOW_TIME
+
+func _on_respawn_prompt(active: bool) -> void:
+	_respawn_prompt.visible = active
 
 func _on_checkpoint(index: int, time: float, delta: float, has_delta: bool) -> void:
 	var total := race.checkpoints.size() if race else 0
@@ -201,10 +254,18 @@ func _on_checkpoint(index: int, time: float, delta: float, has_delta: bool) -> v
 
 func _on_lap(lap: int, time: float, delta: float, has_delta: bool, is_best: bool) -> void:
 	var title := "LAP %d" % lap + ("   NEW BEST" if is_best else "")
+	var flag := race.lap_flags[lap - 1] if race != null and lap <= race.lap_flags.size() else ""
+	if flag == "invalid":
+		title += "   TRACK LIMITS"
+	elif flag == "start":
+		title += "   STANDING START"
 	_show_split(title, time, delta, has_delta, LAP_SHOW_TIME)
 
 func _on_lap_invalidated() -> void:
-	_split_title.text = "CHECKPOINT MISSED - LAP NOT COUNTED"
+	_show_message("CHECKPOINT MISSED - LAP NOT COUNTED")
+
+func _show_message(title: String) -> void:
+	_split_title.text = title
 	_split_time.text = "--:--.---"
 	_split_delta_plate.visible = false
 	_split_delta.visible = false
@@ -261,6 +322,13 @@ func _process(delta: float) -> void:
 			_countdown.modulate.a = 1.0
 	elif race and race.state != RaceManager.State.COUNTDOWN and _countdown.visible:
 		_countdown.visible = false
+	if _lights.visible and race and race.state != RaceManager.State.COUNTDOWN:
+		_lights.visible = false
+	var valid := race == null or race.lap_valid or race.state != RaceManager.State.RACING
+	if valid != _shown_valid:
+		_shown_valid = valid
+		_time_label.add_theme_color_override(&"font_color",
+				COL_INVALID if not valid else (COL_WHITE if _shown_running else COL_WAITING))
 	if _wrong_way.visible:
 		_blink = fmod(_blink + delta * WRONG_WAY_BLINK_HZ, 1.0)
 		_wrong_way.modulate.a = 1.0 if _blink < 0.65 else 0.35

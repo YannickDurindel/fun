@@ -64,7 +64,8 @@ func select(info: TrackInfo) -> bool:
 		router.go("race_options")
 	return true
 
-## The player's saved best on a track: {"lap": float, "sectors": Array[float]}, or {} if none.
+## The player's saved best on a track with the current handling model:
+## {"lap": float, "sectors": Array[float], "assists": int (BestRecord mask)}, or {} if none.
 static func read_best(info: TrackInfo) -> Dictionary:
 	if info == null or not FileAccess.file_exists(info.best_path()):
 		return {}
@@ -81,7 +82,7 @@ static func read_best(info: TrackInfo) -> Dictionary:
 	if raw is Array:
 		for v: Variant in raw:
 			sectors.append(float(v) if (v is float or v is int) else -1.0)
-	return {"lap": float(lap), "sectors": sectors}
+	return {"lap": float(lap), "sectors": sectors, "assists": int(dict.get("best_assists", -1))}
 
 ## Lap / sector time as M:SS.mmm.
 static func format_lap(seconds: float) -> String:
@@ -311,7 +312,7 @@ func _show_detail(card: TrackCard) -> void:
 		none.text = "NO TIME SET"
 		none.add_theme_color_override(&"font_color", COL_TEXT_DIM)
 		return
-	var lap := _stat(_best_box, "YOUR BEST LAP", 46)
+	var lap := _stat(_best_box, "YOUR BEST (ASSISTED)" if int(best.get("assists", -1)) > 0 else "YOUR BEST LAP", 46)
 	lap.text = TrackSelectScreen.format_lap(best["lap"])
 	(lap.get_parent() as Control).size_flags_stretch_ratio = 1.5
 	var sectors: Array[float] = best["sectors"]

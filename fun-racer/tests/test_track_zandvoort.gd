@@ -89,6 +89,64 @@ func test_race_scene_spawns_car_on_track() -> void:
 	var road_y := track.data.position_at(s).y
 	assert_between(car.global_position.y - road_y, 0.2, 0.6, "car resting on road surface")
 
+## The banked corners, on the built road: the angle and its sign, the road and verge mesh on the
+## profile surface (no step or seam, also through the blends) and the terrain underneath.
+func test_banked_corners() -> void:
+	var scene := _race()
+	await physics_frames(8)
+	var track := scene.get_node("Track") as Track
+	var road := track.get_node("Road") as RoadSurface
+	var terrain := track.get_node("Terrain")
+	var d := track.data
+	var space := track.get_world_3d().direct_space_state
+	# [s of the apex, s of the probes from, to, bank in rad (+ = left edge higher)]
+	for c: Array in [[840.0, 755.0, 935.0, -0.33], [3790.0, 3605.0, 3985.0, 0.314]]:
+		assert_between(road.bank_at(c[0]), c[3] - 0.005, c[3] + 0.005, "bank at s=%.0f (rad)" % c[0])
+		assert_between(d.bank_at(c[0]), c[3] - 0.005, c[3] + 0.005, "track.json bank at s=%.0f" % c[0])
+		var rise := road.surface_point(c[0], -4.0).y - road.surface_point(c[0], 4.0).y
+		assert_between(rise, 8.0 * sin(c[3]) - 0.05, 8.0 * sin(c[3]) + 0.05, "left above right at s=%.0f (m)" % c[0])
+		var worst := 0.0
+		var roll := 0.0
+		var misses := 0
+		var above: Array[String] = []
+		var s: float = c[1]
+		while s < c[2]:
+			roll = maxf(roll, absf(road.bank_at(s + d.step) - road.bank_at(s)) / d.step)
+			var hw := road.half_width_at(s)
+			for side: float in [-1.0, 1.0]:
+				var ext := road.verge_at(s, side)
+				for out: float in [-hw, -3.0, -0.3, 0.3, 1.5, 3.0, 5.0, 7.0, 9.0, 11.0, 16.0]:
+					if out > ext - 0.5:
+						continue
+					var want := road.surface_point(s, side * (hw + out))
+					var q := PhysicsRayQueryParameters3D.create(want + Vector3.UP * 20.0, want + Vector3.DOWN * 40.0)
+					var on_road := false
+					var exclude: Array[RID] = []
+					for attempt in 10:
+						q.exclude = exclude
+						var hit := space.intersect_ray(q)
+						if hit.is_empty():
+							break
+						var body := hit["collider"] as Node
+						var y: float = (hit["position"] as Vector3).y
+						if road.is_ancestor_of(body):
+							on_road = true
+							worst = maxf(worst, absf(y - want.y))
+							break
+						if body.get_parent() == terrain and y > want.y - 0.05:
+							above.append("s=%.0f lat=%+.1f: %.2f m" % [s, side * (hw + out), y - want.y])
+						exclude.append(hit["rid"])
+					if not on_road:
+						misses += 1
+			s += 2.9
+		assert_true(misses == 0, "%d probes found no road or verge near s=%.0f" % [misses, c[0]])
+		assert_true(worst < 0.06, "mesh within 6 cm of the profile near s=%.0f (%.3f m)" % [c[0], worst])
+		assert_true(above.is_empty(), "terrain above the road or verge: %s" % ", ".join(above.slice(0, 4)))
+		assert_true(roll <= 0.0121, "the road twists by at most 0.012 rad/m (%.4f)" % roll)
+		print("       banked s=%.0f: %+.3f rad, mesh within %.3f m, roll rate %.4f rad/m" % [
+				c[0], road.bank_at(c[0]), worst, roll])
+	scene.queue_free()
+
 ## One autopilot lap from the grid plus a flying lap: never off the road (so never at a wall,
 ## which stands at least 1.5 m outside the edge), no stop, every turn visited.
 func test_full_lap() -> void:

@@ -6,7 +6,7 @@
 script = ExtResource("1")
 wheelbase = 2.7
 dry_mass = 1250.0
-weight_front = 0.52
+weight_front = 0.6
 cg_height = 0.42
 inertia = Vector3(1750, 1950, 520)
 max_steer_angle = 0.4
@@ -59,3 +59,4 @@ torque_curve = PackedFloat32Array(300, 380, 440, 470, 480, 470, 455, 430, 405, 3
 brake_torque_max = 11000.0
 fuel_flow_rpm = 6000.0
 fuel_capacity = 70.0
+drive_front_share = 1.0

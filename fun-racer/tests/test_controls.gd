@@ -329,8 +329,8 @@ func test_screen_without_router() -> void:
 	assert_true(screen.is_dialog_open() and screen.dialog_text().contains("ACCELERATE"), "trigger captured, conflict with accelerate")
 	screen._close_dialog()
 	screen.begin_capture("camera_1", InputBindings.SLOT_PAD)
-	screen.handle_capture_event(_button(JOY_BUTTON_Y))
-	assert_true(_map_has("camera_1", _button(JOY_BUTTON_Y)), "button captured")
+	screen.handle_capture_event(_button(JOY_BUTTON_DPAD_UP))
+	assert_true(_map_has("camera_1", _button(JOY_BUTTON_DPAD_UP)), "button captured")
 	screen.begin_capture("camera_2", InputBindings.SLOT_PAD)
 	screen._cap_blocked["0:%d" % JOY_AXIS_RIGHT_X] = true   # stick was already pushed
 	screen.handle_capture_event(_axis(JOY_AXIS_RIGHT_X, 1.0))

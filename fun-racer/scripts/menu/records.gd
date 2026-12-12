@@ -4,17 +4,22 @@ extends UIScreen
 ##   Left:  the track list (up / down). Right: the focused track's times and its actions:
 ##   RACE THIS TRACK (-> race options) and DELETE RECORD (asks first; removes the best-times
 ##   file written by RaceManager and the ghost).
-## Times come from user://best_<id>.json (see RaceManager._save_best), ghosts from GhostData.
+## Records are kept per handling model: the button above the panel switches between them
+## (it starts on the one a race would use now).
+## Times come from user://best_<id>[.sim].json (see RaceManager._save_best), ghosts from GhostData.
 ## Dev flag: --records-dir=DIR reads best_<id>.json from DIR and ghosts from DIR/ghosts
 ## (screenshots and tests never touch the player's files).
 
 const RaceTimer := preload("res://scripts/ui/race_timer.gd")
+const BestRecord := preload("res://scripts/race/best_record.gd")
 const NO_TIME := "-:--.---"
 const MONTHS: Array[String] = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
 const COL_PURPLE := Color(0.78, 0.45, 1.0)
 
 ## Folder holding the best_<id>.json files; empty = each TrackInfo's own path (user://).
 var best_dir: String = ""
+## Handling model whose records are shown.
+var handling: StringName = &""
 
 var _tracks: Array[TrackInfo] = []
 var _records: Dictionary = {}          ## track id -> record Dictionary (see read_record)
@@ -33,6 +38,8 @@ var _theory_label: Label
 var _date_label: Label
 var _date_caption: Label
 var _ghost_label: Label
+var _assists_label: Label
+var _handling_button: Button
 var _race_button: Button
 var _delete_button: Button
 var _back_button: Button
@@ -48,6 +55,7 @@ func on_enter() -> void:
 				best_dir = arg.get_slice("=", 1)
 				GhostData.dir_override = best_dir.path_join("ghosts")
 	_tracks = TrackCatalog.playable()
+	handling = BestRecord.current_handling()
 	if not _built:
 		_build()
 		_built = true
@@ -70,16 +78,17 @@ func on_back() -> void:
 # ---------------------------------------------------------------- data
 
 func best_path(info: TrackInfo) -> String:
-	return info.best_path() if best_dir.is_empty() else best_dir.path_join("best_%s.json" % info.id)
+	return info.best_path(handling) if best_dir.is_empty() else BestRecord.path(info.id, handling, best_dir)
 
 ## What is known about a track: {best_lap (s, -1 = none), sectors (Array[float], -1 =
 ## none), theoretical (s, -1 = incomplete), date (unix, 0 = unknown), date_exact (the best
 ## lap's own date, not just the file's), has_ghost (a usable ghost), has_file (anything to
-## delete)}.
+## delete), assists (BestRecord mask of the best lap, -1 = unknown)}.
 func read_record(info: TrackInfo) -> Dictionary:
-	var ghost := GhostData.load_header(info.id)
+	var ghost := GhostData.load_header(info.id, handling)
 	var rec := {"best_lap": -1.0, "sectors": [] as Array[float], "theoretical": -1.0, "date": 0,
-			"date_exact": false, "has_ghost": ghost != null, "has_file": GhostData.exists(info.id)}
+			"date_exact": false, "has_ghost": ghost != null, "has_file": GhostData.exists(info.id, handling),
+			"assists": BestRecord.UNKNOWN_ASSISTS}
 	var path := best_path(info)
 	if FileAccess.file_exists(path):
 		rec["has_file"] = true
@@ -97,6 +106,9 @@ func read_record(info: TrackInfo) -> Dictionary:
 				for v: Variant in raw:
 					sectors.append(float(v) if (v is float or v is int) and is_finite(v) and v > 0.0 else -1.0)
 			rec["sectors"] = sectors
+			var mask: Variant = d.get("best_assists", BestRecord.UNKNOWN_ASSISTS)
+			if mask is float or mask is int:
+				rec["assists"] = int(mask)
 			var sum := 0.0
 			for st in sectors:
 				sum = sum + st if st > 0.0 and sum >= 0.0 else -1.0
@@ -136,6 +148,8 @@ static func format_date(unix: int) -> String:
 
 func refresh() -> void:
 	_records.clear()
+	if _handling_button != null:
+		_handling_button.text = "HANDLING: " + BestRecord.handling_label(handling)
 	for info in _tracks:
 		var rec := read_record(info)
 		_records[info.id] = rec
@@ -152,6 +166,11 @@ func select(id: String) -> void:
 	for key: String in _row_buttons:
 		(_row_buttons[key] as Button).set_pressed_no_signal(key == id)
 	_show_details()
+
+## Shows the other handling model's records.
+func toggle_handling() -> void:
+	handling = Car.HANDLING_ARCADE if handling == Car.HANDLING_SIMULATION else Car.HANDLING_SIMULATION
+	refresh()
 
 func race_selected() -> void:
 	if _selected.is_empty():
@@ -183,7 +202,7 @@ func confirm_delete() -> void:
 		var path := best_path(info)
 		if FileAccess.file_exists(path):
 			DirAccess.remove_absolute(path)
-		GhostData.delete(info.id)
+		GhostData.delete(info.id, handling)
 	refresh()
 	_focus_actions()
 
@@ -265,6 +284,8 @@ func _show_details() -> void:
 	_date_label.text = format_date(rec["date"])
 	_ghost_label.text = "SAVED" if rec["has_ghost"] else "NONE"
 	_ghost_label.modulate = COL_ACCENT.lightened(0.35) if rec["has_ghost"] else COL_TEXT_DIM
+	_assists_label.text = "ASSISTS ON BEST LAP: " + BestRecord.assists_text(rec["assists"])
+	_assists_label.visible = float(rec["best_lap"]) > 0.0
 
 # ---------------------------------------------------------------- construction
 
@@ -355,6 +376,14 @@ func _build() -> void:
 	_ghost_label = ghost.get_child(1) as Label
 	facts.add_child(ghost)
 
+	_times_box.add_child(_spacer(12))
+	_assists_label = _label("", &"DimLabel")
+	_times_box.add_child(_assists_label)
+
+	_handling_button = _button("HANDLING: " + BestRecord.handling_label(handling), toggle_handling, 420)
+	_handling_button.position = Vector2(1360, 180)
+	add_child(_handling_button)
+
 	_empty_box = VBoxContainer.new()
 	_empty_box.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	(_empty_box as VBoxContainer).alignment = BoxContainer.ALIGNMENT_CENTER
@@ -428,11 +457,16 @@ func _wire_focus() -> void:
 	var actions: Array[Button] = [_race_button, _delete_button, _back_button]
 	for i in actions.size():
 		var b := actions[i]
-		b.focus_neighbor_top = b.get_path_to(b)
+		b.focus_neighbor_top = b.get_path_to(_handling_button)
 		b.focus_neighbor_bottom = b.get_path_to(b)
 		b.focus_neighbor_right = b.get_path_to(actions[mini(i + 1, actions.size() - 1)])
 		if i > 0:
 			b.focus_neighbor_left = b.get_path_to(actions[i - 1])
+	_handling_button.focus_neighbor_bottom = _handling_button.get_path_to(_race_button)
+	_handling_button.focus_neighbor_top = _handling_button.get_path_to(_handling_button)
+	_handling_button.focus_neighbor_right = _handling_button.get_path_to(_handling_button)
+	_handling_button.focus_neighbor_left = _handling_button.get_path_to(_row_buttons[_tracks[0].id] as Button) \
+			if not _tracks.is_empty() else _handling_button.get_path_to(_handling_button)
 	for i in _tracks.size():
 		var b := _row_buttons[_tracks[i].id] as Button
 		b.focus_neighbor_left = b.get_path_to(b)

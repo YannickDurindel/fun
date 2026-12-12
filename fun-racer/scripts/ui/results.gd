@@ -2,7 +2,9 @@ extends Control
 ## End-of-run screen of the race scene (UI/Results). Shown about a second after the
 ## RaceManager's race_finished (race mode: all laps done; time attack: END SESSION), over the
 ## still-running scene: title, track, total time, best lap, lap table (time, sectors, gap to
-## the best lap), best sectors, a NEW RECORD badge, and RETRY / TRACK SELECT / MAIN MENU.
+## the best lap), best sectors, a NEW RECORD badge, the assists used on the best lap, and
+## RETRY / TRACK SELECT / MAIN MENU. A race against bots adds the classification beside it
+## (position, gap, best lap; cars still racing show their live gap).
 ## Keyboard and gamepad: left / right pick a button (focus starts on RETRY), up / down scroll
 ## the lap table. Joins group "results_screen".
 ## Dev flag: --finish-demo shows the screen with sample data (screenshots).
@@ -11,6 +13,8 @@ extends Control
 signal shown(results: Dictionary)
 
 const SlantedPanel := preload("res://scripts/ui/slanted_panel.gd")
+const BestRecord := preload("res://scripts/race/best_record.gd")
+const Standings := preload("res://scripts/ui/standings.gd")
 const RaceTimer := preload("res://scripts/ui/race_timer.gd")
 const FONT_BOLD := preload("res://assets/ui/fonts/BarlowCondensed-BoldItalic.ttf")
 
@@ -28,6 +32,10 @@ const COL_TIME: float = 180.0
 const COL_SECTORS: float = 396.0   ## shared by the track's sector columns
 const COL_GAP: float = 120.0
 const MAX_SECTOR_COLS: int = 5
+const ORDER_GAP: float = 24.0        ## between the card and the classification
+const ORDER_WIDTH: float = 640.0
+const ORDER_COLS: Array[float] = [60.0, 250.0, 150.0, 136.0]   ## position, name, gap, best lap
+const ORDER_REFRESH: float = 0.25    ## s
 const DRIVE_ACTIONS: Array[StringName] = [&"accelerate", &"brake", &"steer_left", &"steer_right", &"respawn"]
 const NAV_ACTIONS: Array[StringName] = [&"ui_left", &"ui_right", &"ui_up", &"ui_down", &"ui_accept", &"ui_focus_next", &"ui_focus_prev"]
 
@@ -55,6 +63,10 @@ var _scroll: ScrollContainer
 var _rows: VBoxContainer
 var _sector_box: HBoxContainer
 var _buttons: Dictionary = {}
+var _assists: Label
+var _order: Control
+var _order_rows: VBoxContainer
+var _order_in: float = 0.0
 var _pending: Dictionary = {}
 var _delay: float = 0.0
 var _demo_frames: int = -1
@@ -136,6 +148,9 @@ func _build() -> void:
 	_stats.add_theme_constant_override(&"separation", 12)
 	_card.add_child(_stats)
 
+	_assists = _text(_card, "", 19, UIScreen.COL_TEXT_DIM)
+	_assists.position = Vector2(PAD, 280)
+
 	_table_header = HBoxContainer.new()
 	_table_header.position = Vector2(PAD, 304)
 	_table_header.add_theme_constant_override(&"separation", 0)
@@ -171,6 +186,30 @@ func _build() -> void:
 	_button(buttons, "retry", "RETRY", func() -> void: Game.restart_race())
 	_button(buttons, "tracks", "TRACK SELECT", func() -> void: Game.quit_to_menu("tracks"))
 	_button(buttons, "menu", "MAIN MENU", func() -> void: Game.quit_to_menu())
+
+	_order = Control.new()
+	_order.name = "Classification"
+	_order.size = Vector2(ORDER_WIDTH, CARD_SIZE.y)
+	_order.visible = false
+	_root.add_child(_order)
+	var order_bg := ColorRect.new()
+	order_bg.color = COL_CARD
+	order_bg.size = _order.size
+	order_bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_order.add_child(order_bg)
+	var heading := _text(_order, "FINISHING ORDER", 44, UIScreen.COL_TEXT)
+	heading.position = Vector2(22, 34)
+	var head := HBoxContainer.new()
+	head.add_theme_constant_override(&"separation", 0)
+	head.position = Vector2(22, 112)
+	_order.add_child(head)
+	var captions: Array[String] = ["POS", "DRIVER", "GAP", "BEST LAP"]
+	for i in captions.size():
+		_cell(head, captions[i], ORDER_COLS[i], 22, UIScreen.COL_TEXT_DIM, 30.0)
+	_order_rows = VBoxContainer.new()
+	_order_rows.add_theme_constant_override(&"separation", 4)
+	_order_rows.position = Vector2(22, 154)
+	_order.add_child(_order_rows)
 
 func _text(parent: Node, text: String, font_size: int, color: Color, numeric: bool = false) -> Label:
 	var l := Label.new()
@@ -226,12 +265,16 @@ func _tile(parent: Node, caption: String, value: String, color: Color, value_siz
 	_text(v, value, value_size, color, true)
 
 func _layout() -> void:
+	var width := CARD_SIZE.x + (ORDER_GAP + ORDER_WIDTH if _order.visible else 0.0)
 	var k := clampf(size.y / REF_HEIGHT, 0.2, 8.0)
+	if _order.visible:
+		k = clampf(minf(k, size.x / width), 0.2, 8.0)
 	_root.scale = Vector2(k, k)
 	_root.position = Vector2.ZERO
 	_root.size = Vector2(size.x / k, REF_HEIGHT)
 	# Narrow windows: keep the whole card on screen.
-	_card.position.x = clampf(CARD_POS.x, 0.0, maxf(0.0, _root.size.x - CARD_SIZE.x))
+	_card.position.x = clampf(CARD_POS.x, 0.0, maxf(0.0, _root.size.x - width))
+	_order.position = Vector2(_card.position.x + CARD_SIZE.x + ORDER_GAP, CARD_POS.y)
 
 # ---------------------------------------------------------------- content
 func is_open() -> bool:
@@ -247,6 +290,7 @@ func show_results(res: Dictionary) -> void:
 	_delay = 0.0
 	results = res
 	_fill(res)
+	_fill_order()
 	if not visible:
 		_set_hud_hidden(true)
 	visible = true
@@ -309,7 +353,10 @@ func _fill(res: Dictionary) -> void:
 	var info := TrackCatalog.find(String(res.get("track_id", "")))
 	var track_name := info.name if info != null else String(res.get("track_name", ""))
 	var lap_word := "%d LAP%s" % [laps.size(), "" if laps.size() == 1 else "S"]
-	_subtitle.text = "%s   -   %s   -   %s" % [track_name.to_upper(), "RACE" if is_race else "TIME ATTACK", lap_word]
+	var handling := StringName(res.get("handling", BestRecord.current_handling()))
+	_subtitle.text = "%s   -   %s   -   %s   -   %s" % [track_name.to_upper(), "RACE" if is_race else "TIME ATTACK",
+			lap_word, BestRecord.handling_label(handling)]
+	_assists.text = "ASSISTS ON BEST LAP: " + BestRecord.assists_text(int(res.get("best_assists", -1))) if best > 0.0 else ""
 	_badge.visible = is_record
 	var best_color := COL_PURPLE if is_record else COL_GREEN
 
@@ -370,8 +417,14 @@ func _fill(res: Dictionary) -> void:
 			elif k < run_best.size() and _same(st, float(run_best[k])):
 				col = COL_GREEN
 			_cell(h, _sector_time(st), sec_w, 28 if n_sec <= 3 else 24, col)
+		var flag: String = res["lap_flags"][i] if i < res.get("lap_flags", []).size() else ""
 		if is_best:
 			_cell(h, "BEST", COL_GAP, 28, best_color)
+		elif not flag.is_empty():
+			_cell(h, "INVALID" if flag == "invalid" else "START", COL_GAP, 28,
+					COL_SLOWER if flag == "invalid" else UIScreen.COL_TEXT_DIM)
+		elif best <= 0.0:
+			_cell(h, "-", COL_GAP, 28, UIScreen.COL_TEXT_DIM)
 		else:
 			_cell(h, RaceManager.format_delta(lt - best), COL_GAP, 28, COL_SLOWER)
 
@@ -387,6 +440,58 @@ func _fill(res: Dictionary) -> void:
 		_tile(_sector_box, "BEST S%d" % (k + 1), _sector_time(st), COL_PURPLE if purple else (COL_GREEN if st > 0.0 else UIScreen.COL_TEXT_DIM), 38)
 	if not run_best.is_empty():
 		_tile(_sector_box, "IDEAL LAP", _time(ideal), UIScreen.COL_TEXT, 38)
+
+## The classification beside the card: race mode with bots only.
+func _fill_order() -> void:
+	var manager := get_tree().get_first_node_in_group(&"bot_manager") as BotManager
+	var rows: Array[Dictionary] = []
+	if manager != null and StringName(results.get("mode", &"")) == RaceConfig.MODE_RACE:
+		rows = manager.get_standings()
+	var had := _order.visible
+	_order.visible = not rows.is_empty()
+	if had != _order.visible:
+		_layout()
+	for c in _order_rows.get_children():
+		c.free()
+	if rows.is_empty():
+		return
+	var length := manager.track.data.length
+	var leader := rows[0]
+	var leader_progress := float(leader["progress"])
+	var target := int(results.get("target_laps", 0))
+	if bool(leader["finished"]) and target > 0:
+		leader_progress = minf(leader_progress, target * length)   # it drives on after the flag
+	for st in rows:
+		var row := PanelContainer.new()
+		row.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		var sb := StyleBoxFlat.new()
+		sb.bg_color = COL_BEST_ROW if st["is_player"] else COL_ROW
+		row.add_theme_stylebox_override(&"panel", sb)
+		_order_rows.add_child(row)
+		var h := HBoxContainer.new()
+		h.add_theme_constant_override(&"separation", 0)
+		h.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		row.add_child(h)
+		var gap: String
+		if int(st["position"]) == 1:
+			gap = _time(float(st["finish_time"])) if st["finished"] else "LEADER"
+		else:
+			gap = Standings.gap_text(st, leader_progress, length)
+		var texts: Array[String] = [str(st["position"]), String(st["name"]), gap, _time(float(st["best_lap"]))]
+		for i in texts.size():
+			_cell(h, texts[i], ORDER_COLS[i], 28, UIScreen.COL_TEXT if i < 3 or st["is_player"] else UIScreen.COL_TEXT_DIM)
+
+## Rows of the classification as "position name gap best" (tests).
+func order_rows() -> Array[String]:
+	var out: Array[String] = []
+	if not _order.visible:
+		return out
+	for row in _order_rows.get_children():
+		var texts: PackedStringArray = []
+		for label: Label in row.get_child(0).get_children():
+			texts.append(label.text)
+		out.append("|".join(texts))
+	return out
 
 ## Lap rows of the table (tests).
 func lap_row_count() -> int:
@@ -439,6 +544,11 @@ func _process(delta: float) -> void:
 			show_results(demo_results())
 	if _input_guard and not _driving_keys_held():
 		_input_guard = false
+	if visible and _order.visible:
+		_order_in -= delta
+		if _order_in <= 0.0:
+			_order_in = ORDER_REFRESH
+			_fill_order()   # the cars still racing close up
 	if _pending.is_empty():
 		return
 	_delay -= delta

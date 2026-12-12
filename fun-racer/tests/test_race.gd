@@ -72,7 +72,9 @@ func test_full_lap_by_teleport() -> void:
 	# Lap time = ticks until crossing s = 0 (interpolated), on the physics clock.
 	var expected := (ticks - 20.0 / 25.0) / 240.0
 	assert_between(race.last_lap, expected - 0.01, expected + 0.01, "lap time")
-	assert_true(race.best_lap == race.last_lap, "first lap is the best")
+	assert_true(race.best_lap < 0.0, "the standing-start lap is no best")
+	await _drive(data.length + 20.0, data.length * 2.0 + 20.0, 25.0)
+	assert_true(race.best_lap == race.last_lap, "the first flying lap is the best")
 	assert_true(race.best_splits.size() == race.checkpoints.size() + 1, "best splits stored")
 	assert_true(race.current_sectors.size() == 0, "sectors reset for lap 2")
 	# Sector times add up to the lap, and S1 spans the lap start to the first boundary.
@@ -100,19 +102,20 @@ func test_split_sign() -> void:
 	assert_true(RaceManager.delta_color(0.1).r > 0.8, "slower is red")
 	_setup()
 	await _drive(race.s, data.length + 1.0, 25.0)
-	assert_true(race.laps_completed == 1, "lap 1 done")
+	await _drive(data.length + 1.0, data.length * 2.0 + 1.0, 25.0)
+	assert_true(race.laps_completed == 2 and race.best_lap > 0.0, "reference lap done")
 	var deltas: Array[float] = []
 	race.checkpoint_passed.connect(func(_i: int, _t: float, dt: float, has: bool) -> void:
 		if has: deltas.append(dt))
-	# Lap 2 slower over the first checkpoint, much faster afterwards.
+	# The next lap slower over the first checkpoint, much faster afterwards.
 	var cp0 := race.checkpoints[0]
-	await _drive(data.length + 1.0, data.length + cp0 + 5.0, 10.0)
-	await _drive(data.length + cp0 + 5.0, data.length * 2.0 + 10.0, 49.0)
+	await _drive(data.length * 2.0 + 1.0, data.length * 2.0 + cp0 + 5.0, 10.0)
+	await _drive(data.length * 2.0 + cp0 + 5.0, data.length * 3.0 + 10.0, 49.0)
 	assert_true(deltas.size() == race.checkpoints.size(), "a delta at every checkpoint (%d)" % deltas.size())
 	if deltas.size() >= 2:
 		assert_true(deltas[0] > 0.0, "slower to CP1 -> positive split (%.3f)" % deltas[0])
 		assert_true(deltas[-1] < 0.0, "faster by the last CP -> negative split (%.3f)" % deltas[-1])
-	assert_true(race.laps_completed == 2 and race.best_lap == race.last_lap, "lap 2 is the new best")
+	assert_true(race.laps_completed == 3 and race.best_lap == race.last_lap, "lap 3 is the new best")
 	await get_tree().process_frame
 	var panel := _scene.get_node("UI/RacePanel")
 	assert_true(String(panel.call(&"get_split_text")).begins_with("-"), "panel shows a negative lap delta: " + String(panel.call(&"get_split_text")))

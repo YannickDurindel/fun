@@ -6,11 +6,6 @@ against your own ghost, or races against bots.
 
 ## Play
 
-**In the browser:** <https://yannickdurindel.github.io/fun/fun-racer/> (desktop, keyboard or
-gamepad). The first visit downloads about 130 MB; each track then downloads when you first race
-on it. Loading takes longer than on the desktop, and phone control is not available.
-To update that page: `tools/web/build_web.sh && tools/web/publish.sh`.
-
 **On Linux:** run everything from this folder (`fun-racer/`):
 
 ```bash
@@ -41,6 +36,7 @@ Every binding can be changed in Options → Controls. Defaults:
 | Restart the race from the grid | Delete | Back |
 | Pause | Esc | Start |
 | Camera: low chase / high chase / cockpit | 1 / 2 / 3 | |
+| Next camera | C | Y |
 
 Key positions follow your keyboard layout (on AZERTY, W/A are Z/Q).
 
@@ -60,14 +56,31 @@ Key positions follow your keyboard layout (on AZERTY, W/A are Z/Q).
 
 Options → Gameplay → **Handling** chooses the car's physics, from the next race:
 
-- **Arcade** (default): the Trackmania-style car described above.
-- **Simulation**: a force-based model with a combined-slip tyre model, suspension and load
+- **Arcade**: the Trackmania-style car described above.
+- **Simulation** (default): a force-based model with a combined-slip tyre model, suspension and load
   transfer, ground-effect aerodynamics with DRS and slipstream, a turbo-hybrid power unit with
   8 gears and energy deployment, brakes that lock, and tyre temperature, wear and fuel. It adds
   shift up (E / pad RB), shift down (Q / pad LB) and DRS (Space / pad X), and five driving aids
   in the same tab: traction control, ABS, automatic gearbox, steering help and stability help.
-  F3 shows a telemetry overlay. It is experimental: it laps cleanly on autopilot but is not
-  tuned to feel right yet. `--handling=simulation` on the command line forces it for one run.
+  F3 shows a telemetry overlay. `--handling=arcade|simulation` on the command line forces a
+  model for one run. A save from an earlier version is moved to Simulation once.
+
+### Assists
+
+The first race asks how much help you want; race options and Options → Gameplay change it later.
+
+| | Beginner (default) | Intermediate | Expert |
+|---|---|---|---|
+| Driving line (green / yellow / red) | full | braking zones | off |
+| Auto brake | medium | off | off |
+| Steering assist | light | off | off |
+| Traction control | high | low | off |
+| ABS, automatic gearbox, steering and stability help | on | on | off |
+
+Changing one setting by hand shows as **Custom**. The auto brake keeps ABS on and lights a
+lamp on the HUD while it brakes. A gamepad vibrates for kerbs, locked or spinning wheels, hits
+and gear changes (strength in Options → Controls). The game pauses when the gamepad disconnects
+or the window loses focus.
 
 ### Phone controller
 

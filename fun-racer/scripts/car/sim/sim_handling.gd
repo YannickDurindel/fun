@@ -42,6 +42,7 @@ var _normal: Array[Vector3] = [Vector3.UP, Vector3.UP, Vector3.UP, Vector3.UP]
 var _shift_up: bool = false
 var _shift_down: bool = false
 var _drs_button: bool = false
+var _was_reset: bool = false
 
 func _init(p_car: Car, p_spec: CarSpec) -> void:
 	car = p_car
@@ -54,6 +55,10 @@ func _init(p_car: Car, p_spec: CarSpec) -> void:
 
 ## Back to a standstill with full fuel load and fresh tyres' state as the parts define it.
 func reset() -> void:
+	# A respawn during a race (condition.keep_on_reset) keeps the battery and the lap's energy
+	# allowance, like the fuel and the tyres.
+	var keep := _was_reset and condition.keep_on_reset
+	var energy := [state.ers_energy, powertrain.lap_deployed, powertrain.lap_harvested]
 	condition.reset(state, spec)
 	state.reset(spec)
 	for part: Object in [aids, suspension, aero, powertrain, brakes, tyres]:
@@ -61,8 +66,23 @@ func reset() -> void:
 	for i in 4:
 		_prev_x[i] = 0.0
 		_had_contact[i] = false
+	if keep:
+		state.ers_energy = energy[0]
+		powertrain.lap_deployed = energy[1]
+		powertrain.lap_harvested = energy[2]
+	_was_reset = true
 	car.inertia = spec.inertia
 	car.mass = state.mass
+	_place_com()
+
+## The body's centre of mass from the spec: its height above the road and the weight on each
+## axle. (The arcade model has its own, set by the Car's scene and CarKit.)
+func _place_com() -> void:
+	var z_front := car.wheel_offsets[0].z
+	var z_rear := car.wheel_offsets[2].z
+	var com := Vector3(0.0, spec.cg_height - DESIGN_DROP, z_rear - spec.weight_front * (z_rear - z_front))
+	if not car.center_of_mass.is_equal_approx(com):
+		car.center_of_mass = com
 
 ## Driver requests from the Car (one tick each).
 func request_shift(dir: int) -> void:
@@ -97,6 +117,7 @@ func integrate(body: PhysicsDirectBodyState3D) -> void:
 	var up := bas.y
 	var fwd := -bas.z
 	var right := bas.x
+	_place_com()   # CarKit may have set the arcade one since the last reset
 	var com := xf.origin + bas * car.center_of_mass
 	var v := body.linear_velocity
 	var w := body.angular_velocity
@@ -215,6 +236,8 @@ func integrate(body: PhysicsDirectBodyState3D) -> void:
 		# Soft surfaces drag the wheel whatever the tyre does.
 		if s.surface_drag[i] > 0.0 and absf(vl) > 0.3:
 			fx -= signf(vl) * s.surface_drag[i] * s.mass * 0.25
+		# Rolling resistance, against the wheel's travel; none for a car standing still.
+		fx -= clampf(vl / maxf(spec.rolling_resistance_fade_speed, 0.01), -1.0, 1.0) * spec.rolling_resistance * s.load[i]
 		s.tyre_fx[i] = fx
 		s.tyre_fy[i] = fy
 		var fw := wf * fx + wr * fy + n * s.load[i]
@@ -224,6 +247,8 @@ func integrate(body: PhysicsDirectBodyState3D) -> void:
 	var accel := force / s.mass
 	v += accel * dt
 	w += body.inverse_inertia_tensor * torque * dt
+	if s.on_ground == 0:
+		w *= maxf(0.0, 1.0 - spec.air_angular_damping * dt)
 	body.linear_velocity = v
 	body.angular_velocity = w
 	var a_car := accel - gravity

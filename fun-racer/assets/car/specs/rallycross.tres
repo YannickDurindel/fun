@@ -63,3 +63,4 @@ diff_ramp_power = 0.5
 brake_torque_max = 10000.0
 fuel_flow_rpm = 5500.0
 fuel_capacity = 50.0
+drive_front_share = 0.45

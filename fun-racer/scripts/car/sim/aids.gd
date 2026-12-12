@@ -101,13 +101,13 @@ func step(state: SimState, spec: CarSpec, dt: float) -> void:
 	_a_lat_max = _lateral_limit(state, spec)
 	_step_steering(state, spec, dt)
 	_step_stability(state, spec, dt)
-	# Overdrive: the last part of an analog device's travel turns the wheels past the grip
-	# limit, and the stability help stands back, so the driver can throw the car into a slide.
+	# Overdrive: the last part of an analog device's travel turns the wheels a little past the
+	# grip limit. The stability help, when it is on, keeps working.
 	overdrive = 0.0
 	if state.in_steer_overdrive:
 		overdrive = smoothstep(spec.aid_steer_overdrive_start, 1.0, absf(_steer_norm))
 	var lock := steer_lock * (1.0 + spec.aid_steer_overdrive_gain * overdrive)
-	state.steer_angle = clampf(-_steer_norm * lock + _countersteer * (1.0 - overdrive), -spec.max_steer_angle, spec.max_steer_angle)
+	state.steer_angle = clampf(-_steer_norm * lock + _countersteer, -spec.max_steer_angle, spec.max_steer_angle)
 	_step_pedals(state, spec, dt)
 	_step_gearbox(state, spec, dt)
 	_step_drs(state, spec, dt)
@@ -120,6 +120,9 @@ func _peak_slip_ratio(spec: CarSpec) -> float:
 
 func _peak_slip_angle(spec: CarSpec) -> float:
 	return maxf(spec.tyre_peak_slip_angle, 0.01)
+
+func _peak_slip_angle_rear(spec: CarSpec) -> float:
+	return maxf(spec.tyre_peak_slip_angle_rear, 0.01)
 
 ## Lateral acceleration (m/s^2) the four tyres can hold now, from the weight, the downforce,
 ## the surface under each wheel and the tyres' condition.
@@ -169,14 +172,15 @@ func _step_stability(state: SimState, spec: CarSpec, dt: float) -> void:
 		_understeer += (0.0 - _understeer) * blend
 		return
 	var peak := _peak_slip_angle(spec)
+	var peak_rear := _peak_slip_angle_rear(spec)
 	# Rear slide: the rear tyres run past their peak slip angle.
 	var rear := 0.5 * (state.slip_angle[2] + state.slip_angle[3])
-	var slide := maxf(absf(rear) - spec.aid_stab_slip_deadband * peak, 0.0)
+	var slide := maxf(absf(rear) - spec.aid_stab_slip_deadband * peak_rear, 0.0)
 	# Yaw beyond what the steering and the speed call for, in the direction of the rotation.
 	var r_limit := _a_lat_max / maxf(state.speed, 1.0)
 	var r_ref := clampf(state.v_long * tan(-_steer_norm * steer_lock) / spec.wheelbase, -r_limit, r_limit)
 	var over_yaw := maxf((state.yaw_rate - r_ref) * signf(state.yaw_rate) - spec.aid_stab_yaw_deadband, 0.0)
-	var want := maxf(slide / maxf(spec.aid_stab_slip_range * peak, 1e-3), over_yaw / maxf(spec.aid_stab_yaw_range, 1e-3))
+	var want := maxf(slide / maxf(spec.aid_stab_slip_range * peak_rear, 1e-3), over_yaw / maxf(spec.aid_stab_yaw_range, 1e-3))
 	stability += (clampf(want, 0.0, 1.0) * fade - stability) * blend
 	# Opposite lock: steer towards where the rear is going (rear moving right -> steer right).
 	var cs := -signf(rear) * minf(slide * spec.aid_stab_countersteer_gain, spec.aid_stab_countersteer_max) * fade
@@ -204,8 +208,7 @@ func _step_pedals(state: SimState, spec: CarSpec, dt: float) -> void:
 	var peak := _peak_slip_ratio(spec)
 
 	# ---- stability: ease the throttle in a slide; cancel engine braking when the pedal is up
-	var stand_back := 1.0 - overdrive   # the driver asked for the slide
-	var demand := throttle * (1.0 - spec.aid_stab_throttle_cut * stability * stand_back) * (1.0 - spec.aid_stab_understeer_cut * _understeer * stand_back)
+	var demand := throttle * (1.0 - spec.aid_stab_throttle_cut * stability) * (1.0 - spec.aid_stab_understeer_cut * _understeer)
 	if brake <= 0.0:
 		demand = maxf(demand, minf(spec.aid_stab_drag_throttle * stability, 1.0))
 
@@ -218,11 +221,22 @@ func _step_pedals(state: SimState, spec: CarSpec, dt: float) -> void:
 		var target := peak * (spec.aid_tc_slip_high if traction_control >= 2 else spec.aid_tc_slip_low)
 		if traction_control >= 2:
 			# Cornering uses the same grip: allow less wheel slip as the rear slip angle builds.
-			var lat := 0.5 * (absf(state.slip_angle[2]) + absf(state.slip_angle[3])) / _peak_slip_angle(spec)
+			var lat := 0.0
+			if spec.drive_front_share < 1.0:
+				lat = 0.5 * (absf(state.slip_angle[2]) + absf(state.slip_angle[3])) / _peak_slip_angle_rear(spec)
+			if spec.drive_front_share > 0.0:
+				lat = maxf(lat, 0.5 * (absf(state.slip_angle[0]) + absf(state.slip_angle[1])) / _peak_slip_angle(spec))
 			target *= 1.0 - spec.aid_tc_lateral_trim * clampf(lat, 0.0, 1.0)
-		# In the steering overdrive the driver wants the rear to step out: allow much more slip.
-		target *= 1.0 + spec.aid_steer_overdrive_tc_slip * overdrive
-		var err := maxf(_slip_speed_over(state, 2, 1.0, target), _slip_speed_over(state, 3, 1.0, target))
+		# In the steering overdrive without the stability help the driver wants the rear to step
+		# out: allow much more slip.
+		if not stability_help:
+			target *= 1.0 + spec.aid_steer_overdrive_tc_slip * overdrive
+		# The worst driven wheel.
+		var err := -INF
+		if spec.drive_front_share > 0.0:
+			err = maxf(_slip_speed_over(state, 0, 1.0, target), _slip_speed_over(state, 1, 1.0, target))
+		if spec.drive_front_share < 1.0:
+			err = maxf(err, maxf(_slip_speed_over(state, 2, 1.0, target), _slip_speed_over(state, 3, 1.0, target)))
 		var lo := clampf(spec.aid_tc_min_throttle, 0.0, 1.0)
 		_tc_int = clampf(_tc_int - spec.aid_tc_ki * err * dt, lo, 1.0)
 		var ceiling := clampf(_tc_int - spec.aid_tc_kp * err, lo, 1.0)
@@ -308,7 +322,7 @@ func _step_gearbox(state: SimState, spec: CarSpec, dt: float) -> void:
 		# A downshift while the rear is sliding unsettles it further; wait unless the engine
 		# is about to bog down.
 		var rear := 0.5 * (absf(state.slip_angle[2]) + absf(state.slip_angle[3]))
-		var sliding := state.speed > spec.aid_stab_min_speed and rear > spec.aid_shift_block_slip * _peak_slip_angle(spec)
+		var sliding := state.speed > spec.aid_stab_min_speed and rear > spec.aid_shift_block_slip * _peak_slip_angle_rear(spec)
 		if sliding and rpm_now > spec.rpm_idle * spec.aid_shift_block_release_rpm:
 			return
 		_auto_shift(state, spec, -1)

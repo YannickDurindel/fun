@@ -235,6 +235,14 @@ var drift_time: float = 0.0
 
 # ---------------------------------------------------------------- internals
 var _raw_steer: float = 0.0
+## s for a key to bring the throttle / brake from nothing to full (and back).
+const KEY_PEDAL_TIME: float = 0.12
+## Body slip past which a key press into a slide counts as countersteering, and how much
+## quicker the steering then moves.
+const COUNTERSTEER_SLIP_DEG: float = 5.0
+const COUNTERSTEER_TIME_SCALE: float = 0.45
+var _ramp_throttle: float = 0.0
+var _ramp_brake: float = 0.0
 var _steer_digital: bool = false
 ## True when a person steers with an analog device (phone tilt, gamepad stick): the last part
 ## of the travel then asks for more than the grip, so the car can be made to slide.
@@ -355,7 +363,7 @@ func clear_input_override() -> void:
 ## so tests can set speed_kmh / rpm / is_drifting / wheels by hand.
 var simulate: bool = true
 
-func _physics_process(_delta: float) -> void:
+func _physics_process(delta: float) -> void:
 	if not simulate:
 		return
 	if _override:
@@ -365,12 +373,21 @@ func _physics_process(_delta: float) -> void:
 		_steer_digital = false
 		_steer_overdrive = override_as_player
 	else:
-		throttle = clampf(Bootstrap.get_throttle(), 0.0, 1.0)
-		brake_input = clampf(Bootstrap.get_brake(), 0.0, 1.0)
+		var want_throttle := clampf(Bootstrap.get_throttle(), 0.0, 1.0)
+		var want_brake := clampf(Bootstrap.get_brake(), 0.0, 1.0)
+		if Bootstrap.is_pedal_digital():   # keys: a short ramp instead of a step
+			_ramp_throttle = move_toward(_ramp_throttle, want_throttle, delta / KEY_PEDAL_TIME)
+			_ramp_brake = move_toward(_ramp_brake, want_brake, delta / KEY_PEDAL_TIME)
+		else:
+			_ramp_throttle = want_throttle
+			_ramp_brake = want_brake
+		throttle = _ramp_throttle
+		brake_input = _ramp_brake
 		_raw_steer = clampf(Bootstrap.get_steer(), -1.0, 1.0)
 		_steer_digital = Bootstrap.is_steer_digital()
 		_steer_overdrive = not _steer_digital and not Bootstrap.autodrive
 		if auto_brake != null and not Bootstrap.autodrive:
+			_raw_steer = auto_brake.steer_assist(self, _raw_steer)   # light pull towards the line
 			auto_brake.apply(self)   # brake assist: may cut the throttle and add brake
 		if Input.is_action_just_pressed("respawn"):
 			respawn()
@@ -707,6 +724,11 @@ func _update_steer_smoothing(dt: float) -> void:
 	var target := _raw_steer
 	var t_in := key_steer_in_time if _steer_digital else steer_in_time
 	var t_out := key_steer_out_time if _steer_digital else steer_out_time
+	# Keys while sliding: steering into the slide builds (and unwinds towards it) faster.
+	if _steer_digital and is_drifting and target != 0.0 and signf(target) == signf(slip_angle) \
+			and absf(slip_angle) > deg_to_rad(COUNTERSTEER_SLIP_DEG):
+		t_in *= COUNTERSTEER_TIME_SCALE
+		t_out *= COUNTERSTEER_TIME_SCALE
 	if steer != 0.0 and signf(target) != signf(steer):
 		steer = move_toward(steer, 0.0, dt / maxf(t_out, 0.001))
 	elif absf(target) < absf(steer):

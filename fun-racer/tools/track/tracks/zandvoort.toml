@@ -106,11 +106,22 @@ name = "Arie Luyendykbocht"
 direction = "right"
 s = 3774.4
 
-# Banking. Hugenholtz and Arie Luyendyk are really banked at up to 18 degrees (0.31 rad); the
-# pipeline's limit is 0.03 rad, so both are driven almost flat here. The automatic camber
-# already reaches that limit in Hugenholtz (33 m radius); Arie Luyendyk (114 m) gets it by hand.
+# Banking. Hugenholtz is banked at up to 19 degrees and Arie Luyendyk at 18; "+" is the left
+# edge higher, so banking into a corner is "+" in a right-hander and "-" in a left-hander.
+# Declared banking (README "Banking"): the automatic camber elsewhere stays at 0.03 rad.
+[road]
+max_bank = 0.34
+
 [[road.override]]
-s = [3690.0, 3900.0]
-bank = 0.03
-blend = 40.0
-note = "Arie Luyendykbocht, right-hander: left (outside) edge higher"
+# Where the centreline really curves: 33 m radius from s = 795 to 900, straight before and after.
+s = [805.0, 885.0]
+bank = -0.33
+blend = 45.0
+note = "Hugenholtzbocht, left-hander: right (outside) edge higher, 19 degrees"
+
+[[road.override]]
+# The curve runs from s = 3640 to 3900; the blend is long because it is taken flat out.
+s = [3700.0, 3890.0]
+bank = 0.314
+blend = 90.0
+note = "Arie Luyendykbocht, right-hander: left (outside) edge higher, 18 degrees"

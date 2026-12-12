@@ -12,6 +12,13 @@ extends Node
 ##   brake a bit), MEDIUM about right, STRONG a little too slow. Every level brakes as hard
 ##   as it must, so the gap between them stays small and the same everywhere.
 ##
+## The same hidden Autopilot gives the light steering assist (Settings
+## `gameplay/steering_assist`): steer_assist() blends the player's steering towards the racing
+## line, fully only with the stick / keys at rest and not at all beyond ASSIST_FADE_INPUT.
+##
+## With the brake assist on, the simulation car's anti-lock is forced on, so the assist never
+## locks a wheel (the player's `aid_abs` comes back when the assist is switched off).
+##
 ## Arcade car: braking with a lot of steering above drift_min_speed_kmh starts a drift, so
 ## while the wheel is turned that far the assist keeps its brake under drift_brake_threshold.
 ##
@@ -30,6 +37,14 @@ const FULL_BRAKE_EXCESS: float = 3.0
 const THROTTLE_BAND: float = 1.5
 ## Below this forward speed (m/s) the assist does nothing (standing starts, reversing).
 const MIN_SPEED: float = 8.0
+## Steering assist: share of the gap to the line's steering closed with no input, the input at
+## which it has faded out, and the largest correction it may add (steering units, -1..1).
+const ASSIST_SHARE: float = 0.55
+const ASSIST_FADE_INPUT: float = 0.6
+const ASSIST_MAX: float = 0.25
+## The assist looks this far ahead on the line: at least ASSIST_LOOK_M, else this many seconds.
+const ASSIST_LOOK_M: float = 12.0
+const ASSIST_LOOK_TIME: float = 0.7
 
 var level: int = 0
 ## What the assist did on the last tick (HUD / tests): brake added (0..1), throttle removed.
@@ -39,6 +54,10 @@ var throttle_cut: float = 0.0
 var target: float = 0.0
 
 var car: Car
+## What the steering assist added on the last tick (-1..1 steering units).
+var steer_added: float = 0.0
+var _assist_on: bool = false
+var _assist_s: float = -1.0
 var _ap: Autopilot
 var _s: float = -1.0
 
@@ -64,14 +83,50 @@ func _ready() -> void:
 	_read_setting()
 	Settings.changed.connect(_on_setting_changed)
 	if car != null:
-		car.respawned.connect(func() -> void: _s = -1.0)
+		car.respawned.connect(func() -> void:
+			_s = -1.0
+			_assist_s = -1.0)
 
 func _on_setting_changed(section: String, key: String) -> void:
-	if section == SECTION and key == KEY:
+	if section == SECTION and (key == KEY or key == "steering_assist"):
 		_read_setting()
 
 func _read_setting() -> void:
 	level = clampi(int(Settings.get_value(SECTION, KEY)), 0, LEVEL_SCALE.size() - 1)
+	_assist_on = int(Settings.get_value(SECTION, "steering_assist")) > 0
+
+## The plan (line and speed profile) this assist reads; shared with the driving line.
+func planner() -> Autopilot:
+	return _ap
+
+## The player's steering (-1..1) with a light pull towards the racing line. Returns it
+## unchanged when the assist is off, at low speed, in a drift, off the road, pointing the
+## wrong way or when the player is steering firmly.
+func steer_assist(c: Car, input: float) -> float:
+	steer_added = 0.0
+	if not _assist_on or c.forward_speed < MIN_SPEED or c.is_drifting or not _ap.ensure_plan():
+		return input
+	var fade := 1.0 - smoothstep(0.0, ASSIST_FADE_INPUT, absf(input))
+	if fade <= 0.0:
+		return input
+	var data := _ap.track.data
+	_assist_s = _ap.closest_s(c.global_position, _assist_s)
+	if absf(data.lateral_offset(c.global_position, _assist_s)) > data.width_at(_assist_s) * 0.5 + 1.0:
+		return input
+	var ahead := _assist_s + maxf(ASSIST_LOOK_M, c.forward_speed * ASSIST_LOOK_TIME)
+	var frame := data.sample(ahead)
+	var goal := frame.origin + frame.basis.x * _ap.line_offset_at(ahead)
+	var local := c.global_transform.affine_inverse() * goal
+	if local.z > -1.0:
+		return input   # the line is not in front of the car
+	# Pure pursuit: the curvature that leads to the goal point (+ = right), as a steering input.
+	var curvature := 2.0 * local.x / (local.x * local.x + local.z * local.z)
+	var lock := c.sim.aids.steer_lock if c.sim != null else c._steer_max
+	if lock <= 0.001:
+		return input
+	var needed := clampf(atan(curvature * c.wheelbase) / lock, -1.0, 1.0)
+	steer_added = clampf((needed - input) * ASSIST_SHARE * fade, -ASSIST_MAX, ASSIST_MAX)
+	return clampf(input + steer_added, -1.0, 1.0)
 
 ## Called by the Car right after it read the player's pedals: lowers car.throttle and raises
 ## car.brake_input when the car is too fast for what is coming.
@@ -79,6 +134,8 @@ func apply(c: Car) -> void:
 	brake = 0.0
 	throttle_cut = 0.0
 	target = 0.0
+	if c.sim != null and c.sim.aids.follow_settings:
+		c.sim.aids.anti_lock = level > 0 or int(Settings.get_value(SECTION, "aid_abs")) > 0
 	if level == 0 or c.forward_speed < MIN_SPEED or not _ap.ensure_plan():
 		return
 	_s = _ap.closest_s(c.global_position, _s)

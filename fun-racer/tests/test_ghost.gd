@@ -2,6 +2,7 @@ extends TestCase
 ## Ghost car: recording, the .ghost file format, playback, and the records screen.
 ## Everything is written to a temporary folder (never user://) that each test removes.
 
+const BestRecord := preload("res://scripts/race/best_record.gd")
 const SCENE := "res://scenes/race_red_bull_ring.tscn"
 const RECORDS := "res://scenes/menu/records.tscn"
 const TRACK := "red_bull_ring"
@@ -311,7 +312,8 @@ func test_best_lap_is_saved_but_not_the_autopilots() -> void:
 	# The autopilot's lap: a best for the RaceManager, never a ghost.
 	Bootstrap.autodrive = true
 	await _drive(race.s, race.data.length + 20.0, 25.0)
-	assert_true(race.laps_completed == 1, "autopilot lap completed")
+	await _drive(20.0, race.data.length + 20.0, 25.0)   # a flying lap: the standing one never counts
+	assert_true(race.laps_completed == 2 and race.best_lap > 0.0, "autopilot laps completed")
 	assert_true(bests.is_empty() and not GhostData.exists(TRACK), "autopilot lap is not saved")
 	assert_true(player.data == null, "autopilot lap is not replayed")
 	# The player's lap.
@@ -320,7 +322,9 @@ func test_best_lap_is_saved_but_not_the_autopilots() -> void:
 	race.restart()
 	await physics_frames(2)
 	await _drive(race.s, race.data.length + 20.0, 25.0)
-	assert_true(race.laps_completed == 1 and race.best_lap > 0.0, "player lap completed")
+	assert_true(bests.is_empty() and not GhostData.exists(TRACK), "the standing-start lap is not saved")
+	await _drive(20.0, race.data.length + 20.0, 25.0)
+	assert_true(race.laps_completed == 2 and race.best_lap > 0.0, "player lap completed")
 	assert_true(bests.size() == 1, "best lap recorded (%d)" % bests.size())
 	assert_true(GhostData.exists(TRACK), "ghost file written")
 	var saved := GhostData.load_for(TRACK)
@@ -329,14 +333,13 @@ func test_best_lap_is_saved_but_not_the_autopilots() -> void:
 		assert_between(saved.lap_time, race.best_lap - 0.0005, race.best_lap + 0.0005, "ghost lap time")
 		assert_true(saved.size() >= 15, "samples saved (%d)" % saved.size())
 		assert_true(saved.duration() >= saved.lap_time - 0.001, "the ghost covers the whole lap")
-		var grid := race.track.spawn_transform(race.data.start_s - 8.0, -2.5).origin
-		assert_between(saved.position(0).distance_to(grid), 0.0, 30.0, "lap 1 ghost starts on the grid (m)")
+		assert_between(race.data.closest_s(saved.position(0)), 0.0, 60.0, "ghost starts at the line (s)")
 		assert_between(race.data.closest_s(saved.position(saved.size() - 1)), 0.0, 60.0, "ghost ends just past the line (s)")
 	assert_true(player.data != null and player.data == bests[0], "the new best is the ghost from the next lap on")
 	# A slower lap changes nothing.
 	var first_time := saved.lap_time if saved != null else 0.0
 	await _drive(20.0, race.data.length + 20.0, 12.0)
-	assert_true(race.laps_completed == 2, "second lap completed")
+	assert_true(race.laps_completed == 3, "second flying lap completed")
 	assert_true(bests.size() == 1, "a slower lap is not a new ghost")
 	var kept := GhostData.load_for(TRACK)
 	assert_true(kept != null and absf(kept.lap_time - first_time) < 1e-5, "file unchanged by the slower lap")
@@ -355,7 +358,7 @@ func test_records_screen() -> void:
 	TrackCatalog.reload()
 	_begin()
 	var info := TrackCatalog.find(TRACK)
-	var best_file := _tmp.path_join("best_%s.json" % TRACK)
+	var best_file := BestRecord.path(TRACK, &"", _tmp)
 	var f := FileAccess.open(best_file, FileAccess.WRITE)
 	f.store_string(JSON.stringify({"track": info.name, "length": info.length_m, "checkpoints": [],
 			"best_lap": 67.482, "best_splits": [], "best_sectors": [17.204, 30.611, 19.5]}))

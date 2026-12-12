@@ -20,8 +20,8 @@ One decision comes first, because half of this list depends on it:
 > **Status (October 2026).** A first version of everything in this section exists as the
 > optional **Simulation** handling (Options → Gameplay): tyre model, suspension, aerodynamics
 > with DRS and tow, power unit with ERS and 8 gears, brakes, tyre temperature / wear / compounds,
-> fuel, driving aids, and an autopilot that measures the car. Arcade remains the default because
-> the simulation car does not feel right yet. What is left: tune it by driving (the bench in
+> fuel, driving aids, and an autopilot that measures the car. It is now the default, with assist
+> presets to make it easy to drive. What is left: tune it by driving (the bench in
 > `tools/sim_bench.sh` only proves the numbers; the autopilot laps the Red Bull Ring in about
 > 1:14 against a real 1:04), reduce its understeer, and give it a steering assistance that suits
 > a phone.

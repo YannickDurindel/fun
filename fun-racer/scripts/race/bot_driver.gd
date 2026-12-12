@@ -16,7 +16,10 @@ extends Autopilot
 ## instead of driving in single file.
 ##
 ## With car contact (BotManager) the bot is a solid car: it keeps a braking gap behind the car
-## ahead in its lane and pulls out to pass, and it respawns only where no other car stands.
+## ahead in its lane and pulls out to pass; it respawns
+## and leaves the rails only where no other car stands.
+##
+## A simulation car with DRS opens it on long straights taken flat out.
 ##
 ## Either handling model: the pace settings scale the car's CarEnvelope (see Autopilot), so a
 ## simulation bot uses the same fractions of the simulation car's measured limits, and drives
@@ -69,6 +72,12 @@ const FOLLOW_DECEL: float = 7.0       ## m/s^2 the follow speed is planned with
 const DODGE_SHIFT: float = 2.4        ## m of line shift to pull out of the slower car's lane
 const DODGE_HOLD: float = 1.5         ## s the pull-out is held after the car ahead is clear
 const RESPAWN_CLEAR: float = 7.0      ## m: no respawn closer than this to another car
+const OVERLAP_WIDTH: float = 2.2      ## m: closer than this side by side (and a car length), cars overlap
+## DRS: opens with a straight of DRS_AHEAD m before it, closes with less than DRS_CLOSE m left.
+const DRS_AHEAD: float = 220.0
+const DRS_CLOSE: float = 80.0
+const DRS_MAX_CURVATURE: float = 1.0 / 600.0
+const DRS_MIN_SPEED: float = 40.0     ## m/s
 
 var difficulty: int = MEDIUM
 var bot_index: int = 0
@@ -106,6 +115,7 @@ var _respawn_tick: int = -1000
 var _base_scale: float = 1.0
 var _dodge: float = 0.0          ## line shift away from the car ahead
 var _dodge_hold: float = 0.0
+var _drs_press: bool = false      ## the DRS button is down (one think long: a toggle)
 
 ## Pace settings of a difficulty (clamped to EASY..HARD).
 static func pace_of(p_difficulty: int) -> Dictionary:
@@ -166,6 +176,7 @@ func reset_run(grid_progress: float) -> void:
 	speed_scale = _base_scale
 	_dodge = 0.0
 	_dodge_hold = 0.0
+	_drs_press = false
 	_throttle = 0.0
 	_brake = 0.0
 	_steer = 0.0
@@ -185,6 +196,7 @@ func _before_think(dt: float) -> void:
 	if contact_layer != 0:
 		_watch_traffic(dt)
 	_update_mistake(dt)
+	_work_drs()
 
 func _track_progress() -> void:
 	if current_s < 0.0 or _data == null:
@@ -248,6 +260,49 @@ func _watch_traffic(dt: float) -> void:
 		_dodge_hold = maxf(0.0, _dodge_hold - dt)
 		if _dodge_hold <= 0.0:
 			_dodge = 0.0
+## Would the car overlap a solid one if it stood at `xf`?
+func _occupied(xf: Transform3D, v: float = 0.0) -> bool:
+	for other in contact_cars:
+		if other == _car or not is_instance_valid(other) or other.freeze:
+			continue
+		var d := other.global_position - xf.origin
+		# Nor so close behind a slower one that it could not brake in time.
+		var ahead := d.dot(-xf.basis.z)
+		var closing := maxf(v - other.linear_velocity.dot(-xf.basis.z), 0.0)
+		var reach := CAR_LENGTH + closing * closing / (2.0 * FOLLOW_DECEL)
+		if ahead > -CAR_LENGTH and ahead < reach and absf(d.dot(xf.basis.x)) < OVERLAP_WIDTH and absf(d.y) < 2.0:
+			return true
+	return false
+
+## Metres of near-straight line ahead of s, up to `limit`.
+func _straight_ahead(s: float, limit: float) -> float:
+	var d := 0.0
+	while d < limit and absf(line_curvature_at(s + d)) < DRS_MAX_CURVATURE \
+			and (_data.closed or s + d < _data.length):
+		d += 10.0
+	return d
+
+## Presses the DRS button (a toggle) when what is asked for differs from what is wanted.
+## Braking closes the flap by itself.
+func _work_drs() -> void:
+	if _car == null or _car.sim == null or _car.sim.spec.drs_drag_factor >= 1.0 or current_s < 0.0:
+		return
+	if _drs_press:
+		_drs_press = false
+		_car.sim.set_drs_button(false)
+		return
+	var state := _car.sim.state
+	var flat := _throttle >= throttle_cap - 0.05 and _brake <= 0.0
+	var asked := state.drs_request
+	var press := false
+	if asked:
+		# Toggle off before the corner; also when a lift latched the flap shut.
+		press = _straight_ahead(current_s, DRS_CLOSE) < DRS_CLOSE or (flat and not state.drs_open and _car.forward_speed > DRS_MIN_SPEED)
+	else:
+		press = flat and _car.forward_speed > DRS_MIN_SPEED and _straight_ahead(current_s, DRS_AHEAD) >= DRS_AHEAD
+	if press:
+		_drs_press = true
+		_car.sim.set_drs_button(true)
 
 ## True when no other car stands within RESPAWN_CLEAR of `pos` (always without car contact).
 func _clear_at(pos: Vector3) -> bool:
@@ -341,12 +396,14 @@ func set_on_rails(rails: bool) -> void:
 		on_rails = true
 	else:
 		var v := speed()
+		var xf := _rail_transform()
+		if contact_layer != 0 and _occupied(xf, v):
+			return   # never appear inside another car: stay on rails until it is clear
 		on_rails = false
 		_car.freeze = false
 		if contact_layer != 0:
 			_car.collision_layer = contact_layer
 			_car.collision_mask = contact_mask
-		var xf := _rail_transform()
 		_car.global_transform = xf
 		_car.linear_velocity = -xf.basis.z * v
 		_car.angular_velocity = Vector3.ZERO
@@ -389,7 +446,12 @@ func _physics_process(delta: float) -> void:
 		_rail_think(delta * every)
 	_rail_s = _data.wrap_s(_rail_s + rail_speed * _rail_gain() * delta * line_s_rate_at(_rail_s))
 	if thinking or rail_smooth:
-		_car.global_transform = _rail_transform()
+		var xf := _rail_transform()
+		_car.global_transform = xf
+		# A frozen body does not move by this; it tells Slipstream and the other drivers how
+		# fast the car is really going (and how its path curves).
+		_car.linear_velocity = -xf.basis.z * speed()
+		_car.angular_velocity = Vector3.UP * (line_curvature_at(_rail_s) * speed())
 
 ## Speed along the line: the same envelope the simulated car follows (profile * speed_scale,
 ## reached with the Car's acceleration under the throttle ceiling and its braking margin).

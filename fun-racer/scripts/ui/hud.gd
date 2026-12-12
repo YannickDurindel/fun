@@ -10,6 +10,9 @@ const RaceTimer := preload("res://scripts/ui/race_timer.gd")
 const RpmGauge := preload("res://scripts/ui/rpm_gauge.gd")
 const InputDisplay := preload("res://scripts/ui/input_display.gd")
 const SimWidgets := preload("res://scripts/ui/sim_widgets.gd")
+const BOLD_FONT := preload("res://assets/ui/fonts/BarlowCondensed-BoldItalic.ttf")
+## The brake-assist lamp stays lit at least this long (s), so a dab is still seen.
+const LAMP_HOLD: float = 0.15
 
 const REF_HEIGHT: float = 1080.0
 const MARGIN := Vector2(44.0, 34.0)
@@ -36,6 +39,9 @@ const COL_GEAR_SHIFT := Color(1.0, 0.25, 0.18)
 @export var car_path: NodePath
 
 var timer: RaceTimer = RaceTimer.new()
+## Lit while the brake assist is braking for the player.
+var brake_lamp: Label
+var _lamp_hold: float = 0.0
 ## Smoothed speed in the displayed unit (km/h or mph, see gameplay/speed_unit).
 var display_speed: float = 0.0
 var shown_speed: int = 0
@@ -68,11 +74,35 @@ func _ready() -> void:
 	_car = get_node_or_null(car_path) as Car
 	if _car:
 		_car.respawned.connect(_on_car_respawned)
+	_build_brake_lamp()
 	resized.connect(_layout)
 	_layout()
 	_refresh_timer_label()
 	Settings.changed.connect(_on_setting_changed)
 	_apply_gameplay_settings()
+
+func _build_brake_lamp() -> void:
+	brake_lamp = Label.new()
+	brake_lamp.name = "BrakeLamp"
+	brake_lamp.text = "BRAKE ASSIST"
+	brake_lamp.visible = false
+	brake_lamp.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	brake_lamp.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	brake_lamp.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	brake_lamp.size = Vector2(230.0, 46.0)
+	brake_lamp.add_theme_font_override(&"font", BOLD_FONT)
+	brake_lamp.add_theme_font_size_override(&"font_size", 30)
+	brake_lamp.add_theme_color_override(&"font_color", Color(0.06, 0.03, 0.02))
+	var plate := StyleBoxFlat.new()
+	plate.bg_color = Color(1.0, 0.45, 0.12, 0.95)
+	plate.skew = Vector2(0.2, 0.0)
+	brake_lamp.add_theme_stylebox_override(&"normal", plate)
+	add_child(brake_lamp)
+
+func _update_brake_lamp(delta: float) -> void:
+	var braking := _car.auto_brake != null and _car.auto_brake.brake > 0.0
+	_lamp_hold = LAMP_HOLD if braking else maxf(_lamp_hold - delta, 0.0)
+	brake_lamp.visible = _lamp_hold > 0.0
 
 ## The gameplay options apply live: speed unit (km/h or mph) and input display visibility.
 func _on_setting_changed(section: String, _key: String) -> void:
@@ -98,6 +128,8 @@ func _on_car_respawned() -> void:
 	shown_speed = 0
 	_speed_label.text = "0"
 	_drift_amount = 0.0
+	_lamp_hold = 0.0
+	brake_lamp.visible = false
 	_speedo.drift = 0.0
 	_speedo.value = 0.0
 	_drift_label.modulate.a = 0.0
@@ -123,6 +155,7 @@ func _process(delta: float) -> void:
 	_refresh_timer_label()
 	if not _car or _respawn_hold > 0:
 		return
+	_update_brake_lamp(delta)
 	# Speed: frame-rate independent exponential smoothing + hysteresis.
 	var target := absf(_car.speed_kmh) * _speed_factor
 	display_speed = lerpf(display_speed, target, 1.0 - exp(-SPEED_SMOOTH_RATE * delta))
@@ -205,6 +238,8 @@ func _layout() -> void:
 	_timer_group.position = Vector2((size.x - _timer_group.size.x * s) * 0.5, m.y * 0.8)
 	_hint.scale = sv
 	_hint.position = Vector2((size.x - _hint.size.x * s) * 0.5, _timer_group.position.y + (_timer_group.size.y + 6.0) * s)
+	brake_lamp.scale = sv
+	brake_lamp.position = Vector2((size.x - brake_lamp.size.x * s) * 0.5, size.y - 170.0 * s)
 	_inputs.scale = sv
 	_inputs.position = Vector2(m.x, size.y - _inputs.size.y * s - m.y)
 	# Simulation widgets: left of the speedometer, on its baseline.

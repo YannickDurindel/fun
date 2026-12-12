@@ -278,8 +278,8 @@ func _process(delta: float) -> void:
 		set_mode(Mode.CHASE_HIGH)
 	elif Input.is_action_just_pressed("camera_3"):
 		set_mode(Mode.COCKPIT)
-	elif Bootstrap.take_button(&"camera"):
-		set_mode(int(mode) % 3 + 1)   # the phone's CAM button cycles the three views
+	elif Input.is_action_just_pressed("camera_cycle") or Bootstrap.take_button(&"camera"):
+		set_mode(int(mode) % 3 + 1)   # pad / key / the phone's CAM button: the next view
 	if _fixed or Bootstrap.free_cam:
 		_update_fixed()
 		return

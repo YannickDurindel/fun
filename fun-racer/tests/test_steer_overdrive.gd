@@ -1,6 +1,7 @@
 extends TestCase
 ## Steering overdrive: a person on an analog device (phone tilt, stick) can turn past the grip
-## limit and make the car slide; keys, the autopilot and moderate input cannot.
+## limit and make the arcade car slide; keys, the autopilot and moderate input cannot. The
+## simulation car keeps its stability help, so a full stick does not throw it.
 
 func _run(handling: StringName, steer: float, as_player: bool, run_up: float = 5.0, throttle: float = 0.7) -> Dictionary:
 	var car := await SimRig.spawn(self, handling)
@@ -32,10 +33,9 @@ func test_arcade_full_tilt_slides() -> void:
 	assert_true(part["drift_s"] == 0.0, "moderate steering keeps the grip (%.2f s)" % part["drift_s"])
 	assert_true(auto["drift_s"] == 0.0, "the autopilot's steering never does (%.2f s)" % auto["drift_s"])
 
-func test_simulation_full_tilt_turns_past_the_grip() -> void:
-	# Out of a slow corner on full throttle: the overdrive turns in harder and lets the rear slide.
+func test_simulation_full_tilt_stays_on_the_grip() -> void:
+	# Out of a slow corner on full throttle: with the aids, a full stick must not throw the car.
 	var full := await _run(&"simulation", 1.0, true, 1.6, 1.0)
 	var part := await _run(&"simulation", 0.85, true, 1.6, 1.0)
-	var auto := await _run(&"simulation", 1.0, false, 1.6, 1.0)
-	assert_true(full["peak"] > auto["peak"] + 2.0, "overdrive slides more than the grip-limited lock (%.1f vs %.1f deg)" % [full["peak"], auto["peak"]])
+	assert_true(full["peak"] < 8.0, "full steering stays tidy (%.1f deg)" % full["peak"])
 	assert_true(part["peak"] < 8.0, "moderate steering stays tidy (%.1f deg)" % part["peak"])

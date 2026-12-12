@@ -41,6 +41,8 @@ const SLIDERS: Array[Dictionary] = [
 			"hint": "how long the wheel takes to recentre when you let go"},
 	{"key": "gamepad_deadzone", "name": "GAMEPAD DEAD ZONE", "min": 0.0, "max": 0.4, "step": 0.01, "unit": "%",
 			"hint": "stick / trigger travel ignored around the rest position"},
+	{"key": "rumble_strength", "name": "GAMEPAD RUMBLE", "min": 0.0, "max": 1.0, "step": 0.05, "unit": "%",
+			"hint": "kerbs, locked and spinning wheels, hits and gear changes (0 % = off)"},
 ]
 const PHONE_SLIDERS: Array[Dictionary] = [
 	{"key": "phone_tilt_degrees", "name": "TILT FOR FULL LOCK", "min": 15.0, "max": 60.0, "step": 1.0, "unit": "deg",

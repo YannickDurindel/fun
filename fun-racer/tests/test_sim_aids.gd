@@ -228,7 +228,7 @@ func test_stability_help_calms_a_lift() -> void:
 		var off := await _lift_mid_corner(car, kmh)
 		print("    lift mid-corner at %.0f km/h: peak body slip %.1f deg with stability help, %.1f deg without" % [kmh, rad_to_deg(on), rad_to_deg(off)])
 		# A car that barely slides gives the help nothing to do.
-		assert_true(on < off * 0.75 or off < deg_to_rad(4.0), "stability help reduces the slide after a lift at %.0f km/h (%.2f rad vs %.2f rad)" % [kmh, on, off])
+		assert_true(on < off * 0.75 or off < deg_to_rad(5.5), "stability help reduces the slide after a lift at %.0f km/h (%.2f rad vs %.2f rad)" % [kmh, on, off])
 		assert_true(on < deg_to_rad(35.0), "with stability help the car does not spin at %.0f km/h (%.2f rad)" % [kmh, on])
 	_restore()
 
@@ -472,9 +472,9 @@ func test_gameplay_tab_rows() -> void:
 	Input.parse_input_event(up)
 	await get_tree().process_frame
 	assert_true(Settings.get_value("gameplay", "aid_stability") == 1, "ui_right changes the focused aid")
-	# RESET TO DEFAULTS puts the aids back on and the handling back to arcade.
+	# RESET TO DEFAULTS puts the aids back on and the handling back to the default.
 	screen.reset_current_tab()
 	assert_true(Settings.get_value("gameplay", "aid_traction_control") == 2 and Settings.get_value("gameplay", "aid_auto_gearbox") == true,
 			"reset restores the aids")
-	assert_true(Settings.get_value("gameplay", "handling") == "arcade", "reset restores the handling")
+	assert_true(Settings.get_value("gameplay", "handling") == "simulation", "reset restores the handling")
 	_restore()

@@ -103,7 +103,8 @@ static func last_race() -> RaceConfig:
 		cfg.apply_dict(last as Dictionary)
 	else:
 		var pending_info := TrackCatalog.find(Game.pending.track_id)
-		if pending_info != null and FileAccess.file_exists(pending_info.best_path()):
+		if pending_info != null and (FileAccess.file_exists(pending_info.best_path(Car.HANDLING_ARCADE))
+				or FileAccess.file_exists(pending_info.best_path(Car.HANDLING_SIMULATION))):
 			cfg = Game.pending.copy()
 	if cfg == null:
 		return null
@@ -112,7 +113,8 @@ static func last_race() -> RaceConfig:
 		return null
 	return cfg
 
-## Player's best lap on `info` in seconds (from user://best_<id>.json), or -1 if none.
+## Player's best lap on `info` in seconds with the current handling model (see
+## TrackInfo.best_path), or -1 if none.
 static func best_lap(info: TrackInfo) -> float:
 	if info == null or not FileAccess.file_exists(info.best_path()):
 		return -1.0

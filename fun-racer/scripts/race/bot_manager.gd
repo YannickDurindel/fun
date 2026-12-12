@@ -105,6 +105,8 @@ class Entry:
 	var last_s: float = 0.0
 	var times: PackedFloat32Array = []  ## race time at each MARK of progress (first passage)
 	var finish_time: float = -1.0
+	var best_lap: float = -1.0          ## best flying lap, s (lap 1 from the grid is short)
+	var laps_timed: int = 0             ## laps whose time has been looked at
 	var rail_score: float = 0.0         ## distance used to pick the simulated bots
 	# View state (bots only).
 	var materials: Array[StandardMaterial3D] = []
@@ -325,6 +327,8 @@ func _regrid() -> void:
 	_tick = 0
 	for e in _entries:
 		e.finish_time = -1.0
+		e.best_lap = -1.0
+		e.laps_timed = 0
 		e.times.clear()
 		if e.is_player:
 			e.last_s = _data.closest_s(e.car.global_position)
@@ -369,10 +373,35 @@ func _physics_process(delta: float) -> void:
 		else:
 			e.progress = e.driver.progress
 		_stamp(e)
+		_time_laps(e, target)
 		if target > 0 and e.finish_time < 0.0:
 			var laps := race.laps_completed if e.is_player and race.car == e.car else _laps(e)
 			if laps >= target:
-				e.finish_time = race_time
+				# The player's flag is timed by the RaceManager (interpolated in the tick).
+				var flagged := e.is_player and race.car == e.car and race.flag_time >= 0.0
+				e.finish_time = race.flag_time if flagged else race_time
+
+## Best lap from the progress marks, looked at once the car is a mark past the line. The
+## player's comes from the RaceManager, which knows about track limits (see get_standings).
+func _time_laps(e: Entry, target: int) -> void:
+	while e.progress >= (e.laps_timed + 1) * _data.length + MARK:
+		e.laps_timed += 1
+		var n := e.laps_timed
+		if n < 2 or (target > 0 and n > target):
+			continue
+		var from := _time_at(e, (n - 1) * _data.length)
+		var to := _time_at(e, n * _data.length)
+		if from >= 0.0 and to > from and (e.best_lap < 0.0 or to - from < e.best_lap):
+			e.best_lap = to - from
+
+func _best_lap_of(e: Entry) -> float:
+	if not e.is_player or race == null or race.car != e.car:
+		return e.best_lap
+	var best := -1.0
+	for i in race.lap_times.size():
+		if race.lap_flags[i].is_empty() and (best < 0.0 or race.lap_times[i] < best):
+			best = race.lap_times[i]
+	return best
 
 ## Simulated near the player or the camera, on rails far from both or behind the camera, and
 ## never more than `max_simulated` at once (the nearest win).
@@ -457,7 +486,8 @@ func _before(a: Entry, b: Entry) -> bool:
 ## Live classification, leader first. One Dictionary per car:
 ##   position (1..), name, is_player, laps (completed), progress (m: laps * length + s),
 ##   gap (s behind the leader), interval (s behind the car ahead), finished, finish_time
-##   (race seconds, -1 while racing), color (livery), speed_kmh, car (the Car node).
+##   (race seconds, -1 while racing), best_lap (s, -1 = none), color (livery), speed_kmh,
+##   car (the Car node).
 ## In MODE_RACE a car that completed the race distance is classified by its finish time, ahead
 ## of everyone still racing. Empty when there are no bots.
 func get_standings() -> Array[Dictionary]:
@@ -479,6 +509,7 @@ func get_standings() -> Array[Dictionary]:
 			"interval": _gap(order[i - 1], e) if i > 0 else 0.0,
 			"finished": e.finish_time >= 0.0,
 			"finish_time": e.finish_time,
+			"best_lap": _best_lap_of(e),
 			"color": e.color,
 			"speed_kmh": _speed(e) * Car.KMH,
 			"car": e.car,

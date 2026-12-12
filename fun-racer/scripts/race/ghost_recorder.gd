@@ -5,7 +5,8 @@ extends Node
 ##     the RaceManager's lap clock. A new buffer starts whenever a lap starts (GO, or the line).
 ##   * On lap_completed(is_best = true) the buffer becomes the track's ghost: `best_recorded`
 ##     is emitted and the lap is written to user://ghosts/<track_id>.ghost.
-##   * Never kept: autopilot laps (Bootstrap.autodrive) and out laps. Nothing is written when
+##   * Never kept: autopilot laps (Bootstrap.autodrive), out laps, and whatever the RaceManager
+##     does not count as a best (standing starts, laps off the road). Nothing is written when
 ##     the RaceManager does not persist its best times (tests), unless `force_save` is set.
 ## Set up by the ghost system (ghost_player.gd) with setup(race).
 
@@ -49,6 +50,7 @@ func _begin_lap() -> void:
 	buffer = GhostData.new()
 	buffer.track_id = race.track.race_id() if race.track != null else ""
 	buffer.track_length = race.data.length if race.data != null else 0.0
+	buffer.handling = race.car.handling if race.car != null else &""
 	_stride = maxi(1, sample_ticks)
 	buffer.sample_interval = _stride / float(Engine.physics_ticks_per_second)
 	_lap_start = race.lap_start_time
@@ -97,7 +99,7 @@ func _on_lap_completed(_lap: int, time: float, _delta: float, _has_delta: bool, 
 	lap.date = int(Time.get_unix_time_from_system())
 	if race.persist_best or force_save:
 		if lap.save():
-			last_saved_path = GhostData.path_for(lap.track_id)
+			last_saved_path = GhostData.path_for(lap.track_id, lap.handling)
 		else:
 			push_warning("GhostRecorder: could not save the ghost for '%s'" % lap.track_id)
 	best_recorded.emit(lap)

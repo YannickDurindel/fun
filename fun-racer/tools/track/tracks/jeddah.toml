@@ -50,7 +50,7 @@ smooth_sigma_m = 150.0
 # "turn 3 to turn 22") just after Turn 3 and just before Turn 22. Which of the three kinks
 # carries the number 21 is a guess.
 #
-# Turn 13 is banked at 12 degrees in reality; the pipeline caps banking at 1.7 degrees.
+# Turn 13 is banked at 12 degrees: see [[road.override]] at the end.
 
 [[turn]]
 id = "T1"
@@ -213,3 +213,15 @@ id = "T27"
 name = "Turn 27 (final hairpin)"
 direction = "left"
 s = 5605.1
+
+# Banking (README "Banking"): Turn 13 is banked at 12 degrees (0.21 rad). "+" is the left edge
+# higher, so this left-hander gets "-". The hairpin itself (58 m radius) runs from s = 2350 to
+# 2510 and opens into a gentler curve up to s = 2620.
+[road]
+max_bank = 0.22
+
+[[road.override]]
+s = [2375.0, 2500.0]
+bank = -0.21
+blend = 60.0
+note = "Turn 13, left-hander: right (outside) edge higher, 12 degrees"

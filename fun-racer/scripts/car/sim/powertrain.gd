@@ -2,12 +2,13 @@ class_name SimPowertrain
 extends RefCounted
 ## Power unit, hybrid system and gearbox of the simulation car: a 1.6 L turbo V6 with a
 ## torque curve, engine inertia behind an automatic clutch, 8 gears and reverse with seamless
-## shifts, a limited-slip differential and the electric motor with its battery.
+## shifts, limited-slip differentials (rear, front or all three of a four-wheel drive: see
+## spec.drive_front_share) and the electric motor with its battery.
 ##
-## Writes state.drive_torque (N m at each wheel; rear-wheel drive, so indices 2 and 3),
+## Writes state.drive_torque (N m at each wheel; zero on an undriven axle),
 ## state.gear, state.rpm, state.shifting and state.ers_energy.
 ## Reads state.throttle (after the aids), state.shift_request, state.in_throttle and
-## state.in_brake (reverse, launch), the rear wheels' state.omega, state.brake and
+## state.in_brake (reverse, launch), the driven wheels' state.omega, state.brake and
 ## state.brake_torque (harvest), state.speed and state.v_long.
 ##
 ## How it works, each tick:
@@ -44,9 +45,8 @@ var _scale: float = 1.0              ## N m per unit of spec.torque_curve
 var _w_e: float = 0.0                ## engine speed, rad/s
 var _gear: int = 1                   ## the gear this part last wrote
 var _shift_dir: int = 0
-var _prev_w2: float = 0.0
-var _prev_w3: float = 0.0
-var _prev_axle: float = 0.0          ## N m sent to the rear axle last tick
+var _prev_wc: float = 0.0          ## gearbox output speed last tick, rad/s
+var _prev_axle: float = 0.0          ## N m out of the gearbox last tick
 var _lap_distance: float = 0.0
 var _lap_signal: bool = false
 var _reverse_hold: float = 0.0   ## s the brake has been held at a standstill
@@ -72,8 +72,7 @@ func reset(state: SimState, spec: CarSpec) -> void:
 	_gear = 1
 	_w_e = spec.rpm_idle * RPM
 	_shift_dir = 0
-	_prev_w2 = state.omega[2]
-	_prev_w3 = state.omega[3]
+	_prev_wc = drive_speed(state, spec)
 	_prev_axle = 0.0
 	clutch_locked = false
 	launching = true
@@ -94,6 +93,17 @@ func gear_ratio(spec: CarSpec, gear: int) -> float:
 	if gear == -1:
 		return -spec.reverse_ratio * spec.final_drive
 	return 0.0
+
+## Speed at the gearbox output in rear-wheel terms (rad/s): the driven axles' mean speeds
+## weighted by their share of the drive. The front axle has its own final drive that makes up
+## for its smaller wheels.
+func drive_speed(state: SimState, spec: CarSpec) -> float:
+	var front := 0.5 * (state.omega[0] + state.omega[1]) / _front_ratio()
+	return lerpf(0.5 * (state.omega[2] + state.omega[3]), front, spec.drive_front_share)
+
+## Front wheel turns per gearbox output turn (rear wheel terms).
+func _front_ratio() -> float:
+	return Car.REAR_WHEEL_RADIUS / Car.FRONT_WHEEL_RADIUS
 
 ## Full-throttle combustion torque (N m at the crank) at `rpm`, before the rev limiter.
 func torque_at(spec: CarSpec, rpm: float) -> float:
@@ -120,10 +130,10 @@ func _begin_lap() -> void:
 	_lap_distance = 0.0
 
 func step(state: SimState, spec: CarSpec, dt: float) -> void:
-	var w2 := state.omega[2]
-	var w3 := state.omega[3]
-	var w_c := 0.5 * (w2 + w3)
-	var alpha := ((w2 - _prev_w2) + (w3 - _prev_w3)) / (2.0 * dt)
+	var share := clampf(spec.drive_front_share, 0.0, 1.0)
+	var k_f := _front_ratio()
+	var w_c := drive_speed(state, spec)
+	var alpha := (w_c - _prev_wc) / dt
 	# A gear set from outside or a jump in wheel speed: the car was placed somewhere.
 	if state.gear != _gear or absf(alpha) > spec.driveline_accel_limit:
 		_adopt(state, spec, w_c)
@@ -135,7 +145,10 @@ func step(state: SimState, spec: CarSpec, dt: float) -> void:
 	var r := gear_ratio(spec, state.gear)
 	var w_sync := r * w_c
 	var i_e := maxf(spec.engine_inertia, 1e-4)
-	var i_w := maxf(2.0 * spec.wheel_inertia_rear, 1e-4)
+	# Inertia of the driven wheels as the gearbox output feels it through open differentials.
+	var i_front := maxf(2.0 * spec.wheel_inertia_front * k_f * k_f, 1e-4)
+	var i_rear := maxf(2.0 * spec.wheel_inertia_rear, 1e-4)
+	var i_w := 1.0 / (share * share / i_front + (1.0 - share) * (1.0 - share) / i_rear)
 	# Losses take from the wheels when driving and add to the drag when the wheels drive the
 	# engine (direction of the last tick's clutch torque).
 	var eta := spec.driveline_efficiency if clutch_torque >= 0.0 else 1.0 / maxf(spec.driveline_efficiency, 0.1)
@@ -216,23 +229,44 @@ func step(state: SimState, spec: CarSpec, dt: float) -> void:
 	clutch_torque = t_c
 	state.rpm = _w_e / RPM
 
-	# ---- differential: equal split, plus a locking torque from the faster to the slower wheel
+	# ---- differentials: the centre one splits the gearbox torque between the axles, each axle's
+	# own splits it between its wheels; all move torque from the faster side to the slower one.
 	var axle := t_c * r * (spec.driveline_efficiency if t_c >= 0.0 else 1.0 / maxf(spec.driveline_efficiency, 0.1))
-	var lock_cap := spec.diff_preload + absf(axle) * (spec.diff_ramp_power if t_c >= 0.0 else spec.diff_ramp_coast)
-	# Never more than what removes the speed difference within the tick (no overshoot).
-	var t_diff := clampf(spec.diff_lock_rate * spec.wheel_inertia_rear * (w2 - w3) / (2.0 * dt), -lock_cap, lock_cap)
-	state.drive_torque[0] = 0.0
-	state.drive_torque[1] = 0.0
-	state.drive_torque[2] = 0.5 * axle - t_diff
-	state.drive_torque[3] = 0.5 * axle + t_diff
+	var front := axle * share
+	var rear := axle - front
+	if share > 0.0 and share < 1.0:
+		var w_front := 0.5 * (state.omega[0] + state.omega[1]) / k_f
+		var w_rear := 0.5 * (state.omega[2] + state.omega[3])
+		var ctr := _lock(spec, (w_front - w_rear) / (1.0 / i_front + 1.0 / i_rear),
+				spec.diff_centre_preload + absf(axle) * spec.diff_centre_ramp, dt)
+		front -= ctr
+		rear += ctr
+	var t_front := 0.0
+	var diff_front := 0.0
+	if share > 0.0:
+		t_front = front / k_f
+		diff_front = _lock(spec, spec.wheel_inertia_front * (state.omega[0] - state.omega[1]) * 0.5,
+				spec.diff_front_preload + absf(t_front) * (spec.diff_front_ramp_power if t_c >= 0.0 else spec.diff_front_ramp_coast), dt)
+	var diff_rear := 0.0
+	if share < 1.0:
+		diff_rear = _lock(spec, spec.wheel_inertia_rear * (state.omega[2] - state.omega[3]) * 0.5,
+				spec.diff_preload + absf(rear) * (spec.diff_ramp_power if t_c >= 0.0 else spec.diff_ramp_coast), dt)
+	state.drive_torque[0] = 0.5 * t_front - diff_front
+	state.drive_torque[1] = 0.5 * t_front + diff_front
+	state.drive_torque[2] = 0.5 * rear - diff_rear
+	state.drive_torque[3] = 0.5 * rear + diff_rear
 	_prev_axle = axle
-	_prev_w2 = w2
-	_prev_w3 = w3
+	_prev_wc = w_c
 
 	# ---- per-lap energy limits
 	_lap_distance += state.speed * dt
 	if not _lap_signal and spec.ers_lap_distance > 0.0 and _lap_distance >= spec.ers_lap_distance:
 		_begin_lap()
+
+## Locking torque of a differential: what would remove the speed difference within the tick
+## (`momentum` = that difference x the inertia it acts on), limited to `cap` (no overshoot).
+func _lock(spec: CarSpec, momentum: float, cap: float, dt: float) -> float:
+	return clampf(spec.diff_lock_rate * momentum / dt, -cap, cap)
 
 ## The gear was changed from outside (the rig placed the car at a speed): follow it.
 func _adopt(state: SimState, spec: CarSpec, w_c: float) -> void:
@@ -243,8 +277,7 @@ func _adopt(state: SimState, spec: CarSpec, w_c: float) -> void:
 	clutch_locked = w_sync >= (spec.rpm_clutch_bite + spec.rpm_clutch_band) * RPM
 	launching = not clutch_locked and absi(_gear) == 1
 	_w_e = clampf(w_sync, spec.rpm_idle * RPM, spec.rpm_max * RPM)
-	_prev_w2 = state.omega[2]
-	_prev_w3 = state.omega[3]
+	_prev_wc = w_c
 	_prev_axle = 0.0
 
 ## Reverse is selected at a standstill with the brake held and no throttle; throttle leaves it.
@@ -272,7 +305,11 @@ func _shift(state: SimState, spec: CarSpec, w_c: float) -> void:
 	if state.shift_request == 0 or state.shifting > 0.0 or state.gear < 1:
 		return
 	var target := state.gear + signi(state.shift_request)
-	if not can_shift_to(spec, target, w_c):
+	if target < 1 or target > spec.gear_ratios.size():
+		return
+	# Only a downshift can over-rev the engine: an upshift always lowers the revs, also from
+	# wheelspin beyond the downshift limit.
+	if target < state.gear and not can_shift_to(spec, target, w_c):
 		return
 	_shift_dir = target - state.gear
 	state.gear = target
@@ -281,7 +318,7 @@ func _shift(state: SimState, spec: CarSpec, w_c: float) -> void:
 	clutch_locked = false   # the engine keeps its speed; the clutch brings it to the new ratio
 
 ## True when `gear` exists and the engine would not over-rev in it at the rear axle speed
-## `w_c` (rad/s).
+## `w_c` (rad/s, rear-wheel terms: see drive_speed()).
 func can_shift_to(spec: CarSpec, gear: int, w_c: float) -> bool:
 	if gear < 1 or gear > spec.gear_ratios.size():
 		return false

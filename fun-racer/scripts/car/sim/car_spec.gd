@@ -12,6 +12,7 @@ extends Resource
 @export var inertia: Vector3 = Vector3(1100.0, 1300.0, 320.0)   ## kg m^2 about x (pitch), y (yaw), z (roll)
 @export var wheelbase: float = 3.60            ## m between the axles (Car.wheelbase, the physics wheel contacts)
 @export var max_steer_angle: float = 0.35      ## rad at the front wheels, full lock
+@export var air_angular_damping: float = 1.0   ## 1/s, share of the body's rotation lost per second with all wheels in the air
 
 @export_group("Wheels")
 @export var wheel_inertia_front: float = 1.1   ## kg m^2
@@ -66,6 +67,8 @@ extends Resource
 @export var tyre_stick_length: float = 0.02    ## m of tread deflection at the peak force when standing still (static friction). Shorter = holds a slope more rigidly
 @export var tyre_stick_fade_speed: float = 1.0 ## m/s, static friction fades out up to this rolling or sliding speed of the patch
 @export var tyre_pneumatic_trail: float = 0.03 ## m, lever of the self-aligning moment at small slip (it falls to zero at the limit: the steering goes light)
+@export var rolling_resistance: float = 0.015  ## force against rolling per newton of wheel load
+@export var rolling_resistance_fade_speed: float = 0.5  ## m/s, below this it fades to nothing (a parked car stays put)
 
 @export_group("Aero")
 ## Reference figures for a 2020s F1 car (sources in scripts/car/sim/aero.gd): downforce equals
@@ -147,7 +150,17 @@ extends Resource
 @export var reverse_select_hold: float = 0.6   ## s the brake must be held at a standstill before reverse engages (a stop on a slope must not reverse at once)
 @export var reverse_select_brake: float = 0.5  ## brake pedal held above this at a standstill selects reverse
 @export var reverse_cancel_throttle: float = 0.05  ## throttle above this leaves reverse (and blocks selecting it)
-# -- limited-slip differential (clutch type): locking torque = preload + ramp x input torque
+# -- drive layout. 0 = rear-wheel drive, 1 = front-wheel drive, between = four-wheel drive with
+#    that share of the drive torque on the front axle
+@export_range(0.0, 1.0) var drive_front_share: float = 0.0
+# -- centre differential (four-wheel drive only): locking between the axles
+@export var diff_centre_preload: float = 150.0
+@export var diff_centre_ramp: float = 0.6
+# -- front differential (front- and four-wheel drive only)
+@export var diff_front_preload: float = 60.0
+@export var diff_front_ramp_power: float = 0.25
+@export var diff_front_ramp_coast: float = 0.1
+# -- limited-slip differential (clutch type), rear: locking torque = preload + ramp x input torque
 @export var diff_preload: float = 60.0         ## N m across the rear wheels with no input torque
 @export var diff_ramp_power: float = 0.35      ## locking torque per N m of axle torque when driving
 @export var diff_ramp_coast: float = 0.25      ## ... when the engine brakes the axle
@@ -278,7 +291,7 @@ extends Resource
 @export var aid_steer_slip_margin: float = 0.55   ## lock beyond that turn, x the tyre's peak slip angle
 @export var aid_steer_overdrive_start: float = 0.9   ## analog input beyond this adds lock past the grip limit (phone, stick)
 @export var aid_steer_overdrive_tc_slip: float = 1.5 ## traction control lets the rears slip this much more at full overdrive (power slide)
-@export var aid_steer_overdrive_gain: float = 1.2    ## extra lock at full input, x the grip-limit lock: the car can be made to slide
+@export var aid_steer_overdrive_gain: float = 0.25   ## extra lock at full input, x the grip-limit lock: the car can be made to slide
 @export var aid_steer_min_lock: float = 0.03   ## rad, smallest full-input lock at any speed
 @export var aid_steer_center_gain: float = 0.6 ## analog response slope at the centre (1 = linear)
 ## s, low-pass on analog (tilt) input. Kept short: the autopilot steers through this too and

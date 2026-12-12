@@ -1,7 +1,8 @@
 class_name GhostData
 extends RefCounted
 ## One recorded lap: the car's pose, speed and steering sampled at a fixed rate, keyed by lap
-## time. Saved per track as `user://ghosts/<track_id>.ghost` (little-endian binary):
+## time. Saved per track and handling model as `user://ghosts/<track_id>.ghost` (arcade) or
+## `<track_id>.sim.ghost` (simulation), see best_record.gd (little-endian binary):
 ##
 ##   header   u32 magic "FRGH" | u16 version | u16 track id length | track id (utf-8)
 ##            f32 lap time (s) | f32 sample interval (s) | f32 track length (m)
@@ -14,6 +15,8 @@ extends RefCounted
 ## per-sample work (it happens as the car crosses the line). Files that are truncated, of
 ## another version, for another track or holding nonsense values are ignored: load_for()
 ## returns null.
+
+const BestRecord := preload("res://scripts/race/best_record.gd")
 
 const MAGIC: int = 0x48475246   ## "FRGH"
 const VERSION: int = 1
@@ -32,6 +35,8 @@ const TELEPORT_SPEED: float = 400.0
 static var dir_override: String = ""
 
 var track_id: String = ""
+## Handling model the lap was driven with: decides the file, not part of it ("" = current).
+var handling: StringName = &""
 var lap_time: float = 0.0
 var sample_interval: float = 1.0 / 30.0
 var track_length: float = 0.0               ## centreline length the lap was driven on (0 = unknown)
@@ -45,42 +50,49 @@ var _rot: PackedFloat32Array = []           ## quaternion x, y, z, w per sample
 static func dir() -> String:
 	return DEFAULT_DIR if dir_override.is_empty() else dir_override
 
-static func path_for(id: String) -> String:
-	return dir().path_join(id + ".ghost")
+## `handling` everywhere here: &"" = the model a race started now would use.
+static func path_for(id: String, handling: StringName = &"") -> String:
+	return dir().path_join(id + BestRecord.suffix(handling) + ".ghost")
 
 static func is_valid_id(id: String) -> bool:
 	return not id.is_empty() and id.is_valid_filename() and not id.begins_with(".") \
 			and id.to_utf8_buffer().size() <= MAX_ID_BYTES
 
-static func exists(id: String) -> bool:
-	return is_valid_id(id) and FileAccess.file_exists(path_for(id))
+static func exists(id: String, handling: StringName = &"") -> bool:
+	return is_valid_id(id) and FileAccess.file_exists(path_for(id, handling))
 
 ## Removes the track's ghost file. True when no file is left.
-static func delete(id: String) -> bool:
-	if not exists(id):
+static func delete(id: String, handling: StringName = &"") -> bool:
+	if not exists(id, handling):
 		return true
-	return DirAccess.remove_absolute(path_for(id)) == OK
+	return DirAccess.remove_absolute(path_for(id, handling)) == OK
 
 ## The saved ghost of a track, or null when there is none or the file cannot be trusted.
-static func load_for(id: String) -> GhostData:
-	if not exists(id):
+static func load_for(id: String, handling: StringName = &"") -> GhostData:
+	if not exists(id, handling):
 		return null
-	var g := from_bytes(FileAccess.get_file_as_bytes(path_for(id)))
-	return g if g != null and g.track_id == id else null
+	var g := from_bytes(FileAccess.get_file_as_bytes(path_for(id, handling)))
+	if g == null or g.track_id != id:
+		return null
+	g.handling = handling
+	return g
 
 ## Only the header of a track's ghost (lap time, date, ...; no samples), or null when the file
 ## is missing or is not a ghost of that track with the size its header announces. Cheap: for
 ## lists.
-static func load_header(id: String) -> GhostData:
-	if not exists(id):
+static func load_header(id: String, handling: StringName = &"") -> GhostData:
+	if not exists(id, handling):
 		return null
-	var f := FileAccess.open(path_for(id), FileAccess.READ)
+	var f := FileAccess.open(path_for(id, handling), FileAccess.READ)
 	if f == null:
 		return null
 	var total := f.get_length()
 	var head := f.get_buffer(mini(total, HEADER_BYTES + MAX_ID_BYTES))
 	var g := from_bytes(head, total)
-	return g if g != null and g.track_id == id else null
+	if g == null or g.track_id != id:
+		return null
+	g.handling = handling
+	return g
 
 func size() -> int:
 	return times.size()
@@ -269,7 +281,7 @@ func save() -> bool:
 		return false
 	if DirAccess.make_dir_recursive_absolute(dir()) != OK:
 		return false
-	var path := path_for(track_id)
+	var path := path_for(track_id, handling)
 	var tmp := path + ".tmp"
 	var f := FileAccess.open(tmp, FileAccess.WRITE)
 	if f == null:

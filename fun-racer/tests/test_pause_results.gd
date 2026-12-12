@@ -257,16 +257,16 @@ func test_finished_car_coasts_to_a_stop() -> void:
 	_teardown()
 
 func test_results_overlay() -> void:
-	_setup(1)
+	_setup(2)
 	await physics_frames(2)
 	assert_true(not results.visible, "hidden during the race")
-	await _drive(race.s, data.length + 20.0, 25.0)
+	await _drive(race.s, data.length * 2.0 + 20.0, 25.0)
 	assert_true(race.state == RaceManager.State.FINISHED, "finished")
 	assert_true(not results.visible, "not shown immediately")
 	await physics_frames(360)
 	assert_true(results.visible and bool(results.call(&"is_open")), "results shown about a second later")
 	assert_true(not get_tree().paused, "the scene keeps running behind the results")
-	assert_true(int(results.call(&"lap_row_count")) == 1, "one lap row")
+	assert_true(int(results.call(&"lap_row_count")) == 2, "two lap rows")
 	assert_true(bool(results.call(&"is_record_shown")), "NEW RECORD badge")
 	var retry := results.call(&"button", "retry") as Button
 	assert_true(get_viewport().gui_get_focus_owner() == retry, "focus on RETRY")
@@ -300,13 +300,13 @@ func test_results_content_and_record_badge() -> void:
 	_teardown()
 
 func test_record_needs_to_beat_previous_best() -> void:
-	_setup(1)
+	_setup(2)
 	await physics_frames(2)
 	race.best_lap = 0.1          # an unbeatable saved record
 	race.restart()
 	var got: Array[Dictionary] = []
 	race.race_finished.connect(func(res: Dictionary) -> void: got.append(res))
-	await _drive(race.s, data.length + 20.0, 25.0)
+	await _drive(race.s, data.length * 2.0 + 20.0, 25.0)
 	assert_true(got.size() == 1, "finished")
 	if got.size() == 1:
 		assert_true(not bool(got[0]["is_record"]), "slower than the saved best: no record")

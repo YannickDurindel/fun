@@ -2,6 +2,8 @@ class_name TrackInfo
 extends RefCounted
 ## One entry of the TrackCatalog: a playable track or a "coming soon" circuit.
 
+const BestRecord := preload("res://scripts/race/best_record.gd")
+
 var id: String = ""
 var series: String = "f1"       ## SeriesCatalog id: which list of the menu shows it
 ## Catalog id of the built track this event is raced on ("track" in a calendar entry): an
@@ -36,5 +38,6 @@ func display_name() -> String:
 func circuit_id() -> String:
 	return circuit if not circuit.is_empty() else id
 
-func best_path() -> String:
-	return "user://best_%s.json" % id
+## Best-times file for a handling model (default: the one a race started now would use).
+func best_path(handling: StringName = &"") -> String:
+	return BestRecord.path(id, handling)

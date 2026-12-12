@@ -8,10 +8,13 @@ extends Node
 ##   * Lap / split / sector times on the physics clock (crossings interpolated inside the tick).
 ##   * Respawn returns to the last checkpoint with the speed and heading recorded there.
 ##   * `restart` action (Delete / pad Back): back to the grid, new countdown, lap reset.
-##   * Auto-respawn when fallen far below the road or upside down; wrong-way detection.
+##   * Auto-respawn when fallen far below the road, tipped over or stuck; wrong-way detection.
+##   * Track limits: a lap with the car wholly off the road is timed but sets no best, sector
+##     or ghost. The standing-start lap of a closed track sets none either (it is short).
+##   * Bests are saved per handling model, with the assists used (see best_record.gd).
 ## Started by the race scene root via begin(car, grid_transform).
 
-signal countdown_changed(step: int)   ## 3, 2, 1, then 0 = GO
+signal countdown_changed(step: int)   ## start lights lit (1..LIGHTS), then 0 = lights out, GO
 signal race_started
 signal race_restarted
 ## delta is vs the best lap's split at this checkpoint; has_delta false when there is none.
@@ -20,6 +23,10 @@ signal checkpoint_passed(index: int, time: float, delta: float, has_delta: bool)
 signal sector_completed(sector: int, time: float, state: int)
 signal lap_completed(lap: int, time: float, delta: float, has_delta: bool, is_best: bool)
 signal lap_invalidated
+## The car left the road: this lap (run) sets no best.
+signal track_limits_exceeded
+## Off the road for long: ask the player to respawn (false once back).
+signal respawn_prompt_changed(active: bool)
 signal wrong_way_changed(active: bool)
 ## Emitted once when the run ends: `target_laps` laps done (MODE_RACE) or end_session() called.
 ## See results() for the keys; more may be added (e.g. `standings` once there are opponents).
@@ -27,13 +34,29 @@ signal race_finished(results: Dictionary)
 
 enum State { IDLE, COUNTDOWN, RACING, FINISHED }
 
-const COUNTDOWN_STEP: float = 0.8
+const BestRecord := preload("res://scripts/race/best_record.gd")
+
+const LIGHTS: int = 5
+const LIGHT_STEP: float = 0.4              ## s between two start lights coming on
+const HOLD: float = 0.4                    ## s all lights stay on (fixed in automated runs)
+const HOLD_RANDOM := Vector2(0.2, 1.4)     ## the same, drawn at random for a player
+const REV_TIME: float = 0.12               ## s: how fast the engine answers on the grid
 const MAX_TICK_JUMP: float = 50.0          ## s jumps above this (m/tick) never cross lines
 const CHECKPOINT_SPACING: float = 500.0
 const TIGHT_TURN_RADIUS: float = 40.0      ## keep checkpoints off hairpin apexes
 const APEX_CLEARANCE: float = 60.0
 const FALL_DEPTH: float = 30.0
 const UPSIDE_DOWN_TIME: float = 2.0
+const TIPPED_UP: float = 0.4               ## car up.y below this = tipped over
+const STUCK_SPEED_KMH: float = 3.0
+const STUCK_TIME: float = 3.0              ## s of throttle without moving before a respawn
+const KERB_ALLOWANCE: float = 1.0          ## m beyond the road edge allowed where there is no kerb
+const TYRE_HALF_WIDTH: float = 0.15
+const LIMITS_TIME: float = 0.15            ## s wholly off the road before the lap is invalid
+## Loose surfaces and point-to-point stages: cutting a little is part of the driving.
+const LOOSE_EXTRA_MARGIN: float = 3.0
+const LOOSE_LIMITS_TIME: float = 0.5
+const RESPAWN_PROMPT_TIME: float = 4.0     ## s off the road before the respawn prompt
 const WRONG_WAY_TIME: float = 2.0
 const WRONG_WAY_SPEED: float = 20.0 / 3.6
 const GRID_ZONE: float = 30.0
@@ -52,8 +75,21 @@ var lap_sectors: Array[Array] = []
 var run_sectors: PackedFloat32Array = []
 ## Best lap on record when this run started (-1 = none): what a new record has to beat.
 var previous_best: float = -1.0
-## Sum of the lap times once FINISHED (the clock shown when the run is over).
+## The clock shown once FINISHED: race_time at the flag, else the sum of the lap times.
 var finish_time: float = 0.0
+## Race time when the finish line ended the run (-1: still running or ended from the menu).
+var flag_time: float = -1.0
+## Per completed lap: "" = counts for records, "start" = standing start, "invalid" = track limits.
+var lap_flags: PackedStringArray = []
+## Per completed lap: the assists used on it (BestRecord mask).
+var lap_assists: PackedInt32Array = []
+## False once the current lap left the road.
+var lap_valid: bool = true
+## The current lap started from the grid ahead of the line: shorter than a lap, no records.
+var standing_lap: bool = false
+## Assists of the best lap on record (BestRecord mask, -1 = unknown) and of each best sector.
+var best_assists: int = BestRecord.UNKNOWN_ASSISTS
+var sector_assists: Array[int] = []
 
 @export var persist_best: bool = true
 @export var countdown_enabled: bool = true
@@ -75,7 +111,8 @@ var laps_completed: int = 0
 var next_checkpoint: int = 0     ## == checkpoints.size() -> the finish line is next
 var out_lap: bool = false        ## spawned mid-lap: the first lap does not count
 var countdown_left: float = 0.0
-var countdown_step: int = 0
+var countdown_step: int = 0      ## start lights lit
+var respawn_prompt: bool = false
 
 var current_splits: PackedFloat32Array = []   ## lap time at each checkpoint passed this lap
 var current_sectors: PackedFloat32Array = []  ## sector times this lap (filled as they close)
@@ -97,6 +134,13 @@ var _respawn_gen: int = 0
 var _rescan_cooldown: int = 0
 var _coasting: bool = false      ## this manager holds the car's input override (run over)
 var _coast_time: float = 0.0
+var _countdown_total: float = 0.0
+var _lap_open: bool = false      ## the lap clock already runs from this side of the line
+var _lap_progress: float = 0.0   ## m driven (net) since the lap clock started
+var _assists_now: int = 0        ## most-assisted state seen during this lap
+var _off_time: float = 0.0
+var _stuck_timer: float = 0.0
+var _snapshot: Array = []        ## sector records as they were when this lap started
 
 func _enter_tree() -> void:
 	# Joined before any _ready so UI can find the manager whatever the sibling order.
@@ -184,6 +228,9 @@ func restart() -> void:
 	run_sectors = PackedFloat32Array()
 	previous_best = best_lap
 	finish_time = 0.0
+	flag_time = -1.0
+	lap_flags = PackedStringArray()
+	lap_assists = PackedInt32Array()
 	last_lap = -1.0
 	_has_cp = false
 	_cp_velocity = Vector3.ZERO
@@ -202,14 +249,22 @@ func restart() -> void:
 		out_lap = data.delta_s(0.0, s) > 0.0 and absf(data.delta_s(data.start_s, s)) > GRID_ZONE
 	else:
 		out_lap = s > data.start_s + GRID_ZONE   # spawned part way up: that run does not count
+	standing_lap = data.closed and not out_lap and data.delta_s(0.0, s) >= 0.0
+	_lap_open = standing_lap
 	_reset_lap_progress()
+	_start_lap_records()
 	_set_wrong_way(false)
 	_upside_timer = 0.0
-	countdown_left = COUNTDOWN_STEP * 3.0
-	countdown_step = 3
+	_stuck_timer = 0.0
+	_off_time = 0.0
+	_set_respawn_prompt(false)
+	var hold := HOLD if Bootstrap.dev_run else randf_range(HOLD_RANDOM.x, HOLD_RANDOM.y)
+	_countdown_total = LIGHT_STEP * LIGHTS + hold
+	countdown_left = _countdown_total
+	countdown_step = 1
 	race_restarted.emit()
 	if countdown_enabled and not Bootstrap.skip_countdown:
-		countdown_changed.emit(3)
+		countdown_changed.emit(countdown_step)
 	else:
 		start_now()
 
@@ -252,7 +307,9 @@ func end_session() -> void:
 ##   best: float (-1 without a lap), best_lap_index: int (-1 without a lap),
 ##   sectors_best: Array[float] (best per sector in this run, -1 = none),
 ##   sectors_record: Array[float] (all-time best per sector),
-##   previous_best: float (record before this run, -1 = none), is_record: bool.
+##   previous_best: float (record before this run, -1 = none), is_record: bool,
+##   lap_flags: Array[String] (see lap_flags; best and best_lap_index skip flagged laps),
+##   handling: StringName, best_assists: int (assists of this run's best lap, -1 without one).
 func results() -> Dictionary:
 	var laps: Array[float] = []
 	var total := 0.0
@@ -262,7 +319,7 @@ func results() -> Dictionary:
 		var lt := lap_times[i]
 		laps.append(lt)
 		total += lt
-		if best < 0.0 or lt < best:
+		if lap_flags[i].is_empty() and (best < 0.0 or lt < best):
 			best = lt
 			best_index = i
 	var sectors: Array[float] = []
@@ -277,7 +334,10 @@ func results() -> Dictionary:
 		"target_laps": target_laps,
 		"laps": laps,
 		"lap_sectors": lap_sectors.duplicate(true),
-		"total": total,
+		"total": flag_time if flag_time >= 0.0 else total,
+		"lap_flags": Array(lap_flags),
+		"handling": car.handling if car != null else BestRecord.current_handling(),
+		"best_assists": lap_assists[best_index] if best_index >= 0 else BestRecord.UNKNOWN_ASSISTS,
 		"best": best,
 		"best_lap_index": best_index,
 		"sectors_best": sectors,
@@ -286,11 +346,14 @@ func results() -> Dictionary:
 		"is_record": best > 0.0 and (previous_best <= 0.0 or best < previous_best),
 	}
 
-func _finish() -> void:
+## `flag`: race_time at the finish line, -1 when the run is ended otherwise.
+func _finish(flag: float = -1.0) -> void:
 	var was_frozen := state == State.COUNTDOWN
 	state = State.FINISHED
+	flag_time = flag
 	_respawn_gen += 1          # a pending checkpoint-speed restore must not fire now
 	_set_wrong_way(false)
+	_set_respawn_prompt(false)
 	var res := results()
 	finish_time = float(res["total"])
 	if car != null and car.simulate and not was_frozen:
@@ -339,7 +402,7 @@ func _tick_finished(delta: float) -> void:
 	var pos := car.global_position
 	s = data.closest_s(pos, s)
 	_coast_time += delta
-	if car.global_transform.basis.y.dot(Vector3.UP) < 0.0:
+	if car.global_transform.basis.y.dot(Vector3.UP) < TIPPED_UP:
 		_upside_timer += delta
 	else:
 		_upside_timer = 0.0
@@ -359,16 +422,31 @@ func _tick_finished(delta: float) -> void:
 
 func _tick_countdown(delta: float) -> void:
 	countdown_left -= delta
-	var step := ceili(countdown_left / COUNTDOWN_STEP - 1e-6)
+	_rev(delta)
+	var step := mini(LIGHTS, floori((_countdown_total - countdown_left) / LIGHT_STEP + 1e-6) + 1)
 	if countdown_left <= 1e-6:
 		start_now()
 	elif step != countdown_step:
 		countdown_step = step
 		countdown_changed.emit(step)
 
+## The car is frozen until the lights go out (so there are no jump starts), but the engine
+## answers the throttle.
+func _rev(delta: float) -> void:
+	if car.simulate:
+		return
+	var idle := car.idle_rpm
+	var top := Car.MAX_RPM
+	if car.sim != null:
+		idle = car.sim.spec.rpm_idle
+		top = car.sim.spec.rpm_max
+	car.throttle = clampf(Bootstrap.get_throttle(), 0.0, 1.0)
+	car.rpm = lerpf(car.rpm, lerpf(idle, top * 0.92, car.throttle), 1.0 - exp(-delta / REV_TIME))
+
 func _tick_race(delta: float) -> void:
 	var t0 := race_time
 	race_time += delta
+	_assists_now |= BestRecord.active_assists(car.handling)
 	var pos := car.global_position
 	var new_s := data.closest_s(pos, s)
 	if data.position_at(new_s).distance_to(pos) > 40.0:
@@ -379,9 +457,14 @@ func _tick_race(delta: float) -> void:
 	else:
 		_rescan_cooldown = 0
 	var d := data.delta_s(s, new_s)
+	if absf(d) <= MAX_TICK_JUMP:
+		_lap_progress += d
 	if d > 0.0 and d <= MAX_TICK_JUMP:
 		_check_crossings(s, d, t0, delta)
 	s = new_s
+	if state != State.RACING:
+		return   # the flag fell this tick
+	_check_track_limits(delta, pos)
 	_check_wrong_way(delta)
 	_check_safety(delta, pos)
 
@@ -414,7 +497,7 @@ func _checkpoint_crossed(t: float) -> void:
 	car.spawn_transform = car.global_transform
 	_cp_velocity = car.linear_velocity
 	_has_cp = true
-	var has_delta := not out_lap and best_splits.size() == checkpoints.size() + 1
+	var has_delta := not out_lap and not standing_lap and best_splits.size() == checkpoints.size() + 1
 	checkpoint_passed.emit(i, lt, lt - best_splits[i] if has_delta else 0.0, has_delta)
 	var sec := checkpoint_sector[i]
 	if sec >= 0 and not out_lap:
@@ -434,9 +517,16 @@ func _close_sector(sec: int, lap_t: float, upto: int) -> void:
 		best_sectors.append(-1.0)
 	while session_sectors.size() < sector_count:
 		session_sectors.append(-1.0)
+	# No record off the road, nor for the short first sector of a standing start.
+	if not lap_valid or (standing_lap and sec == 0):
+		sector_completed.emit(sec, st, 0)
+		return
 	var grade := 0
 	if best_sectors[sec] < 0.0 or st < best_sectors[sec]:
 		best_sectors[sec] = st
+		while sector_assists.size() < sector_count:
+			sector_assists.append(BestRecord.UNKNOWN_ASSISTS)
+		sector_assists[sec] = _assists_now
 		grade = 2
 		if persist_best:
 			_save_best()
@@ -452,6 +542,10 @@ func _close_sector(sec: int, lap_t: float, upto: int) -> void:
 
 func _finish_crossed(t: float) -> void:
 	var complete := next_checkpoint >= checkpoints.size() and not out_lap
+	# Over the line again after going back behind it (a respawn at the last checkpoint of the
+	# previous lap, or a turn back): the same lap goes on, its clock too.
+	if not complete and data.closed and _lap_open and next_checkpoint == 0 and _lap_progress < data.length * 0.5:
+		return
 	var lt := t - lap_start_time
 	if complete:
 		_close_sector(sector_count - 1, lt, checkpoints.size())
@@ -460,12 +554,15 @@ func _finish_crossed(t: float) -> void:
 		last_lap = lt
 		lap_times.append(lt)
 		lap_sectors.append(Array(current_sectors))
-		var has_delta := best_lap > 0.0
+		lap_flags.append("invalid" if not lap_valid else ("start" if standing_lap else ""))
+		lap_assists.append(_assists_now)
+		var has_delta := best_lap > 0.0 and not standing_lap
 		var dlt := lt - best_lap if has_delta else 0.0
-		var is_best := not has_delta or lt < best_lap
+		var is_best := lap_valid and not standing_lap and (best_lap <= 0.0 or lt < best_lap)
 		if is_best:
 			best_lap = lt
 			best_splits = current_splits.duplicate()
+			best_assists = _assists_now
 			if persist_best:
 				_save_best()
 		if car.sim != null:
@@ -473,9 +570,9 @@ func _finish_crossed(t: float) -> void:
 		lap_completed.emit(laps_completed, lt, dlt, has_delta, is_best)
 		# A route is one run: it ends at its finish line, whatever the mode.
 		if not data.closed or (target_laps > 0 and laps_completed >= target_laps):
-			_finish()
+			_finish(t)
 			return
-	elif not out_lap and next_checkpoint > 0:
+	elif not out_lap and (next_checkpoint > 0 or _lap_open):
 		lap_invalidated.emit()   # crossed the line with checkpoints missing
 	if not data.closed:
 		# Over the finish line without a valid run: nothing to count, restart to try again.
@@ -483,8 +580,66 @@ func _finish_crossed(t: float) -> void:
 			_finish()
 		return
 	out_lap = false
+	standing_lap = false
+	_lap_open = true
 	lap_start_time = t
 	_reset_lap_progress()
+	_start_lap_records()
+
+## A new lap: valid again, the assists seen so far forgotten, the sector records noted.
+func _start_lap_records() -> void:
+	_lap_progress = 0.0
+	lap_valid = true
+	_assists_now = BestRecord.active_assists(car.handling)
+	_snapshot = [best_sectors.duplicate(), session_sectors.duplicate(), run_sectors.duplicate(),
+			sector_assists.duplicate()]
+
+## Takes back the sector records set on this lap.
+func _invalidate_lap() -> void:
+	lap_valid = false
+	var changed: bool = best_sectors != (_snapshot[0] as PackedFloat32Array)
+	best_sectors = (_snapshot[0] as PackedFloat32Array).duplicate()
+	session_sectors = (_snapshot[1] as PackedFloat32Array).duplicate()
+	run_sectors = (_snapshot[2] as PackedFloat32Array).duplicate()
+	sector_assists.assign(_snapshot[3])
+	if changed and persist_best:
+		_save_best()
+	track_limits_exceeded.emit()
+
+## True when the whole car is off the road: its centre further out than the road edge, the
+## kerb there and half the car.
+func is_off_road(pos: Vector3, margin: float = 0.0) -> bool:
+	var frame := data.sample(s)
+	var lateral := (pos - frame.origin).dot(frame.basis.x)
+	var half_car := absf(car.wheel_offsets[0].x) + TYRE_HALF_WIDTH
+	var past := absf(lateral) - data.width_at(s) * 0.5 - half_car - margin
+	if past <= KERB_ALLOWANCE:
+		return false
+	var trackside := track.get_node_or_null(^"Trackside")
+	var kerb := 0.0
+	if trackside != null and trackside.has_method(&"kerb_extent"):
+		kerb = trackside.call(&"kerb_extent", s, signf(lateral))
+	return past > kerb
+
+func _loose_limits() -> bool:
+	return not data.closed or (track.environment != null \
+			and str(track.environment.values.get("surface", "tarmac")) != "tarmac")
+
+func _check_track_limits(delta: float, pos: Vector3) -> void:
+	var loose := _loose_limits()
+	if is_off_road(pos, LOOSE_EXTRA_MARGIN if loose else 0.0):
+		_off_time += delta
+	else:
+		_off_time = 0.0
+	if _off_time > (LOOSE_LIMITS_TIME if loose else LIMITS_TIME) and lap_valid and not out_lap:
+		_invalidate_lap()
+	_set_respawn_prompt(_off_time > RESPAWN_PROMPT_TIME)
+
+func _set_respawn_prompt(v: bool) -> void:
+	if v == respawn_prompt:
+		return
+	respawn_prompt = v
+	respawn_prompt_changed.emit(v)
 
 func _check_wrong_way(delta: float) -> void:
 	var along := car.linear_velocity.dot(data.tangent_at(s))
@@ -508,12 +663,20 @@ func _set_wrong_way(v: bool) -> void:
 func _check_safety(delta: float, pos: Vector3) -> void:
 	if not car.simulate:
 		return
-	if car.global_transform.basis.y.dot(Vector3.UP) < 0.0:
+	if car.global_transform.basis.y.dot(Vector3.UP) < TIPPED_UP:
 		_upside_timer += delta
 	else:
 		_upside_timer = 0.0
-	if pos.y < data.position_at(s).y - FALL_DEPTH or _upside_timer > UPSIDE_DOWN_TIME:
+	# Throttle down and going nowhere (beached, nose against a wall). Reversing is on the
+	# brake, so it never counts.
+	if car.throttle > 0.5 and car.brake_input < 0.3 and car.gear >= 0 and absf(car.speed_kmh) < STUCK_SPEED_KMH:
+		_stuck_timer += delta
+	else:
+		_stuck_timer = 0.0
+	if pos.y < data.position_at(s).y - FALL_DEPTH or _upside_timer > UPSIDE_DOWN_TIME \
+			or _stuck_timer > STUCK_TIME:
 		_upside_timer = 0.0
+		_stuck_timer = 0.0
 		car.respawn()
 
 ## Any respawn (car's own action, safety, tests): resync progress, then give back the
@@ -521,10 +684,15 @@ func _check_safety(delta: float, pos: Vector3) -> void:
 func _on_car_respawned() -> void:
 	_respawn_gen += 1
 	_upside_timer = 0.0
+	_stuck_timer = 0.0
+	_off_time = 0.0
+	_set_respawn_prompt(false)
 	_set_wrong_way(false)
 	if state != State.RACING:
 		return
-	s = data.closest_s(car.spawn_transform.origin)
+	var back := data.closest_s(car.spawn_transform.origin)
+	_lap_progress += data.delta_s(s, back)
+	s = back
 	var gen := _respawn_gen
 	var vel := _cp_velocity if _has_cp else Vector3.ZERO
 	if vel == Vector3.ZERO:
@@ -532,16 +700,23 @@ func _on_car_respawned() -> void:
 	await get_tree().physics_frame
 	await get_tree().physics_frame
 	if gen == _respawn_gen and is_instance_valid(car) and state == State.RACING:
-		car.linear_velocity = vel
+		if car.sim != null:
+			# Wheels turning at road speed, in the right gear (the reset left them still).
+			car.sim.set_speed(maxf(0.0, vel.dot(-car.global_transform.basis.z)))
+		else:
+			car.linear_velocity = vel
 
 func clear_best() -> void:
 	best_lap = -1.0
+	best_assists = BestRecord.UNKNOWN_ASSISTS
+	sector_assists.clear()
 	best_splits.clear()
 	best_sectors.clear()
 	session_sectors.clear()
 
 func _save_path() -> String:
-	return "user://best_%s.json" % (track.race_id() if track != null else "unknown")
+	return BestRecord.path(track.race_id() if track != null else "unknown",
+			car.handling if car != null else &"")
 
 func _save_best() -> void:
 	if Bootstrap.autodrive:
@@ -552,6 +727,7 @@ func _save_best() -> void:
 	f.store_string(JSON.stringify({
 		"track": data.name, "length": data.length, "checkpoints": Array(checkpoints),
 		"best_lap": best_lap, "best_splits": Array(best_splits), "best_sectors": Array(best_sectors),
+		"handling": String(car.handling), "best_assists": best_assists, "sector_assists": sector_assists,
 	}))
 
 func _load_best() -> void:
@@ -572,6 +748,10 @@ func _load_best() -> void:
 	best_lap = float(dict.get("best_lap", -1.0))
 	best_splits = PackedFloat32Array(dict.get("best_splits", []))
 	best_sectors = PackedFloat32Array(dict.get("best_sectors", []))
+	best_assists = int(dict.get("best_assists", BestRecord.UNKNOWN_ASSISTS))
+	sector_assists.clear()
+	for v: Variant in dict.get("sector_assists", []):
+		sector_assists.append(int(v))
 
 ## "-0.234" / "+0.120" (Trackmania delta format).
 static func format_delta(dt: float) -> String:

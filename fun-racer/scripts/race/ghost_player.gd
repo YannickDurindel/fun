@@ -71,6 +71,13 @@ func _on_race_restarted() -> void:
 	if is_enabled():
 		_ensure_loaded()
 
+func _handling() -> StringName:
+	return race.car.handling if race != null and race.car != null else &""
+
+## What `data` was loaded for: a track and a handling model.
+func _load_key(id: String) -> String:
+	return "%s|%s" % [id, _handling()]
+
 ## Ghost look on every mesh, wheels placed at their rest position (nothing drives them here:
 ## wheel_visual.gd only follows a Car ancestor).
 func _setup_visuals() -> void:
@@ -135,15 +142,15 @@ func _on_best_recorded(ghost: GhostData) -> void:
 	# The lap that just ended is the new reference; it replays from the lap starting now.
 	if not demo:
 		data = ghost
-		_loaded_track = ghost.track_id
+		_loaded_track = _load_key(ghost.track_id)
 
 func _ensure_loaded() -> void:
 	var id := race.track.race_id() if race.track != null else ""
-	if id == _loaded_track:
+	if _load_key(id) == _loaded_track:
 		return
-	_loaded_track = id
+	_loaded_track = _load_key(id)
 	_demo_s.clear()
-	data = make_demo(race.track, 2.5, _demo_s) if demo else GhostData.load_for(id)
+	data = make_demo(race.track, 2.5, _demo_s) if demo else GhostData.load_for(id, _handling())
 	# A lap driven on another version of the track (the centreline was rebuilt) is not replayed.
 	if data != null and data.track_length > 0.0 and race.data != null \
 			and absf(data.track_length - race.data.length) > LENGTH_TOLERANCE:

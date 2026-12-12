@@ -5,6 +5,8 @@ extends Control
 ## countdown, the car and the engine audio (all pausable) freeze behind it.
 ##   RESUME / RESTART (back to the grid) / END SESSION (time attack: results with the laps so
 ##   far) / OPTIONS (the settings screen in an overlay) / TRACK SELECT / MAIN MENU.
+## It also opens by itself when the gamepad in use disconnects or the window loses focus.
+## RESTART reloads the race instead of resetting it when the handling was changed in OPTIONS.
 ## Joins group "pause_menu": the race scene's temporary Esc-quits-to-menu steps aside for it.
 ## Dev flag: --pause-at=FRAMES opens the menu after that many frames (screenshots).
 ## Designed at 1080p and scaled to the viewport height, like the menus.
@@ -49,6 +51,7 @@ func _ready() -> void:
 	_build()
 	race = get_tree().get_first_node_in_group(&"race_manager") as RaceManager
 	Game.pause_changed.connect(_on_pause_changed)
+	Input.joy_connection_changed.connect(on_joy_connection_changed)
 	resized.connect(_layout)
 	_layout()
 	for a: String in OS.get_cmdline_user_args():
@@ -79,6 +82,18 @@ static func register_pause_action() -> void:
 	var b := InputEventJoypadButton.new()
 	b.button_index = JOY_BUTTON_START
 	InputMap.action_add_event(&"pause", b)
+
+## The pad the player was driving with went away: pause.
+func on_joy_connection_changed(device: int, connected: bool) -> void:
+	var source := Bootstrap.input_source
+	if not connected and source.device == source.GAMEPAD and source.joy_id == device:
+		open()
+
+func _notification(what: int) -> void:
+	# Not in automated runs (their window never has the focus).
+	if what == NOTIFICATION_APPLICATION_FOCUS_OUT and is_node_ready() and not Bootstrap.autodrive \
+			and Bootstrap.screenshot_path.is_empty() and Bootstrap.bench_frames == 0:
+		open()
 
 # ---------------------------------------------------------------- construction
 func _build() -> void:
@@ -254,10 +269,18 @@ func _on_pause_changed(paused: bool) -> void:
 
 func _on_restart() -> void:
 	resume()
-	if race != null and is_instance_valid(race):
+	if race != null and is_instance_valid(race) and not handling_changed():
 		race.restart()
 	else:
 		Game.restart_race()
+
+## True when the handling chosen now is not the one the car on track was built with.
+func handling_changed() -> bool:
+	if race == null or not is_instance_valid(race) or race.car == null:
+		return false
+	var wanted := Bootstrap.handling_override if Bootstrap.handling_override != &"" \
+			else StringName(Settings.get_value("gameplay", "handling"))
+	return race.car.handling != wanted
 
 func _on_end_session() -> void:
 	resume()

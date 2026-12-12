@@ -75,7 +75,7 @@ func test_rows_descriptions_and_focus() -> void:
 			assert_true(r.is_visible_in_tree(), "%s is visible on its tab" % r.title.text)
 			assert_true(r.widget.focus_mode == Control.FOCUS_ALL, "%s can take focus" % r.title.text)
 	# Down from the last row reaches BACK, right of it is RESET.
-	var last_rows: Array = screen.get("_rows")["gameplay"]
+	var last_rows: Array = screen.get("_rows")["display"]
 	var last: Control = (last_rows.back() as SettingsScreen.Row).widget
 	assert_true(last.get_node(last.focus_neighbor_bottom) == screen.back_button, "last row leads down to BACK")
 	assert_true(screen.back_button.get_node(screen.back_button.focus_neighbor_right) == screen.reset_button, "BACK -> RESET")
@@ -192,7 +192,7 @@ func test_reset_to_defaults() -> void:
 	screen.reset_current_tab()
 	assert_between(Settings.get_value("audio", "master"), 0.999, 1.001, "audio reset")
 	assert_between(screen.row("audio", "master").slider.value, 99.9, 100.1, "slider shows the default again")
-	screen.show_tab("gameplay")
+	screen.show_tab("display")
 	screen.reset_current_tab()
 	assert_true(Settings.get_value("gameplay", "speed_unit") == "kmh", "gameplay reset")
 	assert_true(Settings.get_value("gameplay", "show_input_display") == true, "input display reset")

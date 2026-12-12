@@ -26,6 +26,11 @@ extends Node
 ##   --bench=N            after the --frames warm-up, print the average frame time over N
 ##                        frames ("FRAMETIME ...") and quit (use with --disable-vsync)
 
+const InputSource := preload("res://scripts/input_source.gd")
+
+## The device the player is using (keyboard or gamepad).
+var input_source: InputSource
+
 var autodrive: bool = false
 var screenshot_path: String = ""
 ## True for automated runs (--screenshot, --autodrive, --no-save, or the test runner): nothing
@@ -84,6 +89,8 @@ func _ready() -> void:
 ## The flags are read in _init: the main scene enters the tree (and the race scene builds its
 ## track there) before any autoload's _ready runs.
 func _init() -> void:
+	input_source = InputSource.new()
+	add_child(input_source)
 	# Run as a main-loop script (-s: the test runner and the tools): never the player's session.
 	if OS.get_cmdline_args().has("-s") or OS.get_cmdline_args().has("--script"):
 		dev_run = true
@@ -210,15 +217,33 @@ func get_steer() -> float:
 	return local
 
 ## True when steering comes from keys (all-or-nothing), so the car can ramp it progressively.
-## A gamepad stick or the autodrive provider is analog and is followed directly.
+## A gamepad stick (also at full travel), the phone or the autodrive provider is analog and is
+## followed directly.
 func is_steer_digital() -> bool:
 	if autodrive:
 		return false
 	if _external() != null and absf(float(_external().call(&"get_steer"))) > 0.001:
 		return false
+	var actions: Array[StringName] = [&"steer_left", &"steer_right"]
+	if input_source.key_held(actions):
+		return true
+	if input_source.axis_held(actions):
+		return false
 	var l := Input.get_action_strength("steer_left")
 	var r := Input.get_action_strength("steer_right")
 	return (l == 0.0 or l == 1.0) and (r == 0.0 or r == 1.0)
+
+## True when throttle and brake come from keys, so the car gives them a short ramp. A trigger
+## or the phone is followed directly.
+func is_pedal_digital() -> bool:
+	if autodrive:
+		return false
+	var actions: Array[StringName] = [&"accelerate", &"brake"]
+	if input_source.key_held(actions):
+		return true
+	if _external() != null:
+		return false
+	return not input_source.axis_held(actions) and input_source.device == InputSource.KEYBOARD
 
 func _provider() -> Object:
 	return autodrive_provider if is_instance_valid(autodrive_provider) else null

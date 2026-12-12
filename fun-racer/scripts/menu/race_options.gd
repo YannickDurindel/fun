@@ -5,15 +5,21 @@ extends UIScreen
 
 const MARGIN := 90.0
 const TOP := 172.0
-const ROW_H := 72.0
-const ROW_GAP := 12
+const ROW_H := 64.0
+const ROW_GAP := 10
 const MAX_LAPS := 20
 const SIDE_W := 640.0
+const AssistChoice := preload("res://scripts/menu/assist_choice.gd")
+## Assist levels of the ASSISTS row; "custom" (set toggle by toggle) is only listed while it
+## is what the settings amount to.
+const LEVELS: Array[String] = ["beginner", "intermediate", "expert"]
 
-## Rows by name: mode, laps, bots, difficulty, ghost, countdown, camera.
+## Rows by name: mode, laps, bots, difficulty, ghost, countdown, camera, assists.
 var rows: Dictionary[StringName, OptionRow] = {}
 var start_button: Button
 var back_button: Button
+## The first-run "how much help?" question, while it is up.
+var assist_choice: AssistChoice
 
 var _info: TrackInfo
 var _left: VBoxContainer
@@ -29,6 +35,41 @@ func on_enter() -> void:
 	_layout()
 	_refresh()
 	initial_focus = get_path_to(start_button if not start_button.disabled else rows[&"mode"])
+	if (not Bootstrap.dev_run and not bool(Settings.get_value("gameplay", "assists_chosen"))) \
+			or OS.get_cmdline_user_args().has("--first-run"):
+		ask_assists()
+
+## Puts the assist question over the screen.
+func ask_assists() -> void:
+	if assist_choice != null:
+		return
+	assist_choice = AssistChoice.new()
+	assist_choice.closed.connect(_on_assists_answered)
+	add_child(assist_choice)
+
+func _on_assists_answered() -> void:
+	assist_choice = null
+	_show_level()
+	if not start_button.disabled:
+		start_button.grab_focus()
+
+func _grab_initial_focus() -> void:
+	if assist_choice != null:
+		assist_choice.grab_first()
+	else:
+		super()
+
+## The ASSISTS row from the settings.
+func _show_level() -> void:
+	var row: OptionRow = rows[&"assists"]
+	var level := Settings.assist_level()
+	var options := PackedStringArray()
+	for l in LEVELS:
+		options.append(l.to_upper())
+	if level == "custom":
+		options.append("CUSTOM")
+	row.options = options
+	row.index = LEVELS.find(level) if level != "custom" else LEVELS.size()
 
 func _build() -> void:
 	var title := Label.new()
@@ -60,6 +101,9 @@ func _build() -> void:
 			"3-2-1-GO before the start.  Off: you can drive away at once.")
 	_row(&"camera", "CAMERA", ["LOW CHASE", "HIGH CHASE", "COCKPIT"], p.camera - 1, true,
 			"Starting camera.  Keys 1 / 2 / 3 still switch it while driving.")
+	_row(&"assists", "ASSISTS", LEVELS, 0, true,
+			"Driving line, brake and steering assist, driving aids. Fine-tune in Options.")
+	_show_level()
 	rows[&"laps"].disabled_text = "UNLIMITED"
 	rows[&"difficulty"].disabled_text = "-"
 
@@ -208,6 +252,12 @@ func _on_row_changed(index: int, key: StringName) -> void:
 		&"ghost": p.ghost = index == 1
 		&"countdown": p.countdown = index == 1
 		&"camera": p.camera = index + 1
+		&"assists":
+			if index < LEVELS.size():
+				Settings.apply_assist_preset(LEVELS[index])
+				Settings.set_value("gameplay", "assists_chosen", true)
+				Settings.save()
+				_show_level()
 	_refresh()
 
 ## Greys out the rows that do not apply and rebuilds the up / down focus chain.

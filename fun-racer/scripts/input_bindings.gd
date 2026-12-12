@@ -53,6 +53,8 @@ const ACTIONS: Dictionary = {
 	"camera_1": {"name": "CAMERA 1", "keys": [KEY_1], "pad": {}, "analog": false},
 	"camera_2": {"name": "CAMERA 2", "keys": [KEY_2], "pad": {}, "analog": false},
 	"camera_3": {"name": "CAMERA 3", "keys": [KEY_3], "pad": {}, "analog": false},
+	"camera_cycle": {"name": "NEXT CAMERA", "keys": [KEY_C],
+			"pad": {"t": "btn", "b": JOY_BUTTON_Y}, "analog": false},
 }
 
 const _KEY_LABELS: Dictionary = {

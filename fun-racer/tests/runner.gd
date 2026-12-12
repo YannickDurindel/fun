@@ -2,6 +2,9 @@ extends SceneTree
 ## Headless test runner: runs every res://tests/test_*.gd (a TestCase subclass).
 ## Usage: godot --headless -s res://tests/runner.gd [-- --filter=substring]
 
+const PLAIN: Dictionary = {"handling": "arcade", "auto_brake": 0, "driving_line": 0,
+		"steering_assist": 0, "assists_chosen": true, "controls_hint_seen": true}
+
 func _initialize() -> void:
 	_run.call_deferred()
 
@@ -30,6 +33,11 @@ func _run() -> void:
 		for mname in methods:
 			# Race-scene tests drive immediately; test_race.gd re-enables the countdown itself.
 			root.get_node("/root/Bootstrap").set(&"skip_countdown", true)
+			# Tests start from a plain car: arcade handling, no assists, no first-run prompts
+			# (the game's own defaults are Settings.DEFAULTS; test_assists.gd checks them).
+			var settings := root.get_node("/root/Settings")
+			for key: String in PLAIN:
+				settings.call(&"set_value", "gameplay", key, PLAIN[key])
 			var t: TestCase = script.new()
 			root.add_child(t)
 			await process_frame
