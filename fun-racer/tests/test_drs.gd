@@ -103,12 +103,16 @@ func test_time_attack_scene_uses_the_zones() -> void:
 		var at := fposmod(z["start_s"] + (50.0 if inside else -150.0), rules._length)
 		car.global_transform = race.track.spawn_transform(at, 0.0)
 		race.s = at
-		car.sim.set_drs_button(true)
-		await physics_frames(8)
+		# The real action: the car reads it every tick (set_drs_button would be overwritten).
+		Input.action_press(&"drs")
+		await physics_frames(10)
+		assert_true(car.sim.state.in_drs, "the press reaches the sim")
+		assert_true(car.sim.state.drs_request == inside, "flap asked for only inside")
 		assert_true(car.drs_allowed == inside, "allowed at s %.0f: %s" % [at, car.drs_allowed])
 		if not inside:
 			assert_true(not car.sim.aids._drs_on, "the press is not remembered")
-		car.sim.set_drs_button(false)
+		Input.action_release(&"drs")
+		await physics_frames(2)
 		await get_tree().process_frame
 		await get_tree().process_frame
 		assert_true(widgets.drs_available == inside, "HUD availability")

@@ -6,7 +6,8 @@ extends Node
 ##   * A track without zones keeps DRS free: this node then never touches a car.
 ##   * Race (a lap target and other cars): from lap 3 on, inside a zone, and only for a car that
 ##     crossed the zone's detection point less than GAP seconds behind another one (lapped cars
-##     count, as in real timing).
+##     count, as in real timing). The lap counts where the car is: on a zone across the finish
+##     line, detected on lap 2, DRS opens up at the line.
 ##   * Time attack, practice, or alone on the track: free inside the zones.
 ##
 ## A zone may name a turn and the apex it had when it was placed ("ref", "ref_s"): should the
