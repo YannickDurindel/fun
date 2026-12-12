@@ -147,6 +147,9 @@ enum Mode { PROVIDER, DIRECT }
 @export var sim_speed_gain: float = 2.2          ## m/s^2 of wanted acceleration per m/s of error
 
 const G_TRACK := 9.81
+## Point-to-point routes: the plan is at a standstill this far before the end of the road (m),
+## so a car that has run through the finish pulls up instead of driving off the end.
+const ROUTE_STOP_M := 20.0
 
 ## Statistics (since the last reset_stats(); lap_time / per_turn_stats per completed lap).
 var lap_time: float = -1.0          ## s, last completed lap, line to line (timing_s)
@@ -311,15 +314,24 @@ func line_offset_at(s: float) -> float:
 func line_s_rate_at(s: float) -> float:
 	if _line_pts.is_empty():
 		return 1.0
-	var i := int(_data.wrap_s(s) / _data.step) % _n
-	return _data.step / maxf(0.1, _line_pts[i].distance_to(_line_pts[(i + 1) % _n]))
+	var i := _line_segment(s)
+	return _data.step / maxf(0.1, _line_pts[i].distance_to(_line_pts[_data.index(i + 1)]))
 
 ## Unit direction of travel along the racing line at s.
 func line_direction_at(s: float) -> Vector3:
 	if _line_pts.is_empty():
 		return -_data.sample(s).basis.z
-	var i := int(_data.wrap_s(s) / _data.step) % _n
-	return (_line_pts[(i + 1) % _n] - _line_pts[i]).normalized()
+	var i := _line_segment(s)
+	return (_line_pts[_data.index(i + 1)] - _line_pts[i]).normalized()
+
+## First point of the line segment at s. A route has no segment after its last point.
+func _line_segment(s: float) -> int:
+	var i := int(_data.wrap_s(s) / _data.step)
+	return i % _n if _data.closed else clampi(i, 0, _n - 2)
+
+## Number of segments between the points: a lap closes on itself, a route does not.
+func _segments() -> int:
+	return _n if _data.closed else _n - 1
 
 ## Signed curvature (1/m, + = left) of the racing line at s.
 func line_curvature_at(s: float) -> float:
@@ -437,10 +449,10 @@ func _racing_line() -> PackedFloat32Array:
 		var k := stage.x
 		for it in stage.y:
 			for i in _n:
-				var a := (i - k + _n) % _n
-				var b := (i + k) % _n
-				var a2 := (i - 2 * k + _n * 2) % _n
-				var b2 := (i + 2 * k) % _n
+				var a := _data.index(i - k)
+				var b := _data.index(i + k)
+				var a2 := _data.index(i - 2 * k)
+				var b2 := _data.index(i + 2 * k)
 				var near := c[a] + r[a] * off[a] + c[b] + r[b] * off[b]
 				var far := c[a2] + r[a2] * off[a2] + c[b2] + r[b2] * off[b2]
 				var goal := (near * 4.0 - far) / 6.0
@@ -490,7 +502,7 @@ func _open_tight_corners(k_limit: float) -> void:
 				hi[i] = maxf(hi[i] - 0.25, lo[i])
 				moved = true
 			for o in range(-reach, reach + 1):
-				active[(i + o + _n) % _n] = 1
+				active[_data.index(i + o)] = 1
 		if not moved:
 			break
 		for stage: Vector2i in [Vector2i(6, 30), Vector2i(3, 30), Vector2i(1, 30)]:
@@ -499,10 +511,10 @@ func _open_tight_corners(k_limit: float) -> void:
 				for i in _n:
 					if active[i] == 0:
 						continue
-					var a := (i - k + _n) % _n
-					var b := (i + k) % _n
-					var a2 := (i - 2 * k + _n * 2) % _n
-					var b2 := (i + 2 * k) % _n
+					var a := _data.index(i - k)
+					var b := _data.index(i + k)
+					var a2 := _data.index(i - 2 * k)
+					var b2 := _data.index(i + 2 * k)
 					var near := c[a] + r[a] * off[a] + c[b] + r[b] * off[b]
 					var far := c[a2] + r[a2] * off[a2] + c[b2] + r[b2] * off[b2]
 					var goal := (near * 4.0 - far) / 6.0
@@ -524,16 +536,16 @@ func _offset_point(i: int, off: float) -> Vector3:
 	return _data.points[i] + right * off
 
 func _line_point(i: int) -> Vector3:
-	return _line_pts[posmod(i, _n)]
+	return _line_pts[_data.index(i)]
 
 func _line_curvature() -> PackedFloat32Array:
 	var h := 3
 	var raw := _zeros()
 	var pts := _line_pts
 	for i in _n:
-		var a := pts[(i - h + _n) % _n]
+		var a := pts[_data.index(i - h)]
 		var b := pts[i]
-		var c := pts[(i + h) % _n]
+		var c := pts[_data.index(i + h)]
 		var t1 := Vector3(b.x - a.x, 0.0, b.z - a.z)
 		var t2 := Vector3(c.x - b.x, 0.0, c.z - b.z)
 		var len := 0.5 * (t1.length() + t2.length())
@@ -543,7 +555,7 @@ func _line_curvature() -> PackedFloat32Array:
 	for i in _n:
 		var s := 0.0
 		for o in range(-2, 3):
-			s += raw[(i + o + _n) % _n]
+			s += raw[_data.index(i + o)]
 		k[i] = s / 5.0
 	return k
 
@@ -595,20 +607,21 @@ func _speed_profile() -> PackedFloat32Array:
 		var kk := 0.0
 		var theta := INF
 		for o in range(-3, 4):   # conservative: tightest curvature and least helpful bank nearby
-			var j := (i + o + _n) % _n
+			var j := _data.index(i + o)
 			kk = maxf(kk, absf(_line_k[j]))
 			theta = minf(theta, _bank_into(j, _line_k[j]))
 		var b := _env.bank_pull(theta) * lateral_usage
 		var den := kk * cos(theta) - a2
 		v[i] = v_cap if den <= 1e-6 else minf(v_cap, sqrt(maxf(a0 + b, 0.2 * a0) / den))
+	_stop_at_route_end(v)
 	# Backward pass (braking), twice round the loop to settle the wrap.
 	# Where the line curves enough that the steering input exceeds the drift guard, the
 	# controller may only lift / feather the brake, so the profile only counts on that decel.
 	var dec := _env.brake_at(0.0) * brake_usage
 	var guard_v := drift_guard_kmh * 0.9 / Car.KMH
 	for lap in 2:
-		for j in range(_n - 1, -1, -1):
-			var nxt := (j + 1) % _n
+		for j in range(_segments() - 1, -1, -1):
+			var nxt := _data.index(j + 1)
 			var vn := v[nxt]
 			var a := dec
 			if vn > guard_v:
@@ -621,13 +634,13 @@ func _speed_profile() -> PackedFloat32Array:
 	# Forward pass (acceleration) for the predicted lap time.
 	var vf := v.duplicate()
 	for lap in 2:
-		for j in _n:
-			var nxt := (j + 1) % _n
+		for j in _segments():
+			var nxt := _data.index(j + 1)
 			var a := maxf(0.0, _accel_at(vf[j]) - g_eff * grade[j])
 			vf[nxt] = minf(vf[nxt], sqrt(vf[j] * vf[j] + 2.0 * a * ds[j]))
 	predicted_lap_time = 0.0
-	for j in _n:
-		predicted_lap_time += ds[j] / maxf(0.5 * (vf[j] + vf[(j + 1) % _n]), 1.0)
+	for j in _segments():
+		predicted_lap_time += ds[j] / maxf(0.5 * (vf[j] + vf[_data.index(j + 1)]), 1.0)
 	return v   # braking-limited envelope (the car accelerates as hard as it can below it)
 
 # ---------------------------------------------------------------- simulation car
@@ -636,14 +649,14 @@ func _speed_profile() -> PackedFloat32Array:
 func _vertical_curvature() -> PackedFloat32Array:
 	var raw := _zeros()
 	for i in _n:
-		var a := atan(_data.grades[(i - 2 + _n) % _n])
-		var b := atan(_data.grades[(i + 2) % _n])
+		var a := atan(_data.grades[_data.index(i - 2)])
+		var b := atan(_data.grades[_data.index(i + 2)])
 		raw[i] = (b - a) / (4.0 * _data.step)
 	var kv := _zeros()
 	for i in _n:
 		var sum := 0.0
 		for o in range(-3, 4):
-			sum += raw[(i + o + _n) % _n]
+			sum += raw[_data.index(i + o)]
 		kv[i] = sum / 7.0
 	return kv
 
@@ -692,7 +705,7 @@ func _speed_profile_sim() -> PackedFloat32Array:
 		var cc := 0.0
 		var bb := INF
 		for o in range(-3, 4):
-			var j := (i + o + _n) % _n
+			var j := _data.index(i + o)
 			kk = maxf(kk, absf(_line_k[j]))
 			cc = minf(cc, line_kv[j])
 			bb = minf(bb, _bank_into(j, _line_k[j]))
@@ -715,11 +728,12 @@ func _speed_profile_sim() -> PackedFloat32Array:
 				v[i] = v_floor if j == int(v_floor) else minf(v_cap, vv - 1.0 + prev_room / (prev_room - room))
 				break
 			prev_room = room
+	_stop_at_route_end(v)
 	# Backward pass: braking inside the friction ellipse (what the corner uses of the grip is
 	# not there to brake with), so the car trail-brakes down to the apex speed.
 	for lap in 2:
-		for j in range(_n - 1, -1, -1):
-			var nxt := (j + 1) % _n
+		for j in range(_segments() - 1, -1, -1):
+			var nxt := _data.index(j + 1)
 			var vn := v[nxt]
 			var g := clampi(int(vn), 0, m - 2)
 			var t := clampf(vn - float(g), 0.0, 1.0)
@@ -732,8 +746,8 @@ func _speed_profile_sim() -> PackedFloat32Array:
 			v[j] = minf(v[j], sqrt(vn * vn + 2.0 * a * ds[j]))
 	# Forward pass: traction inside the same ellipse, then the engine.
 	for lap in 2:
-		for j in _n:
-			var nxt := (j + 1) % _n
+		for j in _segments():
+			var nxt := _data.index(j + 1)
 			var vj := v[j]
 			var g := clampi(int(vj), 0, m - 2)
 			var t := clampf(vj - float(g), 0.0, 1.0)
@@ -742,18 +756,26 @@ func _speed_profile_sim() -> PackedFloat32Array:
 			var share := clampf(absf(_line_k[j]) * vj * vj / maxf(lu * _env.banked_lat(maxf(0.3 * lat, lat + light), bank[j]), 0.1), 0.0, 1.0)
 			var grip := maxf(1.0, lerpf(trc_g[g], trc_g[g + 1], t) + 0.5 * light) * _long_room(share, sim_exit_power)
 			var a := minf(lerpf(acc_g[g], acc_g[g + 1], t), grip) - G_TRACK * _data.grades[j]
+			# (Never raises a planned stop to the floor speed: minf keeps the lower one.)
 			v[nxt] = minf(v[nxt], sqrt(maxf(v_floor * v_floor, vj * vj + 2.0 * a * ds[j])))
 	predicted_lap_time = 0.0
-	for j in _n:
-		predicted_lap_time += ds[j] / maxf(0.5 * (v[j] + v[(j + 1) % _n]), 1.0)
+	for j in _segments():
+		predicted_lap_time += ds[j] / maxf(0.5 * (v[j] + v[_data.index(j + 1)]), 1.0)
 	return v
+
+## A route's plan ends at a standstill ROUTE_STOP_M before the end of the road.
+func _stop_at_route_end(v: PackedFloat32Array) -> void:
+	if _data.closed:
+		return
+	for i in range(maxi(0, _n - 1 - int(ROUTE_STOP_M / _data.step)), _n):
+		v[i] = 0.0
 
 func _lerp_arr(arr: PackedFloat32Array, s: float) -> float:
 	if arr.is_empty():
 		return 0.0
 	var u := _data.wrap_s(s) / _data.step
-	var i := int(floor(u)) % _n
-	return lerpf(arr[i], arr[(i + 1) % _n], u - floor(u))
+	var i := int(floor(u))
+	return lerpf(arr[_data.index(i)], arr[_data.index(i + 1)], u - floor(u))
 
 # ================================================================ driving
 func _physics_process(delta: float) -> void:
@@ -830,7 +852,11 @@ func _think(delta: float) -> void:
 	# ---- pedals: speed error against the profile
 	var v_t := _target_speed(s, v)
 	var e := v_t - _car.forward_speed
-	if e > 0.0:
+	if v_t < 0.1 and e > -1.5:
+		# Pulled up at the end of a route: no creeping, and no brake held (it would reverse).
+		_throttle = 0.0
+		_brake = 0.0
+	elif e > 0.0:
 		_throttle = clampf(0.45 + e * 0.6, 0.0, 1.0)
 		_brake = 0.0
 	elif e > -1.5:
@@ -853,10 +879,10 @@ func _think(delta: float) -> void:
 ## segment direction steps by several degrees per point in a hairpin).
 func _line_heading(s: float) -> Vector3:
 	var u := _data.wrap_s(s) / _data.step
-	var i := int(floorf(u)) % _n
-	var f := u - floorf(u)
-	var a := _line_pts[(i + 1) % _n] - _line_pts[(i - 1 + _n) % _n]
-	var b := _line_pts[(i + 2) % _n] - _line_pts[i]
+	var i := _line_segment(s)
+	var f := clampf(u - float(int(floorf(u))), 0.0, 1.0)
+	var a := _line_pts[_data.index(i + 1)] - _line_pts[_data.index(i - 1)]
+	var b := _line_pts[_data.index(i + 2)] - _line_pts[_data.index(i)]
 	return Vector3(lerpf(a.x, b.x, f), 0.0, lerpf(a.z, b.z, f)).normalized()
 
 ## One control step for the simulation car. See the class comment.
