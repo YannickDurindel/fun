@@ -151,7 +151,7 @@ func apply(c: Car) -> void:
 	if excess <= 0.0:
 		return
 	var want := clampf(excess / FULL_BRAKE_EXCESS, 0.0, 1.0)
-	if c.sim == null and c.speed_kmh > c.drift_min_speed_kmh \
+	if c.sim == null and c.speed_kmh > c.drift_entry_speed_kmh() \
 			and absf(c.steer) >= c.drift_steer_threshold - 0.1:
 		want = minf(want, c.drift_brake_threshold - 0.05)   # no drift on the player's behalf
 	if want > c.brake_input:

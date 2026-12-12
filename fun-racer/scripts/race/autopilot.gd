@@ -1039,7 +1039,7 @@ func _steer_max(v: float, k: float = 0.0) -> float:
 	var a_lat := G_TRACK * (_car.lateral_grip_g + _car.aero_grip_g * v * v)
 	if v <= 1.0:
 		return _car.max_steer_angle
-	a_lat = maxf(a_lat + signf(k) * _car.bank_pull, 0.0)
+	a_lat = maxf(a_lat * _car.steer_surface + signf(k) * _car.bank_pull, 0.0)
 	return minf(_car.max_steer_angle, atan(_car.wheelbase * _car.steer_grip_usage * a_lat / (v * v)))
 
 # ================================================================ statistics

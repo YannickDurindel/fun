@@ -13,9 +13,11 @@ extends RigidBody3D
 ##   * Tyres: arcade "glued" model working on the planar velocity at the centre of mass. In grip
 ##     mode the yaw rate tracks the kinematic bicycle yaw rate and lateral sliding is cancelled,
 ##     both capped by a load-independent friction budget (no understeer, no body roll).
-##   * Drift: brake + steer at speed (or exceeding the grip budget) switches to a slide where the
-##     rear lets go, the slip angle is servoed towards a target set by the steering input, and
-##     sliding friction bleeds speed. Grip is restored progressively on exit.
+##   * Drift: brake + steer at speed (or the handbrake, or exceeding the grip budget) switches to
+##     a slide where the rear lets go, the slip angle is servoed towards a target set by the
+##     steering input, and sliding friction bleeds speed. Grip is restored progressively on exit.
+##     The car's kit sets the character; the road type and wetness under the wheels
+##     (DriftSurface) move entry, angle, yaw response, speed kept, recovery and steering lock.
 ##   * Drivetrain: speed-indexed acceleration table (punchy, tapering), 7-speed automatic with a
 ##     short torque dip on shifts, strong brakes, reverse, soft speed cap at 1000 km/h.
 ##   * Aero: downforce ~ v^2 (capped), heavier-than-earth gravity, angular damping in the air.
@@ -144,6 +146,8 @@ const KMH: float = 3.6
 @export var drift_min_speed_kmh: float = 110.0
 ## A drift needs a clear request: brake AND strong steer held together for drift_entry_time.
 ## (Raised from 0.5 / 0.1 / instant so trail braking into a corner stays glued.)
+## The defaults are the F1 car's, shared by the single-seaters and prototypes: reluctant to
+## slide, a shallow angle and a sharp response.
 @export var drift_steer_threshold: float = 0.6
 ## Analog steering (phone, stick) held beyond this for overdrive_entry_time breaks the rear
 ## loose without the brake, above overdrive_min_speed_kmh. Keys never do: they are always at 1.
@@ -156,7 +160,7 @@ const KMH: float = 3.6
 ## A drift only lasts while the brake is held: it ends this long after the brake is released
 ## (0 = keep sliding for as long as steer is held, the old behaviour).
 @export var drift_brake_release_time: float = 0.25
-@export var drift_entry_time: float = 0.3     ## s of brake + steer before the rear lets go
+@export var drift_entry_time: float = 0.35    ## s of brake + steer before the rear lets go
 @export var drift_lateral_grip_g: float = 2.2  ## sliding friction budget, in g
 ## Extra sliding friction in g per (m/s)^2 (aero load), so a high-speed drift still carves the
 ## corner instead of washing wide.
@@ -165,16 +169,28 @@ const KMH: float = 3.6
 ## Fraction of the speed scrubbed by sliding friction that is kept (turns the slide, not stops it).
 @export var drift_speed_retention: float = 0.3
 @export var drift_brake_factor: float = 0.4    ## fraction of brake decel while drifting
-@export var drift_base_angle_deg: float = 25.0 ## target slip angle with neutral steering
-@export var drift_steer_angle_deg: float = 15.0  ## +/- target slip from steering in/out
+@export var drift_base_angle_deg: float = 22.0 ## target slip angle with neutral steering
+@export var drift_steer_angle_deg: float = 12.0  ## +/- target slip from steering in/out
 @export var drift_min_angle_deg: float = 8.0
 @export var drift_angle_time: float = 0.3      ## s, slip-angle servo time constant
-@export var drift_yaw_time: float = 0.09       ## s, yaw response while sliding
+@export var drift_yaw_time: float = 0.075      ## s, yaw response while sliding
 @export var drift_yaw_accel_max: float = 20.0  ## rad/s^2
 @export var drift_exit_angle_deg: float = 5.0
 @export var drift_min_time: float = 0.3        ## s before a drift may end by re-alignment
 @export var drift_recover_time: float = 0.2    ## s to ramp grip back to full after a drift
 @export var drift_recover_grip: float = 0.7    ## grip fraction right after a drift ends
+## Extra target slip angle on a fully loose road (scaled by DriftSurface looseness).
+@export var drift_loose_angle_deg: float = 8.0
+## 0..1, how well the car holds a slide on a loose road: it then lasts on throttle and steering
+## without the brake, recovers quickly and keeps part of the steering lock the low grip takes.
+@export var drift_loose_hold: float = 0.0
+
+@export_group("Handbrake")
+## Cars without one ignore the handbrake input.
+@export var has_handbrake: bool = false
+@export var handbrake_min_speed_kmh: float = 30.0
+@export var handbrake_angle_deg: float = 12.0  ## extra target slip angle while it is held
+@export var handbrake_decel: float = 4.0       ## m/s^2, the locked rear wheels
 
 @export_group("Surfaces")
 ## Grip multipliers (lateral, drive and brake) per surface, from the collider's `surface` meta.
@@ -255,6 +271,11 @@ var forward_speed: float = 0.0
 ## Physical front steer angle (rad, + = left).
 var steer_angle: float = 0.0
 var drift_time: float = 0.0
+## 0 = dry tarmac .. 1 = snow under the gripping wheels (DriftSurface), this tick.
+var looseness: float = 0.0
+## Share of the dry cornering budget the arcade steering lock is sized for (low grip shrinks
+## it). Read by the Autopilot, whose steering law mirrors the car's.
+var steer_surface: float = 1.0
 
 # ---------------------------------------------------------------- internals
 var _raw_steer: float = 0.0
@@ -282,6 +303,8 @@ var _ov_steer: float = 0.0
 var _ov_handbrake: float = 0.0
 var _respawn_pending: bool = false
 var _drift_dir: float = 0.0
+## Below this speed (km/h) the current slide ends; depends on how it started.
+var _drift_end_kmh: float = 0.0
 var _drift_request_time: float = 0.0
 var _grip_blend: float = 1.0
 var _shift_timer: float = 0.0
@@ -457,6 +480,10 @@ func _reset_drivetrain() -> void:
 	is_drifting = false
 	drift_time = 0.0
 	_drift_dir = 0.0
+	_drift_by_steer = false
+	_overdrive_time = 0.0
+	looseness = 0.0
+	steer_surface = 1.0
 	_drift_request_time = 0.0
 	_grip_blend = 1.0
 	_shift_timer = 0.0
@@ -600,15 +627,18 @@ func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
 	var grip_n := 0
 	_surf_mu = 0.0
 	_surf_drag = 0.0
+	var loose := 0.0
 	for i in 4:
 		if _air_time[i] <= contact_grace_time:
 			grip_n += 1
 			_surf_mu += _mu[i]
 			_surf_drag += _drag[i]
+			loose += DriftSurface.looseness(_surface_kind[i], wetness)
 	_grip_frac = grip_n / 4.0
 	if grip_n > 0:
 		_surf_mu /= grip_n
 		_surf_drag /= grip_n
+		looseness = loose / grip_n   # airborne: the last road's
 	else:
 		_surf_mu = 1.0
 	_surf_mu *= grip_scale * (1.0 - 0.3 * clampf(wetness, 0.0, 1.0))
@@ -629,12 +659,16 @@ func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
 
 	# Steering angle shrinks with speed so full lock ~ the grip limit. On a banked road that
 	# limit is higher towards the low side and lower towards the high side (steer > 0 = right).
+	# Less grip (loose road, water) also means less lock, except what a rally car keeps to
+	# throw itself about with.
+	var low_grip := clampf(_surf_mu, 0.35, 1.0)
+	steer_surface = low_grip + (1.0 - low_grip) * 0.5 * drift_loose_hold
 	var a_lat_max := g / gravity_multiplier * (lateral_grip_g + aero_grip_g * downforce_scale * planar_speed * planar_speed)
 	bank_pull = -gravity_vec.dot(right) * slope_gravity_multiplier * gf
 	var steer_max := max_steer_angle
 	if planar_speed > 1.0:
 		steer_max = minf(max_steer_angle,
-				atan(wheelbase * steer_grip_usage * maxf(a_lat_max - signf(steer) * bank_pull, 0.0) / (planar_speed * planar_speed)))
+				atan(wheelbase * steer_grip_usage * maxf(a_lat_max * steer_surface - signf(steer) * bank_pull, 0.0) / (planar_speed * planar_speed)))
 	_steer_max = steer_max
 	steer_angle = -steer * steer_max
 
@@ -669,21 +703,29 @@ func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
 			var v_planar_after := v - n_avg * v.dot(n_avg)
 			var speed_after := v_planar_after.length()
 			if speed_after > 1.0:
-				var kept := lerpf(speed_after, speed_before, drift_speed_retention)
+				# A loose road lets the slide run on: less of the speed is scrubbed.
+				var retention := drift_speed_retention + (1.0 - drift_speed_retention) * 0.35 * looseness
+				var kept := lerpf(speed_after, speed_before, retention)
 				v += v_planar_after * (kept / speed_after - 1.0)
 				v_planar_after = v - n_avg * v.dot(n_avg)
 			var path_rate := 0.0
 			if v_planar_before.length() > 1.0 and v_planar_after.length() > 1.0:
 				path_rate = v_planar_before.signed_angle_to(v_planar_after, n_avg) / dt
 			var s_in := clampf(-steer * _drift_dir, -1.0, 1.0)
-			var target_deg := clampf(drift_base_angle_deg + s_in * drift_steer_angle_deg,
-					drift_min_angle_deg, drift_base_angle_deg + drift_steer_angle_deg)
+			var base_deg := drift_base_angle_deg + drift_loose_angle_deg * looseness
+			if has_handbrake:
+				base_deg += handbrake_angle_deg * handbrake
+			var target_deg := clampf(base_deg + s_in * drift_steer_angle_deg,
+					drift_min_angle_deg, base_deg + drift_steer_angle_deg)
 			if _drift_by_steer:
 				target_deg *= overdrive_slide_scale   # a slide from the steering alone is a mild one
 			var target := _drift_dir * deg_to_rad(target_deg)
-			var yaw_target := path_rate + (target - slip_angle) / drift_angle_time
-			var step := (yaw_target - yaw) * (1.0 - exp(-dt / drift_yaw_time))
-			var cap := drift_yaw_accel_max * dt * ggf
+			# Lazier on a loose road, quicker with the rear wheels locked.
+			var lazy := 1.0 + 0.8 * looseness
+			var flick := 1.0 - 0.35 * (handbrake if has_handbrake else 0.0)
+			var yaw_target := path_rate + (target - slip_angle) / (drift_angle_time * (1.0 + 0.4 * looseness) * flick)
+			var step := (yaw_target - yaw) * (1.0 - exp(-dt / (drift_yaw_time * lazy * flick)))
+			var cap := drift_yaw_accel_max * (1.0 - 0.35 * looseness) / flick * dt * ggf
 			new_yaw = yaw + clampf(step, -cap, cap)
 		else:
 			# Grip: yaw follows the kinematic bicycle model, lateral slide is cancelled.
@@ -797,18 +839,31 @@ func _update_steer_smoothing(dt: float) -> void:
 	else:
 		steer = move_toward(steer, target, dt / maxf(t_in, 0.001))
 
+## Speed (km/h) from which brake and steering start a slide on the road under the car.
+func drift_entry_speed_kmh() -> float:
+	return drift_min_speed_kmh * (1.0 - 0.45 * looseness)
+
 func _update_drift_state(dt: float, planar_kmh: float, kin_slip: float) -> void:
+	var pulled := has_handbrake and handbrake > 0.5
 	if not is_drifting:
-		_grip_blend = minf(1.0, _grip_blend + dt * (1.0 - drift_recover_grip) / maxf(drift_recover_time, 0.001))
-		if _steer_overdrive and absf(steer) > overdrive_steer_threshold and planar_kmh > overdrive_min_speed_kmh and forward_speed > 0.0:
+		# Loose road: grip comes back slower and lower, less so for a car made for it.
+		var clumsy := looseness * (1.0 - 0.7 * drift_loose_hold)
+		_grip_blend = minf(1.0, _grip_blend + dt * (1.0 - drift_recover_grip)
+				/ maxf(drift_recover_time * (1.0 + 1.5 * clumsy), 0.001))
+		if pulled and absf(steer) > 0.25 and planar_kmh > handbrake_min_speed_kmh and forward_speed > 0.0:
+			_enter_drift(-signf(steer), handbrake_min_speed_kmh * 0.5)
+			return
+		var steer_min_kmh := overdrive_min_speed_kmh * (1.0 - 0.45 * looseness)
+		if _steer_overdrive and absf(steer) > overdrive_steer_threshold and planar_kmh > steer_min_kmh and forward_speed > 0.0:
 			_overdrive_time += dt
-			if _overdrive_time >= overdrive_entry_time:
+			if _overdrive_time >= overdrive_entry_time * (1.0 - 0.3 * looseness):
 				_drift_by_steer = true
-				_enter_drift(-signf(steer))
+				_enter_drift(-signf(steer), steer_min_kmh * 0.5)
 				return
 		else:
 			_overdrive_time = 0.0
-		if planar_kmh < drift_min_speed_kmh or forward_speed < 0.0:
+		var entry_kmh := drift_entry_speed_kmh()
+		if planar_kmh < entry_kmh or forward_speed < 0.0:
 			_drift_request_time = 0.0
 			return
 		var excess := slip_angle - kin_slip
@@ -816,39 +871,44 @@ func _update_drift_state(dt: float, planar_kmh: float, kin_slip: float) -> void:
 			_drift_request_time += dt
 		else:
 			_drift_request_time = 0.0
-		if _drift_request_time >= drift_entry_time:
-			_enter_drift(-signf(steer))
-		elif _grip_blend >= 1.0 and absf(excess) > deg_to_rad(grip_break_angle_deg):
-			_enter_drift(signf(excess))
+		if _drift_request_time >= drift_entry_time * (1.0 - 0.5 * looseness):
+			_enter_drift(-signf(steer), entry_kmh * 0.5)
+		elif _grip_blend >= 1.0 and absf(excess) > deg_to_rad(grip_break_angle_deg * (1.0 - 0.35 * looseness)):
+			_enter_drift(signf(excess), entry_kmh * 0.5)
 		return
 	drift_time += dt
-	var steering := absf(steer) > 0.15 or brake_input > drift_brake_threshold
-	if brake_input > drift_brake_threshold:
+	if pulled:
+		_drift_by_steer = false   # the handbrake makes it a full slide
+		_drift_end_kmh = minf(_drift_end_kmh, handbrake_min_speed_kmh * 0.5)
+	var braking := brake_input > drift_brake_threshold or pulled
+	var steering := absf(steer) > 0.15 or braking
+	var hold := drift_loose_hold * looseness
+	# A car that holds slides on loose roads keeps one going on the throttle.
+	if braking or (hold > 0.4 and throttle > 0.3 and absf(steer) > 0.3):
 		_drift_no_brake_time = 0.0
 	else:
 		_drift_no_brake_time += dt
-		if drift_brake_release_time > 0.0 and _drift_no_brake_time > drift_brake_release_time:
+		if drift_brake_release_time > 0.0 and _drift_no_brake_time > drift_brake_release_time * (1.0 + 2.0 * hold):
 			steering = false
-	var min_kmh := drift_min_speed_kmh
 	if _drift_by_steer:
 		# A slide started with the steering alone lasts as long as the steering is held.
 		steering = _steer_overdrive and absf(steer) > overdrive_hold_steer
-		min_kmh = overdrive_min_speed_kmh
 	var aligned := absf(slip_angle) < deg_to_rad(drift_exit_angle_deg) and drift_time > drift_min_time
 	var reversed := signf(slip_angle) == -_drift_dir and absf(slip_angle) > deg_to_rad(drift_exit_angle_deg)
-	if not steering or aligned or reversed or planar_kmh < min_kmh * 0.5:
+	if not steering or aligned or reversed or planar_kmh < _drift_end_kmh:
 		is_drifting = false
 		_drift_by_steer = false
 		_overdrive_time = 0.0
 		_drift_dir = 0.0
 		drift_time = 0.0
-		_grip_blend = drift_recover_grip
+		_grip_blend = drift_recover_grip * (1.0 - 0.3 * looseness * (1.0 - drift_loose_hold))
 
-func _enter_drift(dir: float) -> void:
+func _enter_drift(dir: float, end_kmh: float) -> void:
 	if dir == 0.0:
 		return
 	is_drifting = true
 	_drift_dir = dir
+	_drift_end_kmh = end_kmh
 	drift_time = 0.0
 	_drift_request_time = 0.0
 	_drift_no_brake_time = 0.0
@@ -920,6 +980,8 @@ func _apply_longitudinal(v_long: float, a_drive: float, dt: float, gf: float) ->
 		dec += throttle * brake_decel   # throttle while rolling backwards brakes
 	else:
 		dec += brake_input * brake_decel * (drift_brake_factor if is_drifting else 1.0)
+	if has_handbrake:
+		dec += handbrake * handbrake_decel
 	if throttle < 0.05 and brake_input < 0.05 and absf(v_long) < 1.0:
 		dec += parking_decel
 	# Low-grip surfaces cut traction and braking, and add rolling drag.
@@ -948,14 +1010,15 @@ func _update_wheels(dt: float, xf: Transform3D, v: Vector3, w: Vector3, com: Vec
 				var launch := throttle * launch_spin_speed * maxf(0.0, 1.0 - road_speed / launch_spin_fade)
 				var drift_spin := throttle * drift_spin_speed if is_drifting else 0.0
 				surface += (launch + drift_spin) * (1.0 if gear != -1 else -1.0)
-			_wheel_omega[i] = surface / r
+			var locked := not is_front and has_handbrake and handbrake > 0.5 and road_speed > 2.0
+			_wheel_omega[i] = 0.0 if locked else surface / r
 			var alpha := atan2(absf(vt), maxf(absf(vl), 1.0))
 			var s := smoothstep(deg_to_rad(4.0), deg_to_rad(20.0), alpha)
 			if not is_front and road_speed < launch_spin_fade and throttle > 0.5:
 				s = maxf(s, throttle * (1.0 - road_speed / launch_spin_fade))
 			if road_speed > 8.0 and brake_input > 0.5 and not is_drifting and gear != -1:
 				s = maxf(s, 0.25 * brake_input)   # tyre load hint, below the skid-mark threshold
-			if is_drifting and not is_front:
+			if (is_drifting and not is_front) or locked:
 				s = maxf(s, 0.85)
 			ws.slip = clampf(s, 0.0, 1.0)
 		else:

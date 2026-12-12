@@ -43,6 +43,8 @@ const TOURING_KIT := {
 		"brake_decel": 13.5, "coast_decel": 0.9, "drag_decel_coef": 5.0e-5,
 		"lateral_grip_g": 2.3, "aero_grip_g": 6.0e-5,
 		"drift_lateral_grip_g": 1.7, "drift_aero_grip_g": 6.0e-5,
+		"drift_entry_time": 0.3, "drift_base_angle_deg": 25.0, "drift_steer_angle_deg": 15.0,
+		"drift_yaw_time": 0.09, "has_handbrake": true,
 	},
 }
 
@@ -73,6 +75,8 @@ const GT_KIT := {
 		"brake_decel": 14.0, "coast_decel": 0.9, "drag_decel_coef": 5.0e-5,
 		"lateral_grip_g": 2.4, "aero_grip_g": 1.0e-4,
 		"drift_lateral_grip_g": 1.7, "drift_aero_grip_g": 1.0e-4,
+		"drift_entry_time": 0.3, "drift_base_angle_deg": 25.0, "drift_steer_angle_deg": 15.0,
+		"drift_yaw_time": 0.09,
 	},
 }
 
@@ -108,6 +112,9 @@ const STOCK_KIT := {
 		"brake_decel": 12.5, "coast_decel": 0.9, "drag_decel_coef": 6.0e-5,
 		"lateral_grip_g": 2.0, "aero_grip_g": 4.0e-5,
 		"drift_lateral_grip_g": 1.5, "drift_aero_grip_g": 4.0e-5,
+		# Heavy: a big, lazy slide that takes its time to catch.
+		"drift_entry_time": 0.3, "drift_base_angle_deg": 26.0, "drift_steer_angle_deg": 15.0,
+		"drift_yaw_time": 0.12, "drift_recover_time": 0.3,
 	},
 }
 
@@ -149,6 +156,8 @@ const RALLY_KIT := {
 		"drift_drive_factor": 0.85, "drift_speed_retention": 0.6, "drift_brake_release_time": 0.6,
 		"drift_base_angle_deg": 22.0, "drift_steer_angle_deg": 15.0,
 		"drift_recover_time": 0.15, "drift_recover_grip": 0.8,
+		"drift_yaw_time": 0.09, "drift_loose_angle_deg": 14.0, "drift_loose_hold": 1.0,
+		"has_handbrake": true, "handbrake_min_speed_kmh": 20.0,
 		"grass_grip": 0.8, "gravel_grip": 0.8, "grass_drag": 0.6, "gravel_drag": 1.2,
 	},
 }
@@ -185,6 +194,8 @@ const RALLYCROSS_KIT := {
 		"drift_drive_factor": 0.85, "drift_speed_retention": 0.6, "drift_brake_release_time": 0.6,
 		"drift_base_angle_deg": 22.0, "drift_steer_angle_deg": 15.0,
 		"drift_recover_time": 0.15, "drift_recover_grip": 0.8,
+		"drift_yaw_time": 0.09, "drift_loose_angle_deg": 12.0, "drift_loose_hold": 0.9,
+		"has_handbrake": true, "handbrake_min_speed_kmh": 20.0,
 		"grass_grip": 0.8, "gravel_grip": 0.8, "grass_drag": 0.6, "gravel_drag": 1.2,
 	},
 }
@@ -258,6 +269,8 @@ const DRIFT_KIT := {
 		"drift_base_angle_deg": 35.0, "drift_steer_angle_deg": 20.0, "drift_min_angle_deg": 12.0,
 		"drift_angle_time": 0.35, "drift_yaw_time": 0.11, "drift_min_time": 0.5,
 		"drift_recover_grip": 0.75,
+		"drift_loose_hold": 0.6, "has_handbrake": true, "handbrake_min_speed_kmh": 20.0,
+		"handbrake_angle_deg": 15.0,
 	},
 }
 
@@ -375,6 +388,9 @@ const RALLY_RAID_KIT := {
 		"drift_min_speed_kmh": 60.0, "overdrive_min_speed_kmh": 40.0,
 		"drift_lateral_grip_g": 1.25, "drift_aero_grip_g": 0.0,
 		"drift_drive_factor": 0.8, "drift_speed_retention": 0.5,
+		"drift_entry_time": 0.3, "drift_base_angle_deg": 22.0, "drift_steer_angle_deg": 15.0,
+		"drift_yaw_time": 0.12, "drift_loose_angle_deg": 12.0, "drift_loose_hold": 0.8,
+		"has_handbrake": true,
 		"grass_grip": 0.85, "gravel_grip": 0.85, "grass_drag": 0.5, "gravel_drag": 0.9,
 	},
 }
@@ -427,6 +443,11 @@ const KART_KIT := {
 		"lateral_grip_g": 2.6, "aero_grip_g": 0.0,
 		"drift_min_speed_kmh": 50.0, "overdrive_min_speed_kmh": 35.0,
 		"drift_lateral_grip_g": 1.9, "drift_aero_grip_g": 0.0,
+		# Small, quick slides: in and out at once.
+		"drift_entry_time": 0.15, "drift_base_angle_deg": 14.0, "drift_steer_angle_deg": 8.0,
+		"drift_min_angle_deg": 6.0, "drift_yaw_time": 0.05, "drift_yaw_accel_max": 30.0,
+		"drift_angle_time": 0.18, "drift_min_time": 0.15, "drift_recover_time": 0.1,
+		"drift_recover_grip": 0.85, "drift_loose_angle_deg": 5.0,
 		"grass_grip": 0.45, "gravel_grip": 0.3, "grass_drag": 2.5, "gravel_drag": 7.0,
 		"launch_spin_speed": 4.0, "drift_spin_speed": 5.0,
 	},
