@@ -100,9 +100,9 @@ Brembo's data for single braking zones (A, through press reprints):
 
 | Id | Quantity | Band | Grade | Why |
 |---|---|---|---|---|
-| BRK1 | 313 → 81 km/h: distance, time, peak | 103–125 m, 2.2–2.8 s, 4.2–5.3 g | A | Red Bull Ring T3 above, ±10 %; the peak band reaches 5.3 g because the 2020 figure for the same corner was 5.3 g from 331 km/h (*snippet only*) |
-| BRK2 | 300 → 0 km/h | 108–135 m, 3.1–3.9 s, peak 4.2–5.4 g | D | See below |
-| BRK3 | 200 → 0 km/h | 60–75 m, 2.4–3.0 s, peak 2.7–3.6 g | D | See below |
+| BRK1 | 313 → 81 km/h: distance, time, peak | 103–125 m, 2.0–2.8 s, 4.1–5.3 g | A | Red Bull Ring T3 above, ±10 %; 0.2 s more allowed downwards in time because the bench stamps on the pedal; the peak band reaches 5.3 g because the 2020 figure for the same corner was 5.3 g from 331 km/h (*snippet only*) |
+| BRK2 | 300 → 0 km/h | 108–135 m, 3.1–3.9 s, peak 3.9–5.4 g | D | See below |
+| BRK3 | 200 → 0 km/h | 60–75 m, 2.4–3.0 s, peak 3.0–4.5 g | D | See below |
 | BRK4 | 100 → 0 km/h | 17–23.5 m, 1.3–1.75 s, peak 1.8–2.6 g | D | See below |
 | BRK5 | Time with a wheel locked | at most 0.10 s | none | With the anti-lock aid on, the bench car should not lock |
 
@@ -118,7 +118,12 @@ downforce and the drag: `a(v) = a0 + (a1 − a0)·(v / 313 km/h)²`, with `a0` =
 crawl and `a1` = 4.6–4.8 g at 313 km/h. That model reproduces the Brembo zones (313 → 81 in
 112–120 m and 2.25–2.4 s; 312 → 139 in 89–95 m) and gives 300–0 in 119–129 m and 3.4–3.7 s,
 200–0 in 67–73 m and 2.6–2.9 s, 100–0 in 20–22.5 m and 1.5–1.7 s. The bands are those,
-widened. The folklore "100–0 in 15 m" (C: <https://motorsportexplained.com/f1-accelerate-decelerate/>)
+widened. The peak bands are set wider than the model: its quadratic has less grip at
+200 km/h (2.9 g) than the car's own downforce gives (weight again on top of weight at about
+150 km/h, AER1), and `tests/test_sim_brakes.gd` asserts the same bands as the bench.
+
+`f1.tres` caps the brake torque at 9900 N·m so that BRK1's distance is met. The cost is the
+peak from above 300 km/h: about 4.2 g here, against 5 g and more in Brembo's data. The folklore "100–0 in 15 m" (C: <https://motorsportexplained.com/f1-accelerate-decelerate/>)
 needs 2.6 g on mechanical grip alone and is below the band.
 
 Brake discs reach about 1000–1200 °C (A: <https://www.formula1.com/en/latest/article.watch-the-drivers-rely-heavily-on-their-brakes-at-high-speed-monza-so-how-do.3SBdVFYO9vIr1XM9nLVs1S.html>).

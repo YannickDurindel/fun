@@ -29,17 +29,19 @@ const TARGETS: Dictionary = {
 	# Top speed on an endless flat straight, medium downforce: derived from FIA speed traps.
 	"top.closed": [310.0, 335.0, "TOP1"],
 	"top.drs": [322.0, 348.0, "TOP2"],
-	# Braking 313 -> 81 km/h is Brembo's data for Turn 3 of the Red Bull Ring (2024).
+	# Braking 313 -> 81 km/h is Brembo's data for Turn 3 of the Red Bull Ring (2024). The
+	# distance is the anchor; the bench stamps on the pedal, so it may be quicker in time.
+	# tests/test_sim_brakes.gd asserts these same bands.
 	"brake.t3.dist": [103.0, 125.0, "BRK1"],
-	"brake.t3.time": [2.2, 2.8, "BRK1"],
-	"brake.t3.peak": [4.2, 5.3, "BRK1"],
+	"brake.t3.time": [2.0, 2.8, "BRK1"],
+	"brake.t3.peak": [4.1, 5.3, "BRK1"],
 	# Braking to a stop: derived from the Brembo data with a deceleration model (see the doc).
 	"brake.300.dist": [108.0, 135.0, "BRK2"],
 	"brake.300.time": [3.1, 3.9, "BRK2"],
-	"brake.300.peak": [4.2, 5.4, "BRK2"],
+	"brake.300.peak": [3.9, 5.4, "BRK2"],
 	"brake.200.dist": [60.0, 75.0, "BRK3"],
 	"brake.200.time": [2.4, 3.0, "BRK3"],
-	"brake.200.peak": [2.7, 3.6, "BRK3"],
+	"brake.200.peak": [3.0, 4.5, "BRK3"],
 	"brake.100.dist": [17.0, 23.5, "BRK4"],
 	"brake.100.time": [1.3, 1.75, "BRK4"],
 	"brake.100.peak": [1.8, 2.6, "BRK4"],

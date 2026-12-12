@@ -65,8 +65,7 @@ extends Node
 ##     brake is released until the car is straight again.
 ##   * Gears: left to the car's automatic gearbox; the brain only shifts if the engine goes
 ##     well past the shift points (i.e. the automatic is off).
-## Measured on the Red Bull Ring with the skeleton parts (flying lap, aids at their defaults):
-## 1:19.98 against a plan of 76.95 s; the difference is traction out of the corners.
+## The driven flying lap is about 2 % (1.7 s on the Red Bull Ring) over the plan's time.
 
 enum Mode { PROVIDER, DIRECT }
 
@@ -116,11 +115,12 @@ enum Mode { PROVIDER, DIRECT }
 ## only when no valid envelope file exists) instead of setting off on provisional limits.
 @export var wait_for_envelope: bool = true
 ## Multipliers on lateral_usage / brake_usage for the simulation car: its envelope is the
-## true tyre limit, where the arcade numbers already carry the arcade model's margins.
-@export var sim_lateral_scale: float = 1.0
-@export var sim_brake_scale: float = 1.0
+## true tyre limit, where the arcade numbers already carry the arcade model's margins. The
+## defaults give 95 % of the measured cornering and 94 % of the braking limit.
+@export var sim_lateral_scale: float = 1.033
+@export var sim_brake_scale: float = 1.04
 ## Share of the traction limit used when accelerating out of a corner.
-@export var sim_traction_usage: float = 0.9
+@export var sim_traction_usage: float = 0.95
 ## Share of the car's tightest practical curvature (CarEnvelope.max_curvature) the racing
 ## line may ask for; corners tighter than that are opened up.
 @export var sim_line_lock_usage: float = 0.95

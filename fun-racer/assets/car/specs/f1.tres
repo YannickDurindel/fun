@@ -12,4 +12,5 @@ diff_ramp_power = 0.18
 cl_a = 6.25
 aid_steer_slip_margin = 0.33
 aid_stab_slip_deadband = 0.8
-cd_a = 1.345
+cd_a = 1.24
+brake_torque_max = 9900.0
