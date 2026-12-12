@@ -1,7 +1,7 @@
 class_name Minimap
 extends Control
-## Track map in the top right corner: the circuit's outline (north up), the start line, the
-## player (a red arrow pointing where the car heads) and the bots (white dots).
+## Track map in the top right corner: the circuit's outline (north up), the start line (and the
+## finish line of an open route), the player (a red arrow pointing where the car heads) and the bots (white dots).
 ##
 ## Reads the RaceManager (group `race_manager`) for the track and the player's car, and the
 ## BotManager (group `bot_manager`) for the other cars. Hidden until a track is loaded.
@@ -75,22 +75,25 @@ func _set_track(data: TrackData) -> void:
 	visible = data != null and data.points.size() >= 8
 	if not visible:
 		return
-	var n := data.points.size()
-	var stride := maxi(1, int(ceil(float(n) / MAX_POINTS)))
+	var indices := TrackMap.outline_indices(data.points.size(), MAX_POINTS, data.closed)
 	var lo := Vector2(INF, INF)
 	var hi := Vector2(-INF, -INF)
-	for i in range(0, n, stride):
+	for i in indices:
 		var p := Vector2(data.points[i].x, data.points[i].z)
 		lo = lo.min(p)
 		hi = hi.max(p)
 	_origin = (lo + hi) * 0.5
 	var span := (hi - lo).max(Vector2(1.0, 1.0))
 	_scale = minf((BOX.x - PAD * 2.0) / span.x, (BOX.y - PAD * 2.0) / span.y)
-	for i in range(0, n, stride):
+	for i in indices:
 		_line.append(to_map(data.points[i]))
 	if data.closed:
 		_line.append(_line[0])
 	_track.queue_redraw()
+
+## The road as drawn, in design pixels (a circuit ends where it began).
+func outline() -> PackedVector2Array:
+	return _line
 
 ## World position -> design pixels inside the box.
 func to_map(world: Vector3) -> Vector2:
@@ -102,11 +105,16 @@ func _draw_track() -> void:
 	_track.draw_style_box(_panel(), Rect2(Vector2.ZERO, BOX))
 	_track.draw_polyline(_line, COL_EDGE, 7.0, true)
 	_track.draw_polyline(_line, COL_ROAD, 3.0, true)
-	# Start / finish line: a short tick across the road.
-	var a := to_map(_data.position_at(0.0))
-	var t := _data.tangent_at(0.0)
-	var across := Vector2(-t.z, t.x).normalized() * 8.0
-	_track.draw_line(a - across, a + across, COL_PLAYER, 3.0, true)
+	# Start / finish line: a short tick across the road; a route's finish is chequered.
+	var marks := TrackMap.mark_distances(_data)
+	for i in marks.size():
+		var a := to_map(_data.position_at(marks[i]))
+		var t := _data.tangent_at(marks[i])
+		var across := Vector2(-t.z, t.x).normalized()
+		if i == 0:
+			_track.draw_line(a - across * 8.0, a + across * 8.0, COL_PLAYER, 3.0, true)
+		else:
+			TrackMap.draw_finish(_track, a, across, 9.0, 3.5)
 
 func _panel() -> StyleBoxFlat:
 	var sb := StyleBoxFlat.new()
