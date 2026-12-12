@@ -15,6 +15,7 @@ var in_steer_digital: bool = false   ## true when steering comes from keys (all 
 var in_shift_up: bool = false    ## true for one tick when requested
 var in_shift_down: bool = false
 var in_drs: bool = false         ## DRS button state (toggle handled by aids)
+var in_handbrake: float = 0.0    ## 0..1
 
 # ---- demands after the driving aids (written by SimAids)
 var throttle: float = 0.0        ## 0..1 to the power unit
@@ -40,6 +41,8 @@ var compression: PackedFloat32Array = [0, 0, 0, 0]      ## m, + = compressed fro
 var compression_vel: PackedFloat32Array = [0, 0, 0, 0]  ## m/s
 var surface_mu: PackedFloat32Array = [1, 1, 1, 1]       ## grip multiplier of the surface
 var surface_drag: PackedFloat32Array = [0, 0, 0, 0]     ## rolling drag of the surface, m/s^2
+var surface_kind: Array[StringName] = [&"tarmac", &"tarmac", &"tarmac", &"tarmac"]  ## Car.surface_kind()
+var wetness: float = 0.0         ## 0 dry .. 1 standing water
 var wheel_v_long: PackedFloat32Array = [0, 0, 0, 0]     ## m/s of the contact patch along the wheel
 var wheel_v_lat: PackedFloat32Array = [0, 0, 0, 0]      ## m/s across the wheel, + = to its right
 var omega: PackedFloat32Array = [0, 0, 0, 0]            ## rad/s wheel rotation, + = rolling forward

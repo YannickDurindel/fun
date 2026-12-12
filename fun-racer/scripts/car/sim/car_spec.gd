@@ -318,3 +318,7 @@ extends Resource
 
 func mass(fuel_kg: float) -> float:
 	return dry_mass + fuel_kg
+
+@export_group("Handbrake")
+## Extra brake torque on each rear wheel at full handbrake (N m); 0 = the car has none.
+@export var handbrake_torque: float = 3000.0

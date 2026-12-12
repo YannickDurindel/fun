@@ -43,6 +43,7 @@ var _shift_up: bool = false
 var _shift_down: bool = false
 var _drs_button: bool = false
 var _was_reset: bool = false
+var _wetness_seen: float = 0.0
 
 func _init(p_car: Car, p_spec: CarSpec) -> void:
 	car = p_car
@@ -139,7 +140,10 @@ func integrate(body: PhysicsDirectBodyState3D) -> void:
 	s.speed = Vector2(s.v_long, s.v_lat).length()
 	s.yaw_rate = w.dot(up)
 	s.body_slip = atan2(s.v_lat, absf(s.v_long)) if s.speed > 2.0 else 0.0
+	s.in_handbrake = car.handbrake
 	aids.step(s, spec, dt)
+	if not car.drs_allowed:
+		s.drs_request = false
 
 	# ---- 2. wheel raycasts
 	var space := body.get_space_state()
@@ -170,14 +174,22 @@ func integrate(body: PhysicsDirectBodyState3D) -> void:
 		_hit[i] = p
 		_normal[i] = hit["normal"]
 		car.read_surface(i, hit["collider"], int(hit.get("shape", 0)))
-		s.surface_mu[i] = car.surface_grip(i)
+		s.surface_mu[i] = car.surface_grip(i) * car.grip_scale
+		s.surface_kind[i] = car.surface_kind(i)
 		s.surface_drag[i] = car.surface_drag(i)
 
 	# ---- 3-4. loads, aero, torques
 	suspension.step(s, spec, dt)
 	aero.step(s, spec, dt)
+	s.downforce_front *= car.downforce_scale
+	s.downforce_rear *= car.downforce_scale
+	s.drag *= car.drag_scale
+	s.wetness = clampf(car.wetness, 0.0, 1.0)
 	powertrain.step(s, spec, dt)
 	brakes.step(s, spec, dt)
+	if s.in_handbrake > 0.0:   # past the ABS: a handbrake locks the rear wheels
+		for i in [2, 3]:
+			s.brake_torque[i] += spec.handbrake_torque * s.in_handbrake
 
 	# ---- 5-6. forces on the body
 	var force := gravity * s.mass
@@ -256,6 +268,9 @@ func integrate(body: PhysicsDirectBodyState3D) -> void:
 	s.accel_lat = a_car.dot(right)
 
 	# ---- 7. consumables and the Car contract
+	if not is_equal_approx(_wetness_seen, s.wetness):
+		_wetness_seen = s.wetness
+		condition.track_wetness = s.wetness
 	condition.step(s, spec, dt)
 	if absf(car.mass - s.mass) > 0.05:
 		car.mass = s.mass

@@ -312,7 +312,11 @@ func _grid_progress(s: float) -> float:
 func grid_slot(index: int) -> Array:
 	var pole_s := _data.start_s - POLE_OFFSET
 	var pole_lateral := -GRID_LATERAL
-	if race != null and race.car != null and player != null:
+	var order := Game.config.grid_order
+	var slot := order.find(index)
+	if slot >= 0:
+		index = slot
+	elif race != null and race.car != null and player != null:
 		pole_s = _data.closest_s(player.spawn_transform.origin)
 	elif Bootstrap.spawn_s >= 0.0:
 		pole_s = Bootstrap.spawn_s
@@ -331,6 +335,10 @@ func _regrid() -> void:
 		e.laps_timed = 0
 		e.times.clear()
 		if e.is_player:
+			if not Game.config.grid_order.is_empty():   # a qualified grid: the player moves too
+				var mine := grid_slot(0)
+				e.car.spawn_transform = mine[1]
+				e.car.respawn()
 			e.last_s = _data.closest_s(e.car.global_position)
 			e.progress = _grid_progress(e.last_s)
 			continue

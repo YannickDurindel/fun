@@ -21,6 +21,7 @@ inertia = Vector3(1100, 1300, 320)
 can_sleep = false
 custom_integrator = true
 continuous_cd = true
+max_contacts_reported = 4
 script = ExtResource("1")
 
 [node name="Collision" type="CollisionShape3D" parent="."]

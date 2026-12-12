@@ -29,6 +29,11 @@ extends RigidBody3D
 ##     rolling drag; a wheel briefly unloaded by a kerb or bump keeps its grip for a few ms.
 
 signal respawned
+## A collision that changed the car's velocity by `delta_speed` m/s in one tick. `other` is the
+## body hit (a car, a barrier, the ground), or null when unknown.
+signal impact(other: Node, delta_speed: float)
+## A pit stop finished on this car (damage is repaired on it).
+signal pit_serviced
 
 ## Handling models. &"arcade": the Trackmania-style model in this file. &"simulation": the
 ## force-based model in scripts/car/sim (SimHandling), which takes over _integrate_forces.
@@ -224,6 +229,24 @@ var fuel_kg: float = 0.0
 var tyre_compound: StringName = &"medium"
 var gear_count: int = 7
 
+# ---------------------------------------------------------------- race hooks
+# Set by race systems (DRS rules, pit lane, damage, weather); both handling models honour them.
+var drs_allowed: bool = true        ## false: the DRS flap stays shut
+var speed_limit_ms: float = 0.0     ## > 0: limiter (pit lane), m/s
+var grip_scale: float = 1.0         ## tyre grip multiplier (damage)
+var drag_scale: float = 1.0         ## aerodynamic drag multiplier (damage)
+var downforce_scale: float = 1.0    ## downforce multiplier (damage)
+var wetness: float = 0.0            ## 0 dry .. 1 standing water (weather)
+## Handbrake, 0..1: locks the rear wheels.
+var handbrake: float = 0.0
+## Road type under each wheel: tarmac / gravel / red_gravel / sand / snow (the road), or grass /
+## gravel_trap off it. WheelState.surface keeps the collider's own name.
+var _surface_kind: Array[StringName] = [&"tarmac", &"tarmac", &"tarmac", &"tarmac"]
+## Velocity this car left the last tick with, to measure what a collision changed.
+var _last_velocity: Vector3 = Vector3.ZERO
+## Smallest velocity change in one tick that counts as an impact (m/s).
+const IMPACT_MIN_DELTA: float = 1.5
+
 # ---------------------------------------------------------------- extra read-only state
 ## Signed slip angle between heading and planar velocity (rad, + = nose left of velocity).
 var slip_angle: float = 0.0
@@ -256,6 +279,7 @@ var _override: bool = false
 var _ov_throttle: float = 0.0
 var _ov_brake: float = 0.0
 var _ov_steer: float = 0.0
+var _ov_handbrake: float = 0.0
 var _respawn_pending: bool = false
 var _drift_dir: float = 0.0
 var _drift_request_time: float = 0.0
@@ -333,6 +357,10 @@ func surface_grip(i: int) -> float:
 func surface_drag(i: int) -> float:
 	return _drag[i]
 
+## Road type under wheel i (see _surface_kind).
+func surface_kind(i: int) -> StringName:
+	return _surface_kind[i]
+
 ## Keyboard steering feel follows the player's Settings (controls screen).
 func _apply_control_settings() -> void:
 	key_steer_in_time = float(Settings.get_value("controls", "key_steer_in_time"))
@@ -350,8 +378,9 @@ func wheel_center_world(i: int) -> Vector3:
 	return global_transform * (wheel_offsets[i] + Vector3(0.0, wheels[i].compression, 0.0))
 
 ## Test / AI hook: replaces driver input until clear_input_override().
-func set_input_override(p_throttle: float, p_brake: float, p_steer: float) -> void:
+func set_input_override(p_throttle: float, p_brake: float, p_steer: float, p_handbrake: float = 0.0) -> void:
 	_override = true
+	_ov_handbrake = clampf(p_handbrake, 0.0, 1.0)
 	_ov_throttle = clampf(p_throttle, 0.0, 1.0)
 	_ov_brake = clampf(p_brake, 0.0, 1.0)
 	_ov_steer = clampf(p_steer, -1.0, 1.0)
@@ -370,6 +399,7 @@ func _physics_process(delta: float) -> void:
 		throttle = _ov_throttle
 		brake_input = _ov_brake
 		_raw_steer = _ov_steer
+		handbrake = _ov_handbrake
 		_steer_digital = false
 		_steer_overdrive = override_as_player
 	else:
@@ -383,6 +413,7 @@ func _physics_process(delta: float) -> void:
 			_ramp_brake = want_brake
 		throttle = _ramp_throttle
 		brake_input = _ramp_brake
+		handbrake = 1.0 if Input.is_action_pressed(&"handbrake") or Bootstrap.is_button_down(&"handbrake") else 0.0
 		_raw_steer = clampf(Bootstrap.get_steer(), -1.0, 1.0)
 		_steer_digital = Bootstrap.is_steer_digital()
 		_steer_overdrive = not _steer_digital and not Bootstrap.autodrive
@@ -397,6 +428,14 @@ func _physics_process(delta: float) -> void:
 			if Input.is_action_just_pressed(&"shift_down") or Bootstrap.take_button(&"shift_down"):
 				sim.request_shift(-1)
 			sim.set_drs_button(Input.is_action_pressed(&"drs") or Bootstrap.is_button_down(&"drs"))
+	_apply_speed_limit()
+
+## The limiter works on the pedals, so both handling models obey it.
+func _apply_speed_limit() -> void:
+	if speed_limit_ms <= 0.0:
+		return
+	throttle *= clampf(speed_limit_ms - forward_speed, 0.0, 1.0)
+	brake_input = maxf(brake_input, clampf((forward_speed - speed_limit_ms - 0.5) * 0.15, 0.0, 1.0))
 
 func respawn() -> void:
 	linear_velocity = Vector3.ZERO
@@ -443,11 +482,14 @@ func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
 		state.transform = spawn_transform
 		state.linear_velocity = Vector3.ZERO
 		state.angular_velocity = Vector3.ZERO
+		_last_velocity = Vector3.ZERO
 		return
 
+	_report_impact(state)
 	if sim != null:
 		_update_steer_smoothing(dt)
 		sim.integrate(state)
+		_last_velocity = state.linear_velocity
 		return
 
 	var xf := state.transform
@@ -569,6 +611,7 @@ func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
 		_surf_drag /= grip_n
 	else:
 		_surf_mu = 1.0
+	_surf_mu *= grip_scale * (1.0 - 0.3 * clampf(wetness, 0.0, 1.0))
 
 	# ---- planar driving model
 	var n_avg := up
@@ -586,7 +629,7 @@ func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
 
 	# Steering angle shrinks with speed so full lock ~ the grip limit. On a banked road that
 	# limit is higher towards the low side and lower towards the high side (steer > 0 = right).
-	var a_lat_max := g / gravity_multiplier * (lateral_grip_g + aero_grip_g * planar_speed * planar_speed)
+	var a_lat_max := g / gravity_multiplier * (lateral_grip_g + aero_grip_g * downforce_scale * planar_speed * planar_speed)
 	bank_pull = -gravity_vec.dot(right) * slope_gravity_multiplier * gf
 	var steer_max := max_steer_angle
 	if planar_speed > 1.0:
@@ -609,6 +652,7 @@ func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
 		var ggf := maxf(gf, _grip_frac)
 		_update_drift_state(dt, planar_kmh, kin_slip)
 		var a_long := _drivetrain(dt, v_long, contacts)
+		a_long -= throttle * drag_decel_coef * maxf(drag_scale - 1.0, 0.0) * v_long * absf(v_long)
 		var new_long := _apply_longitudinal(v_long, a_long, dt, ggf)
 		var v_planar_before := v - n_avg * v.dot(n_avg)
 		v += f * (new_long - v_long)
@@ -665,7 +709,7 @@ func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
 		w += n_avg * (new_yaw - yaw)
 
 		# Downforce keeps it planted, pressing into the road.
-		var df := minf(downforce_coef * v_long * v_long, downforce_max) * gf
+		var df := minf(downforce_coef * v_long * v_long, downforce_max) * downforce_scale * gf
 		v -= n_avg * df * inv_mass * dt
 	else:
 		_drivetrain(dt, v_long, 0)
@@ -680,10 +724,20 @@ func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
 
 	state.linear_velocity = v
 	state.angular_velocity = w
+	_last_velocity = v
 
 	forward_speed = v.dot(f)
 	speed_kmh = v.length() * KMH
 	_update_wheels(dt, xf, v, w, com, f, right)
+
+## Contacts change the velocity between two ticks (the body integrates its own forces, so
+## anything else that moved it was a collision).
+func _report_impact(state: PhysicsDirectBodyState3D) -> void:
+	if state.get_contact_count() == 0:
+		return
+	var delta := (state.linear_velocity - _last_velocity).length()
+	if delta >= IMPACT_MIN_DELTA:
+		impact.emit(state.get_contact_collider_object(0) as Node, delta)
 
 ## Reads the surface of the collider under wheel i: the CollisionShape3D's `surface` meta wins,
 ## then the body's; missing = asphalt.
@@ -712,6 +766,13 @@ func _set_surface(i: int, collider: Object, shape_idx: int) -> void:
 			_drag[i] = 0.0
 	# A loose road (gravel, sand, snow; TrackEnvironment.apply_grip) takes grip off the road
 	# and its verges and adds rolling drag.
+	_surface_kind[i] = &"tarmac"
+	if surf == &"grass":
+		_surface_kind[i] = &"grass"
+	elif surf == &"gravel":
+		_surface_kind[i] = &"gravel_trap"
+	elif body != null and body.has_meta(&"road_type"):
+		_surface_kind[i] = StringName(body.get_meta(&"road_type"))
 	if body != null and body.has_meta(&"grip"):
 		var loose := float(body.get_meta(&"grip"))
 		if surf == &"grass" or surf == &"gravel":

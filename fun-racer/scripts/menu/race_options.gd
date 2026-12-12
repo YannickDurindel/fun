@@ -5,8 +5,8 @@ extends UIScreen
 
 const MARGIN := 90.0
 const TOP := 172.0
-const ROW_H := 64.0
-const ROW_GAP := 10
+const ROW_H := 50.0
+const ROW_GAP := 6
 const MAX_LAPS := 20
 const SIDE_W := 640.0
 const AssistChoice := preload("res://scripts/menu/assist_choice.gd")
@@ -99,6 +99,14 @@ func _build() -> void:
 			"Show a ghost car replaying your best lap.")
 	_row(&"countdown", "COUNTDOWN", ["OFF", "ON"], 1 if p.countdown else 0, true,
 			"3-2-1-GO before the start.  Off: you can drive away at once.")
+	_row(&"session", "SESSION", ["SINGLE RACE", "WEEKEND"], RaceConfig.SESSIONS.find(p.session), true,
+			"Weekend: practice, then qualifying for the grid, then the race.")
+	_row(&"weather", "WEATHER", ["DRY", "DAMP", "RAIN", "CHANGEABLE"], RaceConfig.WEATHERS.find(p.weather), true,
+			"Rain takes grip away; wet tyres give some back.")
+	_row(&"tyre", "TYRES", ["AUTO", "SOFT", "MEDIUM", "HARD", "INTER", "WET"], RaceConfig.TYRES.find(p.tyre), true,
+			"Starting tyres (simulation handling).  Auto picks for the weather.")
+	_row(&"damage", "DAMAGE", ["OFF", "ON"], 1 if p.damage else 0, true,
+			"Collisions damage the car.  The pits repair it.")
 	_row(&"camera", "CAMERA", ["LOW CHASE", "HIGH CHASE", "COCKPIT"], p.camera - 1, true,
 			"Starting camera.  Keys 1 / 2 / 3 still switch it while driving.")
 	_row(&"assists", "ASSISTS", LEVELS, 0, true,
@@ -106,6 +114,7 @@ func _build() -> void:
 	_show_level()
 	rows[&"laps"].disabled_text = "UNLIMITED"
 	rows[&"difficulty"].disabled_text = "-"
+	rows[&"session"].disabled_text = "-"
 
 	var desc_box := PanelContainer.new()
 	var sb := StyleBoxFlat.new()
@@ -252,6 +261,10 @@ func _on_row_changed(index: int, key: StringName) -> void:
 		&"ghost": p.ghost = index == 1
 		&"countdown": p.countdown = index == 1
 		&"camera": p.camera = index + 1
+		&"session": p.session = RaceConfig.SESSIONS[index]
+		&"weather": p.weather = RaceConfig.WEATHERS[index]
+		&"tyre": p.tyre = RaceConfig.TYRES[index]
+		&"damage": p.damage = index == 1
 		&"assists":
 			if index < LEVELS.size():
 				Settings.apply_assist_preset(LEVELS[index])
@@ -264,6 +277,7 @@ func _on_row_changed(index: int, key: StringName) -> void:
 func _refresh() -> void:
 	rows[&"laps"].disabled = Game.pending.mode != RaceConfig.MODE_RACE
 	rows[&"difficulty"].disabled = Game.pending.bots <= 0
+	rows[&"session"].disabled = Game.pending.mode != RaceConfig.MODE_RACE
 	var chain: Array[Control] = []
 	for r: OptionRow in rows.values():
 		if not r.disabled:

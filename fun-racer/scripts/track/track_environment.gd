@@ -518,6 +518,7 @@ func apply_grip(track: Node) -> void:
 	for body: Node in road_node.find_children("*", "StaticBody3D", true, false):
 		body.set_meta(&"grip", float(SURFACE_PHYSICS[key][0]))
 		body.set_meta(&"drag", float(SURFACE_PHYSICS[key][1]))
+		body.set_meta(&"road_type", StringName(key))
 const VERGE_SHADER_PATH := "res://shaders/verge_rough.gdshader"
 
 ## environment.json "surface": the tarmac of the road mesh is drawn as gravel, sand or snow.

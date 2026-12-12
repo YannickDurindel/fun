@@ -51,6 +51,8 @@ var race: RaceManager
 var results: Dictionary = {}
 
 var _num_font: FontVariation
+var _next_button: Button
+var _next_action: Callable
 var _dim: ColorRect
 var _root: Control
 var _card: Control
@@ -94,8 +96,19 @@ func _ready() -> void:
 	if OS.get_cmdline_user_args().has("--finish-demo"):
 		_demo_frames = DEMO_FRAMES
 
+# ---------------------------------------------------------------- next action
+## A session or a championship puts its own button first ("" removes it). Found by group
+## "results_screen".
+func set_next_action(text: String, action: Callable) -> void:
+	_next_action = action
+	_next_button.text = text
+	_next_button.visible = not text.is_empty()
+	if _next_button.visible and is_visible_in_tree():
+		_next_button.grab_focus()
+
 # ---------------------------------------------------------------- construction
 func _build() -> void:
+	add_to_group(&"results_screen")
 	_dim = ColorRect.new()
 	_dim.color = Color(0.0, 0.01, 0.03, 0.4)
 	_dim.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -183,6 +196,10 @@ func _build() -> void:
 	buttons.size = Vector2(CARD_SIZE.x - PAD * 2.0, 64)
 	buttons.add_theme_constant_override(&"separation", 14)
 	_card.add_child(buttons)
+	_next_button = _button(buttons, "next", "NEXT", func() -> void:
+		if _next_action.is_valid():
+			_next_action.call())
+	_next_button.visible = false
 	_button(buttons, "retry", "RETRY", func() -> void: Game.restart_race())
 	_button(buttons, "tracks", "TRACK SELECT", func() -> void: Game.quit_to_menu("tracks"))
 	_button(buttons, "menu", "MAIN MENU", func() -> void: Game.quit_to_menu())

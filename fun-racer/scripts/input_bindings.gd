@@ -50,6 +50,8 @@ const ACTIONS: Dictionary = {
 			"pad": {"t": "btn", "b": JOY_BUTTON_LEFT_SHOULDER}, "analog": false},
 	"drs": {"name": "DRS", "keys": [KEY_SPACE],
 			"pad": {"t": "btn", "b": JOY_BUTTON_X}, "analog": false},
+	"handbrake": {"name": "HANDBRAKE", "keys": [KEY_X, KEY_SHIFT],
+			"pad": {"t": "btn", "b": JOY_BUTTON_A}, "analog": false},
 	"camera_1": {"name": "CAMERA 1", "keys": [KEY_1], "pad": {}, "analog": false},
 	"camera_2": {"name": "CAMERA 2", "keys": [KEY_2], "pad": {}, "analog": false},
 	"camera_3": {"name": "CAMERA 3", "keys": [KEY_3], "pad": {}, "analog": false},
