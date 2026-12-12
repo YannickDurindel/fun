@@ -1,0 +1,6 @@
+{
+	"drs": [
+		{"detect_s": 800, "start_s": 1400, "end_s": 2200, "ref": "T5", "ref_s": 2300.0},
+		{"detect_s": 6520, "start_s": 6760, "end_s": 190, "ref": "T1", "ref_s": 276.2}
+	]
+}

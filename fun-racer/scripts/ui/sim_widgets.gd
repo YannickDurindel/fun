@@ -3,7 +3,7 @@ extends Control
 ##   left plate:  four tyres coloured by tread temperature (blue cold, green in the window,
 ##                red hot) with the wear in percent, flashing while a wheel is locked, and the
 ##                compound badge between them (S red, M yellow, H white, I green, W blue);
-##   right plate: DRS light, ERS battery bar (amber while deploying, cyan while harvesting),
+##   right plate: DRS light (outlined: available, filled: open), ERS battery bar (amber while deploying, cyan while harvesting),
 ##                fuel in kg, and TC / ABS lights that come on while an aid is intervening.
 ## The HUD calls update_from(car, delta) every frame; the widget only redraws when something
 ## it shows has changed. Everything is read from the Car contract (and car.sim.state for the
@@ -65,6 +65,8 @@ var ers_fraction: float = 1.0
 ## +1 deploying, -1 harvesting, 0 neither.
 var ers_mode: int = 0
 var drs_lit: bool = false
+## The zone rules would let the flap open now (only on tracks with DRS zones).
+var drs_available: bool = false
 var fuel_text: String = ""
 var compound_letter: String = "M"
 var compound_color: Color = Color(1.0, 0.86, 0.15)
@@ -176,6 +178,11 @@ func update_from(car: Car, delta: float) -> void:
 	if car.drs_open != drs_lit:
 		drs_lit = car.drs_open
 		dirty = true
+	var rules := get_tree().get_first_node_in_group(&"drs_rules") as DrsRules if is_inside_tree() else null
+	var available := rules != null and rules.is_available(car)
+	if available != drs_available:
+		drs_available = available
+		dirty = true
 	var tenths := roundi(maxf(car.fuel_kg, 0.0) * 10.0)
 	if tenths != _fuel_tenths:
 		_fuel_tenths = tenths
@@ -204,6 +211,11 @@ func _plate(r: Rect2, slant: float, color: Color) -> void:
 	_poly[2] = Vector2(r.end.x - slant, r.end.y)
 	_poly[3] = Vector2(r.position.x, r.end.y)
 	draw_colored_polygon(_poly, color)
+
+func _outline(r: Rect2, slant: float, color: Color) -> void:
+	draw_polyline(PackedVector2Array([Vector2(r.position.x + slant, r.position.y), Vector2(r.end.x, r.position.y),
+			Vector2(r.end.x - slant, r.end.y), Vector2(r.position.x, r.end.y),
+			Vector2(r.position.x + slant, r.position.y)]), color, 2.5, true)
 
 func _text(font: Font, text: String, rect: Rect2, font_size: int, color: Color,
 		align: HorizontalAlignment = HORIZONTAL_ALIGNMENT_CENTER) -> void:
@@ -237,7 +249,11 @@ func _draw() -> void:
 	draw_line(Vector2(INFO_PLATE.position.x + PLATE_SLANT * 0.15, INFO_PLATE.end.y - 1.5),
 			Vector2(INFO_PLATE.end.x - PLATE_SLANT * 1.05, INFO_PLATE.end.y - 1.5), COL_ACCENT, 3.0)
 	var x0 := INFO_PLATE.position.x
-	_light(Rect2(x0 + 30.0, 14.0, 134.0, 36.0), "DRS", drs_lit, COL_DRS)
+	var drs_rect := Rect2(x0 + 30.0, 14.0, 134.0, 36.0)
+	_light(drs_rect, "DRS", drs_lit, COL_DRS)
+	if drs_available and not drs_lit:   # may open: outlined, not yet filled
+		_outline(drs_rect, 7.0, COL_DRS)
+		_text(_small_font, "DRS", drs_rect, 21, COL_DRS)
 	# Battery.
 	var ers_col := COL_ERS
 	var ers_label := "ERS"

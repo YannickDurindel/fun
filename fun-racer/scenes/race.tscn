@@ -18,6 +18,8 @@
 [ext_resource type="Script" path="res://scripts/ui/minimap.gd" id="u1_minimap"]
 [ext_resource type="PackedScene" path="res://scenes/ui/telemetry_overlay.tscn" id="s9_telemetry"]
 
+[ext_resource type="Script" path="res://scripts/race/drs_rules.gd" id="d6_drs"]
+
 [sub_resource type="WorldBoundaryShape3D" id="catch_shape"]
 
 [node name="Race" type="Node3D"]
@@ -73,3 +75,6 @@ car_path = NodePath("../Car")
 [node name="Ghost" parent="." instance=ExtResource("g6_ghost")]
 
 [node name="Bots" parent="." instance=ExtResource("m7_bots")]
+
+[node name="DrsRules" type="Node" parent="."]
+script = ExtResource("d6_drs")
