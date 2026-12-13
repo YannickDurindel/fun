@@ -4,7 +4,7 @@ extends RefCounted
 ##
 ## Records and ghosts are kept per handling model. Arcade keeps the plain file names, so files
 ## saved before the split count as arcade; simulation adds ".sim" (best_<id>.sim.json,
-## ghosts/<id>.sim.ghost).
+## ghosts/<id>.sim.ghost). Wet races add ".wet" before that (see Weather).
 
 ## Driving assists as a bit mask. [bit, gameplay setting, label, simulation handling only].
 ## The bits are stored in the record files: add new assists with new bits, never renumber.
@@ -20,6 +20,10 @@ const ASSISTS: Array = [
 ## A record saved without the mask (an old file).
 const UNKNOWN_ASSISTS: int = -1
 
+const WET := ".wet"
+## WET while a wet race is on (set by Weather): its laps and ghosts never mix with dry ones.
+static var condition: String = ""
+
 ## The handling model a race started now would use (as Car._ready decides it).
 static func current_handling() -> StringName:
 	if Bootstrap.handling_override != &"":
@@ -29,7 +33,7 @@ static func current_handling() -> StringName:
 ## File name suffix of a handling model ("" = current_handling()).
 static func suffix(handling: StringName = &"") -> String:
 	var h := handling if handling != &"" else current_handling()
-	return ".sim" if h == Car.HANDLING_SIMULATION else ""
+	return condition + (".sim" if h == Car.HANDLING_SIMULATION else "")
 
 ## "ARCADE" / "SIMULATION".
 static func handling_label(handling: StringName) -> String:

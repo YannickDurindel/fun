@@ -155,6 +155,10 @@ var values: Dictionary = {}
 ## scene changed.
 var active: bool = false
 var time: String = "day"
+## What the weather tells the plans (see road_grip): road wetness 0..1, and the simulation
+## compound they assume ("" = the arcade car). Set by Weather.
+var wetness: float = 0.0
+var plan_compound: StringName = &""
 
 var _world_env: WorldEnvironment
 var _old_environment: Environment
@@ -504,9 +508,25 @@ const SURFACE_PHYSICS := {
 	"snow": [0.40, 0.4],
 }
 
-## Tyre grip of this track's road as a share of tarmac (environment.json "surface").
+## Grip the arcade Car loses on a fully wet road (car.gd).
+const ARCADE_WET_LOSS: float = 0.3
+## Simulation plans keep this much in hand on a fully wet road: tyres run off their
+## temperature window there and the slide is less forgiving.
+const SIM_WET_MARGIN: float = 0.1
+
+## Tyre grip of this track's road as a share of dry tarmac (environment.json "surface" and
+## the weather): what the autopilot plans with.
 func road_grip() -> float:
-	return float(SURFACE_PHYSICS.get(str(values.get("surface", "tarmac")), [1.0])[0])
+	return float(SURFACE_PHYSICS.get(str(values.get("surface", "tarmac")), [1.0])[0]) * wet_grip()
+
+## Share of the dry grip left by the wetness, for the car the plans are about.
+func wet_grip() -> float:
+	var w := clampf(wetness, 0.0, 1.0)
+	if w <= 0.0:
+		return 1.0
+	if plan_compound == &"":
+		return 1.0 - ARCADE_WET_LOSS * w
+	return SimTyreCompounds.grip(plan_compound, w) * (1.0 - SIM_WET_MARGIN * w)
 
 ## Marks the road's collision bodies with the grip and drag of a loose surface; Car reads them
 ## (visual or not, so headless runs drive the same).
@@ -567,8 +587,134 @@ func loose_surface(track: Node) -> void:
 				made[old] = m
 			mi.set_surface_override_material(surf, made[old])
 
-## Undoes apply(): the sky scene gets its own Environment and sun values back.
+# ------------------------------------------------------------------------- weather
+const WET_ROAD_UNIFORM := "\nuniform float wetness = 0.0;"
+## Appended to the fragment() of a road shader without a "wetness" uniform: darker and
+## glossy, with shallow pools (sines of the lap UVs: no texture, no extra pass).
+const WET_ROAD_CODE := """	if (wetness > 0.0) {
+		float wet_pool = smoothstep(0.3, 0.7, 0.5 + 0.5 * sin(UV.x * 0.13) * sin(UV.y * 0.8 + UV.x * 0.041));
+		ROUGHNESS = mix(0.9, mix(0.24, 0.07, wet_pool), wetness);
+		SPECULAR = 0.5;
+		ALBEDO *= 1.0 - wetness * (0.4 + 0.15 * wet_pool);
+	}
+"""
+var _wet_shaders: Dictionary = {}     ## shader -> original code
+var _wet_materials: Array[ShaderMaterial] = []
+var _cloud_base: Dictionary = {}      ## sky settings before set_overcast()
+
+## Makes the road of `track` look `amount` wet (0..1). restore() undoes it.
+func set_wet_road(track: Node, amount: float) -> void:
+	if _wet_materials.is_empty():
+		var road_node := track.get_node_or_null(^"Road")
+		if road_node == null:
+			return
+		for node: Node in road_node.find_children("*", "MeshInstance3D", true, false):
+			var mi := node as MeshInstance3D
+			if mi.mesh == null:
+				continue
+			for surf in mi.mesh.get_surface_count():
+				var mat := mi.get_active_material(surf) as ShaderMaterial
+				if mat == null or mat.shader == null or mat in _wet_materials \
+						or Scenery.surface_name(mi.mesh, surf) == "grass":
+					continue
+				if _add_wetness(mat.shader):
+					_wet_materials.append(mat)
+	for mat in _wet_materials:
+		mat.set_shader_parameter(&"wetness", clampf(amount, 0.0, 1.0))
+
+## True when `shader` takes a "wetness" uniform (added to its code if it has none).
+func _add_wetness(shader: Shader) -> bool:
+	var code := shader.code
+	if code.contains("uniform float wetness"):
+		return true
+	var head := code.find(";", code.find("shader_type"))
+	var i := code.find("{", code.find("void fragment()"))
+	if head < 0 or not code.contains("void fragment()") or i < 0:
+		return false
+	var depth := 0
+	while i < code.length():
+		if code[i] == "{":
+			depth += 1
+		elif code[i] == "}":
+			depth -= 1
+			if depth == 0:
+				break
+		i += 1
+	if depth != 0:
+		return false
+	_wet_shaders[shader] = code
+	shader.code = code.insert(i, WET_ROAD_CODE).insert(head + 1, WET_ROAD_UNIFORM)
+	return true
+
+## Clouds the sky over, `amount` 0..1: grey sky and fog, a weak sun with faint shadows, the
+## haze closer in. `sky_root` as in apply(). restore() undoes it.
+func set_overcast(amount: float, sky_root: Node) -> void:
+	if sky_root == null:
+		return
+	if _cloud_base.is_empty():
+		for c in sky_root.get_children():
+			if c is WorldEnvironment and _world_env == null:
+				_world_env = c
+			elif c is DirectionalLight3D and _sun == null:
+				_sun = c
+		if _world_env == null or _world_env.environment == null:
+			return
+		if _old_environment == null:   # a track without environment.json: nothing applied yet
+			_old_environment = _world_env.environment
+			_world_env.environment = _old_environment.duplicate(true)
+		if _sun != null and _old_sun.is_empty():
+			_old_sun = {"basis": _sun.global_basis, "color": _sun.light_color, "energy": _sun.light_energy,
+					"mask": _sun.light_cull_mask, "sky_mode": _sun.sky_mode}
+		var env := _world_env.environment
+		_cloud_base = {"sky": env.sky.sky_material if env.sky != null else null,
+				"ambient": env.ambient_light_color, "ambient_energy": env.ambient_light_energy,
+				"fog": env.fog_light_color, "begin": env.fog_depth_begin, "end": env.fog_depth_end,
+				"saturation": env.adjustment_saturation, "overcast_sky": ProceduralSkyMaterial.new()}
+		if _sun != null:
+			_cloud_base.merge({"sun": _sun.light_color, "sun_energy": _sun.light_energy,
+					"shadow": _sun.shadow_opacity})
+	var a := clampf(amount, 0.0, 1.0)
+	var e := _world_env.environment
+	var horizon := color("sky", "horizon")
+	# As bright as the clear sky of this time of day would be.
+	var light := clampf(horizon.get_luminance() / 0.8, 0.07, 1.0)
+	var grey := Color(0.66, 0.68, 0.71) * light
+	if e.sky != null:
+		var sky := _cloud_base["overcast_sky"] as ProceduralSkyMaterial
+		sky.sky_top_color = color("sky", "top").lerp(Color(0.44, 0.47, 0.52) * light, a)
+		sky.sky_horizon_color = horizon.lerp(grey, a)
+		sky.ground_horizon_color = sky.sky_horizon_color
+		sky.ground_bottom_color = Color(0.2, 0.21, 0.2) * light
+		sky.sun_angle_max = lerpf(20.0, 0.0, a)
+		e.sky.sky_material = sky
+	e.ambient_light_color = (_cloud_base["ambient"] as Color).lerp(grey, a * 0.6)
+	e.ambient_light_energy = float(_cloud_base["ambient_energy"]) * (1.0 + 0.1 * a)
+	e.fog_light_color = (_cloud_base["fog"] as Color).lerp(grey, a)
+	e.fog_depth_begin = float(_cloud_base["begin"]) * (1.0 - 0.6 * a)
+	e.fog_depth_end = lerpf(_cloud_base["end"], minf(_cloud_base["end"], 1600.0), a)
+	e.adjustment_saturation = float(_cloud_base["saturation"]) - 0.2 * a
+	if _sun != null:
+		# The floodlight key at night is a lamp, not the sun: clouds hardly touch it.
+		var lamp := floodlit() and is_night()
+		_sun.light_color = (_cloud_base["sun"] as Color).lerp(Color(0.85, 0.88, 0.93), 0.0 if lamp else a)
+		_sun.light_energy = float(_cloud_base["sun_energy"]) * (1.0 - (0.1 if lamp else 0.65) * a)
+		_sun.shadow_opacity = float(_cloud_base["shadow"]) * (1.0 - (0.2 if lamp else 0.65) * a)
+	var flare := sky_root.get_parent().find_child("LookSunFlare", true, false) if sky_root.get_parent() != null else null
+	if flare != null:
+		flare.set(&"visible", a < 0.4)
+
+## Undoes apply(), set_overcast() and set_wet_road(): the sky scene gets its own Environment
+## and sun values back, the road its own shaders.
 func restore() -> void:
+	for mat in _wet_materials:
+		mat.set_shader_parameter(&"wetness", null)
+	_wet_materials.clear()
+	for sh: Shader in _wet_shaders:
+		sh.code = _wet_shaders[sh]
+	_wet_shaders.clear()
+	if is_instance_valid(_sun) and _cloud_base.has("shadow"):
+		_sun.shadow_opacity = _cloud_base["shadow"]
+	_cloud_base = {}
 	if is_instance_valid(_world_env) and _old_environment != null:
 		_world_env.environment = _old_environment
 	if is_instance_valid(_sun) and not _old_sun.is_empty():
